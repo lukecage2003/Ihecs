@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "CODE1101 — Code & langages médiatiques (dont La Fabrique d'images)",
- "createdAt": "2026-11-16T16:19:20.440Z",
+ "createdAt": "2026-12-16T22:00:00.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du descriptif de l'UE, de la présentation de l'UE du 15/09 et du texte des pages Learn (La Fabrique, Code image et son, ILM). Les consignes des exercices 1 et 3 de La Fabrique et les syllabus de contenu ne sont pas encore transcrits."
@@ -18,13 +18,14 @@
    "examen": {
     "type": "Remise La Fabrique (ex. 2a, 2b, 2c) — puis écrit Code, image & son en janvier",
     "consignes": [
+     "Examen Code, images & son : lundi 4 janvier 2027, de 9 h à 11 h, salle B155 (horaire d'examens).",
      "La Fabrique : exercices 2a, 2b et 2c à déposer sur Learn avant le mercredi 16 décembre 2026 à 12 h. Aucun envoi par mail n'est pris en compte. Non remédiable : aucun rendu = PP = UE perdue.",
      "Code, image & son (7/15) : examen écrit en janvier (session du 4 au 22 janvier 2027).",
      "Introduction aux langages médiatiques (6/15) : examen écrit en juin.",
      "UE validée avec 50 % de moyenne pondérée : (Code /15 × 7) + (ILM /15 × 6) + (Fabrique /15 × 2).",
      "Pour garder la cote de janvier de Code, image & son, ne pas venir signer l'examen en juin."
     ],
-    "date": "2026-12-16T12:00",
+    "date": "2027-01-04T08:00:00.000Z",
     "lieu": "Dépôt sur Learn (pas de mail)",
     "poids": "Code, image & son 7/15 · Langages médiatiques 6/15 · La Fabrique 2/15"
    },

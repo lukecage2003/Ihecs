@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "MEDI1113 — Introduction aux médias numériques et sociologie des médias",
- "createdAt": "2026-11-16T01:45:42.511Z",
+ "createdAt": "2026-12-16T22:00:00.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir des cours IAMN (Bonvoisin, Orban) et du syllabus de sociologie des médias (Raskin) 2026-2027 déposés dans le dossier Drive IHECS STUDY OS."
@@ -55,6 +55,26 @@
     {
      "nom": "MEDI1113 Socio des médias 26-27 Raskin",
      "chemin": "MEDI1113 - MEDI1113 Socio des médias 26-27 Raskin.pdf"
+    },
+    {
+     "nom": "Syllabus IAMN — Partie 2",
+     "chemin": "Intro médias - IAMN - 26-27 - Syllabus - Partie 2.pdf"
+    },
+    {
+     "nom": "Cours 9 — Enjeux politiques",
+     "chemin": "Intro médias - IAMN - 26-27 - Cours 9 -Enjeux politiques.pdf"
+    },
+    {
+     "nom": "Cours 10 — Éducation au numérique",
+     "chemin": "Intro médias - IAMN - 26-27 - Cours 10 - Education au numérique.pdf"
+    },
+    {
+     "nom": "Ertzscheid — Ouvrir le code des algorithmes ne suffit plus",
+     "chemin": "Intro médias - Olivier Ertzscheid - 2023 - Ouvrir le code des algorithmes ne suffit plus.pdf"
+    },
+    {
+     "nom": "Lachance — Des réseaux sociaux à l'IA",
+     "chemin": "Intro médias - Jocelyn Lachance - 2026 -  Des réseaux sociaux à l’ia pour des adolescents en quête de réponses.pdf"
     }
    ],
    "chapitres": [
@@ -2253,6 +2273,777 @@
      ]
     },
     {
+     "id": "c14",
+     "titre": "IAMN 9 — Les enjeux politiques des médias numériques",
+     "duree": 60,
+     "resume": "## Le numérique : outil de pouvoir et de contre-pouvoirs ?\nDeux angles : comment les **États se positionnent** face aux médias numériques, et comment ces médias **transforment la politique**.\n\n## 1. Les politiques envers les médias numériques\n### L'accès à Internet, un droit fondamental ?\n- **Rapport Frank La Rue** (ONU, 16 mai 2011) : l'accès à Internet est essentiel à la liberté d'expression (**art. 19 de la DUDH**, 1948). Seules des lois précises, défendant d'autres droits fondamentaux, justifieraient une restriction ; la défense de la propriété intellectuelle ne suffit pas (vise aussi **Hadopi**).\n- 2012 : le Conseil des droits de l'homme étend la liberté d'expression aux usages en ligne ; 2013 : résolution du Parlement européen.\n- **CEDH vs Turquie** (1/12/2015) : le blocage de YouTube/Twitter viole les droits fondamentaux : c'est le contenu qui peut être illicite, pas l'accès.\n- Conseil constitutionnel français (2009) : couper Internet (Hadopi) doit passer par un juge.\n- **Filtrage préventif — SABAM vs Scarlet** : en 2007 un tribunal bruxellois oblige le FAI Scarlet à filtrer le P2P ; la **CJUE (24/11/2011)** juge que la propriété intellectuelle doit être mise en balance avec les autres droits fondamentaux (même avis contre **Netlog** en 2012). Image : filtrer tout = ouvrir tous les colis postaux.\n- **Neutralité du Net** : le réseau ne discrimine pas les contenus (« un bit vaut un bit ») ; lois aux Pays-Bas, Pérou, Chili.\n- **Vie privée** = condition de la liberté d'expression (La Rue, 2013) : se sachant surveillés, les internautes minoritaires s'**autocensurent**.\n\n### La politique étrangère des USA\nFavorable à Internet depuis Clinton/Al Gore (« autoroutes de l'information »), plus volontaire sous Obama (Département d'État : panic button, Internet in a suitcase…). **Paradoxes** : soutien aux activistes **et** aux régimes qui les répriment ; entreprises américaines qui aident à surveiller (ex. Palantir). Objectif aussi économique : ouvrir des marchés aux entreprises US (**soft power**).\n\n### Contre la fracture numérique : des projets abandonnés\n**Google Loon** (ballons Wi-Fi, arrêté en janvier 2021), **One Laptop Per Child** (« ordinateur à 100 dollars », 2 millions d'enfants revendiqués, effets très limités). C'est finalement le **marché** qui a équipé la planète.\n\n### Réguler, restreindre\n- Paradoxes à l'ONU : l'**UNODC** cite les dispositifs de surveillance comme exemples antiterroristes ; à l'**UIT**, Chine et Russie veulent plus d'autonomie sur leur Internet national.\n- **Chine** : « **Bouclier d'or** » et **Grande Muraille pare-feu** ; 20 à 30 000 cyberpoliciers ; **honkers** (« parti des 50 cents ») ; trolls ; sur **Weibo**, environ 16 % des messages effacés.\n- **Couper Internet** : Égypte (janvier 2011), Syrie (2012), Soudan (2013), Gabon (2016), Cachemire (2019), Iran (2022)… et la **France** bloque **TikTok en Nouvelle-Calédonie (2024)**. Couper un service : Twitter en Turquie (2014-2023).\n- **4 catégories de filtrage** (OpenNet) : raisons **politiques**, **sociales** (pornographie, jeu…), de **sécurité** (terrorisme), **outils Internet**.\n\n## 2. La politique par les médias numériques\n- **E-administration** : Tax-on-Web (économies, **data mining** contre la fraude), e-ID, **e-voting en Estonie** (depuis 2001 ; plus d'un votant sur deux en 2023). Communication d'État : la France achète le mot « djihad » sur AdWords (2015) ; l'Office des étrangers (Theo Francken) s'adresse aux Afghans via Facebook ; SMS aux manifestants de **Maidan** ; Israël sur les publicités YouTube.\n- **Covid** : accélérateur du tout-numérique ; selon la Fondation Roi Baudouin (2022), **un Belge sur deux** est en situation de vulnérabilité numérique. Belgique, art. 8/1 : au moins **trois possibilités** autres que les sites et applis (contact sur place, téléphonique et postal, ou équivalents).\n- **Big Brother** : **Echelon** (UKUSA, mots-clés « suspects »), **PRISM** de la NSA (révélé par **Edward Snowden**, 2013 : collecte de masse sur les câbles, bâtiment **Titanpointe**, piratage de Belgacom). Les États européens font pareil (CEDH 2021 condamne Londres et Stockholm). Limite : la difficulté de traiter une masse énorme d'informations ; la collecte de masse sert surtout à faciliter la surveillance **ciblée** de suspects ou d'opposants.\n- **Crédit social chinois** : score citoyen qui donne plus ou moins accès aux services ; déploiement local et inégal, mais emblématique d'une surveillance qui mise sur l'**autocensure**.\n- **Policeware** (logiciels espions policiers, LOPPSI 2) ; **BlackBerry** et les émeutes de Londres (2011) ; **vidéosurveillance algorithmique** (arrestations d'opposants russes après l'enterrement de Navalny).\n- **Cyberguerres** : Estonie 2007, **Stuxnet** (Iran, 2011), Flame (2012), intrusions en Belgique. **Propagande** : Gaza 2009 et 2012, après le 7 octobre 2023, guerre en Ukraine (2022).\n- **Campagnes** : **Obama 2008** (micro-dons, 500 millions de dollars en ligne, électeurs relais) ; **Trump** « président troll » (ciblage, fake news, fermes à clics), **Cambridge Analytica** (impact médiatisé mais probablement **marginal**) ; **Vlaams Belang** champion européen des pubs Facebook (2019) mais **corrélation ≠ démonstration** (le PVV gagne en 2023 sans réseaux sociaux) ; fin de la pub politique sur Meta en 2025 ; WhatsApp, Telegram, Twitch.\n\n## Contre-pouvoirs et activisme\n- **Mouvements 2.0** (Printemps arabe, Indignés, Occupy Wall Street, Gilets jaunes, BLM…) : impact à **relativiser** (en Libye seulement 5 % d'internautes ; causes démographiques et sociales ; biais des médias occidentaux).\n- Mécanismes propres au numérique : 1. créer des **icônes** (Neda Agha Soltan, masque de V) ; 2. **contre-information** (Gaza 2009, l'indignée frappée à Bruxelles en 2011) ; 3. l'**émotion devient opinion** (Yue Yue en Chine, #BalanceTonPorc / #MeToo) ; 4. **communautés numériques** (groupes Facebook = « nouveaux corps intermédiaires »).\n- **Activisme numérique** : pétitions et camping16.be (portée symbolique, impact indirect), **hacktivisme** (Anonymous, Telecomix), **partis pirates** (Suède 2006).\n- **« You are watching Big Brother »** (**sousveillance**) : **Wikileaks**, lanceurs d'alerte, **open data**, **Copwatch** (de Rodney King à George Floyd).\n\n## Perspectives\n1. Une **Cité numérique en réseau** : le citoyen est à la fois sujet et acteur.\n2. Une **Cité panoptique** (Foucault, *Surveiller et punir* ; Bentham) : le pouvoir voit tout, mais il est aussi **vu**.\n3. La **décentralisation des contre-pouvoirs** : le réseau horizontal fragilise la pyramide du pouvoir, sans garantie qu'il serve à corriger les asymétries réelles.\n\n==Conclusion du cours : des enjeux politiques complexes et paradoxaux. Les médias numériques soutiennent les mobilisations sans qu'on puisse dire qu'ils les causent.==\n",
+     "pointsCles": [
+      "Deux angles : les politiques des États envers le numérique, et la politique par le numérique.",
+      "Accès à Internet = liberté d'expression (La Rue 2011, art. 19 DUDH, CEDH vs Turquie, SABAM vs Scarlet).",
+      "Restreindre : Chine (Bouclier d'or), coupures d'Internet, même en démocratie (TikTok en Nouvelle-Calédonie, 2024) ; 4 catégories de filtrage.",
+      "E-administration (Tax-on-Web, data mining, e-voting estonien) et vulnérabilité numérique (1 Belge sur 2).",
+      "Surveillance : Echelon, PRISM/Snowden, crédit social chinois ; « trop de données tue les données ».",
+      "Campagnes : Obama 2008, Trump, Cambridge Analytica, Vlaams Belang : corrélation ≠ démonstration.",
+      "Contre-pouvoirs : icônes, contre-information, émotion, communautés, hacktivisme, sousveillance ; impact à relativiser.",
+      "Perspectives : Cité en réseau, Cité panoptique, décentralisation des contre-pouvoirs."
+     ],
+     "definitions": [
+      {
+       "terme": "Neutralité du Net",
+       "def": "Principe selon lequel le réseau ne discrimine pas les informations selon leur contenu."
+      },
+      {
+       "terme": "Filtrage préventif",
+       "def": "Contrôle de tous les échanges avant publication pour bloquer les contenus illégaux ; jugé contraire aux droits fondamentaux par la CJUE."
+      },
+      {
+       "terme": "E-administration",
+       "def": "Transformation des services publics vers des formes numériques (Tax-on-Web, e-ID, e-voting)."
+      },
+      {
+       "terme": "Data mining",
+       "def": "Traitement informatique de grandes masses de données pour y repérer des schémas (fraude fiscale, renseignement)."
+      },
+      {
+       "terme": "Policeware",
+       "def": "Logiciel espion utilisé par la police pour capter les données d'un ordinateur à l'insu de l'utilisateur."
+      },
+      {
+       "terme": "Sousveillance",
+       "def": "Surveillance du pouvoir par les citoyens grâce au numérique (Wikileaks, Copwatch, open data)."
+      },
+      {
+       "terme": "Hacktivisme",
+       "def": "Activisme politique par le piratage informatique (Anonymous, Telecomix)."
+      },
+      {
+       "terme": "Panoptique",
+       "def": "Dispositif de Bentham analysé par Foucault : voir sans être vu, ce qui pousse chacun à s'autodiscipliner."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:medi:c14:001",
+       "q": "Que dit le rapport Frank La Rue (ONU, 2011) ?",
+       "r": "L'accès à Internet est essentiel à la liberté d'expression (art. 19 DUDH) ; seules des lois précises défendant d'autres droits fondamentaux justifient une restriction ; la propriété intellectuelle ne suffit pas."
+      },
+      {
+       "id": "card:medi:c14:002",
+       "q": "Que dit l'article 19 de la DUDH ?",
+       "r": "Droit à la liberté d'opinion et d'expression : chercher, recevoir et répandre informations et idées, sans considération de frontières, par quelque moyen que ce soit."
+      },
+      {
+       "id": "card:medi:c14:003",
+       "q": "Affaire SABAM vs Scarlet ?",
+       "r": "En 2007, la SABAM obtient que le FAI Scarlet filtre le P2P ; la CJUE (24/11/2011) juge que la propriété intellectuelle doit être mise en balance avec les autres droits fondamentaux : pas de filtrage préventif généralisé."
+      },
+      {
+       "id": "card:medi:c14:004",
+       "q": "Qu'est-ce que la neutralité du Net ?",
+       "r": "Le réseau ne doit pas discriminer les informations selon leur contenu (« un bit vaut un bit ») ; lois aux Pays-Bas, au Pérou et au Chili."
+      },
+      {
+       "id": "card:medi:c14:005",
+       "q": "Pourquoi la vie privée conditionne-t-elle la liberté d'expression ?",
+       "r": "Se sachant surveillés, les internautes aux opinions minoritaires ont tendance à s'autocensurer (La Rue, 2013)."
+      },
+      {
+       "id": "card:medi:c14:006",
+       "q": "Paradoxes de la politique numérique des USA ?",
+       "r": "Ils soutiennent les activistes et les régimes qui les répriment ; des entreprises US aident à surveiller ; et la liberté d'Internet ouvre aussi des marchés aux entreprises américaines (soft power)."
+      },
+      {
+       "id": "card:medi:c14:007",
+       "q": "Google Loon et One Laptop Per Child ?",
+       "r": "Projets de développement numérique (ballons ; ordinateur à 100 dollars) aux effets limités et abandonnés : c'est le marché qui a équipé la planète."
+      },
+      {
+       "id": "card:medi:c14:008",
+       "q": "Le dispositif chinois de contrôle d'Internet ?",
+       "r": "Bouclier d'or et Grande Muraille pare-feu, 20 à 30 000 cyberpoliciers, honkers (« parti des 50 cents »), trolls, ~16 % des messages effacés sur Weibo."
+      },
+      {
+       "id": "card:medi:c14:009",
+       "q": "Les 4 catégories de censure et de filtrage (OpenNet) ?",
+       "r": "Raisons politiques, raisons sociales (pornographie, jeu…), raisons de sécurité (terrorisme…), outils Internet (navigateurs, mails, téléphone)."
+      },
+      {
+       "id": "card:medi:c14:010",
+       "q": "Une démocratie qui a coupé un service : exemple du cours ?",
+       "r": "La France a bloqué TikTok en Nouvelle-Calédonie en 2024 (jugé illégal ensuite par le Conseil d'État)."
+      },
+      {
+       "id": "card:medi:c14:011",
+       "q": "Qu'est-ce que l'e-administration ?",
+       "r": "Utiliser le numérique pour transformer ou dédoubler les services publics (Tax-on-Web, e-ID, e-voting) : économies, efficacité et plus de moyens de gouvernance (data mining)."
+      },
+      {
+       "id": "card:medi:c14:012",
+       "q": "Le data mining fiscal ?",
+       "r": "Croiser informatiquement les données pour cibler les incohérences qui peuvent indiquer une fraude, au lieu de contrôles manuels au hasard."
+      },
+      {
+       "id": "card:medi:c14:013",
+       "q": "L'e-voting estonien ?",
+       "r": "Vote en ligne depuis 2001 grâce à la carte d'identité électronique ; plus d'un votant sur deux aux législatives de 2023."
+      },
+      {
+       "id": "card:medi:c14:014",
+       "q": "Vulnérabilité numérique en Belgique (Fondation Roi Baudouin, 2022) ?",
+       "r": "Un Belge sur deux ; la numérisation des services publics (accélérée par le Covid) la renforce."
+      },
+      {
+       "id": "card:medi:c14:015",
+       "q": "Qu'est-ce qu'Echelon ?",
+       "r": "Système de surveillance des communications mené par les États anglo-saxons (traité UKUSA), qui repère les messages via des dictionnaires de mots-clés suspects."
+      },
+      {
+       "id": "card:medi:c14:016",
+       "q": "Qu'est-ce que PRISM ?",
+       "r": "Programme de la NSA révélé par Edward Snowden (2013) : collecte massive de données copiées sur les câbles et routeurs, analysées par data mining."
+      },
+      {
+       "id": "card:medi:c14:017",
+       "q": "Limite de la surveillance de masse ?",
+       "r": "Traiter une masse énorme d'informations est très difficile : la collecte de masse sert surtout à faciliter la surveillance ciblée de suspects ou d'opposants."
+      },
+      {
+       "id": "card:medi:c14:018",
+       "q": "Le crédit social chinois ?",
+       "r": "Score citoyen qui monte ou baisse selon les comportements et conditionne l'accès aux services ; déploiement local et inégal ; mise sur l'autocensure."
+      },
+      {
+       "id": "card:medi:c14:019",
+       "q": "Qu'est-ce qu'un policeware ?",
+       "r": "Logiciel espion policier installé à l'insu de l'utilisateur pour capter ses données (autorisé en France par LOPPSI 2 dans une enquête judiciaire)."
+      },
+      {
+       "id": "card:medi:c14:020",
+       "q": "Exemples de cyberguerre ?",
+       "r": "Estonie 2007 (attaque attribuée à la Russie), Stuxnet contre le nucléaire iranien (2011), Flame (2012), intrusions au SPF Affaires étrangères et au « 16 » en Belgique."
+      },
+      {
+       "id": "card:medi:c14:021",
+       "q": "Pourquoi la campagne d'Obama 2008 est-elle un modèle ?",
+       "r": "Micro-dons en ligne (500 millions $, longue traîne des petits donateurs) et électeurs transformés en relais ; marketing ciblé repris ensuite par tous."
+      },
+      {
+       "id": "card:medi:c14:022",
+       "q": "Cambridge Analytica : impact réel ?",
+       "r": "Très médiatisé (vol de données Facebook pour cibler Trump/Brexit) mais des analyses plus fines suggèrent un impact plutôt marginal."
+      },
+      {
+       "id": "card:medi:c14:023",
+       "q": "Vlaams Belang et pubs Facebook : que conclure ?",
+       "r": "Champion européen des pubs Facebook en 2019, mais c'est une corrélation, pas une démonstration (le PVV gagne en 2023 presque sans réseaux sociaux)."
+      },
+      {
+       "id": "card:medi:c14:024",
+       "q": "Pourquoi relativiser les « révolutions 2.0 » ?",
+       "r": "Taux d'internautes très variables (Libye 5 %), rôle des médias traditionnels (Al Jazeera), causes démographiques et sociales, biais des médias occidentaux."
+      },
+      {
+       "id": "card:medi:c14:025",
+       "q": "Les 4 mécanismes numériques des mouvements sociaux ?",
+       "r": "1. Création d'icônes (Neda, masque de V) ; 2. contre-information (Gaza 2009, vidéos de violences policières) ; 3. l'émotion devient opinion (Yue Yue, #MeToo) ; 4. communautés numériques (groupes Facebook, Discord)."
+      },
+      {
+       "id": "card:medi:c14:026",
+       "q": "Qu'est-ce que la sousveillance ?",
+       "r": "Les citoyens surveillent le pouvoir grâce au numérique : Wikileaks, lanceurs d'alerte, open data, Copwatch."
+      },
+      {
+       "id": "card:medi:c14:027",
+       "q": "Les partis pirates ?",
+       "r": "Nés en Suède en 2006 (procès The Pirate Bay) : libertés en ligne, réforme du droit d'auteur, partage non commercial, transparence ; programmes vagues sur le reste."
+      },
+      {
+       "id": "card:medi:c14:028",
+       "q": "La Cité panoptique (Foucault) ?",
+       "r": "Le Panoptique de Bentham permet de tout voir d'un point ; le numérique étend la surveillance, mais le pouvoir est à son tour exposé au regard des surveillés."
+      },
+      {
+       "id": "card:medi:c14:029",
+       "q": "La décentralisation des contre-pouvoirs ?",
+       "r": "Le réseau horizontal (Wikipédia, Anonymous) fragilise la pyramide du pouvoir et ne produit pas de figure centrale, sans garantie de corriger les asymétries réelles."
+      },
+      {
+       "id": "card:medi:c14:030",
+       "q": "Hacktivisme : exemples ?",
+       "r": "Anonymous (nébuleuse de hackers, masque de Guy Fawkes) et Telecomix (aide technique pour contourner la censure)."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:medi:c14:001",
+       "q": "Quel article de la DUDH fonde le droit d'accès à Internet selon La Rue ?",
+       "choix": [
+        "Article 1",
+        "Article 8",
+        "Article 19",
+        "Article 25"
+       ],
+       "bonne": 2,
+       "explication": "Article 19 : liberté d'opinion et d'expression."
+      },
+      {
+       "id": "question:medi:c14:002",
+       "q": "Dans SABAM vs Scarlet, qu'a jugé la CJUE en 2011 ?",
+       "choix": [
+        "Le filtrage préventif généralisé est obligatoire",
+        "La propriété intellectuelle doit être mise en balance avec les autres droits fondamentaux",
+        "La SABAM doit être dissoute",
+        "Le P2P est légal"
+       ],
+       "bonne": 1,
+       "explication": "Pas de filtrage préventif de tous les échanges."
+      },
+      {
+       "id": "question:medi:c14:003",
+       "q": "Quel pays européen a bloqué TikTok en 2024 ?",
+       "choix": [
+        "Belgique",
+        "France (Nouvelle-Calédonie)",
+        "Allemagne",
+        "Pays-Bas"
+       ],
+       "bonne": 1,
+       "explication": "Blocage pendant les émeutes ; jugé illégal par le Conseil d'État en 2025."
+      },
+      {
+       "id": "question:medi:c14:004",
+       "q": "Qui a révélé PRISM ?",
+       "choix": [
+        "Julian Assange",
+        "Edward Snowden",
+        "Frank La Rue",
+        "Kim Dotcom"
+       ],
+       "bonne": 1,
+       "explication": "Ancien agent de la NSA, documents publiés en 2013."
+      },
+      {
+       "id": "question:medi:c14:005",
+       "q": "Lequel n'est PAS une catégorie de filtrage selon OpenNet ?",
+       "choix": [
+        "Raisons politiques",
+        "Raisons sociales",
+        "Raisons fiscales",
+        "Outils Internet"
+       ],
+       "bonne": 2,
+       "explication": "Les 4 catégories : politiques, sociales, sécurité, outils Internet."
+      },
+      {
+       "id": "question:medi:c14:006",
+       "q": "Depuis quand l'Estonie permet-elle le vote en ligne ?",
+       "choix": [
+        "1995",
+        "2001",
+        "2015",
+        "2023"
+       ],
+       "bonne": 1,
+       "explication": "Plus d'un votant sur deux l'utilise en 2023."
+      },
+      {
+       "id": "question:medi:c14:007",
+       "q": "Comment Obama a-t-il financé sa campagne de 2008 ?",
+       "choix": [
+        "Grands donateurs",
+        "Micro-dons en ligne",
+        "Financement public uniquement",
+        "Publicité TV payée par le parti"
+       ],
+       "bonne": 1,
+       "explication": "500 millions de dollars en ligne ; il renonce au financement public."
+      },
+      {
+       "id": "question:medi:c14:008",
+       "q": "Que conclut le cours sur l'effet des pubs Facebook du Vlaams Belang ?",
+       "choix": [
+        "Elles expliquent sa victoire",
+        "Corrélation n'est pas démonstration",
+        "Elles n'ont jamais existé",
+        "Elles ont été interdites en 2019"
+       ],
+       "bonne": 1,
+       "explication": "Le PVV gagne en 2023 sans presque investir dans les réseaux sociaux."
+      },
+      {
+       "id": "question:medi:c14:009",
+       "q": "Qu'est-ce que la « sousveillance » ?",
+       "choix": [
+        "La surveillance des citoyens par l'État",
+        "La surveillance du pouvoir par les citoyens",
+        "Un logiciel espion",
+        "La censure chinoise"
+       ],
+       "bonne": 1,
+       "explication": "Wikileaks, open data, Copwatch…"
+      },
+      {
+       "id": "question:medi:c14:010",
+       "q": "Quel virus a visé les installations nucléaires iraniennes ?",
+       "choix": [
+        "Flame",
+        "Stuxnet",
+        "WannaCry",
+        "Echelon"
+       ],
+       "bonne": 1,
+       "explication": "Début 2011 ; attribué par l'Iran à Israël, aux USA et à l'Allemagne."
+      },
+      {
+       "id": "question:medi:c14:011",
+       "q": "Selon la Fondation Roi Baudouin (2022), quelle part des Belges est en vulnérabilité numérique ?",
+       "choix": [
+        "1 sur 10",
+        "1 sur 4",
+        "1 sur 2",
+        "3 sur 4"
+       ],
+       "bonne": 2,
+       "explication": "Un Belge sur deux."
+      },
+      {
+       "id": "question:medi:c14:012",
+       "q": "Quel penseur analyse le Panoptique dans Surveiller et punir ?",
+       "choix": [
+        "Bentham",
+        "Foucault",
+        "Orwell",
+        "Cardon"
+       ],
+       "bonne": 1,
+       "explication": "Bentham a conçu le Panoptique ; Foucault l'analyse."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Intro médias - IAMN - 26-27 - Syllabus - Partie 2.pdf",
+       "pages": "chapitre 9, pp. 49-79"
+      },
+      {
+       "document": "Intro médias - IAMN - 26-27 - Cours 9 -Enjeux politiques.pdf",
+       "pages": "slides du cours 9"
+      }
+     ]
+    },
+    {
+     "id": "c15",
+     "titre": "IAMN 10 — Quelle(s) éducation(s) au numérique ?",
+     "duree": 45,
+     "resume": "## Pourquoi éduquer au numérique ? Bâtir une société numérique\nLa Commission européenne (« **Boussole numérique pour 2030** », 2021) veut des citoyens **autonomes et qualifiés**. Quatre enjeux : **compétitivité**, **employabilité**, **e-inclusion**, **apprentissage**. L'indice **DESI** (2014, intégré depuis 2023 au rapport sur la Décennie numérique) suit quatre points cardinaux : **infrastructures**, **transformation des entreprises**, **compétences**, **services publics numériques**.\n\n## Les compétences numériques\n### Typologie de Brotcorne, Valenduc et al. (3 niveaux, hiérarchiques)\n1. **Instrumentales** : manipuler matériel et logiciels, faire face aux pannes, bugs et virus.\n2. **Structurelles / informationnelles** (Van Dijk) : **formelles** (format : structure des fichiers, hypertexte, sources dispersées, omniprésence de l'anglais) et **substantielles** (contenu : chercher, sélectionner, évaluer, combiner des sources).\n3. **Stratégiques** : utiliser l'information de façon proactive pour agir sur sa vie.\nL'apprentissage n'est **jamais achevé** : la technologie avance par sauts, l'apprentissage par rattrapages et décrochages.\n\n### DigComp (cadre européen)\nCompétence numérique = « utilisation **confiante, critique et responsable** des technologies numériques ». **5 domaines, 21 compétences, 4 niveaux** (de base, intermédiaire, avancé, très avancé) :\n1. Information et données ; 2. Communication et collaboration ; 3. Création de contenu (programmation comprise) ; 4. Sécurité, bien-être et usage responsable (dont l'impact environnemental) ; 5. Résolution de problèmes.\n\n### Certifier ?\nLe projet de **certificat européen (EDSC)** (2022-2024) est abandonné (plus-value insuffisante). **Pix** (start-up d'État française) sert en France et en FWB ; critiques : compétences **décontextualisées** et portée idéologique des plateformes.\n\n## Trois notions à distinguer\n| Notion | Le numérique est… | Exemples |\n|---|---|---|\n| **Éducation par le numérique** | un **moyen** d'apprendre | tablette en maths, serious game, IA pour structurer un exposé |\n| **Éducation au numérique** | l'**objet** d'apprentissage (technique, fonctionnel) | utiliser un ordinateur, comprendre Internet, coder, mots de passe |\n| **Éducation aux médias (numériques)** | un objet d'analyse **critique** | littératie médiatique : rendre actif, autonome, critique, réflexif, créatif (CSEM, 2022) |\n\nEn FWB : **décret du 16 mai 2024** (multisectoriel) ; axe **transversal** du tronc commun (Pacte pour un Enseignement d'excellence) ; aussi tout au long de la vie (EPN, jeunesse, éducation permanente, RTBF…).\n\n## Pourquoi éduquer aux médias ? Trois justifications à questionner\n- **Les peurs** : chaque nouveau média suscite des craintes (cinéma, *La Guerre des mondes* à la radio en 1938, IA aujourd'hui) et de la nostalgie. **Panique morale** (Stanley Cohen, 1972) : réaction collective exagérée face à une menace perçue (ex. *Squid Game* dans les cours de récré).\n- **Les effets des médias** : cyberdépendance, « crétin digital »… **pas de consensus scientifique** ; parler d'usages **problématiques ou excessifs**.\n- **Les dangers d'Internet** et **trois confusions** : 1. intensité de l'**exposition** vs du **traumatisme** (deepnudes : mieux vaut apprendre aux auteurs que c'est inacceptable) ; 2. **cause** vs **symptôme** (le jeu vidéo comme refuge) ; 3. manifestation numérique vs **enjeu éducatif** (le cyberharcèlement prolonge le harcèlement). ==Raisonner en **risque** (probabilité) plutôt qu'en **danger**.==\n\n## Trois postures éducatives\n| Posture | Principe | Exemples |\n|---|---|---|\n| **Protectrice** | protéger **des** médias, centrée sur les dangers | interdire, contrôle parental, géolocalisation (paradoxe : la technologie contre la technologie) |\n| **Sélective** | choisir les « bons » médias selon des critères moraux et subjectifs | JT plutôt que youtubeur ; smartphone autorisé pour la pédagogie |\n| **Autonomisante** | rendre l'usager acteur, transformer les dangers en **prise de risques** | médias scolaires, guides pour vérifier une info, chartes familiales, balises d'âge |\n\nSur le terrain, on **articule** les postures selon l'âge, la fragilité, l'imminence des risques et le temps disponible.\n\n## Conclusion : quatre controverses fécondes (Jacques Gonnet)\n1. **Éducation vs protection** : protéger sans éduquer infantilise ; éduquer sans protéger ignore des risques réels. Enjeu : l'**autonomie progressive**.\n2. **Éducation vs régulation** : complémentaires ; ne pas reporter sur l'individu une responsabilité des pouvoirs publics et des entreprises.\n3. **Éducation vs industries médiatiques** : objet d'étude **et** partenaire ; question de l'**indépendance** et de la transparence.\n4. **Compétences numériques vs compétences médiatiques** : savoir utiliser ≠ savoir comprendre ≠ agir en citoyen.\n",
+     "pointsCles": [
+      "Enjeux : compétitivité, employabilité, e-inclusion, apprentissage (Boussole numérique 2030, DESI).",
+      "Compétences : instrumentales → informationnelles (formelles, substantielles) → stratégiques.",
+      "DigComp : 5 domaines, 21 compétences, 4 niveaux ; EDSC abandonné, Pix critiqué.",
+      "Distinguer éducation par le numérique, au numérique et aux médias (dimension critique).",
+      "Questionner les peurs (panique morale), les effets supposés et les dangers (3 confusions) : penser en risques.",
+      "Postures protectrice, sélective, autonomisante, à articuler.",
+      "Quatre controverses fécondes (Gonnet)."
+     ],
+     "definitions": [
+      {
+       "terme": "DigComp",
+       "def": "Cadre européen de référence des compétences numériques : 5 domaines, 21 compétences, 4 niveaux."
+      },
+      {
+       "terme": "Littératie médiatique",
+       "def": "Connaissances, compétences et pratiques qui rendent actif, autonome, critique, réflexif et créatif face aux médias."
+      },
+      {
+       "terme": "Panique morale",
+       "def": "Réaction collective exagérée face à un phénomène perçu comme menaçant (Cohen, 1972)."
+      },
+      {
+       "terme": "Risque",
+       "def": "Probabilité qu'un événement indésirable se produise (à préférer à la notion de danger)."
+      },
+      {
+       "terme": "Controverses fécondes",
+       "def": "Selon Gonnet, tensions qui obligent chaque acteur à expliciter ses pratiques éducatives."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:medi:c15:001",
+       "q": "Les 4 enjeux de l'éducation au numérique (Boussole numérique 2030) ?",
+       "r": "Compétitivité, employabilité, e-inclusion, apprentissage."
+      },
+      {
+       "id": "card:medi:c15:002",
+       "q": "Les 4 points cardinaux suivis par l'indice DESI ?",
+       "r": "Infrastructures sûres et durables, transformation numérique des entreprises, compétences numériques, numérisation des services publics."
+      },
+      {
+       "id": "card:medi:c15:003",
+       "q": "Les 3 niveaux de compétences numériques (Brotcorne, Valenduc et al.) ?",
+       "r": "Instrumentales (manipuler), structurelles/informationnelles (formelles et substantielles), stratégiques (agir) ; ils sont hiérarchiques."
+      },
+      {
+       "id": "card:medi:c15:004",
+       "q": "Compétences informationnelles formelles vs substantielles (Van Dijk) ?",
+       "r": "Formelles : le format (structure des fichiers, hypertexte, sources dispersées). Substantielles : le contenu (chercher, sélectionner, évaluer, combiner)."
+      },
+      {
+       "id": "card:medi:c15:005",
+       "q": "Compétences stratégiques ?",
+       "r": "Utiliser l'information de manière proactive, lui donner du sens dans sa vie et décider pour agir sur son environnement."
+      },
+      {
+       "id": "card:medi:c15:006",
+       "q": "Définition de la compétence numérique selon DigComp ?",
+       "r": "« L'utilisation confiante, critique et responsable des technologies numériques […] aux fins de l'apprentissage, du travail et de la participation à la société »."
+      },
+      {
+       "id": "card:medi:c15:007",
+       "q": "Les 5 domaines du DigComp ?",
+       "r": "1. Information et données ; 2. Communication et collaboration ; 3. Création de contenu ; 4. Sécurité, bien-être, usage responsable ; 5. Résolution de problèmes."
+      },
+      {
+       "id": "card:medi:c15:008",
+       "q": "DigComp en chiffres ?",
+       "r": "5 domaines, 21 compétences, 4 niveaux de maîtrise (de base, intermédiaire, avancé, très avancé)."
+      },
+      {
+       "id": "card:medi:c15:009",
+       "q": "Qu'est devenu le certificat européen EDSC ?",
+       "r": "Abandonné après une étude de faisabilité (2022-2024) : plus-value jugée insuffisante ; on recommande plutôt de mettre à jour DigComp."
+      },
+      {
+       "id": "card:medi:c15:010",
+       "q": "Pix : intérêt et critiques ?",
+       "r": "Plateforme de certification (France, FWB) : objectivation et certification, mais compétences décontextualisées et portée idéologique."
+      },
+      {
+       "id": "card:medi:c15:011",
+       "q": "Éducation PAR le numérique ?",
+       "r": "Le numérique est un moyen d'apprendre (tablette en maths, serious game, IA pour structurer un exposé)."
+      },
+      {
+       "id": "card:medi:c15:012",
+       "q": "Éducation AU numérique ?",
+       "r": "Le numérique est l'objet d'apprentissage, approche technique et fonctionnelle (utiliser, comprendre Internet, coder, sécurité)."
+      },
+      {
+       "id": "card:medi:c15:013",
+       "q": "Éducation aux médias (CSEM, 2022) ?",
+       "r": "Pratiques qui développent la littératie médiatique pour rendre actif, autonome, critique, réflexif et créatif dans ses usages des médias."
+      },
+      {
+       "id": "card:medi:c15:014",
+       "q": "Cadre légal de l'éducation aux médias en FWB ?",
+       "r": "Décret du 16 mai 2024 (multisectoriel) ; axe transversal du tronc commun (Pacte pour un Enseignement d'excellence)."
+      },
+      {
+       "id": "card:medi:c15:015",
+       "q": "Qu'est-ce qu'une panique morale (Stanley Cohen) ?",
+       "r": "Réaction collective exagérée face à un phénomène perçu comme une menace pour l'ordre social ou les valeurs ; ex. les jeux inspirés de Squid Game."
+      },
+      {
+       "id": "card:medi:c15:016",
+       "q": "Que dire des « effets des médias » (cyberdépendance…) ?",
+       "r": "Pas de consensus scientifique ; le contexte compte ; on parle d'usages problématiques ou excessifs."
+      },
+      {
+       "id": "card:medi:c15:017",
+       "q": "Les 3 confusions dans l'analyse des dangers d'Internet ?",
+       "r": "1. Exposition au risque vs intensité du traumatisme ; 2. cause vs symptôme ; 3. manifestation numérique vs enjeu éducatif lui-même."
+      },
+      {
+       "id": "card:medi:c15:018",
+       "q": "Risque ou danger ?",
+       "r": "Raisonner en risque (probabilité qu'un événement indésirable arrive) plutôt qu'en danger (capacité intrinsèque de nuire)."
+      },
+      {
+       "id": "card:medi:c15:019",
+       "q": "Posture protectrice ?",
+       "r": "Protéger des médias : interdictions, filtres, contrôle parental ; postulats : médias dangereux, faible capacité des usagers ; paradoxe : la technologie pour se protéger de la technologie."
+      },
+      {
+       "id": "card:medi:c15:020",
+       "q": "Posture sélective ?",
+       "r": "L'adulte choisit les « bons » médias selon des critères moraux et subjectifs (JT plutôt que youtubeur)."
+      },
+      {
+       "id": "card:medi:c15:021",
+       "q": "Posture autonomisante ?",
+       "r": "Rendre l'usager acteur : transformer les dangers en prise de risques, donner des balises ; ex. médias scolaires, chartes familiales, guides pour vérifier une info."
+      },
+      {
+       "id": "card:medi:c15:022",
+       "q": "Les 4 controverses fécondes (Gonnet) ?",
+       "r": "Éducation vs protection ; éducation vs régulation ; éducation vs industries médiatiques ; compétences numériques vs compétences médiatiques."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:medi:c15:001",
+       "q": "Combien de domaines compte le DigComp ?",
+       "choix": [
+        "3",
+        "4",
+        "5",
+        "21"
+       ],
+       "bonne": 2,
+       "explication": "5 domaines, 21 compétences, 4 niveaux."
+      },
+      {
+       "id": "question:medi:c15:002",
+       "q": "Quel niveau de compétences vient en premier dans la typologie de Brotcorne et al. ?",
+       "choix": [
+        "Stratégiques",
+        "Instrumentales",
+        "Substantielles",
+        "Médiatiques"
+       ],
+       "bonne": 1,
+       "explication": "Instrumentales → informationnelles → stratégiques."
+      },
+      {
+       "id": "question:medi:c15:003",
+       "q": "Utiliser un serious game pour comprendre la géographie, c'est…",
+       "choix": [
+        "l'éducation par le numérique",
+        "l'éducation au numérique",
+        "l'éducation aux médias",
+        "la posture protectrice"
+       ],
+       "bonne": 0,
+       "explication": "Le numérique y est un moyen."
+      },
+      {
+       "id": "question:medi:c15:004",
+       "q": "Apprendre les bases du codage et de la cybersécurité, c'est…",
+       "choix": [
+        "l'éducation par le numérique",
+        "l'éducation au numérique",
+        "une panique morale",
+        "la posture sélective"
+       ],
+       "bonne": 1,
+       "explication": "Le numérique est l'objet d'apprentissage."
+      },
+      {
+       "id": "question:medi:c15:005",
+       "q": "Qui a théorisé la « panique morale » ?",
+       "choix": [
+        "Stanley Cohen",
+        "Jacques Gonnet",
+        "Van Dijk",
+        "Michel Foucault"
+       ],
+       "bonne": 0,
+       "explication": "Folk Devils and Moral Panics, 1972."
+      },
+      {
+       "id": "question:medi:c15:006",
+       "q": "Installer un contrôle parental relève de la posture…",
+       "choix": [
+        "autonomisante",
+        "sélective",
+        "protectrice",
+        "stratégique"
+       ],
+       "bonne": 2,
+       "explication": "Centrée sur les dangers."
+      },
+      {
+       "id": "question:medi:c15:007",
+       "q": "Créer un média scolaire relève de la posture…",
+       "choix": [
+        "protectrice",
+        "sélective",
+        "autonomisante",
+        "instrumentale"
+       ],
+       "bonne": 2,
+       "explication": "L'usager devient acteur."
+      },
+      {
+       "id": "question:medi:c15:008",
+       "q": "Date du décret FWB sur l'éducation aux médias ?",
+       "choix": [
+        "16 mai 2024",
+        "1er janvier 2020",
+        "10 juin 2009",
+        "2030"
+       ],
+       "bonne": 0,
+       "explication": "Décret relatif à l'éducation aux médias du 16 mai 2024."
+      },
+      {
+       "id": "question:medi:c15:009",
+       "q": "Qu'est devenu le certificat européen de compétences numériques (EDSC) ?",
+       "choix": [
+        "Obligatoire depuis 2024",
+        "Abandonné",
+        "Remplacé par Pix partout",
+        "Réservé aux enseignants"
+       ],
+       "bonne": 1,
+       "explication": "Plus-value jugée insuffisante."
+      },
+      {
+       "id": "question:medi:c15:010",
+       "q": "Selon le cours, il vaut mieux raisonner en termes de…",
+       "choix": [
+        "danger",
+        "risque",
+        "interdiction",
+        "effets des médias"
+       ],
+       "bonne": 1,
+       "explication": "Probabilité qu'un événement indésirable se produise."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Intro médias - IAMN - 26-27 - Syllabus - Partie 2.pdf",
+       "pages": "chapitre 10, pp. 80-89"
+      },
+      {
+       "document": "Intro médias - IAMN - 26-27 - Cours 10 - Education au numérique.pdf",
+       "pages": "slides du cours 10"
+      }
+     ]
+    },
+    {
+     "id": "c16",
+     "titre": "Lectures complémentaires : Ertzscheid (algorithmes) et Lachance (ados et IA)",
+     "duree": 30,
+     "resume": "Deux articles complémentaires du cours 9 (Learn, Portefeuille de lectures).\n\n## Olivier Ertzscheid, « Ouvrir le code des algorithmes ne suffit plus » (AOC, 2023)\n- Musk a ouvert une partie du code de Twitter/X (avril 2023) : on y voit les métriques (un like vaut plus qu'un retweet, images favorisées, liens vers des concurrents pénalisés…), mais un algorithme **change sans cesse** et les plateformes **mentent** sur leurs métriques.\n- On n'apprend **plus grand-chose** : ce sont les règles connues du SEO/SMO. L'ouverture reste utile pour **vérifier** ce qu'on sait déjà.\n- Les plateformes ne sont pas un chaos mais un **ordre déterministe**. Les algorithmes sont des **ritournelles** (Deleuze et Guattari).\n- Le vrai problème : des **architectures techniques toxiques** (algorithmes, imbrication avec les autres médias, secteurs économiques, **infrastructures extractivistes**). Ex. : le rachat de Twitter = la plus grande base de données conversationnelle, utile pour l'IA.\n- Avec un média classique (Bolloré), on choisit de regarder ou non ; sur les réseaux, on **négocie** en permanence, sous l'effet de la **FOMO**.\n- Les intentions sont désormais **explicites** (Google met ses produits en avant, Musk assume sa ligne) ; les **power users** dictent l'agenda : un problème de démocratie interne et de **gouvernance**. Casilli : « Il n'y a pas d'algorithme, il n'y a que la décision de quelqu'un d'autre. »\n- Conclusion : après les mensonges du tabac et du pétrole, le « troisième grand mensonge » est celui des **industries extractivistes de l'information**.\n\n## Jocelyn Lachance, « Des réseaux sociaux à l'IA pour des adolescents en quête de réponses » (*Le Journal des psychologues*, 2026)\n- Les réseaux sociaux vivent de la **quête de reconnaissance** des ados : like, émoji, commentaire, ghosting, flamme…\n- Plusieurs regards sollicités : son propre regard, un **autrui significatif** (messagerie privée), l'**audience imaginée** (danah boyd ; Claire Balleys), des « inconnus » devenus confidents.\n- L'IA conversationnelle (My AI sur Snapchat en 2023, Meta AI) devient **confident et conseiller** : discrète, toujours disponible, elle « comprend » quelle que soit la formulation, et on peut poser une question **sans tester la relation** (pas de risque d'invalidation).\n- Ce sont souvent les jeunes **fragiles** ou en difficulté qui la privilégient : être rassuré plutôt que confronté.\n- On passe de la norme de l'**attente minimale** à celle de l'**attente abolie** : pourquoi attendre un humain si l'IA répond tout de suite ?\n- **Fin du mystère** et fin de l'**errance** de la recherche en ligne : l'IA devient médiatrice entre soi et soi-même.\n- Certains préfèrent l'IA comme **conseiller** mais l'humain comme **confident**. L'IA pose la question de la **disponibilité qualitative** des adultes.\n",
+     "pointsCles": [
+      "Ertzscheid : ouvrir le code ne suffit plus ; il faut penser les architectures techniques toxiques et la gouvernance.",
+      "Lachance : l'IA devient confidente et conseillère des ados ; de l'attente minimale à l'attente abolie."
+     ],
+     "definitions": [
+      {
+       "terme": "Audience imaginée",
+       "def": "Public qu'on ne connaît pas précisément et qu'on vise en publiant (danah boyd)."
+      },
+      {
+       "terme": "Power users",
+       "def": "Très gros comptes qui suffisent à dicter l'agenda discursif d'une plateforme."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:medi:c16:001",
+       "q": "Ertzscheid : pourquoi ouvrir le code ne suffit plus ?",
+       "r": "Les algorithmes changent sans cesse, les plateformes mentent sur leurs métriques, on n'y apprend plus grand-chose, et le problème est plus large (architectures techniques toxiques, infrastructures extractivistes)."
+      },
+      {
+       "id": "card:medi:c16:002",
+       "q": "Ertzscheid : qu'a montré l'ouverture du code de Twitter/X ?",
+       "r": "Les métriques de visibilité : un like vaut plus qu'un retweet, images et vidéos favorisées, liens vers des concurrents pénalisés, compte de Musk mis en avant…"
+      },
+      {
+       "id": "card:medi:c16:003",
+       "q": "Ertzscheid : « architectures techniques toxiques » ?",
+       "r": "Pas seulement les algorithmes : l'imbrication avec les autres médias, les secteurs économiques des plateformes et les infrastructures extractivistes qu'elles masquent."
+      },
+      {
+       "id": "card:medi:c16:004",
+       "q": "Ertzscheid : différence entre un média classique et un réseau social ?",
+       "r": "Face à un média classique, on choisit de regarder ou non ; sur un réseau social, on négocie en permanence, entretenu par la FOMO et la déception."
+      },
+      {
+       "id": "card:medi:c16:005",
+       "q": "Citation de Casilli reprise par Ertzscheid ?",
+       "r": "« Il n'y a pas d'algorithme, il n'y a que la décision de quelqu'un d'autre. »"
+      },
+      {
+       "id": "card:medi:c16:006",
+       "q": "Ertzscheid : le « troisième grand mensonge » ?",
+       "r": "Après le tabac et le pétrole, celui des industries extractivistes de l'information (le cloud cache une industrie lourde, le data mining des travailleurs)."
+      },
+      {
+       "id": "card:medi:c16:007",
+       "q": "Lachance : pourquoi des ados choisissent l'IA comme confidente ?",
+       "r": "Discrète, disponible H24, elle comprend quelle que soit la formulation, et on peut poser une question sans tester la relation, donc sans risque d'invalidation."
+      },
+      {
+       "id": "card:medi:c16:008",
+       "q": "Lachance : attente minimale vs attente abolie ?",
+       "r": "Avant, l'interlocuteur (même en ligne) n'était pas disponible en permanence ; avec l'IA, la réponse est immédiate, donc attendre un humain demande une justification."
+      },
+      {
+       "id": "card:medi:c16:009",
+       "q": "Lachance : la « fin du mystère » ?",
+       "r": "Les adultes ne peuvent plus compter sur le silence ; l'IA abolit même l'errance de la recherche en ligne et devient médiatrice entre soi et soi-même."
+      },
+      {
+       "id": "card:medi:c16:010",
+       "q": "Lachance : quels jeunes privilégient l'IA ?",
+       "r": "Souvent les jeunes fragiles ou en difficulté ponctuelle, pour qui une invalidation serait insoutenable : être rassuré plutôt que confronté."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:medi:c16:001",
+       "q": "Selon Ertzscheid, l'ouverture du code de X a surtout…",
+       "choix": [
+        "tout révélé de neuf",
+        "confirmé ce qu'on savait déjà",
+        "rendu X neutre",
+        "supprimé les publicités"
+       ],
+       "bonne": 1,
+       "explication": "Elle reste utile pour vérifier, mais on n'y apprend plus grand-chose."
+      },
+      {
+       "id": "question:medi:c16:002",
+       "q": "Quel sentiment entretient la négociation permanente sur les réseaux selon Ertzscheid ?",
+       "choix": [
+        "La FOMO",
+        "La nostalgie",
+        "La panique morale",
+        "L'ennui"
+       ],
+       "bonne": 0,
+       "explication": "Fear Of Missing Out."
+      },
+      {
+       "id": "question:medi:c16:003",
+       "q": "Pour Lachance, l'IA conversationnelle fait passer à la norme de…",
+       "choix": [
+        "l'attente minimale",
+        "l'attente abolie",
+        "l'attente longue",
+        "l'absence de réponse"
+       ],
+       "bonne": 1,
+       "explication": "L'IA répond dans l'instant."
+      },
+      {
+       "id": "question:medi:c16:004",
+       "q": "Chez Lachance, quel avantage de l'IA comme confidente ?",
+       "choix": [
+        "Elle connaît nos amis",
+        "On peut poser une question sans tester la relation",
+        "Elle remplace les parents légalement",
+        "Elle publie nos questions"
+       ],
+       "bonne": 1,
+       "explication": "Pas de risque d'invalidation ni de mépréhension."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Intro médias - Olivier Ertzscheid - 2023 - Ouvrir le code des algorithmes ne suffit plus.pdf",
+       "pages": "article complet"
+      },
+      {
+       "document": "Intro médias - Jocelyn Lachance - 2026 -  Des réseaux sociaux à l’ia pour des adolescents en quête de réponses.pdf",
+       "pages": "pp. 37-43"
+      }
+     ]
+    },
+    {
      "id": "c9",
      "titre": "Socio des médias 1 — Histoire des médias (Raskin)",
      "duree": 60,
@@ -3417,9 +4208,10 @@
    ],
    "examen": {
     "consignes": [
-     "Aucune modalité d'examen dans tes documents : vérifie sur Learn ou auprès des professeurs.",
-     "Sessions 2026-2027 : janvier du 4 au 22 janvier 2027, juin du 31 mai au 17 juin 2027, seconde session du 16 au 27 août 2027. La date précise sera dans l'horaire de session de l'IHECS."
-    ]
+     "Examen Introduction aux médias : lundi 11 janvier 2027, de 9 h à 10 h 30, salle B155 (horaire d'examens).",
+     "Aucune modalité d'examen dans tes documents : vérifie sur Learn ou auprès des professeurs."
+    ],
+    "date": "2027-01-11T08:00:00.000Z"
    }
   }
  ]

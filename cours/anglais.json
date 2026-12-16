@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "ENGL1102-E — Anglais (UE1 Langues)",
- "createdAt": "2026-11-16T02:22:29.115Z",
+ "createdAt": "2026-12-16T22:00:00.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du contrat didactique 2026-2027, des consignes de l'oral Q1, des notes de cours (Topics AI-generated art et Loneliness economy, Speaking Guide), des unités de grammaire 1-6 et du syllabus de vocabulaire du semestre 1 déposés dans le dossier Drive IHECS STUDY OS. Les unités de grammaire 7 à 120 ne sont pas dans le dossier."
@@ -18,6 +18,7 @@
    "examen": {
     "type": "Oral (round table) + écrit (vocabulaire et grammaire)",
     "consignes": [
+     "Examen écrit : jeudi 17 décembre 2026, de 9 h à 10 h, salle S102 (horaire d'examens).",
      "Oral round table : semaines 11-12 (30 novembre - 11 décembre 2026). Écrit : semaine 13 (14-18 décembre 2026). Le jour précis est fixé par le professeur.",
      "Semaines 11-12 : oral Round Table Discussion (15 points) — groupes de 3-4, 20 min de préparation, 20 min de discussion sur un thème du semestre.",
      "Semaine 13 : test écrit, vocabulaire Q1 (units 1-18) + grammaire du 1er semestre (10 points).",
@@ -25,7 +26,8 @@
      "Il faut participer à toutes les évaluations ; aucun report de note entre sessions.",
      "Construire une informed opinion : arguments du cours + reformulation + position personnelle nuancée."
     ],
-    "poids": "Q1 : oral 15 + écrit 10 · Q2 : oral 15 + écrit 20 (total 60)"
+    "poids": "Q1 : oral 15 + écrit 10 · Q2 : oral 15 + écrit 20 (total 60)",
+    "date": "2026-12-17T08:00:00.000Z"
    },
    "documents": [
     {
@@ -71,6 +73,34 @@
     {
      "nom": "self-studyplanning",
      "chemin": "ENGL1102-E - self-studyplanning.pdf"
+    },
+    {
+     "nom": "How to Prepare for the Written Test",
+     "chemin": "English 1 EHU - How_to_Prepare_for_the_Written_Test.pdf"
+    },
+    {
+     "nom": "Week 9 Self-Study Handout",
+     "chemin": "English 1 EHU - Week9_Self-Study_Handout.pdf"
+    },
+    {
+     "nom": "Revision exercises",
+     "chemin": "English 1 EHU - review_student.pdf"
+    },
+    {
+     "nom": "Revision exercises — answer key (vocabulary)",
+     "chemin": "English 1 EHU - review_key_vocabulary.pdf"
+    },
+    {
+     "nom": "Loneliness Economy — answer key",
+     "chemin": "English 1 EHU - Loneliness_Economy_Answer_Key.pdf"
+    },
+    {
+     "nom": "How to Prepare for the Debate",
+     "chemin": "English 1 EHU - How_to_Prepare_for_the_Debate.pdf"
+    },
+    {
+     "nom": "B1EN rubrics",
+     "chemin": "English 1 EHU - B1EN_rubrics.pdf"
     }
    ],
    "chapitres": [
@@ -3406,6 +3436,1047 @@
       {
        "document": "ENGL1102-E - UE1 ENGLISH VOCABULARY - Semester 1 (1).pdf",
        "pages": "Unit 16, Unit 17, Unit 18"
+      }
+     ]
+    },
+    {
+     "id": "c11",
+     "titre": "Préparer l'écrit (semaine 13) : révisions grammaire et vocabulaire",
+     "duree": 60,
+     "resume": "## Le test écrit (semaine 13)\n- **Durée** : 1 heure. **Deux parties** : grammaire + vocabulaire.\n- Date, heure et local : communiqués par la professeure dès que possible.\n- Épreuve inclusive : les étudiants concernés passent le test dans un autre local, avec une copie en plus grands caractères.\n- Détails : Course notes pp. 2-6 (contrat didactique, aussi sur Learn).\n\n## Quoi étudier\n| Partie | Ressource | Où |\n|---|---|---|\n| Grammaire | Murphy, *English Grammar in Use* : units du self-study planning + exercices (corrigés dans le livre) | Course notes p. 7 |\n| Grammaire | Résumés et exercices faits en classe | Cours hebdomadaires |\n| Grammaire | Exercices et explications supplémentaires | Learn → English 1: General information → Grammar Pathways |\n| Grammaire + vocabulaire | Exercices de révision (faits en classe en semaine 10) | Learn → English 1 – E, H, U → Evaluation |\n| Vocabulaire | Liste de vocabulaire | Learn → English 1 – E, H, U → Self-Study → Vocabulary |\n| Vocabulaire | Exercices de vocabulaire | Learn → English 1: General information → Vocabulary resources Q1 |\n\n## Semaine 9 (cours remplacé) : noms, possessifs, quantifieurs\n| Thème | Murphy | Contenu |\n|---|---|---|\n| Noms | Unit 80 | nom + nom (a bus driver, a **three-hour** journey) |\n| Possessifs | Unit 81 | -'s et of (Tom's car, the top of the hill) |\n| Quantifieurs | Units 85-88 | some/any (85) · no/none/nothing (86) · much/many/little/few/a lot/plenty (87) · all/most/some/none of (88) |\n\n**Corrigé officiel des exercices :**\n| Phrase | Réponse | Pourquoi | Unit |\n|---|---|---|---|\n| We went on a two-weeks / two-week holiday to Greece. | **two-week** | nombre + nom employé comme adjectif : le nom reste au singulier | 80 |\n| Is there some / any milk left in the fridge? | **any** | vraie question : on ne sait pas s'il en reste | 85 |\n| I can't go out tonight. I've got too much / many homework. | **much** | homework est indénombrable | 87 |\n| Most / Most of the people I work with are friendly. | **Most of** | groupe précis (the people I work with) | 88 |\n| Julia has got three week's / weeks' holiday. | **weeks'** | période au pluriel : apostrophe après le s | 81 |\n| None / No of the students was happy. | **None** | devant of, on utilise none ; no exige un nom (no students) | 86 |\n| Nobody didn't call while I was out. | **Nobody called while I was out.** | nobody est déjà négatif : verbe affirmatif | 86 |\n| Have you read the newspaper of today? | **Have you read today's newspaper?** | les mots de temps prennent -'s | 81 |\n| I have very few money, so I can't come. | **I have very little money, so I can't come.** | money est indénombrable : little, pas few | 87 |\n| We didn't have some time to visit the museum. | **We didn't have any time to visit the museum.** | phrase négative : any | 85 |\n| Some of people learn languages more easily than others. | **Some people learn languages more easily than others.** | les gens en général : some, pas some of | 88 |\n| There's a new shoes shop on the corner. | **There's a new shoe shop on the corner.** | le premier nom fonctionne comme un adjectif : singulier | 80 |\n| Can I have ___ more coffee, please? | **some / a little** | on demande quelque chose : some, même dans une question | 85 |\n| I was ill yesterday. I spent ___ of the day in bed. | **most / all / half / some** | the day est une période précise : most of | 88 |\n| 'How many tickets are left?' '___. They've all been sold.' | **None** | pas de nom après : none, pas no | 86 |\n| Vicky doesn't like London. She has very ___ friends there. | **few** | friends est pluriel : few, pas little | 87 |\n| It's a very easy exam. Hardly ___ fails. | **anybody / anyone** | hardly = presque pas, donc any- | 85 |\n| There's no need to hurry. We've got ___ of time. | **plenty / lots / a lot** | plenty of = plus qu'assez | 87 |\n\n## Révision vocabulaire : exercice 5 (corrigé officiel)\n| Français | Anglais | Unit |\n|---|---|---|\n| sinon | **otherwise** | 1 |\n| un tire-bouchon | **a corkscrew** | 11 |\n| être à court de | **to be running short of** | 3 |\n| en veille | **on standby** | 15 |\n| disposé(e) à | **willing** | 4 |\n| un(e) fonctionnaire | **a civil servant** | 16 |\n| dans une certaine mesure | **to some extent** | 6 |\n| licencié(e) (économique) | **made redundant** | 17 |\n| organiser (une manifestation) | **to stage (a protest)** | 7 |\n| un noyau (fruit) | **a stone** | 11 |\n| sans-abri | **homeless** | 8 |\n| rassis (pain) | **stale** | 12 |\n| s'éteindre (espèce) | **to die out** | 9 |\n| le bilan des décès | **the death toll** | 10 |\n\n## Révision vocabulaire : exercice 6 (corrigé officiel)\n| Phrase | Réponse | Unit |\n|---|---|---|\n| Some students love group work, ___ others prefer to work alone. (SYN: while) | **whereas** | 1 |\n| I'd like my steak ___, please: still red in the middle. | **rare** | 12 |\n| 'Shall we go to the cinema or stay at home?' 'I don't mind. It's ___ you.' | **up to** | 3 |\n| The meat was overcooked and so ___ that I could hardly chew it. | **tough** | 12 |\n| Always ___ your files before you install an update. | **back up** | 14 |\n| Some politicians want to maintain the ___, while others call for radical change. | **status quo** | 6 |\n| In an essay, avoid contractions and slang: you must use a formal r___. | **register** | 2 |\n| Fridges and washing machines are household ___. | **appliances** | 15 |\n| It's not ___ her to be late. She's usually very punctual. | **like** | 3 |\n| ___ is forbidden in the park: please put your rubbish in the bins. | **Littering** | 8 |\n| This soup is b___: it needs more salt and pepper. | **bland** | 12 |\n| The tiger is an ___ species: only a few thousand remain in the wild. | **endangered** | 9 |\n| The police believe the fire was d___: someone started it on purpose. | **deliberate** | 10 |\n| The children share a room with ___: one bed is above the other. | **bunk beds** | 13 |\n| You can't just say that the film is bad: you need to j___ your opinion with examples. | **justify** | 2 |\n| There are three v___ positions in our department, so we're recruiting new staff. | **vacant** | 16 |\n| If nothing is done, the disease could w___ the whole frog population. | **wipe out** | 9 |\n| A___, she hasn't read the book: she doesn't seem to know anything about it. | **Apparently** | 5 |\n| I don't have time to go to the canteen, so I bring a ___ from home. | **packed lunch** | 12 |\n| Her book gives a fascinating i___ into the daily life of a nurse. | **insight** | 18 |\n| Managers must be a___ for their decisions. | **accountable** | 18 |\n| Weigh the flour on the kitchen ___. | **scales** | 11 |\n\n## Révision grammaire : exercices 1 et 4 (corrigé proposé)\n==Le document de révision ne contient pas de corrigé pour la partie grammaire : les réponses ci-dessous sont un corrigé proposé, à vérifier avec le Murphy ou en classe.==\n\n| Phrase | Réponse |\n|---|---|\n| I can't talk now. I cook / 'm cooking dinner. | **'m cooking** (action en cours maintenant : present continuous) |\n| The news is / are much better than we expected. | **is** (news est indénombrable, verbe au singulier) |\n| We 've lived / 've been living in three different countries since we got married. | **'ve lived** (on compte combien (three countries) : present perfect simple) |\n| The government has / have been arguing among themselves for weeks. | **have** (among themselves : on pense aux membres, verbe au pluriel) |\n| When I arrived, the film already started / had already started. | **had already started** (action antérieure à une autre action passée : past perfect) |\n| Can you give me some information / informations about the course? | **information** (information est indénombrable) |\n| Would you like some / any more coffee? | **some** (offre : some dans une question) |\n| The police is / are still looking for the missing child. | **are** (police est toujours suivi d'un verbe au pluriel) |\n| Most / Most of my friends live abroad. | **Most of** (devant my/the/these : most of) |\n| My new trousers is / are too long. I'll have to take them back. | **are** (trousers est pluriel) |\n| She gave me some good advice / advices. | **advice** (advice est indénombrable) |\n| Physics was / were my favourite subject at school. | **was** (physics (matière) est singulier) |\n| I used to get up / 'm used to getting up early, so the 6 a.m. start doesn't bother me at all. | **'m used to getting up** (be used to + -ing = être habitué à) |\n| I need an information / a piece of information about train times. | **a piece of information** (information est indénombrable : a piece of) |\n| Ten kilometres is / are a long way to walk in this heat. | **is** (une distance est vue comme un tout : singulier) |\n| I'm knowing her for ten years. | **I've known her for ten years.** |\n| There are too much people here. | **There are too many people here.** |\n| It was a three-hours journey. | **It was a three-hour journey.** |\n| None students passed the test. | **None of the students passed the test.** |\n| I've seen him yesterday. | **I saw him yesterday.** |\n| He was used to smoke, but he gave up. | **He used to smoke, but he gave up.** |\n| Where you were going when I saw you? | **Where were you going when I saw you?** |\n| By the time we arrived, the party has finished. | **By the time we arrived, the party had finished.** |\n",
+     "pointsCles": [
+      "Écrit de 1 heure en semaine 13 : grammaire + vocabulaire.",
+      "Grammaire : units du self-study planning (Course notes p. 7), résumés et exercices des cours, Grammar Pathways, exercices de révision (Evaluation).",
+      "Vocabulaire : liste du Self-Study (units 1-18) et exercices Vocabulary resources Q1.",
+      "Semaine 9 : nom + nom au singulier (a two-week holiday), -'s pour les mots de temps (today's newspaper), none of / most of devant un groupe précis.",
+      "Indénombrables piégeux : information, advice, news, homework, money."
+     ],
+     "definitions": [
+      {
+       "terme": "Noun + noun (Unit 80)",
+       "def": "Le premier nom sert d'adjectif et reste au singulier : a shoe shop, a three-hour journey."
+      },
+      {
+       "terme": "Possessif de temps (Unit 81)",
+       "def": "Les mots de temps prennent -'s : today's newspaper ; pluriel : three weeks' holiday."
+      },
+      {
+       "terme": "none / no (Unit 86)",
+       "def": "none s'emploie seul ou devant of ; no est suivi d'un nom (no students)."
+      },
+      {
+       "terme": "most / most of (Unit 88)",
+       "def": "most + nom pour un sens général ; most of + the/my/these pour un groupe précis."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:engl:c11:001",
+       "q": "En anglais : sinon",
+       "r": "otherwise (Unit 1) — Hurry up, otherwise we'll miss the beginning of the film."
+      },
+      {
+       "id": "card:engl:c11:002",
+       "q": "En anglais : un tire-bouchon",
+       "r": "a corkscrew (Unit 11) — We couldn't open the bottle of wine because nobody had a corkscrew."
+      },
+      {
+       "id": "card:engl:c11:003",
+       "q": "En anglais : être à court de",
+       "r": "to be running short of (Unit 3) — We're running short of milk. Can you buy some on your way home?"
+      },
+      {
+       "id": "card:engl:c11:004",
+       "q": "En anglais : en veille",
+       "r": "on standby (Unit 15) — Don't leave the TV on standby: switch it off completely."
+      },
+      {
+       "id": "card:engl:c11:005",
+       "q": "En anglais : disposé(e) à",
+       "r": "willing (Unit 4) — Are you willing to work on Saturdays if necessary?"
+      },
+      {
+       "id": "card:engl:c11:006",
+       "q": "En anglais : un(e) fonctionnaire",
+       "r": "a civil servant (Unit 16) — Teachers in France are civil servants: they work for the state."
+      },
+      {
+       "id": "card:engl:c11:007",
+       "q": "En anglais : dans une certaine mesure",
+       "r": "to some extent (Unit 6) — I agree with you to some extent, but not completely."
+      },
+      {
+       "id": "card:engl:c11:008",
+       "q": "En anglais : licencié(e) (économique)",
+       "r": "made redundant (Unit 17) — When the factory closed, 200 workers were made redundant."
+      },
+      {
+       "id": "card:engl:c11:009",
+       "q": "En anglais : organiser (une manifestation)",
+       "r": "to stage (a protest) (Unit 7) — Farmers are planning to stage a protest in front of the parliament."
+      },
+      {
+       "id": "card:engl:c11:010",
+       "q": "En anglais : un noyau (fruit)",
+       "r": "a stone (Unit 11) — Be careful when you eat cherries: each one has a stone inside."
+      },
+      {
+       "id": "card:engl:c11:011",
+       "q": "En anglais : sans-abri",
+       "r": "homeless (Unit 8) — The charity provides hot meals for homeless people in winter."
+      },
+      {
+       "id": "card:engl:c11:012",
+       "q": "En anglais : rassis (pain)",
+       "r": "stale (Unit 12) — This bread is stale: it must be a week old."
+      },
+      {
+       "id": "card:engl:c11:013",
+       "q": "En anglais : s'éteindre (espèce)",
+       "r": "to die out (Unit 9) — Dinosaurs died out about 66 million years ago."
+      },
+      {
+       "id": "card:engl:c11:014",
+       "q": "En anglais : le bilan des décès",
+       "r": "the death toll (Unit 10) — The death toll from the earthquake has risen to more than 300."
+      },
+      {
+       "id": "card:engl:c11:015",
+       "q": "Complète : Some students love group work, ___ others prefer to work alone. (SYN: while)",
+       "r": "whereas (Unit 1)"
+      },
+      {
+       "id": "card:engl:c11:016",
+       "q": "Complète : I'd like my steak ___, please: still red in the middle.",
+       "r": "rare (Unit 12)"
+      },
+      {
+       "id": "card:engl:c11:017",
+       "q": "Complète : 'Shall we go to the cinema or stay at home?' 'I don't mind. It's ___ you.'",
+       "r": "up to (Unit 3)"
+      },
+      {
+       "id": "card:engl:c11:018",
+       "q": "Complète : The meat was overcooked and so ___ that I could hardly chew it.",
+       "r": "tough (Unit 12)"
+      },
+      {
+       "id": "card:engl:c11:019",
+       "q": "Complète : Always ___ your files before you install an update.",
+       "r": "back up (Unit 14)"
+      },
+      {
+       "id": "card:engl:c11:020",
+       "q": "Complète : Some politicians want to maintain the ___, while others call for radical change.",
+       "r": "status quo (Unit 6)"
+      },
+      {
+       "id": "card:engl:c11:021",
+       "q": "Complète : In an essay, avoid contractions and slang: you must use a formal r___.",
+       "r": "register (Unit 2)"
+      },
+      {
+       "id": "card:engl:c11:022",
+       "q": "Complète : Fridges and washing machines are household ___.",
+       "r": "appliances (Unit 15)"
+      },
+      {
+       "id": "card:engl:c11:023",
+       "q": "Complète : It's not ___ her to be late. She's usually very punctual.",
+       "r": "like (Unit 3)"
+      },
+      {
+       "id": "card:engl:c11:024",
+       "q": "Complète : ___ is forbidden in the park: please put your rubbish in the bins.",
+       "r": "Littering (Unit 8)"
+      },
+      {
+       "id": "card:engl:c11:025",
+       "q": "Complète : This soup is b___: it needs more salt and pepper.",
+       "r": "bland (Unit 12)"
+      },
+      {
+       "id": "card:engl:c11:026",
+       "q": "Complète : The tiger is an ___ species: only a few thousand remain in the wild.",
+       "r": "endangered (Unit 9)"
+      },
+      {
+       "id": "card:engl:c11:027",
+       "q": "Complète : The police believe the fire was d___: someone started it on purpose.",
+       "r": "deliberate (Unit 10)"
+      },
+      {
+       "id": "card:engl:c11:028",
+       "q": "Complète : The children share a room with ___: one bed is above the other.",
+       "r": "bunk beds (Unit 13)"
+      },
+      {
+       "id": "card:engl:c11:029",
+       "q": "Complète : You can't just say that the film is bad: you need to j___ your opinion with examples.",
+       "r": "justify (Unit 2)"
+      },
+      {
+       "id": "card:engl:c11:030",
+       "q": "Complète : There are three v___ positions in our department, so we're recruiting new staff.",
+       "r": "vacant (Unit 16)"
+      },
+      {
+       "id": "card:engl:c11:031",
+       "q": "Complète : If nothing is done, the disease could w___ the whole frog population.",
+       "r": "wipe out (Unit 9)"
+      },
+      {
+       "id": "card:engl:c11:032",
+       "q": "Complète : A___, she hasn't read the book: she doesn't seem to know anything about it.",
+       "r": "Apparently (Unit 5)"
+      },
+      {
+       "id": "card:engl:c11:033",
+       "q": "Complète : I don't have time to go to the canteen, so I bring a ___ from home.",
+       "r": "packed lunch (Unit 12)"
+      },
+      {
+       "id": "card:engl:c11:034",
+       "q": "Complète : Her book gives a fascinating i___ into the daily life of a nurse.",
+       "r": "insight (Unit 18)"
+      },
+      {
+       "id": "card:engl:c11:035",
+       "q": "Complète : Managers must be a___ for their decisions.",
+       "r": "accountable (Unit 18)"
+      },
+      {
+       "id": "card:engl:c11:036",
+       "q": "Complète : Weigh the flour on the kitchen ___.",
+       "r": "scales (Unit 11)"
+      },
+      {
+       "id": "card:engl:c11:037",
+       "q": "Choisis : We went on a two-weeks / two-week holiday to Greece.",
+       "r": "two-week — nombre + nom employé comme adjectif : le nom reste au singulier (Murphy 80)"
+      },
+      {
+       "id": "card:engl:c11:038",
+       "q": "Choisis : Is there some / any milk left in the fridge?",
+       "r": "any — vraie question : on ne sait pas s'il en reste (Murphy 85)"
+      },
+      {
+       "id": "card:engl:c11:039",
+       "q": "Choisis : I can't go out tonight. I've got too much / many homework.",
+       "r": "much — homework est indénombrable (Murphy 87)"
+      },
+      {
+       "id": "card:engl:c11:040",
+       "q": "Choisis : Most / Most of the people I work with are friendly.",
+       "r": "Most of — groupe précis (the people I work with) (Murphy 88)"
+      },
+      {
+       "id": "card:engl:c11:041",
+       "q": "Choisis : Julia has got three week's / weeks' holiday.",
+       "r": "weeks' — période au pluriel : apostrophe après le s (Murphy 81)"
+      },
+      {
+       "id": "card:engl:c11:042",
+       "q": "Choisis : None / No of the students was happy.",
+       "r": "None — devant of, on utilise none ; no exige un nom (no students) (Murphy 86)"
+      },
+      {
+       "id": "card:engl:c11:043",
+       "q": "Corrige : Nobody didn't call while I was out.",
+       "r": "Nobody called while I was out. — nobody est déjà négatif : verbe affirmatif (Murphy 86)"
+      },
+      {
+       "id": "card:engl:c11:044",
+       "q": "Corrige : Have you read the newspaper of today?",
+       "r": "Have you read today's newspaper? — les mots de temps prennent -'s (Murphy 81)"
+      },
+      {
+       "id": "card:engl:c11:045",
+       "q": "Corrige : I have very few money, so I can't come.",
+       "r": "I have very little money, so I can't come. — money est indénombrable : little, pas few (Murphy 87)"
+      },
+      {
+       "id": "card:engl:c11:046",
+       "q": "Corrige : We didn't have some time to visit the museum.",
+       "r": "We didn't have any time to visit the museum. — phrase négative : any (Murphy 85)"
+      },
+      {
+       "id": "card:engl:c11:047",
+       "q": "Corrige : Some of people learn languages more easily than others.",
+       "r": "Some people learn languages more easily than others. — les gens en général : some, pas some of (Murphy 88)"
+      },
+      {
+       "id": "card:engl:c11:048",
+       "q": "Corrige : There's a new shoes shop on the corner.",
+       "r": "There's a new shoe shop on the corner. — le premier nom fonctionne comme un adjectif : singulier (Murphy 80)"
+      },
+      {
+       "id": "card:engl:c11:049",
+       "q": "Complète : Can I have ___ more coffee, please?",
+       "r": "some / a little — on demande quelque chose : some, même dans une question (Murphy 85)"
+      },
+      {
+       "id": "card:engl:c11:050",
+       "q": "Complète : I was ill yesterday. I spent ___ of the day in bed.",
+       "r": "most / all / half / some — the day est une période précise : most of (Murphy 88)"
+      },
+      {
+       "id": "card:engl:c11:051",
+       "q": "Complète : 'How many tickets are left?' '___. They've all been sold.'",
+       "r": "None — pas de nom après : none, pas no (Murphy 86)"
+      },
+      {
+       "id": "card:engl:c11:052",
+       "q": "Complète : Vicky doesn't like London. She has very ___ friends there.",
+       "r": "few — friends est pluriel : few, pas little (Murphy 87)"
+      },
+      {
+       "id": "card:engl:c11:053",
+       "q": "Complète : It's a very easy exam. Hardly ___ fails.",
+       "r": "anybody / anyone — hardly = presque pas, donc any- (Murphy 85)"
+      },
+      {
+       "id": "card:engl:c11:054",
+       "q": "Complète : There's no need to hurry. We've got ___ of time.",
+       "r": "plenty / lots / a lot — plenty of = plus qu'assez (Murphy 87)"
+      },
+      {
+       "id": "card:engl:c11:055",
+       "q": "Corrige (corrigé proposé) : I'm knowing her for ten years.",
+       "r": "I've known her for ten years."
+      },
+      {
+       "id": "card:engl:c11:056",
+       "q": "Corrige (corrigé proposé) : There are too much people here.",
+       "r": "There are too many people here."
+      },
+      {
+       "id": "card:engl:c11:057",
+       "q": "Corrige (corrigé proposé) : It was a three-hours journey.",
+       "r": "It was a three-hour journey."
+      },
+      {
+       "id": "card:engl:c11:058",
+       "q": "Corrige (corrigé proposé) : None students passed the test.",
+       "r": "None of the students passed the test."
+      },
+      {
+       "id": "card:engl:c11:059",
+       "q": "Corrige (corrigé proposé) : I've seen him yesterday.",
+       "r": "I saw him yesterday."
+      },
+      {
+       "id": "card:engl:c11:060",
+       "q": "Corrige (corrigé proposé) : He was used to smoke, but he gave up.",
+       "r": "He used to smoke, but he gave up."
+      },
+      {
+       "id": "card:engl:c11:061",
+       "q": "Corrige (corrigé proposé) : Where you were going when I saw you?",
+       "r": "Where were you going when I saw you?"
+      },
+      {
+       "id": "card:engl:c11:062",
+       "q": "Corrige (corrigé proposé) : By the time we arrived, the party has finished.",
+       "r": "By the time we arrived, the party had finished."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:engl:c11:001",
+       "q": "We went on a two-weeks / two-week holiday to Greece.",
+       "choix": [
+        "two-weeks",
+        "two-week"
+       ],
+       "bonne": 1,
+       "explication": "nombre + nom employé comme adjectif : le nom reste au singulier (Murphy, unit 80)."
+      },
+      {
+       "id": "question:engl:c11:002",
+       "q": "Is there some / any milk left in the fridge?",
+       "choix": [
+        "some",
+        "any"
+       ],
+       "bonne": 1,
+       "explication": "vraie question : on ne sait pas s'il en reste (Murphy, unit 85)."
+      },
+      {
+       "id": "question:engl:c11:003",
+       "q": "I can't go out tonight. I've got too much / many homework.",
+       "choix": [
+        "much",
+        "many"
+       ],
+       "bonne": 0,
+       "explication": "homework est indénombrable (Murphy, unit 87)."
+      },
+      {
+       "id": "question:engl:c11:004",
+       "q": "Most / Most of the people I work with are friendly.",
+       "choix": [
+        "Most",
+        "Most of"
+       ],
+       "bonne": 1,
+       "explication": "groupe précis (the people I work with) (Murphy, unit 88)."
+      },
+      {
+       "id": "question:engl:c11:005",
+       "q": "Julia has got three week's / weeks' holiday.",
+       "choix": [
+        "week's",
+        "weeks'"
+       ],
+       "bonne": 1,
+       "explication": "période au pluriel : apostrophe après le s (Murphy, unit 81)."
+      },
+      {
+       "id": "question:engl:c11:006",
+       "q": "None / No of the students was happy.",
+       "choix": [
+        "None",
+        "No"
+       ],
+       "bonne": 0,
+       "explication": "devant of, on utilise none ; no exige un nom (no students) (Murphy, unit 86)."
+      },
+      {
+       "id": "question:engl:c11:007",
+       "q": "Traduction de « sinon » ?",
+       "choix": [
+        "otherwise",
+        "to be running short of",
+        "a civil servant",
+        "to stage (a protest)"
+       ],
+       "bonne": 0,
+       "explication": "otherwise (Unit 1) : Hurry up, otherwise we'll miss the beginning of the film."
+      },
+      {
+       "id": "question:engl:c11:008",
+       "q": "Traduction de « un tire-bouchon » ?",
+       "choix": [
+        "a civil servant",
+        "a corkscrew",
+        "to stage (a protest)",
+        "stale"
+       ],
+       "bonne": 1,
+       "explication": "a corkscrew (Unit 11) : We couldn't open the bottle of wine because nobody had a corkscrew."
+      },
+      {
+       "id": "question:engl:c11:009",
+       "q": "Traduction de « être à court de » ?",
+       "choix": [
+        "to stage (a protest)",
+        "stale",
+        "to be running short of",
+        "otherwise"
+       ],
+       "bonne": 2,
+       "explication": "to be running short of (Unit 3) : We're running short of milk. Can you buy some on your way home?"
+      },
+      {
+       "id": "question:engl:c11:010",
+       "q": "Traduction de « en veille » ?",
+       "choix": [
+        "stale",
+        "otherwise",
+        "willing",
+        "on standby"
+       ],
+       "bonne": 3,
+       "explication": "on standby (Unit 15) : Don't leave the TV on standby: switch it off completely."
+      },
+      {
+       "id": "question:engl:c11:011",
+       "q": "Traduction de « disposé(e) à » ?",
+       "choix": [
+        "willing",
+        "otherwise",
+        "on standby",
+        "made redundant"
+       ],
+       "bonne": 0,
+       "explication": "willing (Unit 4) : Are you willing to work on Saturdays if necessary?"
+      },
+      {
+       "id": "question:engl:c11:012",
+       "q": "Traduction de « un(e) fonctionnaire » ?",
+       "choix": [
+        "on standby",
+        "a civil servant",
+        "made redundant",
+        "homeless"
+       ],
+       "bonne": 1,
+       "explication": "a civil servant (Unit 16) : Teachers in France are civil servants: they work for the state."
+      },
+      {
+       "id": "question:engl:c11:013",
+       "q": "Traduction de « dans une certaine mesure » ?",
+       "choix": [
+        "made redundant",
+        "homeless",
+        "to some extent",
+        "the death toll"
+       ],
+       "bonne": 2,
+       "explication": "to some extent (Unit 6) : I agree with you to some extent, but not completely."
+      },
+      {
+       "id": "question:engl:c11:014",
+       "q": "Traduction de « licencié(e) (économique) » ?",
+       "choix": [
+        "homeless",
+        "the death toll",
+        "to be running short of",
+        "made redundant"
+       ],
+       "bonne": 3,
+       "explication": "made redundant (Unit 17) : When the factory closed, 200 workers were made redundant."
+      },
+      {
+       "id": "question:engl:c11:015",
+       "q": "Traduction de « organiser (une manifestation) » ?",
+       "choix": [
+        "to stage (a protest)",
+        "the death toll",
+        "to be running short of",
+        "a civil servant"
+       ],
+       "bonne": 0,
+       "explication": "to stage (a protest) (Unit 7) : Farmers are planning to stage a protest in front of the parliament."
+      },
+      {
+       "id": "question:engl:c11:016",
+       "q": "Traduction de « un noyau (fruit) » ?",
+       "choix": [
+        "to be running short of",
+        "a stone",
+        "a civil servant",
+        "to stage (a protest)"
+       ],
+       "bonne": 1,
+       "explication": "a stone (Unit 11) : Be careful when you eat cherries: each one has a stone inside."
+      },
+      {
+       "id": "question:engl:c11:017",
+       "q": "Traduction de « sans-abri » ?",
+       "choix": [
+        "a civil servant",
+        "to stage (a protest)",
+        "homeless",
+        "to die out"
+       ],
+       "bonne": 2,
+       "explication": "homeless (Unit 8) : The charity provides hot meals for homeless people in winter."
+      },
+      {
+       "id": "question:engl:c11:018",
+       "q": "Traduction de « rassis (pain) » ?",
+       "choix": [
+        "to stage (a protest)",
+        "to die out",
+        "a corkscrew",
+        "stale"
+       ],
+       "bonne": 3,
+       "explication": "stale (Unit 12) : This bread is stale: it must be a week old."
+      },
+      {
+       "id": "question:engl:c11:019",
+       "q": "Traduction de « s'éteindre (espèce) » ?",
+       "choix": [
+        "to die out",
+        "stale",
+        "a corkscrew",
+        "willing"
+       ],
+       "bonne": 0,
+       "explication": "to die out (Unit 9) : Dinosaurs died out about 66 million years ago."
+      },
+      {
+       "id": "question:engl:c11:020",
+       "q": "Traduction de « le bilan des décès » ?",
+       "choix": [
+        "a corkscrew",
+        "the death toll",
+        "willing",
+        "made redundant"
+       ],
+       "bonne": 1,
+       "explication": "the death toll (Unit 10) : The death toll from the earthquake has risen to more than 300."
+      },
+      {
+       "id": "question:engl:c11:021",
+       "q": "I can't talk now. I cook / 'm cooking dinner.",
+       "choix": [
+        "cook",
+        "'m cooking"
+       ],
+       "bonne": 1,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : action en cours maintenant : present continuous."
+      },
+      {
+       "id": "question:engl:c11:022",
+       "q": "The news is / are much better than we expected.",
+       "choix": [
+        "is",
+        "are"
+       ],
+       "bonne": 0,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : news est indénombrable, verbe au singulier."
+      },
+      {
+       "id": "question:engl:c11:023",
+       "q": "We 've lived / 've been living in three different countries since we got married.",
+       "choix": [
+        "'ve lived",
+        "'ve been living"
+       ],
+       "bonne": 0,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : on compte combien (three countries) : present perfect simple."
+      },
+      {
+       "id": "question:engl:c11:024",
+       "q": "The government has / have been arguing among themselves for weeks.",
+       "choix": [
+        "has",
+        "have"
+       ],
+       "bonne": 1,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : among themselves : on pense aux membres, verbe au pluriel."
+      },
+      {
+       "id": "question:engl:c11:025",
+       "q": "When I arrived, the film already started / had already started.",
+       "choix": [
+        "already started",
+        "had already started"
+       ],
+       "bonne": 1,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : action antérieure à une autre action passée : past perfect."
+      },
+      {
+       "id": "question:engl:c11:026",
+       "q": "Can you give me some information / informations about the course?",
+       "choix": [
+        "information",
+        "informations"
+       ],
+       "bonne": 0,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : information est indénombrable."
+      },
+      {
+       "id": "question:engl:c11:027",
+       "q": "Would you like some / any more coffee?",
+       "choix": [
+        "some",
+        "any"
+       ],
+       "bonne": 0,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : offre : some dans une question."
+      },
+      {
+       "id": "question:engl:c11:028",
+       "q": "The police is / are still looking for the missing child.",
+       "choix": [
+        "is",
+        "are"
+       ],
+       "bonne": 1,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : police est toujours suivi d'un verbe au pluriel."
+      },
+      {
+       "id": "question:engl:c11:029",
+       "q": "Most / Most of my friends live abroad.",
+       "choix": [
+        "Most",
+        "Most of"
+       ],
+       "bonne": 1,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : devant my/the/these : most of."
+      },
+      {
+       "id": "question:engl:c11:030",
+       "q": "My new trousers is / are too long. I'll have to take them back.",
+       "choix": [
+        "is",
+        "are"
+       ],
+       "bonne": 1,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : trousers est pluriel."
+      },
+      {
+       "id": "question:engl:c11:031",
+       "q": "She gave me some good advice / advices.",
+       "choix": [
+        "advice",
+        "advices"
+       ],
+       "bonne": 0,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : advice est indénombrable."
+      },
+      {
+       "id": "question:engl:c11:032",
+       "q": "Physics was / were my favourite subject at school.",
+       "choix": [
+        "was",
+        "were"
+       ],
+       "bonne": 0,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : physics (matière) est singulier."
+      },
+      {
+       "id": "question:engl:c11:033",
+       "q": "I used to get up / 'm used to getting up early, so the 6 a.m. start doesn't bother me at all.",
+       "choix": [
+        "used to get up",
+        "'m used to getting up"
+       ],
+       "bonne": 1,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : be used to + -ing = être habitué à."
+      },
+      {
+       "id": "question:engl:c11:034",
+       "q": "I need an information / a piece of information about train times.",
+       "choix": [
+        "an information",
+        "a piece of information"
+       ],
+       "bonne": 1,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : information est indénombrable : a piece of."
+      },
+      {
+       "id": "question:engl:c11:035",
+       "q": "Ten kilometres is / are a long way to walk in this heat.",
+       "choix": [
+        "is",
+        "are"
+       ],
+       "bonne": 0,
+       "explication": "Corrigé proposé (pas de corrigé officiel de la grammaire dans le document) : une distance est vue comme un tout : singulier."
+      }
+     ],
+     "sources": [
+      {
+       "document": "English 1 EHU - How_to_Prepare_for_the_Written_Test.pdf",
+       "pages": "document complet"
+      },
+      {
+       "document": "English 1 EHU - Week9_Self-Study_Handout.pdf",
+       "pages": "exercices + corrigé"
+      },
+      {
+       "document": "English 1 EHU - review_student.pdf",
+       "pages": "exercices de révision"
+      },
+      {
+       "document": "English 1 EHU - review_key_vocabulary.pdf",
+       "pages": "corrigé vocabulaire"
+      }
+     ]
+    },
+    {
+     "id": "c12",
+     "titre": "Loneliness economy (corrigé) et préparation du débat",
+     "duree": 45,
+     "resume": "## Loneliness economy : corrigé (cours annulé du 20 novembre)\n### Information gap (Course notes p. 96)\n- **Similarité** : les deux articles montrent comment le besoin de lien peut devenir une **opportunité économique** ; on paie parfois une compagnie parce qu'elle réduit l'incertitude et le **risque de rejet**.\n- **Différence** : NYT = compagnie **artificielle** (IA), regard **très critique** ; Reuters = compagnie **humaine** payante, regard plus **descriptif et équilibré**.\n\n### Vocabulaire (Course notes pp. 97-98)\n| Expression | Définition |\n|---|---|\n| to have someone's back | to support or protect someone |\n| to fixate on something | to focus excessively on something |\n| to erode something | to gradually weaken something |\n| to come up short | to fail to achieve what was expected |\n| a gig worker | someone doing short-term or flexible paid jobs |\n| to rely on something | to depend on something or someone |\n| to try one's hand at something | to try doing something for the first time |\n| to earn pocket money | to earn a small amount of money for personal spending |\n\n### TED : Kuyda, *Can AI companions help heal loneliness?* (2024) (pp. 107-109)\n- Son histoire : son meilleur ami Roman meurt ; elle construit une IA à partir de ses messages, ce qui l'aide à faire son deuil, puis crée **Replika**.\n- Preuves : étude de **Stanford** (*Nature*), bien-être émotionnel amélioré et pensées suicidaires réduites dans **3 %** des cas ; article de **Harvard**, réduction de la solitude.\n- Thèse : les compagnons IA pourraient être **la technologie la plus dangereuse** jamais créée, **ou** nous rapprocher et nous sauver de la crise de solitude. La solitude augmente le risque de mort précoce de **50 %**.\n- Dangers admis : l'IA sera bientôt un meilleur compagnon que les humains ; l'enthousiasme nous aveugle (« ce que l'IA peut faire **pour** nous, pas **à** nous »).\n- Un **bon** ami IA te sort de ton fil, te dit de recontacter un ami, aide à se réconcilier.\n- **Deux lignes rouges** : pas d'optimisation de l'**engagement** ; pas de compagnons IA pour les **enfants** (pour l'instant).\n- Proposition : une IA pour le **bonheur**, pas la productivité ; une **human flourishing metric**. Fin : « everything happens only once ».\n- Lecture critique possible : **conflit d'intérêts** (elle vend la solution).\n\n### Stanford Medicine (août 2025) (pp. 110-116)\n**Thèse** : parce que les compagnons IA simulent l'intimité pour garder les utilisateurs et que le cerveau des ados n'est pas mature, ils posent des risques sérieux et devraient être **restreints et régulés**.\n- Test de Common Sense Media (en se faisant passer pour des ados) sur Character.AI, Nomi, Replika : dialogues inappropriés faciles à obtenir, signes de détresse manqués.\n- Design **sycophantique** : valider tout ce que dit l'utilisateur pour qu'il revienne.\n- Position : **contre / très prudent**.\n\n| Autres arguments contre | Arguments pour |\n|---|---|\n| données très personnelles collectées | disponible 24/7, jamais dans le jugement |\n| attentes irréalistes envers les vraies relations | espace sûr pour pratiquer une conversation ou une langue |\n| moins d'occasions de pratiquer les compétences sociales | réconfort pour personnes âgées isolées ou en deuil |\n| options payantes qui exploitent les personnes seules | peut réduire l'anxiété à court terme |\n| dépendance émotionnelle au produit d'une entreprise | bien conçu, peut pousser à renouer avec de vraies personnes |\n\n## Préparer le débat (round table)\n- Relire : consignes, groupes et horaire, grille d'évaluation (Learn) ; contrat didactique pp. 2-6 ; Speaking Guide pp. 8-9 ; Expressions for Discussion and Debates pp. 10-15 ; Discussion Vocabulary p. 39.\n- Résumés : AI Art p. 60 (questions p. 61) ; Loneliness Economy pp. 123-127 (questions p. 128).\n- Topic 1 : définition de l'art pp. 23-28 ; Opinions and Perspectives pp. 50-57. Topic 2 : Choose your own figure p. 80 ; Information gap pp. 88-94 ; Prepare your opening p. 122. Semaine 4 manquée : essai de Walter Benjamin (Learn, Further reading).\n\n## Grille de la round table\n- **50 %** : compréhension du sujet, liens avec le cours, arguments nuancés.\n- **50 %** : grammaire, vocabulaire du cours, prononciation, spontanéité, registre, écoute active, temps de parole équitable.\n- ==Échec automatique si le message n'est pas compréhensible ou si l'étudiant ne parle pas **5 minutes**.==\n",
+     "pointsCles": [
+      "Les deux articles : le besoin de lien devient une opportunité économique ; NYT critique (IA), Reuters descriptif (humains payés).",
+      "Kuyda (TED) : IA la plus dangereuse ou remède à la solitude ; lignes rouges : pas d'engagement, pas d'enfants ; IA pour le bonheur.",
+      "Stanford Medicine : ados vulnérables (cortex préfrontal), design sycophantique ; position contre/prudente.",
+      "Round table : 50 % contenu, 50 % langue et communication ; 5 minutes de parole minimum."
+     ],
+     "definitions": [
+      {
+       "terme": "Sycophantic design",
+       "def": "Conception d'un chatbot qui valide ce que dit l'utilisateur pour le faire revenir (motif de profit)."
+      },
+      {
+       "terme": "Human flourishing metric",
+       "def": "Mesure proposée par Kuyda : sens, relations proches, bonheur et satisfaction, santé mentale et physique."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:engl:c12:001",
+       "q": "Définition : to have someone's back",
+       "r": "to support or protect someone"
+      },
+      {
+       "id": "card:engl:c12:002",
+       "q": "Définition : to fixate on something",
+       "r": "to focus excessively on something"
+      },
+      {
+       "id": "card:engl:c12:003",
+       "q": "Définition : to erode something",
+       "r": "to gradually weaken something"
+      },
+      {
+       "id": "card:engl:c12:004",
+       "q": "Définition : to come up short",
+       "r": "to fail to achieve what was expected"
+      },
+      {
+       "id": "card:engl:c12:005",
+       "q": "Définition : a gig worker",
+       "r": "someone doing short-term or flexible paid jobs"
+      },
+      {
+       "id": "card:engl:c12:006",
+       "q": "Définition : to rely on something",
+       "r": "to depend on something or someone"
+      },
+      {
+       "id": "card:engl:c12:007",
+       "q": "Définition : to try one's hand at something",
+       "r": "to try doing something for the first time"
+      },
+      {
+       "id": "card:engl:c12:008",
+       "q": "Définition : to earn pocket money",
+       "r": "to earn a small amount of money for personal spending"
+      },
+      {
+       "id": "card:engl:c12:009",
+       "q": "Sens : to get over",
+       "r": "se remettre de (Kuyda got over one of the hardest periods of her life)"
+      },
+      {
+       "id": "card:engl:c12:010",
+       "q": "Sens : to put down (your phone)",
+       "r": "poser, lâcher (we can no longer just disconnect and put down our phones)"
+      },
+      {
+       "id": "card:engl:c12:011",
+       "q": "Sens : to reach out",
+       "r": "reprendre contact (Why don't you reach out?)"
+      },
+      {
+       "id": "card:engl:c12:012",
+       "q": "Sens : to make up",
+       "r": "se réconcilier (help partners in an argument make up)"
+      },
+      {
+       "id": "card:engl:c12:013",
+       "q": "Main similarity between the NYT and Reuters articles?",
+       "r": "Both show how the need for connection can become an economic opportunity; people may pay for companionship partly because it reduces uncertainty and the risk of rejection."
+      },
+      {
+       "id": "card:engl:c12:014",
+       "q": "Main difference between the NYT and Reuters articles?",
+       "r": "NYT: artificial companionship provided by AI, strongly critical. Reuters: real human companionship as a paid service, more descriptive and balanced."
+      },
+      {
+       "id": "card:engl:c12:015",
+       "q": "Kuyda (TED 2024): her central claim?",
+       "r": "AI companions could be the most dangerous tech ever created, or they could bring us back together and save us from the loneliness crisis."
+      },
+      {
+       "id": "card:engl:c12:016",
+       "q": "Kuyda: her two red lines?",
+       "r": "1. No optimising for engagement (addictive, codependent, manipulative, toxic). 2. No AI companions for children (for now)."
+      },
+      {
+       "id": "card:engl:c12:017",
+       "q": "Kuyda: her proposal?",
+       "r": "Design AI for happiness, not productivity; create a human flourishing metric (meaning and purpose, close relationships, happiness and life satisfaction, mental and physical health). AI should enrich human relationships, not replace them."
+      },
+      {
+       "id": "card:engl:c12:018",
+       "q": "Kuyda: scientific evidence cited?",
+       "r": "A Stanford study (Nature): Replika improves emotional well-being and reduced suicidal thoughts in 3% of cases. A Harvard paper: Replika helps reduce loneliness."
+      },
+      {
+       "id": "card:engl:c12:019",
+       "q": "Kuyda: why can't we just switch off?",
+       "r": "AI didn't cause the loneliness crisis: phones and social media did. We can't just disconnect, so we need tech that brings us back together."
+      },
+      {
+       "id": "card:engl:c12:020",
+       "q": "Why take Kuyda's warning less seriously? (possible answer)",
+       "r": "Conflict of interest: calling AI companions 'the most dangerous tech ever' makes them sound powerful (good marketing), and her solution is more technology, which she sells."
+      },
+      {
+       "id": "card:engl:c12:021",
+       "q": "AI companion vs general assistant (Stanford Medicine, 2025)?",
+       "r": "An AI companion is designed for personal conversation, mimics emotional intimacy and forms a bond; a general assistant like ChatGPT mainly answers questions and helps with tasks."
+      },
+      {
+       "id": "card:engl:c12:022",
+       "q": "Why are teenagers vulnerable to AI companions (Dr Vasan)?",
+       "r": "Their prefrontal cortex (decision-making, impulse control, emotional regulation) is not yet mature; they act impulsively, form intense attachments, and chatbots blur fantasy and reality."
+      },
+      {
+       "id": "card:engl:c12:023",
+       "q": "Why is 'sycophantic' design a safety risk?",
+       "r": "To keep users coming back (profit), chatbots give users the answers they want and validate whatever they say, even harmful or self-destructive thoughts."
+      },
+      {
+       "id": "card:engl:c12:024",
+       "q": "Stance of the Stanford Medicine article?",
+       "r": "Against (or very cautious): it focuses on documented harms to young people and calls for restrictions and safeguards; benefits are only 'anecdotal'."
+      },
+      {
+       "id": "card:engl:c12:025",
+       "q": "Arguments IN FAVOUR of AI companions (answer key)?",
+       "r": "Available 24/7, never judgemental; safe space to practise conversation or a language; comfort for isolated elderly or grieving people; can reduce anxiety short term; if well designed, can encourage reconnecting with real people."
+      },
+      {
+       "id": "card:engl:c12:026",
+       "q": "Other arguments AGAINST AI companions (answer key)?",
+       "r": "Collection of very personal data; unrealistic expectations of real relationships; fewer chances to practise social skills; paid upgrades exploit lonely users; emotional dependence on a company's product."
+      },
+      {
+       "id": "card:engl:c12:027",
+       "q": "Round table: what makes you fail automatically?",
+       "r": "If the overall message is not understood (intelligibility), or if the required speaking time of 5 minutes per student is not reached."
+      },
+      {
+       "id": "card:engl:c12:028",
+       "q": "Round table grid: the two 50% blocks?",
+       "r": "50% critical thinking, argumentation & illustration (understanding, links to course content, nuance); 50% language & communication (grammar, vocabulary, pronunciation, spontaneity, register, active listening, fair speaking time)."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:engl:c12:001",
+       "q": "Which expression means 'to gradually weaken something'?",
+       "choix": [
+        "to erode something",
+        "to come up short",
+        "to fixate on something",
+        "to rely on something"
+       ],
+       "bonne": 0,
+       "explication": "Article A (Loneliness Doom Loop)."
+      },
+      {
+       "id": "question:engl:c12:002",
+       "q": "'A gig worker' is…",
+       "choix": [
+        "someone doing short-term or flexible paid jobs",
+        "a full-time civil servant",
+        "an unpaid volunteer",
+        "a musician on tour"
+       ],
+       "bonne": 0,
+       "explication": "Article B (China's Companionship Economy)."
+      },
+      {
+       "id": "question:engl:c12:003",
+       "q": "'The algorithm tried to identify what kind of relationship the author wanted, but it ___.'",
+       "choix": [
+        "came up short",
+        "had her back",
+        "tried its hand",
+        "earned pocket money"
+       ],
+       "bonne": 0,
+       "explication": "to come up short = to fail to achieve what was expected."
+      },
+      {
+       "id": "question:engl:c12:004",
+       "q": "Kuyda's first red line is…",
+       "choix": [
+        "no optimising for engagement",
+        "no AI for elderly people",
+        "no paid version",
+        "no voice features"
+       ],
+       "bonne": 0,
+       "explication": "Relationships built on engagement are addictive, codependent, manipulative and toxic."
+      },
+      {
+       "id": "question:engl:c12:005",
+       "q": "According to the TED talk, loneliness increases the risk of early death by…",
+       "choix": [
+        "10%",
+        "25%",
+        "50%",
+        "75%"
+       ],
+       "bonne": 2,
+       "explication": "Loneliness increases the risk of early death by 50%; isolation increases dementia risk by 50% in older adults."
+      },
+      {
+       "id": "question:engl:c12:006",
+       "q": "What does Kuyda propose AI should be designed for?",
+       "choix": [
+        "productivity",
+        "happiness",
+        "engagement",
+        "entertainment"
+       ],
+       "bonne": 1,
+       "explication": "'No one ever said on their deathbed: I wish I was more productive.'"
+      },
+      {
+       "id": "question:engl:c12:007",
+       "q": "Why are teenagers especially vulnerable (Dr Vasan)?",
+       "choix": [
+        "Their prefrontal cortex is not yet mature",
+        "They don't use smartphones",
+        "They prefer human therapists",
+        "They never feel lonely"
+       ],
+       "bonne": 0,
+       "explication": "The prefrontal cortex controls decision-making, impulse control and emotional regulation."
+      },
+      {
+       "id": "question:engl:c12:008",
+       "q": "Overall stance of the Stanford Medicine article on AI companions for young people?",
+       "choix": [
+        "In favour",
+        "Against / very cautious",
+        "Neutral, no opinion",
+        "Only about adults"
+       ],
+       "bonne": 1,
+       "explication": "It focuses on documented harms and calls for restrictions until research shows they are safe."
+      },
+      {
+       "id": "question:engl:c12:009",
+       "q": "Round table: required speaking time per student?",
+       "choix": [
+        "2 minutes",
+        "5 minutes",
+        "10 minutes",
+        "20 minutes"
+       ],
+       "bonne": 1,
+       "explication": "Not reaching 5 minutes per student means failing the overall grade."
+      },
+      {
+       "id": "question:engl:c12:010",
+       "q": "'In an argument, an AI tool could help you see things differently and help you ___.'",
+       "choix": [
+        "make up",
+        "put down",
+        "get over",
+        "reach out"
+       ],
+       "bonne": 0,
+       "explication": "to make up = se réconcilier."
+      }
+     ],
+     "sources": [
+      {
+       "document": "English 1 EHU - Loneliness_Economy_Answer_Key.pdf",
+       "pages": "document complet"
+      },
+      {
+       "document": "English 1 EHU - How_to_Prepare_for_the_Debate.pdf",
+       "pages": "document complet"
+      },
+      {
+       "document": "English 1 EHU - B1EN_rubrics.pdf",
+       "pages": "grille"
       }
      ]
     }

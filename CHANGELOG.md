@@ -1,5 +1,14 @@
 # Journal des modifications
 
+## 0.12.0 — Nouveaux documents de décembre et dates d'examen
+
+### Ajouté
+- **Néerlandais** (nouvelle matière) : guide de survie à l'oral *Speak up* et corrigé des derniers exercices (thème IA : enseignement, IA-thérapeute, environnement, formules de débat, vocabulaire).
+- **Anglais** : préparer l'écrit de la semaine 13 (ressources, handout semaine 9 avec corrigé, révisions de vocabulaire avec corrigé officiel, grammaire avec corrigé proposé et signalé comme tel) ; corrigé *Loneliness economy*, préparation du débat et grille de la round table.
+- **Médias** : IAMN 9 (enjeux politiques des médias numériques), IAMN 10 (éducation au numérique) et les lectures d'Ertzscheid et de Lachance.
+- **Histoire** : liste définitive des 66 dates incontournables, avec un quiz.
+- **Dates d'examen** de l'horaire (anglais, code, histoire, philosophie, médias), avec heure et local.
+
 ## 0.11.0 — Tes cours intégrés au site
 
 ### Ajouté

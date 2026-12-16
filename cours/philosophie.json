@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "FILO1114 — Philosophie (Pascal Chabot)",
- "createdAt": "2026-11-15T23:05:49.373Z",
+ "createdAt": "2026-12-16T22:00:00.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du syllabus FILO1114 2026-2027 (Pascal Chabot) déposé dans le dossier Drive IHECS STUDY OS."
@@ -17,11 +17,11 @@
    "icone": "brain",
    "examen": {
     "consignes": [
+     "Examen : vendredi 8 janvier 2027, de 9 h à 10 h 30, salle B155 (horaire d'examens).",
      "Répondre par écrit aux questions de synthèse et aux questions en marge du syllabus.",
-     "Soigner l’expression, l’argumentation et la précision des définitions.",
-     "Sessions 2026-2027 : janvier du 4 au 22 janvier 2027, juin du 31 mai au 17 juin 2027, seconde session du 16 au 27 août 2027. La date précise sera dans l'horaire de session de l'IHECS.",
-     "Format et date de l'examen non indiqués dans tes documents : vérifie sur Learn."
-    ]
+     "Soigner l’expression, l’argumentation et la précision des définitions."
+    ],
+    "date": "2027-01-08T08:00:00.000Z"
    },
    "documents": [
     {

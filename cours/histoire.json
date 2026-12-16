@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "HIST1117 — Histoire (de 1789 à nos jours)",
- "createdAt": "2026-11-16T02:00:00.438Z",
+ "createdAt": "2026-12-16T22:00:00.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du syllabus d'Histoire 2026-2027 (Vincent Delcorps), du descriptif du cours, de la liste provisoire des dates et des slides déposés dans le dossier Drive IHECS STUDY OS."
@@ -18,14 +18,15 @@
    "examen": {
     "type": "Écrit : QCM et questions ouvertes",
     "consignes": [
-     "Session de janvier (du 4 au 22 janvier 2027) ; rattrapages en juin et en août. La date précise sera dans l'horaire de session.",
+     "Examen : mardi 5 janvier 2027, de 14 h à 15 h, salle B155 (horaire d'examens).",
      "Examen en janvier ; sessions de rattrapage en juin et en août.",
      "La matière d'examen se compose de tout ce qui est vu au cours des séances – et de rien d'autre (y compris la revue de presse en début de séance).",
      "Le QCM évalue des connaissances précises et factuelles ; les questions ouvertes évaluent la compréhension, la synthèse et la capacité à distinguer l'essentiel de l'accessoire.",
      "Réussite : moyenne supérieure à 50 %.",
-     "Apprendre la liste des dates incontournables (version provisoire d'octobre 2026).",
+     "Apprendre la liste définitive des 66 dates incontournables (chapitre « Dates incontournables »).",
      "Le syllabus ne reprend pas les liens avec l'actualité vus au cours : prends-les en note. Les slides sont publiées sur Learn."
-    ]
+    ],
+    "date": "2027-01-05T13:00:00.000Z"
    },
    "documents": [
     {
@@ -55,6 +56,10 @@
     {
      "nom": "HIST03 1e Gm PROV",
      "chemin": "HIST1117 - HIST03 1e Gm PROV.pptx"
+    },
+    {
+     "nom": "Dates à connaître 26-27 (liste définitive)",
+     "chemin": "Histoire - dates à connaitre 26-27 DEF.docx"
     }
    ],
    "chapitres": [
@@ -2800,11 +2805,13 @@
     },
     {
      "id": "c12",
-     "titre": "Dates incontournables (liste du professeur)",
-     "duree": 20,
-     "resume": "## Dates et années incontournables\n\nListe **provisoire** (octobre 2026) fournie par le professeur. À connaître par cœur pour l'examen.\n\n| Date | Événement |\n|---|---|\n| Janvier 1789 | convocation des Etats-généraux en France |\n| 14 juillet 1789 | prise de la Bastille |\n| 26 août 1789 | Déclaration des droits de l'homme et du citoyen |\n| 1804 | Napoléon devient empereur |\n| 1804-1814 | Premier Empire |\n| 1814-1815 | Congrès de Vienne |\n| 1814-1830 | la Restauration |\n| 18 juin 1815 | défaite de Napoléon à la bataille de Waterloo |\n| 27 septembre 1830 | fin des combats de la révolution belge |\n| 4 octobre 1830 | proclamation de l'indépendance de la Belgique |\n| 7 février 1831 | adoption de la Constitution belge |\n| 21 juillet 1831 | prestation de serment de Léopold |\n| 27-28-29 juillet 1830 | vague révolutionnaire en Europe et « Trois glorieuses » en France |\n| 1839 | reconnaissance de l'indépendance de la Belgique par les Pays-Bas |\n| 1848 | « printemps des peuples » |\n| 1848-1852 | Deuxième République (France) |\n| 1852-1870 | Second Empire (France) |\n| 1893 | en Belgique, instauration du suffrage universel (masculin) tempéré par vote plural |\n| 1921 | révision constitutionnelle instaurant le suffrage universel (réserve aux hommes dans un premier temps) en Belgique |\n| 1936 | Film \"Les Temps modernes\" |\n| 1945 | création de l'ONU |\n| 1948 | les femmes belges peuvent voter aux élections législatives |\n| 1949 | création de l'OTAN |\n| 9 mai 1950 | Déclaration Schuman |\n| 1952 | création de la CECA |\n| 30 juin 1960 | indépendance du Congo |\n| 1968 | le Parti social-chrétien se scinde en deux partis linguistiques distincts (le parti socialiste et le parti libéral suivront). Scission de l'Université catholique de Louvain |\n| 1970 | 1e réforme de l'Etat belge |\n| 1972 | année symbolique: publication de 'Les limites à la croissance (dans un monde fini)' (ou Rapport Meadows) par le Club de Rome |\n| 1990 | le roi Baudouin est placé dans l'impossibilité de régner, pour lui permettre de ne pas signer la loi dépénalisant partiellement l'avortement |\n| 20 octobre 1996 | Marche blanche dans les rues de Bruxelles |\n| 25 mai 2020 | meurtre de George Floyd aux Etats-Unis et amplification du mouvement « Black Lives Matter » |",
+     "titre": "Dates incontournables (liste définitive)",
+     "duree": 60,
+     "resume": "## Dates et années incontournables\n\nListe **définitive** (décembre 2026) fournie par le professeur : **66 dates**. À connaître par cœur pour l'examen.\n\n| Date | Événement |\n|---|---|\n| Janvier 1789 | convocation des Etats-généraux en France |\n| 14 juillet 1789 | prise de la Bastille |\n| 26 août 1789 | Déclaration des droits de l'homme et du citoyen |\n| 1804 | Napoléon devient empereur |\n| 1804-1814 | Premier Empire |\n| 1814-1815 | Congrès de Vienne |\n| 1814-1830 | Restauration |\n| 18 juin 1815 | défaite de Napoléon à la bataille de Waterloo |\n| 27 septembre 1830 | fin des combats de la révolution belge |\n| 4 octobre 1830 | proclamation de l'indépendance de la Belgique |\n| 7 février 1831 | adoption de la Constitution belge |\n| 27-28-29 juillet 1830 | vague révolutionnaire en Europe et « Trois glorieuses » en France |\n| 21 juillet 1831 | prestation de serment de Léopold |\n| 1839 | reconnaissance de l'indépendance de la Belgique par les Pays-Bas |\n| 1848 | « printemps des peuples » |\n| 1848-1852 | Deuxième République (France) |\n| 1852-1870 | Second Empire (France) |\n| 1884-1885 | Conférence de Berlin |\n| 1893 | en Belgique, instauration du suffrage universel (masculin) tempéré par vote plural |\n| 1921 | révision constitutionnelle instaurant le suffrage universel (réserve aux hommes dans un premier temps) en Belgique |\n| 1924 | mort de Lénine |\n| 1925 | traité de Locarno |\n| 24 octobre 1929 | « jeudi noir » à la Bourse de New York |\n| 1933 | Hitler devient chancelier |\n| 1936 | Film \"Les Temps modernes\" |\n| 1936 | le parti REX obtient 21 députés lors d'élections législatives en Belgique |\n| 1936 | remilitarisation de la Rhénanie |\n| Septembre 1938 | accords de Munich |\n| Août 1939 | Pacte Molotov-Ribbentrop |\n| 10-28 mai 1940 | « campagne des 18 jours » |\n| 18 juin 1940 | Appel de Charles de Gaulle |\n| 22 juin 1941 | opération Barbarossa |\n| 7 décembre 1941 | attaque japonaise sur Pearl Harbor |\n| 6 juin 1944 | débarquement allié en Normandie |\n| 1944 | naissance de la sécurité sociale en Belgique |\n| 1945 | création de l'ONU |\n| 6 et 9 août 1945 | bombes nucléaires sur Hiroshima et Nagasaki |\n| 5 mars 1946 | discours de Winston Churchill à Fulton (USA) |\n| 1947 | Plan Marshall |\n| 1947 | indépendance de l'Inde |\n| 1948 | les femmes belges peuvent voter aux élections législatives |\n| 1949 | création de l'OTAN – création de la RFA – création de la RDA |\n| Mars 1950 | consultation populaire au sujet du retour de Léopold III |\n| 9 mai 1950 | Déclaration Schuman |\n| Août 1950 | Baudouin devient prince royal |\n| 1951 | abdication de Léopold III |\n| 1952 | création de la CECA |\n| 1953 | mort de Staline |\n| 1955 | création du Pacte de Varsovie |\n| 30 juin 1960 | indépendance du Congo |\n| Août 1961 | construction du Mur de Berlin |\n| 1968 | le Parti social-chrétien se scinde en deux partis linguistiques distincts (le parti socialiste et le parti libéral suivront). Scission de l'Université catholique de Louvain |\n| 1970 | 1e réforme de l'Etat belge |\n| 1972 | publication de 'Les limites à la croissance (dans un monde fini)' (ou Rapport Meadows) par le Club de Rome |\n| 1973 | crise pétrolière |\n| 1975 | loi Veil dépénalisant l'avortement en France |\n| 1975 | Conférence d'Helsinki |\n| 1976 | mort d'André Malraux |\n| 9 novembre 1989 | chute du Mur de Berlin |\n| 1990 | le roi Baudouin est placé dans l'impossibilité de régner, pour lui permettre de ne pas signer la loi dépénalisant partiellement l'avortement |\n| 1990 | unification de l'Allemagne |\n| 1991 | dissolution de l'URSS |\n| 31 juillet 1993 | mort du roi Baudouin |\n| 20 octobre 1996 | Marche blanche dans les rues de Bruxelles |\n| 2016 | referendum autour du Brexit |\n| 25 mai 2020 | meurtre de George Floyd aux Etats-Unis et amplification du mouvement « Black Lives Matter » |\n\n## Nouveau par rapport à la liste provisoire d'octobre\n\n- **1884-1885** : Conférence de Berlin\n- **1924** : mort de Lénine\n- **1925** : traité de Locarno\n- **24 octobre 1929** : « jeudi noir » à la Bourse de New York\n- **1933** : Hitler devient chancelier\n- **Septembre 1938** : accords de Munich\n- **Août 1939** : Pacte Molotov-Ribbentrop\n- **10-28 mai 1940** : « campagne des 18 jours »\n- **18 juin 1940** : Appel de Charles de Gaulle\n- **22 juin 1941** : opération Barbarossa\n- **7 décembre 1941** : attaque japonaise sur Pearl Harbor\n- **6 juin 1944** : débarquement allié en Normandie\n- **1944** : naissance de la sécurité sociale en Belgique\n- **6 et 9 août 1945** : bombes nucléaires sur Hiroshima et Nagasaki\n- **5 mars 1946** : discours de Winston Churchill à Fulton (USA)\n- **1947** : Plan Marshall ; indépendance de l'Inde\n- **Mars 1950** : consultation populaire au sujet du retour de Léopold III\n- **Août 1950** : Baudouin devient prince royal\n- **1951** : abdication de Léopold III\n- **1953** : mort de Staline\n- **1955** : création du Pacte de Varsovie\n- **Août 1961** : construction du Mur de Berlin\n- **1973** : crise pétrolière\n- **1975** : loi Veil dépénalisant l'avortement en France ; Conférence d'Helsinki\n- **1976** : mort d'André Malraux\n- **9 novembre 1989** : chute du Mur de Berlin\n- **1991** : dissolution de l'URSS\n- **31 juillet 1993** : mort du roi Baudouin\n- **2016** : referendum autour du Brexit\n",
      "pointsCles": [
-      "Cette liste est provisoire (octobre 2026) : vérifie la version définitive.",
+      "Liste définitive (décembre 2026) : 66 dates, contre 32 dans la liste provisoire d'octobre.",
+      "29 dates sont nouvelles : surtout l'entre-deux-guerres, la Seconde Guerre mondiale, la guerre froide et la question royale.",
+      "Certaines années reviennent plusieurs fois (1936, 1947, 1975, 1990) : retiens tous les événements de l'année.",
       "Apprends chaque date dans les deux sens : date → événement et événement → date."
      ],
      "definitions": [],
@@ -2812,12 +2819,12 @@
       {
        "id": "card:hist:c12:001",
        "q": "Que se passe-t-il : Janvier 1789 ?",
-       "r": "Convocation des Etats-généraux en France"
+       "r": "convocation des Etats-généraux en France"
       },
       {
        "id": "card:hist:c12:002",
        "q": "Que se passe-t-il : 14 juillet 1789 ?",
-       "r": "Prise de la Bastille"
+       "r": "prise de la Bastille"
       },
       {
        "id": "card:hist:c12:003",
@@ -2842,42 +2849,42 @@
       {
        "id": "card:hist:c12:007",
        "q": "Que se passe-t-il : 1814-1830 ?",
-       "r": "La Restauration"
+       "r": "Restauration"
       },
       {
        "id": "card:hist:c12:008",
        "q": "Que se passe-t-il : 18 juin 1815 ?",
-       "r": "Défaite de Napoléon à la bataille de Waterloo"
+       "r": "défaite de Napoléon à la bataille de Waterloo"
       },
       {
        "id": "card:hist:c12:009",
        "q": "Que se passe-t-il : 27 septembre 1830 ?",
-       "r": "Fin des combats de la révolution belge"
+       "r": "fin des combats de la révolution belge"
       },
       {
        "id": "card:hist:c12:010",
        "q": "Que se passe-t-il : 4 octobre 1830 ?",
-       "r": "Proclamation de l'indépendance de la Belgique"
+       "r": "proclamation de l'indépendance de la Belgique"
       },
       {
        "id": "card:hist:c12:011",
        "q": "Que se passe-t-il : 7 février 1831 ?",
-       "r": "Adoption de la Constitution belge"
-      },
-      {
-       "id": "card:hist:c12:012",
-       "q": "Que se passe-t-il : 21 juillet 1831 ?",
-       "r": "Prestation de serment de Léopold"
+       "r": "adoption de la Constitution belge"
       },
       {
        "id": "card:hist:c12:013",
        "q": "Que se passe-t-il : 27-28-29 juillet 1830 ?",
-       "r": "Vague révolutionnaire en Europe et « Trois glorieuses » en France"
+       "r": "vague révolutionnaire en Europe et « Trois glorieuses » en France"
+      },
+      {
+       "id": "card:hist:c12:012",
+       "q": "Que se passe-t-il : 21 juillet 1831 ?",
+       "r": "prestation de serment de Léopold"
       },
       {
        "id": "card:hist:c12:014",
        "q": "Que se passe-t-il : 1839 ?",
-       "r": "Reconnaissance de l'indépendance de la Belgique par les Pays-Bas"
+       "r": "reconnaissance de l'indépendance de la Belgique par les Pays-Bas"
       },
       {
        "id": "card:hist:c12:015",
@@ -2895,34 +2902,119 @@
        "r": "Second Empire (France)"
       },
       {
+       "id": "card:hist:c12:033",
+       "q": "Que se passe-t-il : 1884-1885 ?",
+       "r": "Conférence de Berlin"
+      },
+      {
        "id": "card:hist:c12:018",
        "q": "Que se passe-t-il : 1893 ?",
-       "r": "En Belgique, instauration du suffrage universel (masculin) tempéré par vote plural"
+       "r": "en Belgique, instauration du suffrage universel (masculin) tempéré par vote plural"
       },
       {
        "id": "card:hist:c12:019",
        "q": "Que se passe-t-il : 1921 ?",
-       "r": "Révision constitutionnelle instaurant le suffrage universel (réserve aux hommes dans un premier temps) en Belgique"
+       "r": "révision constitutionnelle instaurant le suffrage universel (réserve aux hommes dans un premier temps) en Belgique"
+      },
+      {
+       "id": "card:hist:c12:034",
+       "q": "Que se passe-t-il : 1924 ?",
+       "r": "mort de Lénine"
+      },
+      {
+       "id": "card:hist:c12:035",
+       "q": "Que se passe-t-il : 1925 ?",
+       "r": "traité de Locarno"
+      },
+      {
+       "id": "card:hist:c12:036",
+       "q": "Que se passe-t-il : 24 octobre 1929 ?",
+       "r": "« jeudi noir » à la Bourse de New York"
+      },
+      {
+       "id": "card:hist:c12:037",
+       "q": "Que se passe-t-il : 1933 ?",
+       "r": "Hitler devient chancelier"
       },
       {
        "id": "card:hist:c12:020",
        "q": "Que se passe-t-il : 1936 ?",
-       "r": "Film \"Les Temps modernes\""
+       "r": "Film \"Les Temps modernes\" ; le parti REX obtient 21 députés lors d'élections législatives en Belgique ; remilitarisation de la Rhénanie"
+      },
+      {
+       "id": "card:hist:c12:038",
+       "q": "Que se passe-t-il : Septembre 1938 ?",
+       "r": "accords de Munich"
+      },
+      {
+       "id": "card:hist:c12:039",
+       "q": "Que se passe-t-il : Août 1939 ?",
+       "r": "Pacte Molotov-Ribbentrop"
+      },
+      {
+       "id": "card:hist:c12:040",
+       "q": "Que se passe-t-il : 10-28 mai 1940 ?",
+       "r": "« campagne des 18 jours »"
+      },
+      {
+       "id": "card:hist:c12:041",
+       "q": "Que se passe-t-il : 18 juin 1940 ?",
+       "r": "Appel de Charles de Gaulle"
+      },
+      {
+       "id": "card:hist:c12:042",
+       "q": "Que se passe-t-il : 22 juin 1941 ?",
+       "r": "opération Barbarossa"
+      },
+      {
+       "id": "card:hist:c12:043",
+       "q": "Que se passe-t-il : 7 décembre 1941 ?",
+       "r": "attaque japonaise sur Pearl Harbor"
+      },
+      {
+       "id": "card:hist:c12:044",
+       "q": "Que se passe-t-il : 6 juin 1944 ?",
+       "r": "débarquement allié en Normandie"
+      },
+      {
+       "id": "card:hist:c12:045",
+       "q": "Que se passe-t-il : 1944 ?",
+       "r": "naissance de la sécurité sociale en Belgique"
       },
       {
        "id": "card:hist:c12:021",
        "q": "Que se passe-t-il : 1945 ?",
-       "r": "Création de l'ONU"
+       "r": "création de l'ONU"
+      },
+      {
+       "id": "card:hist:c12:046",
+       "q": "Que se passe-t-il : 6 et 9 août 1945 ?",
+       "r": "bombes nucléaires sur Hiroshima et Nagasaki"
+      },
+      {
+       "id": "card:hist:c12:047",
+       "q": "Que se passe-t-il : 5 mars 1946 ?",
+       "r": "discours de Winston Churchill à Fulton (USA)"
+      },
+      {
+       "id": "card:hist:c12:048",
+       "q": "Que se passe-t-il : 1947 ?",
+       "r": "Plan Marshall ; indépendance de l'Inde"
       },
       {
        "id": "card:hist:c12:022",
        "q": "Que se passe-t-il : 1948 ?",
-       "r": "Les femmes belges peuvent voter aux élections législatives"
+       "r": "les femmes belges peuvent voter aux élections législatives"
       },
       {
        "id": "card:hist:c12:023",
        "q": "Que se passe-t-il : 1949 ?",
-       "r": "Création de l'OTAN"
+       "r": "création de l'OTAN – création de la RFA – création de la RDA"
+      },
+      {
+       "id": "card:hist:c12:049",
+       "q": "Que se passe-t-il : Mars 1950 ?",
+       "r": "consultation populaire au sujet du retour de Léopold III"
       },
       {
        "id": "card:hist:c12:024",
@@ -2930,19 +3022,44 @@
        "r": "Déclaration Schuman"
       },
       {
+       "id": "card:hist:c12:050",
+       "q": "Que se passe-t-il : Août 1950 ?",
+       "r": "Baudouin devient prince royal"
+      },
+      {
+       "id": "card:hist:c12:051",
+       "q": "Que se passe-t-il : 1951 ?",
+       "r": "abdication de Léopold III"
+      },
+      {
        "id": "card:hist:c12:025",
        "q": "Que se passe-t-il : 1952 ?",
-       "r": "Création de la CECA"
+       "r": "création de la CECA"
+      },
+      {
+       "id": "card:hist:c12:052",
+       "q": "Que se passe-t-il : 1953 ?",
+       "r": "mort de Staline"
+      },
+      {
+       "id": "card:hist:c12:053",
+       "q": "Que se passe-t-il : 1955 ?",
+       "r": "création du Pacte de Varsovie"
       },
       {
        "id": "card:hist:c12:026",
        "q": "Que se passe-t-il : 30 juin 1960 ?",
-       "r": "Indépendance du Congo"
+       "r": "indépendance du Congo"
+      },
+      {
+       "id": "card:hist:c12:054",
+       "q": "Que se passe-t-il : Août 1961 ?",
+       "r": "construction du Mur de Berlin"
       },
       {
        "id": "card:hist:c12:027",
        "q": "Que se passe-t-il : 1968 ?",
-       "r": "Le Parti social-chrétien se scinde en deux partis linguistiques distincts (le parti socialiste et le parti libéral suivront). Scission de l'Université catholique de Louvain"
+       "r": "le Parti social-chrétien se scinde en deux partis linguistiques distincts (le parti socialiste et le parti libéral suivront). Scission de l'Université catholique de Louvain"
       },
       {
        "id": "card:hist:c12:028",
@@ -2952,12 +3069,42 @@
       {
        "id": "card:hist:c12:029",
        "q": "Que se passe-t-il : 1972 ?",
-       "r": "Année symbolique: publication de 'Les limites à la croissance (dans un monde fini)' (ou Rapport Meadows) par le Club de Rome"
+       "r": "publication de 'Les limites à la croissance (dans un monde fini)' (ou Rapport Meadows) par le Club de Rome"
+      },
+      {
+       "id": "card:hist:c12:055",
+       "q": "Que se passe-t-il : 1973 ?",
+       "r": "crise pétrolière"
+      },
+      {
+       "id": "card:hist:c12:056",
+       "q": "Que se passe-t-il : 1975 ?",
+       "r": "loi Veil dépénalisant l'avortement en France ; Conférence d'Helsinki"
+      },
+      {
+       "id": "card:hist:c12:057",
+       "q": "Que se passe-t-il : 1976 ?",
+       "r": "mort d'André Malraux"
+      },
+      {
+       "id": "card:hist:c12:058",
+       "q": "Que se passe-t-il : 9 novembre 1989 ?",
+       "r": "chute du Mur de Berlin"
       },
       {
        "id": "card:hist:c12:030",
        "q": "Que se passe-t-il : 1990 ?",
-       "r": "Le roi Baudouin est placé dans l'impossibilité de régner, pour lui permettre de ne pas signer la loi dépénalisant partiellement l'avortement"
+       "r": "le roi Baudouin est placé dans l'impossibilité de régner, pour lui permettre de ne pas signer la loi dépénalisant partiellement l'avortement ; unification de l'Allemagne"
+      },
+      {
+       "id": "card:hist:c12:059",
+       "q": "Que se passe-t-il : 1991 ?",
+       "r": "dissolution de l'URSS"
+      },
+      {
+       "id": "card:hist:c12:060",
+       "q": "Que se passe-t-il : 31 juillet 1993 ?",
+       "r": "mort du roi Baudouin"
       },
       {
        "id": "card:hist:c12:031",
@@ -2965,15 +3112,813 @@
        "r": "Marche blanche dans les rues de Bruxelles"
       },
       {
+       "id": "card:hist:c12:061",
+       "q": "Que se passe-t-il : 2016 ?",
+       "r": "referendum autour du Brexit"
+      },
+      {
        "id": "card:hist:c12:032",
        "q": "Que se passe-t-il : 25 mai 2020 ?",
-       "r": "Meurtre de George Floyd aux Etats-Unis et amplification du mouvement « Black Lives Matter »"
+       "r": "meurtre de George Floyd aux Etats-Unis et amplification du mouvement « Black Lives Matter »"
       }
      ],
-     "quiz": [],
+     "quiz": [
+      {
+       "id": "question:hist:c12:001",
+       "q": "Quand : Convocation des Etats-généraux en France ?",
+       "choix": [
+        "Janvier 1789",
+        "31 juillet 1993",
+        "30 juin 1960",
+        "1968"
+       ],
+       "bonne": 0,
+       "explication": "Janvier 1789 : convocation des Etats-généraux en France."
+      },
+      {
+       "id": "question:hist:c12:002",
+       "q": "Quand : Prise de la Bastille ?",
+       "choix": [
+        "22 juin 1941",
+        "2016",
+        "14 juillet 1789",
+        "1804-1814"
+       ],
+       "bonne": 2,
+       "explication": "14 juillet 1789 : prise de la Bastille."
+      },
+      {
+       "id": "question:hist:c12:003",
+       "q": "Quand : Déclaration des droits de l'homme et du citoyen ?",
+       "choix": [
+        "26 août 1789",
+        "Août 1950",
+        "18 juin 1815",
+        "27-28-29 juillet 1830"
+       ],
+       "bonne": 0,
+       "explication": "26 août 1789 : Déclaration des droits de l'homme et du citoyen."
+      },
+      {
+       "id": "question:hist:c12:004",
+       "q": "Quand : Napoléon devient empereur ?",
+       "choix": [
+        "1804",
+        "1947",
+        "1972",
+        "9 mai 1950"
+       ],
+       "bonne": 0,
+       "explication": "1804 : Napoléon devient empereur."
+      },
+      {
+       "id": "question:hist:c12:005",
+       "q": "Quand : Premier Empire ?",
+       "choix": [
+        "7 février 1831",
+        "1804-1814",
+        "1975",
+        "1976"
+       ],
+       "bonne": 1,
+       "explication": "1804-1814 : Premier Empire."
+      },
+      {
+       "id": "question:hist:c12:006",
+       "q": "Quand : Congrès de Vienne ?",
+       "choix": [
+        "1972",
+        "1814-1815",
+        "5 mars 1946",
+        "7 février 1831"
+       ],
+       "bonne": 1,
+       "explication": "1814-1815 : Congrès de Vienne."
+      },
+      {
+       "id": "question:hist:c12:007",
+       "q": "Quand : Restauration ?",
+       "choix": [
+        "1814-1830",
+        "14 juillet 1789",
+        "Août 1939",
+        "1972"
+       ],
+       "bonne": 0,
+       "explication": "1814-1830 : Restauration."
+      },
+      {
+       "id": "question:hist:c12:008",
+       "q": "Quand : Défaite de Napoléon à la bataille de Waterloo ?",
+       "choix": [
+        "1968",
+        "18 juin 1815",
+        "1893",
+        "18 juin 1940"
+       ],
+       "bonne": 1,
+       "explication": "18 juin 1815 : défaite de Napoléon à la bataille de Waterloo."
+      },
+      {
+       "id": "question:hist:c12:009",
+       "q": "Quand : Fin des combats de la révolution belge ?",
+       "choix": [
+        "1972",
+        "27 septembre 1830",
+        "1848-1852",
+        "1924"
+       ],
+       "bonne": 1,
+       "explication": "27 septembre 1830 : fin des combats de la révolution belge."
+      },
+      {
+       "id": "question:hist:c12:010",
+       "q": "Quand : Proclamation de l'indépendance de la Belgique ?",
+       "choix": [
+        "1951",
+        "4 octobre 1830",
+        "6 juin 1944",
+        "20 octobre 1996"
+       ],
+       "bonne": 1,
+       "explication": "4 octobre 1830 : proclamation de l'indépendance de la Belgique."
+      },
+      {
+       "id": "question:hist:c12:011",
+       "q": "Quand : Adoption de la Constitution belge ?",
+       "choix": [
+        "7 février 1831",
+        "1944",
+        "1936",
+        "1952"
+       ],
+       "bonne": 0,
+       "explication": "7 février 1831 : adoption de la Constitution belge."
+      },
+      {
+       "id": "question:hist:c12:012",
+       "q": "Quand : Vague révolutionnaire en Europe et « Trois glorieuses » en France ?",
+       "choix": [
+        "1848-1852",
+        "1949",
+        "27-28-29 juillet 1830",
+        "Août 1950"
+       ],
+       "bonne": 2,
+       "explication": "27-28-29 juillet 1830 : vague révolutionnaire en Europe et « Trois glorieuses » en France."
+      },
+      {
+       "id": "question:hist:c12:013",
+       "q": "Quand : Prestation de serment de Léopold ?",
+       "choix": [
+        "1975",
+        "21 juillet 1831",
+        "1848",
+        "2016"
+       ],
+       "bonne": 1,
+       "explication": "21 juillet 1831 : prestation de serment de Léopold."
+      },
+      {
+       "id": "question:hist:c12:014",
+       "q": "Quand : Reconnaissance de l'indépendance de la Belgique par les Pays-Bas ?",
+       "choix": [
+        "1839",
+        "1936",
+        "9 novembre 1989",
+        "2016"
+       ],
+       "bonne": 0,
+       "explication": "1839 : reconnaissance de l'indépendance de la Belgique par les Pays-Bas."
+      },
+      {
+       "id": "question:hist:c12:015",
+       "q": "Quand : « printemps des peuples » ?",
+       "choix": [
+        "1848",
+        "26 août 1789",
+        "27 septembre 1830",
+        "5 mars 1946"
+       ],
+       "bonne": 0,
+       "explication": "1848 : « printemps des peuples »."
+      },
+      {
+       "id": "question:hist:c12:016",
+       "q": "Quand : Deuxième République (France) ?",
+       "choix": [
+        "1952",
+        "1848-1852",
+        "1991",
+        "7 février 1831"
+       ],
+       "bonne": 1,
+       "explication": "1848-1852 : Deuxième République (France)."
+      },
+      {
+       "id": "question:hist:c12:017",
+       "q": "Quand : Second Empire (France) ?",
+       "choix": [
+        "1953",
+        "24 octobre 1929",
+        "1852-1870",
+        "1991"
+       ],
+       "bonne": 2,
+       "explication": "1852-1870 : Second Empire (France)."
+      },
+      {
+       "id": "question:hist:c12:018",
+       "q": "Quand : Conférence de Berlin ?",
+       "choix": [
+        "1884-1885",
+        "2016",
+        "Août 1950",
+        "1852-1870"
+       ],
+       "bonne": 0,
+       "explication": "1884-1885 : Conférence de Berlin."
+      },
+      {
+       "id": "question:hist:c12:019",
+       "q": "Quand : En Belgique, instauration du suffrage universel (masculin) tempéré par vote plural ?",
+       "choix": [
+        "1970",
+        "9 mai 1950",
+        "Mars 1950",
+        "1893"
+       ],
+       "bonne": 3,
+       "explication": "1893 : en Belgique, instauration du suffrage universel (masculin) tempéré par vote plural."
+      },
+      {
+       "id": "question:hist:c12:020",
+       "q": "Quand : Révision constitutionnelle instaurant le suffrage universel (réserve aux hommes dans un premier temps) en Belgique ?",
+       "choix": [
+        "1944",
+        "1921",
+        "1970",
+        "10-28 mai 1940"
+       ],
+       "bonne": 1,
+       "explication": "1921 : révision constitutionnelle instaurant le suffrage universel (réserve aux hommes dans un premier temps) en Belgique."
+      },
+      {
+       "id": "question:hist:c12:021",
+       "q": "Quand : Mort de Lénine ?",
+       "choix": [
+        "Mars 1950",
+        "1970",
+        "7 décembre 1941",
+        "1924"
+       ],
+       "bonne": 3,
+       "explication": "1924 : mort de Lénine."
+      },
+      {
+       "id": "question:hist:c12:022",
+       "q": "Quand : Traité de Locarno ?",
+       "choix": [
+        "1925",
+        "1852-1870",
+        "1945",
+        "1848"
+       ],
+       "bonne": 0,
+       "explication": "1925 : traité de Locarno."
+      },
+      {
+       "id": "question:hist:c12:023",
+       "q": "Quand : « jeudi noir » à la Bourse de New York ?",
+       "choix": [
+        "24 octobre 1929",
+        "7 février 1831",
+        "Août 1939",
+        "1852-1870"
+       ],
+       "bonne": 0,
+       "explication": "24 octobre 1929 : « jeudi noir » à la Bourse de New York."
+      },
+      {
+       "id": "question:hist:c12:024",
+       "q": "Quand : Hitler devient chancelier ?",
+       "choix": [
+        "20 octobre 1996",
+        "9 mai 1950",
+        "1933",
+        "1968"
+       ],
+       "bonne": 2,
+       "explication": "1933 : Hitler devient chancelier."
+      },
+      {
+       "id": "question:hist:c12:025",
+       "q": "Quand : Film \"Les Temps modernes\" ?",
+       "choix": [
+        "1814-1830",
+        "1936",
+        "9 mai 1950",
+        "1925"
+       ],
+       "bonne": 1,
+       "explication": "1936 : Film \"Les Temps modernes\"."
+      },
+      {
+       "id": "question:hist:c12:026",
+       "q": "Quand : Le parti REX obtient 21 députés lors d'élections législatives en Belgique ?",
+       "choix": [
+        "1804",
+        "1991",
+        "1936",
+        "30 juin 1960"
+       ],
+       "bonne": 2,
+       "explication": "1936 : le parti REX obtient 21 députés lors d'élections législatives en Belgique."
+      },
+      {
+       "id": "question:hist:c12:027",
+       "q": "Quand : Remilitarisation de la Rhénanie ?",
+       "choix": [
+        "Août 1939",
+        "1936",
+        "27-28-29 juillet 1830",
+        "10-28 mai 1940"
+       ],
+       "bonne": 1,
+       "explication": "1936 : remilitarisation de la Rhénanie."
+      },
+      {
+       "id": "question:hist:c12:028",
+       "q": "Quand : Accords de Munich ?",
+       "choix": [
+        "1951",
+        "1804",
+        "1848-1852",
+        "Septembre 1938"
+       ],
+       "bonne": 3,
+       "explication": "Septembre 1938 : accords de Munich."
+      },
+      {
+       "id": "question:hist:c12:029",
+       "q": "Quand : Pacte Molotov-Ribbentrop ?",
+       "choix": [
+        "1936",
+        "Août 1961",
+        "Août 1939",
+        "Janvier 1789"
+       ],
+       "bonne": 2,
+       "explication": "Août 1939 : Pacte Molotov-Ribbentrop."
+      },
+      {
+       "id": "question:hist:c12:030",
+       "q": "Quand : « campagne des 18 jours » ?",
+       "choix": [
+        "1951",
+        "27-28-29 juillet 1830",
+        "6 juin 1944",
+        "10-28 mai 1940"
+       ],
+       "bonne": 3,
+       "explication": "10-28 mai 1940 : « campagne des 18 jours »."
+      },
+      {
+       "id": "question:hist:c12:031",
+       "q": "Quand : Appel de Charles de Gaulle ?",
+       "choix": [
+        "18 juin 1940",
+        "1975",
+        "20 octobre 1996",
+        "22 juin 1941"
+       ],
+       "bonne": 0,
+       "explication": "18 juin 1940 : Appel de Charles de Gaulle."
+      },
+      {
+       "id": "question:hist:c12:032",
+       "q": "Quand : Opération Barbarossa ?",
+       "choix": [
+        "Janvier 1789",
+        "22 juin 1941",
+        "Août 1961",
+        "1948"
+       ],
+       "bonne": 1,
+       "explication": "22 juin 1941 : opération Barbarossa."
+      },
+      {
+       "id": "question:hist:c12:033",
+       "q": "Quand : Attaque japonaise sur Pearl Harbor ?",
+       "choix": [
+        "7 décembre 1941",
+        "6 et 9 août 1945",
+        "18 juin 1815",
+        "1924"
+       ],
+       "bonne": 0,
+       "explication": "7 décembre 1941 : attaque japonaise sur Pearl Harbor."
+      },
+      {
+       "id": "question:hist:c12:034",
+       "q": "Quand : Débarquement allié en Normandie ?",
+       "choix": [
+        "Septembre 1938",
+        "Août 1961",
+        "6 juin 1944",
+        "24 octobre 1929"
+       ],
+       "bonne": 2,
+       "explication": "6 juin 1944 : débarquement allié en Normandie."
+      },
+      {
+       "id": "question:hist:c12:035",
+       "q": "Quand : Naissance de la sécurité sociale en Belgique ?",
+       "choix": [
+        "1944",
+        "1952",
+        "1925",
+        "1970"
+       ],
+       "bonne": 0,
+       "explication": "1944 : naissance de la sécurité sociale en Belgique."
+      },
+      {
+       "id": "question:hist:c12:036",
+       "q": "Quand : Création de l'ONU ?",
+       "choix": [
+        "27 septembre 1830",
+        "1804-1814",
+        "1945",
+        "1947"
+       ],
+       "bonne": 2,
+       "explication": "1945 : création de l'ONU."
+      },
+      {
+       "id": "question:hist:c12:037",
+       "q": "Quand : Bombes nucléaires sur Hiroshima et Nagasaki ?",
+       "choix": [
+        "18 juin 1815",
+        "31 juillet 1993",
+        "1804",
+        "6 et 9 août 1945"
+       ],
+       "bonne": 3,
+       "explication": "6 et 9 août 1945 : bombes nucléaires sur Hiroshima et Nagasaki."
+      },
+      {
+       "id": "question:hist:c12:038",
+       "q": "Quand : Discours de Winston Churchill à Fulton (USA) ?",
+       "choix": [
+        "14 juillet 1789",
+        "Mars 1950",
+        "1955",
+        "5 mars 1946"
+       ],
+       "bonne": 3,
+       "explication": "5 mars 1946 : discours de Winston Churchill à Fulton (USA)."
+      },
+      {
+       "id": "question:hist:c12:039",
+       "q": "Quand : Plan Marshall ?",
+       "choix": [
+        "1991",
+        "1944",
+        "5 mars 1946",
+        "1947"
+       ],
+       "bonne": 3,
+       "explication": "1947 : Plan Marshall."
+      },
+      {
+       "id": "question:hist:c12:040",
+       "q": "Quand : Indépendance de l'Inde ?",
+       "choix": [
+        "1955",
+        "1945",
+        "1970",
+        "1947"
+       ],
+       "bonne": 3,
+       "explication": "1947 : indépendance de l'Inde."
+      },
+      {
+       "id": "question:hist:c12:041",
+       "q": "Quand : Les femmes belges peuvent voter aux élections législatives ?",
+       "choix": [
+        "1948",
+        "6 et 9 août 1945",
+        "7 décembre 1941",
+        "1951"
+       ],
+       "bonne": 0,
+       "explication": "1948 : les femmes belges peuvent voter aux élections législatives."
+      },
+      {
+       "id": "question:hist:c12:042",
+       "q": "Quand : Création de l'OTAN – création de la RFA – création de la RDA ?",
+       "choix": [
+        "30 juin 1960",
+        "24 octobre 1929",
+        "1945",
+        "1949"
+       ],
+       "bonne": 3,
+       "explication": "1949 : création de l'OTAN – création de la RFA – création de la RDA."
+      },
+      {
+       "id": "question:hist:c12:043",
+       "q": "Quand : Consultation populaire au sujet du retour de Léopold III ?",
+       "choix": [
+        "1990",
+        "1848-1852",
+        "1814-1815",
+        "Mars 1950"
+       ],
+       "bonne": 3,
+       "explication": "Mars 1950 : consultation populaire au sujet du retour de Léopold III."
+      },
+      {
+       "id": "question:hist:c12:044",
+       "q": "Quand : Déclaration Schuman ?",
+       "choix": [
+        "1949",
+        "1947",
+        "9 mai 1950",
+        "1925"
+       ],
+       "bonne": 2,
+       "explication": "9 mai 1950 : Déclaration Schuman."
+      },
+      {
+       "id": "question:hist:c12:045",
+       "q": "Quand : Baudouin devient prince royal ?",
+       "choix": [
+        "7 février 1831",
+        "1852-1870",
+        "1848-1852",
+        "Août 1950"
+       ],
+       "bonne": 3,
+       "explication": "Août 1950 : Baudouin devient prince royal."
+      },
+      {
+       "id": "question:hist:c12:046",
+       "q": "Quand : Abdication de Léopold III ?",
+       "choix": [
+        "1968",
+        "9 novembre 1989",
+        "7 décembre 1941",
+        "1951"
+       ],
+       "bonne": 3,
+       "explication": "1951 : abdication de Léopold III."
+      },
+      {
+       "id": "question:hist:c12:047",
+       "q": "Quand : Création de la CECA ?",
+       "choix": [
+        "2016",
+        "1948",
+        "1976",
+        "1952"
+       ],
+       "bonne": 3,
+       "explication": "1952 : création de la CECA."
+      },
+      {
+       "id": "question:hist:c12:048",
+       "q": "Quand : Mort de Staline ?",
+       "choix": [
+        "1814-1830",
+        "1884-1885",
+        "1953",
+        "25 mai 2020"
+       ],
+       "bonne": 2,
+       "explication": "1953 : mort de Staline."
+      },
+      {
+       "id": "question:hist:c12:049",
+       "q": "Quand : Création du Pacte de Varsovie ?",
+       "choix": [
+        "1955",
+        "1944",
+        "18 juin 1940",
+        "4 octobre 1830"
+       ],
+       "bonne": 0,
+       "explication": "1955 : création du Pacte de Varsovie."
+      },
+      {
+       "id": "question:hist:c12:050",
+       "q": "Quand : Indépendance du Congo ?",
+       "choix": [
+        "1925",
+        "1972",
+        "1924",
+        "30 juin 1960"
+       ],
+       "bonne": 3,
+       "explication": "30 juin 1960 : indépendance du Congo."
+      },
+      {
+       "id": "question:hist:c12:051",
+       "q": "Quand : Construction du Mur de Berlin ?",
+       "choix": [
+        "Août 1961",
+        "1944",
+        "31 juillet 1993",
+        "30 juin 1960"
+       ],
+       "bonne": 0,
+       "explication": "Août 1961 : construction du Mur de Berlin."
+      },
+      {
+       "id": "question:hist:c12:052",
+       "q": "Quand : Le Parti social-chrétien se scinde en deux partis linguistiques distincts (le parti socialiste et le parti libéral suivront). Scission de l'Université catholique de Louvain ?",
+       "choix": [
+        "1968",
+        "7 février 1831",
+        "1839",
+        "1925"
+       ],
+       "bonne": 0,
+       "explication": "1968 : le Parti social-chrétien se scinde en deux partis linguistiques distincts (le parti socialiste et le parti libéral suivront). Scission de l'Université catholique de Louvain."
+      },
+      {
+       "id": "question:hist:c12:053",
+       "q": "Quand : 1e réforme de l'Etat belge ?",
+       "choix": [
+        "Janvier 1789",
+        "1973",
+        "27 septembre 1830",
+        "1970"
+       ],
+       "bonne": 3,
+       "explication": "1970 : 1e réforme de l'Etat belge."
+      },
+      {
+       "id": "question:hist:c12:054",
+       "q": "Quand : Publication de 'Les limites à la croissance (dans un monde fini)' (ou Rapport Meadows) par le Club de Rome ?",
+       "choix": [
+        "1972",
+        "Août 1939",
+        "20 octobre 1996",
+        "1951"
+       ],
+       "bonne": 0,
+       "explication": "1972 : publication de 'Les limites à la croissance (dans un monde fini)' (ou Rapport Meadows) par le Club de Rome."
+      },
+      {
+       "id": "question:hist:c12:055",
+       "q": "Quand : Crise pétrolière ?",
+       "choix": [
+        "1848-1852",
+        "27-28-29 juillet 1830",
+        "1924",
+        "1973"
+       ],
+       "bonne": 3,
+       "explication": "1973 : crise pétrolière."
+      },
+      {
+       "id": "question:hist:c12:056",
+       "q": "Quand : Loi Veil dépénalisant l'avortement en France ?",
+       "choix": [
+        "1925",
+        "1944",
+        "1975",
+        "10-28 mai 1940"
+       ],
+       "bonne": 2,
+       "explication": "1975 : loi Veil dépénalisant l'avortement en France."
+      },
+      {
+       "id": "question:hist:c12:057",
+       "q": "Quand : Conférence d'Helsinki ?",
+       "choix": [
+        "9 novembre 1989",
+        "1975",
+        "1945",
+        "1884-1885"
+       ],
+       "bonne": 1,
+       "explication": "1975 : Conférence d'Helsinki."
+      },
+      {
+       "id": "question:hist:c12:058",
+       "q": "Quand : Mort d'André Malraux ?",
+       "choix": [
+        "30 juin 1960",
+        "1921",
+        "1976",
+        "1924"
+       ],
+       "bonne": 2,
+       "explication": "1976 : mort d'André Malraux."
+      },
+      {
+       "id": "question:hist:c12:059",
+       "q": "Quand : Chute du Mur de Berlin ?",
+       "choix": [
+        "9 novembre 1989",
+        "1975",
+        "14 juillet 1789",
+        "Août 1950"
+       ],
+       "bonne": 0,
+       "explication": "9 novembre 1989 : chute du Mur de Berlin."
+      },
+      {
+       "id": "question:hist:c12:060",
+       "q": "Quand : Le roi Baudouin est placé dans l'impossibilité de régner, pour lui permettre de ne pas signer la loi dépénalisant partiellement l'avortement ?",
+       "choix": [
+        "24 octobre 1929",
+        "Août 1950",
+        "30 juin 1960",
+        "1990"
+       ],
+       "bonne": 3,
+       "explication": "1990 : le roi Baudouin est placé dans l'impossibilité de régner, pour lui permettre de ne pas signer la loi dépénalisant partiellement l'avortement."
+      },
+      {
+       "id": "question:hist:c12:061",
+       "q": "Quand : Unification de l'Allemagne ?",
+       "choix": [
+        "1990",
+        "7 décembre 1941",
+        "9 novembre 1989",
+        "1848-1852"
+       ],
+       "bonne": 0,
+       "explication": "1990 : unification de l'Allemagne."
+      },
+      {
+       "id": "question:hist:c12:062",
+       "q": "Quand : Dissolution de l'URSS ?",
+       "choix": [
+        "1804",
+        "1991",
+        "1951",
+        "9 mai 1950"
+       ],
+       "bonne": 1,
+       "explication": "1991 : dissolution de l'URSS."
+      },
+      {
+       "id": "question:hist:c12:063",
+       "q": "Quand : Mort du roi Baudouin ?",
+       "choix": [
+        "14 juillet 1789",
+        "1955",
+        "1945",
+        "31 juillet 1993"
+       ],
+       "bonne": 3,
+       "explication": "31 juillet 1993 : mort du roi Baudouin."
+      },
+      {
+       "id": "question:hist:c12:064",
+       "q": "Quand : Marche blanche dans les rues de Bruxelles ?",
+       "choix": [
+        "14 juillet 1789",
+        "20 octobre 1996",
+        "1952",
+        "31 juillet 1993"
+       ],
+       "bonne": 1,
+       "explication": "20 octobre 1996 : Marche blanche dans les rues de Bruxelles."
+      },
+      {
+       "id": "question:hist:c12:065",
+       "q": "Quand : Referendum autour du Brexit ?",
+       "choix": [
+        "2016",
+        "Août 1961",
+        "1924",
+        "10-28 mai 1940"
+       ],
+       "bonne": 0,
+       "explication": "2016 : referendum autour du Brexit."
+      },
+      {
+       "id": "question:hist:c12:066",
+       "q": "Quand : Meurtre de George Floyd aux Etats-Unis et amplification du mouvement « Black Lives Matter » ?",
+       "choix": [
+        "1953",
+        "25 mai 2020",
+        "1949",
+        "1972"
+       ],
+       "bonne": 1,
+       "explication": "25 mai 2020 : meurtre de George Floyd aux Etats-Unis et amplification du mouvement « Black Lives Matter »."
+      }
+     ],
      "sources": [
       {
-       "document": "HIST1117 - dates 26-27 PROV..docx",
+       "document": "Histoire - dates à connaitre 26-27 DEF.docx",
        "pages": "liste complète"
       }
      ]

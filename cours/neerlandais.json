@@ -1,0 +1,862 @@
+{
+ "format": "ihecs-study-os",
+ "kind": "course-pack",
+ "schemaVersion": 2,
+ "title": "Néerlandais — Speak up Mondeling (oral)",
+ "createdAt": "2026-12-16T21:30:00.000Z",
+ "source": {
+  "kind": "claude",
+  "note": "Généré à partir du guide « Speak up Mondeling : Guide de survie à l'oral de néerlandais » déposé dans le dossier Drive IHECS STUDY OS. Professeur, crédits et date de l'oral ne figurent pas dans ce document."
+ },
+ "subjects": [
+  {
+   "id": "neer",
+   "nom": "Néerlandais",
+   "prof": "",
+   "credits": null,
+   "quadrimestre": "",
+   "couleur": "#ff9f0a",
+   "icone": "globe",
+   "examen": {
+    "type": "Oral",
+    "consignes": [
+     "L'oral comprend environ 40 questions ; parle environ 1 minute par question.",
+     "C'est une discussion, pas une récitation : communiquer compte autant que réciter juste.",
+     "Vocabulaire et grammaire sont évalués, mais aussi la capacité à s'exprimer, développer ses idées et maintenir une conversation.",
+     "Thèmes du guide : Studentenleven, Jobs en Gen Z, Artificiële intelligentie.",
+     "Revoir les règles de prononciation : Ressources pp. 114-121 (Bootcamp Speak up)."
+    ]
+   },
+   "documents": [
+    {
+     "nom": "Speak up Mondeling — Guide de survie à l'oral",
+     "chemin": "NL1 algemene - Speak_up_Mondeling_Guide_de_survie_oral (1) (1).docx"
+    },
+    {
+     "nom": "Correctie laatste oefeningen",
+     "chemin": "NL1 A,E - Correctie laatste oefeningen.pdf"
+    }
+   ],
+   "chapitres": [
+    {
+     "id": "c1",
+     "titre": "Speak up Mondeling — guide de survie à l'oral",
+     "duree": 45,
+     "resume": "## Ton objectif : communiquer, pas réciter\nUne phrase **simple et correcte** vaut mieux qu'une phrase compliquée que tu ne maîtrises pas. Réciter un texte appris par cœur que tu ne t'es pas approprié est souvent une **fausse bonne idée** : c'est une **discussion**, pas une pièce de théâtre. Le secret : utiliser ce que tu connais, réutiliser les mêmes structures et te débrouiller quand il te manque un mot.\n\n## Les 12 conseils\n1. **Ne traduis pas du français** (ni via un traducteur ou une IA) : pars d'idées simples ou du néerlandais que tu connais déjà.\n2. **Phrases courtes** : sujet + verbe conjugué + reste. Le verbe conjugué est en **2e position** (inversion si un complément ouvre la phrase) : *Ik speel elke zaterdag tennis* / *Op zaterdag speel ik tennis*.\n3. **Évite les constructions compliquées**, mais retiens quelques phrases faciles avec rejet et inversion (*Ik denk dat het interessant is* ; *Volgens mij is het belangrijk*). Préfère **want** à **omdat** si tu hésites sur la place du verbe.\n4. **Vocabulaire** : choisis des mots transparents, et intègre le vocabulaire thématique de fin de syllabus que tu sais utiliser.\n5. **Mot inconnu ? Contourne** : mot plus général, exemple ou description.\n6. **Phrases réutilisables**, pas des réponses entières (stratégie la plus importante).\n7. **Regroupe les questions** : l'oral comprend **environ 40 questions**, pas besoin de 40 réponses différentes.\n8. **Méthode en 5 étapes**, environ **1 minute par question** : répondre, expliquer, préciser, illustrer, nuancer.\n9. **Gagne du temps** avec des expressions de secours.\n10. **Entraîne-toi sans lire** : mots-clés, à voix haute, enregistre-toi.\n11. **Respire** : une petite pause vaut mieux qu'un blocage ; si tu fais une erreur, continue.\n12. **Fais-toi confiance** : communication, réponses développées et fluidité peuvent compenser certaines difficultés.\n\n## Simplifier (conseil 3)\n| Au lieu de… | Dis plutôt… |\n|---|---|\n| Ik denk dat sport belangrijk is. | Sport is belangrijk (voor mij). |\n| Ik vind dat artificiële intelligentie essentieel is. | Artificiële intelligentie is essentieel. |\n| Omdat ik moe ben, blijf ik thuis. | Ik ben moe. Daarom blijf ik thuis. |\n| Hoewel het duur is, vind ik het leuk. | Het is duur. Maar ik vind het leuk. |\n\n## Mots transparents (conseil 4)\n| Français | NL plus difficile | NL accessible | NL très accessible |\n|---|---|---|---|\n| indispensable, important | noodzakelijk | belangrijk | essentieel |\n| difficultés, défis, obstacles | uitdagingen | moeilijkheden | problemen, complicaties, obstakels |\n| difficile / complexe | ingewikkeld | moeilijk | complex |\n| simple, facile | eenvoudig | gemakkelijk, makkelijk | simpel |\n| exercer un emploi | een beroep uitoefenen | een beroep/job hebben | werken |\n| un événement | een gebeurtenis | een event | een evenement |\n\nAttention : ces mots ne sont pas toujours parfaitement synonymes, choisis celui qui convient au contexte.\n\n## Contourner un mot (conseil 5)\n- *pannenkoek* (crêpe) oublié → *wafel* ou *taart*, si le détail n'est pas important.\n- *boekhouder* (comptable) oublié → *Hij werkt met cijfers en geld.*\n- *wandelen* oublié → *Ik ga graag (te voet) in de natuur.*\n\n## Boîte à outils (conseils 6 et 9)\n| Français | Néerlandais |\n|---|---|\n| Je trouve … intéressant. | Ik vind … interessant. |\n| Pour moi, … est important. | Voor mij is … belangrijk/essentieel. |\n| Je pense que oui / non. | Ik denk van wel / niet. |\n| Selon moi… | Volgens mij + inversie |\n| Je suis (pas) d'accord avec cela. | Ik ga daarmee akkoord / Ik ga daar niet mee akkoord. |\n| Laisse-moi réfléchir… | Even denken… |\n| C'est une question intéressante. | Dat is een interessante vraag. |\n| Je veux dire… | Ik bedoel… |\n| Pouvez-vous répéter la question ? | Kunt u de vraag herhalen? |\n| Je ne suis pas sûr(e), mais… | Ik ben niet zeker, maar… |\n\n## Méthode en 5 étapes (conseil 8) — exemple Jobs en Gen Z\n*Vraag : Wat vind jij belangrijk in een job?*\n1. **Répondre** : Een goed salaris is belangrijk voor mij.\n2. **Expliquer** : Ik wil genoeg geld verdienen omdat…\n3. **Préciser** : Vrije tijd is ook essentieel want…\n4. **Illustrer** : Ik wil bijvoorbeeld tijd voor mijn familie en vrienden.\n5. **Nuancer** : Maar ik wil ook een interessante job omdat…\n\n## S'entraîner sans lire (conseil 10)\nPour chaque question : repère les mots-clés, choisis 3 à 5 idées simples, note seulement quelques mots-clés néerlandais, parle à voix haute sans réponse rédigée, enregistre-toi ou entraîne-toi devant quelqu'un, puis produis 4 ou 5 phrases à partir des mots-clés.\n\n## Thèmes travaillés dans le guide\n**Studentenleven** (vivre en kot, job étudiant), **Jobs en Gen Z** (job idéal, générations), **Artificiële intelligentie** (AI et études, voor- en nadelen in het onderwijs).\n\n==Dernier conseil : revois les règles de prononciation dans le Ressources (pp. 114-121). Des exercices de prononciation sont proposés à la première séance du Bootcamp Speak up.==\n",
+     "pointsCles": [
+      "Communiquer, pas réciter : une phrase simple et correcte vaut mieux qu'une phrase compliquée.",
+      "Ne traduis pas du français : pars du néerlandais que tu connais.",
+      "Phrases courtes, verbe conjugué en 2e position ; want plutôt qu'omdat si tu hésites.",
+      "Mots transparents (essentieel, problemen, complex, simpel, werken, een evenement) + vocabulaire du syllabus.",
+      "Phrases réutilisables et expressions de secours (Even denken…, Kunt u de vraag herhalen?).",
+      "Environ 40 questions, environ 1 minute chacune : regroupe-les et utilise la méthode en 5 étapes.",
+      "Entraîne-toi à voix haute avec des mots-clés, sans texte rédigé ; revois la prononciation (Ressources pp. 114-121)."
+     ],
+     "definitions": [
+      {
+       "terme": "Inversion",
+       "def": "Quand un complément ouvre la phrase, le verbe conjugué reste en 2e position et le sujet passe après : Op zaterdag speel ik tennis."
+      },
+      {
+       "terme": "Rejet",
+       "def": "Dans une subordonnée (dat, omdat, hoewel…), le verbe conjugué part en fin de proposition : Ik denk dat het interessant is."
+      },
+      {
+       "terme": "Mot transparent",
+       "def": "Mot néerlandais qui ressemble au français ou à l'anglais (essentieel, complex, simpel) ; à choisir selon le contexte, ce ne sont pas toujours de parfaits synonymes."
+      },
+      {
+       "terme": "Méthode en 5 étapes",
+       "def": "Répondre, expliquer, préciser, illustrer, nuancer : pour développer une réponse d'environ 1 minute sans structures difficiles."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:neer:c1:001",
+       "q": "Dis en néerlandais : Je trouve … intéressant.",
+       "r": "Ik vind … interessant."
+      },
+      {
+       "id": "card:neer:c1:002",
+       "q": "Dis en néerlandais : Pour moi, … est important.",
+       "r": "Voor mij is … belangrijk/essentieel."
+      },
+      {
+       "id": "card:neer:c1:003",
+       "q": "Dis en néerlandais : Je pense que oui.",
+       "r": "Ik denk van wel."
+      },
+      {
+       "id": "card:neer:c1:004",
+       "q": "Dis en néerlandais : Je pense que non.",
+       "r": "Ik denk van niet."
+      },
+      {
+       "id": "card:neer:c1:005",
+       "q": "Dis en néerlandais : Selon moi…",
+       "r": "Volgens mij + inversie (Volgens mij is het belangrijk)."
+      },
+      {
+       "id": "card:neer:c1:006",
+       "q": "Dis en néerlandais : Je suis d'accord / pas d'accord avec cela.",
+       "r": "Ik ga daarmee akkoord / Ik ga daar niet mee akkoord."
+      },
+      {
+       "id": "card:neer:c1:007",
+       "q": "Dis en néerlandais : Laisse-moi réfléchir…",
+       "r": "Even denken…"
+      },
+      {
+       "id": "card:neer:c1:008",
+       "q": "Dis en néerlandais : C'est une question intéressante.",
+       "r": "Dat is een interessante vraag."
+      },
+      {
+       "id": "card:neer:c1:009",
+       "q": "Dis en néerlandais : Je veux dire…",
+       "r": "Ik bedoel…"
+      },
+      {
+       "id": "card:neer:c1:010",
+       "q": "Dis en néerlandais : Pouvez-vous répéter la question ?",
+       "r": "Kunt u de vraag herhalen?"
+      },
+      {
+       "id": "card:neer:c1:011",
+       "q": "Dis en néerlandais : Je ne suis pas sûr(e), mais…",
+       "r": "Ik ben niet zeker, maar…"
+      },
+      {
+       "id": "card:neer:c1:012",
+       "q": "Dis en néerlandais : Je pense que c'est intéressant.",
+       "r": "Ik denk dat het interessant is."
+      },
+      {
+       "id": "card:neer:c1:013",
+       "q": "Simplifie : Omdat ik moe ben, blijf ik thuis.",
+       "r": "Ik ben moe. Daarom blijf ik thuis."
+      },
+      {
+       "id": "card:neer:c1:014",
+       "q": "Simplifie : Hoewel het duur is, vind ik het leuk.",
+       "r": "Het is duur. Maar ik vind het leuk."
+      },
+      {
+       "id": "card:neer:c1:015",
+       "q": "Simplifie : Ik denk dat sport belangrijk is.",
+       "r": "Sport is belangrijk (voor mij)."
+      },
+      {
+       "id": "card:neer:c1:016",
+       "q": "Want ou omdat si tu hésites sur la place du verbe ?",
+       "r": "Want : il garde la structure d'une proposition principale (pas de rejet du verbe en fin de proposition)."
+      },
+      {
+       "id": "card:neer:c1:017",
+       "q": "Où se place le verbe conjugué dans une phrase déclarative principale ?",
+       "r": "En 2e position ; inversion si un complément ouvre la phrase : Op zaterdag speel ik tennis."
+      },
+      {
+       "id": "card:neer:c1:018",
+       "q": "Les 5 étapes pour développer une réponse ?",
+       "r": "Répondre, expliquer, préciser, illustrer (exemple), nuancer (avec « maar »)."
+      },
+      {
+       "id": "card:neer:c1:019",
+       "q": "Combien de questions à l'oral, et combien de temps par question ?",
+       "r": "Environ 40 questions ; environ 1 minute par question."
+      },
+      {
+       "id": "card:neer:c1:020",
+       "q": "Mot très accessible pour « indispensable, important » ?",
+       "r": "essentieel (accessible : belangrijk ; plus difficile : noodzakelijk)."
+      },
+      {
+       "id": "card:neer:c1:021",
+       "q": "Mot très accessible pour « difficultés, obstacles » ?",
+       "r": "problemen, complicaties, obstakels (accessible : moeilijkheden ; plus difficile : uitdagingen)."
+      },
+      {
+       "id": "card:neer:c1:022",
+       "q": "Mot très accessible pour « difficile / complexe » ?",
+       "r": "complex (accessible : moeilijk ; plus difficile : ingewikkeld)."
+      },
+      {
+       "id": "card:neer:c1:023",
+       "q": "Mot très accessible pour « simple, facile » ?",
+       "r": "simpel (accessible : gemakkelijk, makkelijk ; plus difficile : eenvoudig)."
+      },
+      {
+       "id": "card:neer:c1:024",
+       "q": "Mot très accessible pour « exercer un emploi » ?",
+       "r": "werken (accessible : een beroep/job hebben ; plus difficile : een beroep uitoefenen)."
+      },
+      {
+       "id": "card:neer:c1:025",
+       "q": "Mot très accessible pour « un événement » ?",
+       "r": "een evenement (accessible : een event ; plus difficile : een gebeurtenis)."
+      },
+      {
+       "id": "card:neer:c1:026",
+       "q": "Tu as oublié « boekhouder » (comptable) : comment contourner ?",
+       "r": "Hij werkt met cijfers en geld."
+      },
+      {
+       "id": "card:neer:c1:027",
+       "q": "Tu as oublié « wandelen » : comment contourner ?",
+       "r": "Ik ga graag (te voet) in de natuur."
+      },
+      {
+       "id": "card:neer:c1:028",
+       "q": "Où revoir les règles de prononciation ?",
+       "r": "Dans le Ressources, pp. 114-121 (et exercices à la 1re séance du Bootcamp Speak up)."
+      },
+      {
+       "id": "card:neer:c1:029",
+       "q": "Comment s'entraîner pour chaque question (conseil 10) ?",
+       "r": "Repérer les mots-clés, choisir 3 à 5 idées simples, noter quelques mots-clés NL, parler à voix haute sans texte rédigé, s'enregistrer."
+      },
+      {
+       "id": "card:neer:c1:030",
+       "q": "Que faire si tu fais une erreur pendant l'oral ?",
+       "r": "Continuer : ton oral ne s'arrête pas à cause d'une erreur ; respire et reformule plus simplement."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:neer:c1:001",
+       "q": "Combien de questions comprend environ l'oral ?",
+       "choix": [
+        "10",
+        "20",
+        "40",
+        "60"
+       ],
+       "bonne": 2,
+       "explication": "Environ 40 questions, mais pas besoin de 40 réponses différentes : regroupe-les."
+      },
+      {
+       "id": "question:neer:c1:002",
+       "q": "Combien de temps faut-il parler par question ?",
+       "choix": [
+        "Environ 10 secondes",
+        "Environ 1 minute",
+        "Environ 3 minutes",
+        "Environ 5 minutes"
+       ],
+       "bonne": 1,
+       "explication": "Environ 1 minute par question : la méthode en 5 étapes aide à tenir."
+      },
+      {
+       "id": "question:neer:c1:003",
+       "q": "Quelle est l'erreur la plus fréquente selon le guide ?",
+       "choix": [
+        "Parler trop lentement",
+        "Traduire ses idées du français vers le néerlandais",
+        "Utiliser des mots transparents",
+        "Faire des phrases courtes"
+       ],
+       "bonne": 1,
+       "explication": "Conseil 1 : ne traduis pas du français ; pars du néerlandais que tu connais."
+      },
+      {
+       "id": "question:neer:c1:004",
+       "q": "Quelle phrase a le verbe conjugué à la bonne place ?",
+       "choix": [
+        "Op zaterdag ik speel tennis.",
+        "Op zaterdag speel ik tennis.",
+        "Op zaterdag ik tennis speel.",
+        "Ik elke zaterdag speel tennis."
+       ],
+       "bonne": 1,
+       "explication": "Le verbe conjugué est en 2e position : inversion quand un complément ouvre la phrase."
+      },
+      {
+       "id": "question:neer:c1:005",
+       "q": "Si tu hésites sur la place du verbe, quel mot utiliser ?",
+       "choix": [
+        "omdat",
+        "hoewel",
+        "want",
+        "dat"
+       ],
+       "bonne": 2,
+       "explication": "Want garde la structure d'une principale (pas de rejet du verbe en fin de proposition)."
+      },
+      {
+       "id": "question:neer:c1:006",
+       "q": "Quel est l'ordre de la méthode en 5 étapes ?",
+       "choix": [
+        "Illustrer, répondre, nuancer, expliquer, préciser",
+        "Répondre, expliquer, préciser, illustrer, nuancer",
+        "Expliquer, répondre, illustrer, préciser, nuancer",
+        "Répondre, nuancer, expliquer, illustrer, préciser"
+       ],
+       "bonne": 1,
+       "explication": "Répondre, expliquer, préciser, illustrer (exemple), nuancer avec « maar »."
+      },
+      {
+       "id": "question:neer:c1:007",
+       "q": "« Kunt u de vraag herhalen? » veut dire…",
+       "choix": [
+        "Pouvez-vous répéter la question ?",
+        "C'est une question intéressante.",
+        "Laisse-moi réfléchir.",
+        "Je ne suis pas sûr."
+       ],
+       "bonne": 0,
+       "explication": "Expression de secours du conseil 9."
+      },
+      {
+       "id": "question:neer:c1:008",
+       "q": "Comment dire « Laisse-moi réfléchir… » ?",
+       "choix": [
+        "Ik bedoel…",
+        "Even denken…",
+        "Ik denk van niet.",
+        "Volgens mij…"
+       ],
+       "bonne": 1,
+       "explication": "Even denken… permet de gagner du temps."
+      },
+      {
+       "id": "question:neer:c1:009",
+       "q": "Version simple de « Omdat ik moe ben, blijf ik thuis » ?",
+       "choix": [
+        "Ik ben moe. Daarom blijf ik thuis.",
+        "Ik blijf thuis omdat moe.",
+        "Moe ik ben, thuis ik blijf.",
+        "Hoewel ik moe ben, blijf ik thuis."
+       ],
+       "bonne": 0,
+       "explication": "Deux phrases courtes avec « daarom » + inversion."
+      },
+      {
+       "id": "question:neer:c1:010",
+       "q": "Mot « très accessible » pour « difficile / complexe » ?",
+       "choix": [
+        "ingewikkeld",
+        "moeilijk",
+        "complex",
+        "noodzakelijk"
+       ],
+       "bonne": 2,
+       "explication": "complex (accessible : moeilijk ; plus difficile : ingewikkeld)."
+      },
+      {
+       "id": "question:neer:c1:011",
+       "q": "Mot « très accessible » pour « exercer un emploi » ?",
+       "choix": [
+        "een beroep uitoefenen",
+        "werken",
+        "een gebeurtenis",
+        "uitdagingen"
+       ],
+       "bonne": 1,
+       "explication": "werken (accessible : een beroep/job hebben)."
+      },
+      {
+       "id": "question:neer:c1:012",
+       "q": "Tu as oublié « boekhouder ». Que dire ?",
+       "choix": [
+        "Je m'arrête.",
+        "Hij werkt met cijfers en geld.",
+        "Je le dis en français.",
+        "Ik ga graag in de natuur."
+       ],
+       "bonne": 1,
+       "explication": "Conseil 5 : décris le mot avec des mots simples."
+      },
+      {
+       "id": "question:neer:c1:013",
+       "q": "« Je pense que non » se dit…",
+       "choix": [
+        "Ik denk van wel.",
+        "Ik denk van niet.",
+        "Ik ben niet zeker.",
+        "Ik ga akkoord."
+       ],
+       "bonne": 1,
+       "explication": "Ik denk van wel = je pense que oui ; Ik denk van niet = je pense que non."
+      },
+      {
+       "id": "question:neer:c1:014",
+       "q": "Où revoir les règles de prononciation ?",
+       "choix": [
+        "Syllabus, pp. 1-10",
+        "Ressources, pp. 114-121",
+        "Ressources, pp. 40-45",
+        "Elles ne sont pas évaluées"
+       ],
+       "bonne": 1,
+       "explication": "Ressources pp. 114-121 ; exercices à la 1re séance du Bootcamp Speak up."
+      },
+      {
+       "id": "question:neer:c1:015",
+       "q": "Quelle stratégie le guide décrit-il comme probablement la plus importante ?",
+       "choix": [
+        "Apprendre 40 réponses par cœur",
+        "Apprendre des phrases réutilisables",
+        "Utiliser un traducteur",
+        "Parler très vite"
+       ],
+       "bonne": 1,
+       "explication": "Conseil 6 : une petite réserve de phrases simples répond à beaucoup de questions."
+      },
+      {
+       "id": "question:neer:c1:016",
+       "q": "Que faire si tu fais une erreur ?",
+       "choix": [
+        "Recommencer depuis le début",
+        "S'arrêter",
+        "Continuer",
+        "Passer au français"
+       ],
+       "bonne": 2,
+       "explication": "Conseil 11 : ton oral ne s'arrête pas à cause d'une erreur."
+      }
+     ],
+     "sources": [
+      {
+       "document": "NL1 algemene - Speak_up_Mondeling_Guide_de_survie_oral (1) (1).docx",
+       "pages": "document complet"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "titre": "Thema AI : onderwijs, AI-therapeut en milieu (corrigé)",
+     "duree": 40,
+     "resume": "Corrigé des derniers exercices (syllabus UE1NL pp. 39-49).\n\n## 1.2. AI in het hoger onderwijs — examen avec IA (VRT, 2026)\n- Règle de l'examen spécial : **alles mag en alles kan**, tous les outils sont permis.\n- Objectif du prof **Ruben Verborgh** (UGent) : « **kritisch** nadenken en vaardigheden **ontwikkelen** die AI niet kan ». Ne pas exclure l'IA des **evaluaties** ; les étudiants ont le **recht** d'acquérir des compétences que l'IA n'a pas, sinon ils seront **vervangen**.\n- Opinion **non entendue** : « AI kan gebruikt worden voor alle soorten taken en je hoeft de antwoorden niet na te lezen » (c).\n\n## 1.3. AI in het dagelijkse leven — l'IA-thérapeute (Pano, 2025)\n- Introduction dans l'ordre : 1 Vind je dat deze man verdacht veel lijkt op Dirk De Wachter, de bekendste psychiater van Vlaanderen? 2 Dat kan kloppen. 3 Voor Pano ontwikkelde een onderzoeksteam een AI-versie van De Wachter. 4 Dit doen ze om te testen hoe een therapeutische sessie bij hem zou verlopen.\n- Trois étapes : une photo → **100 photos** ; enregistrer sa **voix** ; le **cerveau IA** entraîné à réagir avec soin, limites et en réorientant si nécessaire.\n- La testeuse : conversations très personnelles avec ChatGPT ; mots qui la touchent fort (TDAH), se replie ; l'IA conseille de **verbaliser** : « dit doet pijn en ik heb even tijd nodig om dit te verwerken ».\n- Problèmes : 1) trop réaliste, le lien patient-thérapeute est faux ; 2) **toxische positiviteit**.\n- Avantages : certains jeunes parlent plus facilement à une figure virtuelle ; aide complémentaire face aux **listes d'attente**. « Het is niet omdat iets technisch mogelijk is, dat het per se wenselijk is. »\n\n## 2. AI en het milieu — un couteau à double tranchant\n| + Positieve impact | − Negatieve impact |\n|---|---|\n| aide les fermiers (fertilisation, protection des cultures) | d'ici 2030, 2 fois l'énergie de toute la France (selon certains calculs) |\n| voir 50 ans en avant en agriculture | jusqu'à 3,5 % de la demande mondiale d'électricité en 2030 |\n| prévoir les feux de forêt | aux USA, 16 % du courant vient encore du charbon |\n| réseaux électriques plus efficaces | entraîner un grand modèle = autant de CO₂ qu'une voiture faisant plusieurs fois le tour de la Terre |\n| modèles climatiques plus puissants | ChatGPT : jusqu'à 25 fois plus d'énergie qu'une recherche Google ; refroidissement = beaucoup d'eau ; législation insuffisante |\n\n## Taalsteun voor het debat\n| Français | Néerlandais |\n|---|---|\n| Je suis convaincu(e) que… | Ik ben ervan overtuigd dat… |\n| Selon moi, le plus grand avantage/inconvénient est que… | Volgens mij is het grootste voordeel/nadeel dat… |\n| Il ressort du texte que… | Uit de tekst blijkt dat… |\n| Je suis d'accord, car… | Daar ben ik het mee eens, want… |\n| Je comprends ce que tu dis, mais… | Ik begrijp wat je zegt, maar… |\n| C'est en partie vrai, mais… | Dat klopt gedeeltelijk, maar… |\n| Je vois ça autrement, parce que… | Ik zie dat anders, omdat… |\n| Tu oublies que… | Je vergeet dat… |\n| Nous sommes d'accord que… | We zijn het eens dat… |\n| Nous continuons à penser différemment sur… | Toch blijven we verschillend denken over… |\n\n## Woordenschat\n| Néerlandais | Français |\n|---|---|\n| de kennis | les connaissances, le savoir |\n| versnellen | accélérer |\n| uiteindelijk | finalement |\n| gebruik maken van | utiliser |\n| tegen een muur lopen | se heurter à un mur |\n| vergelijken | comparer |\n| nadenken | réfléchir |\n| de fout | la faute, l'erreur |\n| de vaardigheid | la compétence |\n| ontwikkelen | développer |\n| het onderwijs | l'enseignement |\n| zich afvragen | se demander |\n| iets weren uit | exclure, bannir qqch |\n| vervangen | remplacer |\n| de plicht | le devoir |\n| slagen voor (een examen) | réussir (un examen) |\n| het proefexamen | l'examen blanc |\n| sowieso | de toute façon |\n| de stem | la voix |\n| het brein | le cerveau |\n| de zorg | le soin, l'inquiétude |\n| verwoorden | exprimer, verbaliser |\n| omgaan met | gérer, faire face à |\n| voorspelbaar | prévisible |\n| het standpunt | le point de vue |\n| de verbinding | le lien, la connexion |\n| het onderscheid | la différence |\n| doorverwijzen | réorienter |\n| vrezen | craindre |\n| eng | effrayant |\n| toevertrouwen (aan) | confier à |\n| wenselijk | souhaitable |\n| de wachtlijst | la liste d'attente |\n| het milieu | l'environnement |\n| tweesnijdend | à double tranchant |\n| verbruiken | consommer |\n| de co2-uitstoot | les émissions de CO2 |\n| veroorzaken | causer |\n| de landbouw | l'agriculture |\n| de duurzaamheid | la durabilité |\n| de bosbrand | le feu de forêt |\n| voorspellen | prédire |\n| rekening houden met | tenir compte de |\n| de wetgeving | la législation |\n",
+     "pointsCles": [
+      "Examen avec IA (Verborgh, UGent) : tout est permis, pour développer l'esprit critique et des compétences que l'IA n'a pas.",
+      "IA-De Wachter : trop réaliste (faux lien) et toxische positiviteit ; mais aide possible face aux listes d'attente.",
+      "IA et environnement : utile (agriculture, feux de forêt, climat) mais très énergivore.",
+      "Formules de débat : Ik ben ervan overtuigd dat… / Ik begrijp wat je zegt, maar… / Je vergeet dat…"
+     ],
+     "definitions": [
+      {
+       "terme": "Toxische positiviteit",
+       "def": "Réponses surtout positives qui évitent les sujets difficiles ; problématique aussi chez de vrais psychologues."
+      },
+      {
+       "terme": "Tweesnijdend mes",
+       "def": "Couteau à double tranchant : l'IA a des effets positifs et négatifs sur l'environnement."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:neer:c2:001",
+       "q": "Wat betekent « de kennis » ?",
+       "r": "les connaissances, le savoir"
+      },
+      {
+       "id": "card:neer:c2:002",
+       "q": "Wat betekent « versnellen » ?",
+       "r": "accélérer"
+      },
+      {
+       "id": "card:neer:c2:003",
+       "q": "Wat betekent « uiteindelijk » ?",
+       "r": "finalement"
+      },
+      {
+       "id": "card:neer:c2:004",
+       "q": "Wat betekent « gebruik maken van » ?",
+       "r": "utiliser"
+      },
+      {
+       "id": "card:neer:c2:005",
+       "q": "Wat betekent « tegen een muur lopen » ?",
+       "r": "se heurter à un mur"
+      },
+      {
+       "id": "card:neer:c2:006",
+       "q": "Wat betekent « vergelijken » ?",
+       "r": "comparer"
+      },
+      {
+       "id": "card:neer:c2:007",
+       "q": "Wat betekent « nadenken » ?",
+       "r": "réfléchir"
+      },
+      {
+       "id": "card:neer:c2:008",
+       "q": "Wat betekent « de fout » ?",
+       "r": "la faute, l'erreur"
+      },
+      {
+       "id": "card:neer:c2:009",
+       "q": "Wat betekent « de vaardigheid » ?",
+       "r": "la compétence"
+      },
+      {
+       "id": "card:neer:c2:010",
+       "q": "Wat betekent « ontwikkelen » ?",
+       "r": "développer"
+      },
+      {
+       "id": "card:neer:c2:011",
+       "q": "Wat betekent « het onderwijs » ?",
+       "r": "l'enseignement"
+      },
+      {
+       "id": "card:neer:c2:012",
+       "q": "Wat betekent « zich afvragen » ?",
+       "r": "se demander"
+      },
+      {
+       "id": "card:neer:c2:013",
+       "q": "Wat betekent « iets weren uit » ?",
+       "r": "exclure, bannir qqch"
+      },
+      {
+       "id": "card:neer:c2:014",
+       "q": "Wat betekent « vervangen » ?",
+       "r": "remplacer"
+      },
+      {
+       "id": "card:neer:c2:015",
+       "q": "Wat betekent « de plicht » ?",
+       "r": "le devoir"
+      },
+      {
+       "id": "card:neer:c2:016",
+       "q": "Wat betekent « slagen voor (een examen) » ?",
+       "r": "réussir (un examen)"
+      },
+      {
+       "id": "card:neer:c2:017",
+       "q": "Wat betekent « het proefexamen » ?",
+       "r": "l'examen blanc"
+      },
+      {
+       "id": "card:neer:c2:018",
+       "q": "Wat betekent « sowieso » ?",
+       "r": "de toute façon"
+      },
+      {
+       "id": "card:neer:c2:019",
+       "q": "Wat betekent « de stem » ?",
+       "r": "la voix"
+      },
+      {
+       "id": "card:neer:c2:020",
+       "q": "Wat betekent « het brein » ?",
+       "r": "le cerveau"
+      },
+      {
+       "id": "card:neer:c2:021",
+       "q": "Wat betekent « de zorg » ?",
+       "r": "le soin, l'inquiétude"
+      },
+      {
+       "id": "card:neer:c2:022",
+       "q": "Wat betekent « verwoorden » ?",
+       "r": "exprimer, verbaliser"
+      },
+      {
+       "id": "card:neer:c2:023",
+       "q": "Wat betekent « omgaan met » ?",
+       "r": "gérer, faire face à"
+      },
+      {
+       "id": "card:neer:c2:024",
+       "q": "Wat betekent « voorspelbaar » ?",
+       "r": "prévisible"
+      },
+      {
+       "id": "card:neer:c2:025",
+       "q": "Wat betekent « het standpunt » ?",
+       "r": "le point de vue"
+      },
+      {
+       "id": "card:neer:c2:026",
+       "q": "Wat betekent « de verbinding » ?",
+       "r": "le lien, la connexion"
+      },
+      {
+       "id": "card:neer:c2:027",
+       "q": "Wat betekent « het onderscheid » ?",
+       "r": "la différence"
+      },
+      {
+       "id": "card:neer:c2:028",
+       "q": "Wat betekent « doorverwijzen » ?",
+       "r": "réorienter"
+      },
+      {
+       "id": "card:neer:c2:029",
+       "q": "Wat betekent « vrezen » ?",
+       "r": "craindre"
+      },
+      {
+       "id": "card:neer:c2:030",
+       "q": "Wat betekent « eng » ?",
+       "r": "effrayant"
+      },
+      {
+       "id": "card:neer:c2:031",
+       "q": "Wat betekent « toevertrouwen (aan) » ?",
+       "r": "confier à"
+      },
+      {
+       "id": "card:neer:c2:032",
+       "q": "Wat betekent « wenselijk » ?",
+       "r": "souhaitable"
+      },
+      {
+       "id": "card:neer:c2:033",
+       "q": "Wat betekent « de wachtlijst » ?",
+       "r": "la liste d'attente"
+      },
+      {
+       "id": "card:neer:c2:034",
+       "q": "Wat betekent « het milieu » ?",
+       "r": "l'environnement"
+      },
+      {
+       "id": "card:neer:c2:035",
+       "q": "Wat betekent « tweesnijdend » ?",
+       "r": "à double tranchant"
+      },
+      {
+       "id": "card:neer:c2:036",
+       "q": "Wat betekent « verbruiken » ?",
+       "r": "consommer"
+      },
+      {
+       "id": "card:neer:c2:037",
+       "q": "Wat betekent « de co2-uitstoot » ?",
+       "r": "les émissions de CO2"
+      },
+      {
+       "id": "card:neer:c2:038",
+       "q": "Wat betekent « veroorzaken » ?",
+       "r": "causer"
+      },
+      {
+       "id": "card:neer:c2:039",
+       "q": "Wat betekent « de landbouw » ?",
+       "r": "l'agriculture"
+      },
+      {
+       "id": "card:neer:c2:040",
+       "q": "Wat betekent « de duurzaamheid » ?",
+       "r": "la durabilité"
+      },
+      {
+       "id": "card:neer:c2:041",
+       "q": "Wat betekent « de bosbrand » ?",
+       "r": "le feu de forêt"
+      },
+      {
+       "id": "card:neer:c2:042",
+       "q": "Wat betekent « voorspellen » ?",
+       "r": "prédire"
+      },
+      {
+       "id": "card:neer:c2:043",
+       "q": "Wat betekent « rekening houden met » ?",
+       "r": "tenir compte de"
+      },
+      {
+       "id": "card:neer:c2:044",
+       "q": "Wat betekent « de wetgeving » ?",
+       "r": "la législation"
+      },
+      {
+       "id": "card:neer:c2:045",
+       "q": "Débat — dis en néerlandais : Je suis convaincu(e) que…",
+       "r": "Ik ben ervan overtuigd dat…"
+      },
+      {
+       "id": "card:neer:c2:046",
+       "q": "Débat — dis en néerlandais : Selon moi, le plus grand avantage/inconvénient est que…",
+       "r": "Volgens mij is het grootste voordeel/nadeel dat…"
+      },
+      {
+       "id": "card:neer:c2:047",
+       "q": "Débat — dis en néerlandais : Il ressort du texte que…",
+       "r": "Uit de tekst blijkt dat…"
+      },
+      {
+       "id": "card:neer:c2:048",
+       "q": "Débat — dis en néerlandais : Je suis d'accord, car…",
+       "r": "Daar ben ik het mee eens, want…"
+      },
+      {
+       "id": "card:neer:c2:049",
+       "q": "Débat — dis en néerlandais : Je comprends ce que tu dis, mais…",
+       "r": "Ik begrijp wat je zegt, maar…"
+      },
+      {
+       "id": "card:neer:c2:050",
+       "q": "Débat — dis en néerlandais : C'est en partie vrai, mais…",
+       "r": "Dat klopt gedeeltelijk, maar…"
+      },
+      {
+       "id": "card:neer:c2:051",
+       "q": "Débat — dis en néerlandais : Je vois ça autrement, parce que…",
+       "r": "Ik zie dat anders, omdat…"
+      },
+      {
+       "id": "card:neer:c2:052",
+       "q": "Débat — dis en néerlandais : Tu oublies que…",
+       "r": "Je vergeet dat…"
+      },
+      {
+       "id": "card:neer:c2:053",
+       "q": "Débat — dis en néerlandais : Nous sommes d'accord que…",
+       "r": "We zijn het eens dat…"
+      },
+      {
+       "id": "card:neer:c2:054",
+       "q": "Débat — dis en néerlandais : Nous continuons à penser différemment sur…",
+       "r": "Toch blijven we verschillend denken over…"
+      },
+      {
+       "id": "card:neer:c2:055",
+       "q": "Examen avec IA (prof Verborgh, UGent) : quelles règles ?",
+       "r": "Alles mag en alles kan : on peut utiliser tous les outils qu'on veut."
+      },
+      {
+       "id": "card:neer:c2:056",
+       "q": "Objectif du prof Verborgh ?",
+       "r": "Kritisch nadenken en vaardigheden ontwikkelen die AI niet kan ; les étudiants ont le droit d'acquérir des compétences que l'IA ne pourra pas faire, sinon ils seront tous remplacés."
+      },
+      {
+       "id": "card:neer:c2:057",
+       "q": "Les 3 étapes pour construire l'IA-De Wachter ?",
+       "r": "1) une photo → 100 photos en même temps ; 2) enregistrer sa voix ; 3) le cerveau IA, entraîné à réagir comme lui (avec soin, limites, et en réorientant si nécessaire)."
+      },
+      {
+       "id": "card:neer:c2:058",
+       "q": "Les 2 problèmes de l'IA-thérapeute selon De Wachter ?",
+       "r": "1) Trop réaliste : lien patient-thérapeute faux, frontière homme/IA floue. 2) « Toxische positiviteit » : un vrai thérapeute doit oser aborder les sujets difficiles, avec respect."
+      },
+      {
+       "id": "card:neer:c2:059",
+       "q": "Avantages possibles d'un AI-therapiebot (De Wachter) ?",
+       "r": "Certains jeunes parlent plus facilement à une figure virtuelle ; aide complémentaire vu les longues listes d'attente et la surcharge du secteur."
+      },
+      {
+       "id": "card:neer:c2:060",
+       "q": "AI en milieu : 3 impacts positifs ?",
+       "r": "Aider les fermiers (fertilisation, protection des cultures), prévoir les feux de forêt, rendre les réseaux électriques plus efficaces, modèles climatiques plus puissants."
+      },
+      {
+       "id": "card:neer:c2:061",
+       "q": "AI en milieu : 3 impacts négatifs ?",
+       "r": "Énorme consommation d'énergie (jusqu'à 3,5 % de l'électricité mondiale en 2030), ChatGPT consomme jusqu'à 25 fois plus qu'une recherche Google, refroidissement des serveurs = beaucoup d'eau."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:neer:c2:001",
+       "q": "« vervangen » betekent…",
+       "choix": [
+        "remplacer",
+        "comparer",
+        "développer",
+        "réfléchir"
+       ],
+       "bonne": 0,
+       "explication": "vervangen (verving, heeft vervangen) = remplacer."
+      },
+      {
+       "id": "question:neer:c2:002",
+       "q": "« de vaardigheid » betekent…",
+       "choix": [
+        "le devoir",
+        "la compétence",
+        "la faute",
+        "le message"
+       ],
+       "bonne": 1,
+       "explication": "vaardigheid(-heden) = la compétence."
+      },
+      {
+       "id": "question:neer:c2:003",
+       "q": "« wenselijk » betekent…",
+       "choix": [
+        "effrayant",
+        "prévisible",
+        "souhaitable",
+        "supplémentaire"
+       ],
+       "bonne": 2,
+       "explication": "Het is niet omdat iets technisch mogelijk is, dat het per se wenselijk is."
+      },
+      {
+       "id": "question:neer:c2:004",
+       "q": "« verbruiken » betekent…",
+       "choix": [
+        "consommer",
+        "causer",
+        "prédire",
+        "perdre"
+       ],
+       "bonne": 0,
+       "explication": "AI verbruikt veel energie."
+      },
+      {
+       "id": "question:neer:c2:005",
+       "q": "Comment dire « Tu oublies que… » ?",
+       "choix": [
+        "Ik vergeet dat…",
+        "Je vergeet dat…",
+        "Uit de tekst blijkt dat…",
+        "We zijn het eens dat…"
+       ],
+       "bonne": 1,
+       "explication": "Formule pour réagir dans un débat."
+      },
+      {
+       "id": "question:neer:c2:006",
+       "q": "Comment dire « Je comprends ce que tu dis, mais… » ?",
+       "choix": [
+        "Ik begrijp wat je zegt, maar…",
+        "Ik zie dat anders, omdat…",
+        "Daar ben ik het mee eens, want…",
+        "Dat klopt gedeeltelijk"
+       ],
+       "bonne": 0,
+       "explication": "Taalsteun voor het debat."
+      },
+      {
+       "id": "question:neer:c2:007",
+       "q": "Qu'appelle De Wachter « toxische positiviteit » ?",
+       "choix": [
+        "Des réponses surtout positives qui évitent les sujets difficiles",
+        "Une voix trop forte",
+        "Une IA agressive",
+        "Un mauvais diagnostic"
+       ],
+       "bonne": 0,
+       "explication": "Un vrai thérapeute doit pouvoir résister et nommer les choses difficiles."
+      },
+      {
+       "id": "question:neer:c2:008",
+       "q": "ChatGPT consomme jusqu'à combien de fois plus d'énergie qu'une recherche Google ?",
+       "choix": [
+        "2",
+        "5",
+        "25",
+        "100"
+       ],
+       "bonne": 2,
+       "explication": "Fragment « AI : een tweesnijdend mes voor het milieu »."
+      }
+     ],
+     "sources": [
+      {
+       "document": "NL1 A,E - Correctie laatste oefeningen.pdf",
+       "pages": "pp. 39-49"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
