@@ -1,0 +1,2754 @@
+{
+ "format": "ihecs-study-os",
+ "kind": "course-pack",
+ "schemaVersion": 2,
+ "title": "ECRI1118 — Expression écrite I, partie langue (Jonathan Buscarlet)",
+ "createdAt": "2026-12-20T09:00:00.000Z",
+ "source": {
+  "kind": "claude",
+  "note": "Généré à partir des documents Learn d'Expression écrite I déposés dans le dossier Drive IHECS STUDY OS : présentation EE1-2026-2027, descriptif de l'UE, document « Fautes courantes », fiches mémo des semaines 1 à 4, documents Fautomaton, règles de la nouvelle orthographe et exercices CCDMD avec corrigés. La fiche image « accord du participe passé » ne contient pas de texte lisible."
+ },
+ "subjects": [
+  {
+   "id": "ecri",
+   "nom": "Expression écrite 1",
+   "prof": "Jonathan Buscarlet",
+   "credits": 5,
+   "quadrimestre": "Q1 et Q2",
+   "couleur": "#ac8e68",
+   "icone": "pen",
+   "examen": {
+    "type": "Exercice dispensatoire de la partie langue : dictée (/70) + récit de BD en 6 phrases (/30)",
+    "consignes": [
+     "Examen : jeudi 7 janvier 2027, de 9 h à 11 h, salle B155 (horaire d'examens).",
+     "C'est l'exercice dispensatoire de la partie langue : il faut 14/20 pour être dispensé ; sinon, examen obligatoire en juin (puis août).",
+     "1) Dictée de 250 à 300 mots, notée sur 70 : −4 points par faute (orthographe, syntaxe, ponctuation), −2 pour une ponctuation légère.",
+     "2) Récit d'une planche de BD en un texte continu et articulé d'exactement 6 phrases, noté sur 30 : −2 points par faute ; raconter, ne pas décrire ni ajouter de dialogues.",
+     "Toutes les ressources sont autorisées (en ligne ou hors ligne, PC ou tablette, pas le téléphone). Seule interdiction absolue : communiquer.",
+     "Méthode : entourer chaque mot dont tu n'es pas sûr à 100 % et le vérifier (CCDMD, Larousse, Antidote…). Se méfier de ChatGPT, qui réécrit et change le sens.",
+     "Pondération dans l'UE : partie langue 25 %, mais si elle est sous 8/20, elle vaut pour toute l'UE (note englobante)."
+    ],
+    "date": "2027-01-07T08:00:00.000Z"
+   },
+   "documents": [
+    {
+     "nom": "EE1 2026-2027 (présentation du cours)",
+     "chemin": "EE1-2026-2027.pdf"
+    },
+    {
+     "nom": "Descriptif Learn ECRI1118",
+     "chemin": "Descriptif Learn ECRI1118-2026-2027.docx"
+    },
+    {
+     "nom": "Fautes courantes (document évolutif)",
+     "chemin": "Fautes courantes (document évolutif).docx"
+    },
+    {
+     "nom": "Fiches mémo — semaine 1",
+     "chemin": "Semaine 1-20261219.zip"
+    },
+    {
+     "nom": "Fiches mémo — semaine 2",
+     "chemin": "Semaine 2-20261219.zip"
+    },
+    {
+     "nom": "Fiches mémo — semaine 3",
+     "chemin": "Semaine 3-20261219.zip"
+    },
+    {
+     "nom": "Fiches mémo — semaine 4",
+     "chemin": "Semaine 4-20261219.zip"
+    },
+    {
+     "nom": "Fautomaton - règles dorthographe",
+     "chemin": "Fautomaton - règles dorthographe-20261219.zip"
+    },
+    {
+     "nom": "Fiches de grammaire",
+     "chemin": "Fiches de grammaire-20261219.zip"
+    },
+    {
+     "nom": "Exercices de grammaire",
+     "chemin": "Exercices de grammaire-20261219.zip"
+    },
+    {
+     "nom": "Exercices dorthographe",
+     "chemin": "Exercices dorthographe-20261219.zip"
+    }
+   ],
+   "chapitres": [
+    {
+     "id": "c1",
+     "titre": "L'épreuve de janvier : dictée + récit de BD, et la méthode",
+     "duree": 30,
+     "resume": "## Ce qui t'attend le jeudi 7 janvier 2027\n\n- L'UE **Expression écrite I** a **deux parties** : **1) la maîtrise de la langue** (Jonathan Buscarlet, en **auto-apprentissage**) et **2) la critique des sources** (Gilles Dal, au Q2).\n- ==En janvier, c'est l'**exercice dispensatoire** de la partie **langue** : il faut **14/20** pour être dispensé.== En dessous de 14/20 → examen **obligatoire en juin** ; échec en juin (moins de 10/20) → **seconde session en août**.\n- Les points de la dispense sont **reportés en première session**. La dispense ne concerne **pas** le module de lecture critique (obligatoire pour tous les B1).\n\n## Les deux épreuves\n\n| Épreuve | Points | Ce qu'on te demande |\n|---|---|---|\n| **1. Dictée** | **/70** | **250 à 300 mots**, avec le temps de vérifier l'orthographe des mots |\n| **2. Rédaction BD** | **/30** | Raconter une **planche de bande dessinée** en un texte continu et articulé d'**exactement 6 phrases** |\n\n- ==Tu as **accès à toutes les ressources** (en ligne ou hors ligne, **PC ou tablette, pas le téléphone**).== **Seule contrainte absolue : interdiction de communiquer** (messageries, etc.). Toute fraude met en péril **toute ta session**.\n- Objectif de la dictée : vérifier que tu sais **te poser les bonnes questions** grammaticales et orthographiques, **puis trouver les réponses**.\n\n## Barème (critères détaillés)\n\n- **Dictée /70** : orthographe, syntaxe, ponctuation : ==**−4 points par faute**== ; ponctuation légère : **−2 points par faute**.\n- **BD /30** : **−2 points par faute**, toutes catégories.\n  - **Fond** : cohérence narrative (début, fin, progression), **connecteurs logiques**, articulation et compréhension de l'histoire, sélection pertinente des informations, **absence de redondances**, **reprises anaphoriques** correctes.\n  - **Forme** : syntaxe et grammaire, ponctuation, **registre** adapté, conjugaison, orthographe irréprochable.\n\n## La pondération dans l'UE\n\n- Partie langue = **25 %**, mais ==si tu as **moins de 8/20** en langue, c'est **cette note seule** qui compte pour toute l'UE== (note englobante). Si ≥ 8/20, la critique des sources compte pour **75 %**.\n\n## La méthode du cours : « identifier ses propres faiblesses »\n\n1. **Rédaction régulière** : un texte par semaine.\n2. **Première relecture** : cohérence + erreurs évidentes.\n3. **Identification des doutes** : ==entourer **tous** les mots dont tu n'es pas sûr à 100 %==.\n4. **Vérification systématique** de chaque mot douteux (internet, correcteurs explicatifs).\n5. **Documentation** : consigner les nouvelles règles dans un **carnet de langue**.\n6. **Répétition** du processus.\n\n## Les outils (autorisés pendant l'épreuve)\n\n- **CCDMD** (Québec, gratuit) : tests diagnostiques, fiches, exercices ; **accords.ccdmd.qc.ca** pour les accords. Étape 1 : connaître son niveau ; étape 2 : travailler ses faiblesses.\n- **Orthodidacte**, **Projet Voltaire**, **Antidote** (correcteur avec explications), le MOOC « Renforcer ses compétences orthographiques » (fun-mooc).\n- Références : **Larousse.fr**, **TLFi** (atilf.fr), Bescherelle, Grevisse (*Le Bon Usage*).\n- ==**ChatGPT** : excellent correcteur, mais il **réécrit les phrases** et change le style ou le registre.== Exemple du cours : en 2022, « Le sport m'emmerde vraiment » a été « corrigé » en « Le sport m'ennuie vraiment » : **le sens et le registre ont changé** → faute. Toujours **croiser** avec une source reconnue.\n\n## L'exemple de dictée du cours (juin 2021)\n\n> « Les étudiants et moi, **on n'est pas contents** lorsque… »\n\n- Piège 1 : la **négation** : le « n' » ne s'entend pas → **on n'est**.\n- Piège 2 : l'**accord** : « on » est singulier, mais il désigne « les étudiants et moi » → accord **par le sens** : **contents**.\n- Autres pièges du texte : *Joignons* (joindre), *en termes de*, *tous ses samedis matin*, *ne coûtent pas forcément cher* (cher invariable), *ce niveau-là*, *le bât blesse*, *celles qui se sont posé les bonnes questions* (COD après → invariable), *Qu'en sera-t-il*, *Je prendrai* (futur).",
+     "pointsCles": [
+      "Janvier = exercice dispensatoire de la partie langue : 14/20 pour être dispensé.",
+      "Dictée de 250-300 mots /70 (−4 par faute, −2 ponctuation légère) + récit de BD en exactement 6 phrases /30 (−2 par faute).",
+      "Toutes les ressources sont permises (PC/tablette, pas téléphone) ; seule interdiction : communiquer.",
+      "Méthode : entourer chaque mot douteux, puis le vérifier systématiquement.",
+      "Moins de 8/20 en langue = note englobante pour toute l'UE.",
+      "Se méfier de ChatGPT : il réécrit et change le sens ou le registre."
+     ],
+     "definitions": [
+      {
+       "terme": "Exercice dispensatoire",
+       "def": "Épreuve de janvier qui dispense de l'examen de langue de juin si on obtient au moins 14/20."
+      },
+      {
+       "terme": "Note englobante",
+       "def": "Si la note de langue est inférieure à 8/20, elle vaut pour l'ensemble de l'UE."
+      },
+      {
+       "terme": "Reprise anaphorique",
+       "def": "Reprise d'un élément déjà cité par un pronom ou un autre mot (le chat → le félin, il) ; critère de fond de la BD."
+      },
+      {
+       "terme": "Connecteur logique",
+       "def": "Mot qui articule les phrases (alors, ensuite, finalement…) ; critère de fond de la BD."
+      },
+      {
+       "terme": "CCDMD",
+       "def": "Centre collégial de développement de matériel didactique (Québec) : diagnostics, fiches et exercices gratuits."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:ecri:c1:001",
+       "q": "Quel seuil faut-il atteindre à l'exercice dispensatoire de janvier ?",
+       "r": "14/20."
+      },
+      {
+       "id": "card:ecri:c1:002",
+       "q": "Que se passe-t-il si on a moins de 14/20 en janvier ?",
+       "r": "L'examen de langue de juin devient obligatoire ; en cas d'échec en juin (moins de 10/20), seconde session en août."
+      },
+      {
+       "id": "card:ecri:c1:003",
+       "q": "De quoi se compose l'épreuve de langue ?",
+       "r": "Une dictée de 250 à 300 mots (/70) et la rédaction d'un récit de BD en exactement 6 phrases (/30)."
+      },
+      {
+       "id": "card:ecri:c1:004",
+       "q": "Combien coûte une faute dans la dictée ?",
+       "r": "−4 points (orthographe, syntaxe, ponctuation) ; −2 pour une ponctuation légère."
+      },
+      {
+       "id": "card:ecri:c1:005",
+       "q": "Combien coûte une faute dans la rédaction BD ?",
+       "r": "−2 points, toutes catégories."
+      },
+      {
+       "id": "card:ecri:c1:006",
+       "q": "Quelles ressources sont autorisées pendant l'épreuve ?",
+       "r": "Toutes, en ligne ou hors ligne, sur PC ou tablette (pas de téléphone)."
+      },
+      {
+       "id": "card:ecri:c1:007",
+       "q": "Quelle est la seule contrainte absolue ?",
+       "r": "L'interdiction de communiquer (messageries instantanées, etc.)."
+      },
+      {
+       "id": "card:ecri:c1:008",
+       "q": "Quel est l'objectif de la dictée selon le cours ?",
+       "r": "Vérifier que tu sais te poser les bonnes questions grammaticales et orthographiques, puis trouver les réponses."
+      },
+      {
+       "id": "card:ecri:c1:009",
+       "q": "Quelles sont les 6 étapes de la méthode « identifier ses faiblesses » ?",
+       "r": "Rédiger régulièrement, relire, entourer les mots douteux, vérifier systématiquement, consigner dans un carnet de langue, répéter."
+      },
+      {
+       "id": "card:ecri:c1:010",
+       "q": "Quel est le danger de ChatGPT pour la dictée ?",
+       "r": "Il réécrit les phrases et peut changer le sens ou le registre (« m'emmerde » corrigé en « m'ennuie »)."
+      },
+      {
+       "id": "card:ecri:c1:011",
+       "q": "Quelle part de l'UE pèse la partie langue ?",
+       "r": "25 %, mais si la note est sous 8/20 elle vaut pour toute l'UE."
+      },
+      {
+       "id": "card:ecri:c1:012",
+       "q": "« Les étudiants et moi, on … pas content… » : quelle est la bonne graphie ?",
+       "r": "On n'est pas contents : négation complète et accord par le sens (on = les étudiants et moi)."
+      },
+      {
+       "id": "card:ecri:c1:013",
+       "q": "Quel site du CCDMD est dédié aux accords ?",
+       "r": "accords.ccdmd.qc.ca."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:ecri:c1:001",
+       "q": "Pour être dispensé de l'examen de langue de juin, il faut en janvier :",
+       "choix": [
+        "10/20",
+        "12/20",
+        "14/20",
+        "16/20"
+       ],
+       "bonne": 2,
+       "explication": "Seuil exigeant car c'est un exercice dispensatoire."
+      },
+      {
+       "id": "question:ecri:c1:002",
+       "q": "La dictée compte :",
+       "choix": [
+        "150 mots",
+        "250 à 300 mots",
+        "500 mots",
+        "6 phrases"
+       ],
+       "bonne": 1,
+       "explication": "Elle est notée sur 70."
+      },
+      {
+       "id": "question:ecri:c1:003",
+       "q": "Le récit de BD doit comporter :",
+       "choix": [
+        "5 phrases",
+        "exactement 6 phrases",
+        "au moins 6 phrases",
+        "10 phrases"
+       ],
+       "bonne": 1,
+       "explication": "Exactement 6 phrases, texte continu et articulé."
+      },
+      {
+       "id": "question:ecri:c1:004",
+       "q": "Pendant l'épreuve, il est interdit :",
+       "choix": [
+        "d'utiliser internet",
+        "d'utiliser un dictionnaire",
+        "de communiquer",
+        "d'utiliser Antidote"
+       ],
+       "bonne": 2,
+       "explication": "C'est la seule contrainte absolue."
+      },
+      {
+       "id": "question:ecri:c1:005",
+       "q": "Une faute d'orthographe dans la dictée coûte :",
+       "choix": [
+        "1 point",
+        "2 points",
+        "4 points",
+        "10 points"
+       ],
+       "bonne": 2,
+       "explication": "−4 ; −2 pour une ponctuation légère."
+      },
+      {
+       "id": "question:ecri:c1:006",
+       "q": "« Les étudiants et moi, on … » : quelle forme est correcte ?",
+       "choix": [
+        "on est pas content",
+        "on n'est pas content",
+        "on n'est pas contents",
+        "on est pas contents"
+       ],
+       "bonne": 2,
+       "explication": "Négation complète + accord par le sens."
+      },
+      {
+       "id": "question:ecri:c1:007",
+       "q": "Si la note de langue est de 7/20 :",
+       "choix": [
+        "elle compte pour 25 %",
+        "elle vaut pour toute l'UE",
+        "elle est ignorée",
+        "elle compte pour 75 %"
+       ],
+       "bonne": 1,
+       "explication": "Principe de note englobante sous 8/20."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecri:c1:001",
+       "q": "Explique le déroulement et le barème de l'exercice dispensatoire de janvier.",
+       "r": "Deux épreuves : une dictée de 250-300 mots notée sur 70 (−4 par faute d'orthographe, de syntaxe ou de ponctuation, −2 pour une ponctuation légère) et un récit de BD en exactement 6 phrases noté sur 30 (−2 par faute). Toutes les ressources sont autorisées (PC ou tablette), seule la communication est interdite. Il faut 14/20 pour être dispensé ; sinon, examen obligatoire en juin."
+      },
+      {
+       "id": "exam:ecri:c1:002",
+       "q": "Corrige et justifie : « Les étudiants et moi, on est pas content lorsque les résultats sont catastrophiques. »",
+       "r": "« Les étudiants et moi, on n'est pas contents… » : le « n' » de la négation ne s'entend pas mais doit s'écrire, et « on » désigne ici plusieurs personnes (les étudiants et moi), d'où l'accord par le sens au pluriel."
+      }
+     ],
+     "sources": [
+      {
+       "document": "EE1-2026-2027.pdf",
+       "pages": "diapositives 1 à fin"
+      },
+      {
+       "document": "Descriptif Learn ECRI1118-2026-2027.docx",
+       "pages": "évaluation et validation"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "titre": "Le récit de BD en 6 phrases",
+     "duree": 25,
+     "resume": "## L'objectif\n\n- S'assurer que tu maîtrises ==la **construction d'un texte articulé** avec des phrases **grammaticalement et syntaxiquement correctes**==.\n- Les BD d'examen sont souvent tirées de **Calvin & Hobbes** (Bill Watterson) : le cours conseille de découvrir la série.\n\n## Les consignes\n\n- ==**Exactement 6 phrases.**==\n- **Raconter l'histoire** : ne pas **décrire**, ne pas **légender**, ne pas **ajouter de dialogues**.\n- Imagine que tu l'expliques à **quelqu'un qui ne voit pas les images**.\n- **Articuler** avec des **connecteurs logiques**.\n- **Éviter le passé simple** de préférence (le modèle est au **présent**).\n\n## La préparation : un schéma en 6 étapes (exemple du cours)\n\n| Étape | Dans l'exemple (un chat et un oiseau) |\n|---|---|\n| 1. **Situation initiale** | Un oiseau se moque d'un chat depuis l'extérieur |\n| 2. **Élément perturbateur** | Le chat, distrait, bouscule un vase qui se brise |\n| 3. **Réaction du protagoniste** | Le chat est catastrophé, il craint son maître |\n| 4. **Développement de l'action** | Le chat prend un marqueur, ce qui intrigue l'oiseau |\n| 5. **Coup de théâtre** | Il dessine des pattes d'oiseau pour faire accuser l'oiseau |\n| 6. **Situation finale** | L'oiseau est dépité face à cette ruse |\n\n## Le modèle de texte final (à étudier)\n\n> Au travers d'une porte vitrée, un oiseau fait des grimaces à un chat. Le félin, distrait par ce spectacle, renverse un vase placé sur son chemin, et, ce faisant, le brise. Catastrophé par cette maladresse, il lui faut penser à un stratagème pour se sortir de cette situation et éviter la colère de son maître. Il se saisit alors d'un marqueur et commence à dessiner quelque chose sur le sol. Quelle n'est pas la stupeur du volatile de découvrir que des traces de pattes d'oiseau relient maintenant le vase brisé à la porte vitrée ! Tel est finalement pris qui croyait prendre…\n\n- Ce qui fait la qualité du modèle : **progression narrative claire**, **connecteurs** (*alors*, *maintenant*, *finalement*), **reprises anaphoriques** variées (*un chat* → *le félin* → *il* ; *un oiseau* → *le volatile*), vocabulaire **soutenu mais accessible**, présent de narration.\n\n## Comment c'est noté (/30, −2 par faute)\n\n- **Fond** : cohérence (début, fin, progression), connecteurs, compréhension de l'histoire, **sélection** des informations, **pas de redondances**, **reprises anaphoriques** correctes.\n- **Forme** : syntaxe, grammaire, ponctuation, **registre adapté**, conjugaison, orthographe.\n\n## Astuces tirées des fiches du cours\n\n- Avec seulement 6 phrases, **chaque faute coûte cher** : relis chaque accord (participes passés, accords sujet-verbe éloignés) avec les fiches des chapitres suivants.\n- Évite les mots passe-partout (*être, avoir, faire, dire, il y a*) et les **répétitions** : ce sont des faiblesses de style (chapitre 10).",
+     "pointsCles": [
+      "Exactement 6 phrases, un texte continu et articulé.",
+      "Raconter, pas décrire, légender ni ajouter des dialogues.",
+      "Écrire comme pour quelqu'un qui ne voit pas les images.",
+      "Connecteurs logiques + reprises anaphoriques variées.",
+      "Présent de préférence, éviter le passé simple.",
+      "Schéma : situation initiale, élément perturbateur, réaction, développement, coup de théâtre, situation finale."
+     ],
+     "definitions": [
+      {
+       "terme": "Situation initiale",
+       "def": "Point de départ de l'histoire (première étape du schéma de préparation)."
+      },
+      {
+       "terme": "Élément perturbateur",
+       "def": "Événement qui lance l'action (le vase brisé dans l'exemple)."
+      },
+      {
+       "terme": "Coup de théâtre",
+       "def": "Retournement de situation (le chat fait accuser l'oiseau)."
+      },
+      {
+       "terme": "Calvin & Hobbes",
+       "def": "Série de Bill Watterson dont sont souvent tirées les BD d'examen."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:ecri:c2:001",
+       "q": "Combien de phrases doit compter le récit de BD ?",
+       "r": "Exactement 6."
+      },
+      {
+       "id": "card:ecri:c2:002",
+       "q": "Que ne faut-il pas faire dans le récit de BD ?",
+       "r": "Décrire, légender ou ajouter des dialogues : il faut raconter l'histoire."
+      },
+      {
+       "id": "card:ecri:c2:003",
+       "q": "Quel temps éviter de préférence ?",
+       "r": "Le passé simple."
+      },
+      {
+       "id": "card:ecri:c2:004",
+       "q": "Quelles sont les 6 étapes de préparation proposées ?",
+       "r": "Situation initiale, élément perturbateur, réaction du protagoniste, développement de l'action, coup de théâtre, situation finale."
+      },
+      {
+       "id": "card:ecri:c2:005",
+       "q": "Quels critères de fond sont évalués ?",
+       "r": "Cohérence narrative, connecteurs logiques, compréhension de l'histoire, sélection des informations, absence de redondances, reprises anaphoriques correctes."
+      },
+      {
+       "id": "card:ecri:c2:006",
+       "q": "Quels critères de forme sont évalués ?",
+       "r": "Syntaxe et grammaire, ponctuation, registre adapté, conjugaison, orthographe."
+      },
+      {
+       "id": "card:ecri:c2:007",
+       "q": "De quelle série viennent souvent les BD d'examen ?",
+       "r": "Calvin & Hobbes, de Bill Watterson."
+      },
+      {
+       "id": "card:ecri:c2:008",
+       "q": "Quelles reprises anaphoriques utilise le modèle pour le chat et l'oiseau ?",
+       "r": "Le chat → le félin → il ; l'oiseau → le volatile."
+      },
+      {
+       "id": "card:ecri:c2:009",
+       "q": "Quelle est la dernière phrase du modèle ?",
+       "r": "« Tel est finalement pris qui croyait prendre… »"
+      },
+      {
+       "id": "card:ecri:c2:010",
+       "q": "Combien coûte une faute dans la rédaction BD ?",
+       "r": "2 points."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:ecri:c2:001",
+       "q": "Dans le récit de BD, il faut :",
+       "choix": [
+        "décrire chaque case",
+        "raconter l'histoire",
+        "recopier les bulles",
+        "ajouter des dialogues"
+       ],
+       "bonne": 1,
+       "explication": "Comme pour quelqu'un qui ne voit pas les images."
+      },
+      {
+       "id": "question:ecri:c2:002",
+       "q": "Le modèle du cours est écrit :",
+       "choix": [
+        "au passé simple",
+        "au présent",
+        "au futur",
+        "à l'imparfait"
+       ],
+       "bonne": 1,
+       "explication": "Le cours conseille d'éviter le passé simple."
+      },
+      {
+       "id": "question:ecri:c2:003",
+       "q": "Dans le modèle, « le volatile » reprend :",
+       "choix": [
+        "le chat",
+        "le vase",
+        "l'oiseau",
+        "le maître"
+       ],
+       "bonne": 2,
+       "explication": "C'est une reprise anaphorique."
+      },
+      {
+       "id": "question:ecri:c2:004",
+       "q": "Après la situation initiale vient :",
+       "choix": [
+        "le coup de théâtre",
+        "l'élément perturbateur",
+        "la situation finale",
+        "la morale"
+       ],
+       "bonne": 1,
+       "explication": "Le chat renverse le vase."
+      },
+      {
+       "id": "question:ecri:c2:005",
+       "q": "Une redondance dans le récit est :",
+       "choix": [
+        "un critère de qualité",
+        "un défaut de fond",
+        "obligatoire",
+        "sans importance"
+       ],
+       "bonne": 1,
+       "explication": "« Absence de redondances » fait partie des critères de fond."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecri:c2:001",
+       "q": "Quelles consignes faut-il respecter pour le récit de BD, et comment le prépare-t-on ?",
+       "r": "Exactement 6 phrases formant un texte continu ; raconter l'histoire (ni description, ni légende, ni dialogue) comme à quelqu'un qui ne voit pas les images ; articuler avec des connecteurs logiques ; éviter le passé simple. On prépare en repérant 6 étapes : situation initiale, élément perturbateur, réaction du protagoniste, développement, coup de théâtre, situation finale — une phrase par étape."
+      }
+     ],
+     "sources": [
+      {
+       "document": "EE1-2026-2027.pdf",
+       "pages": "L'exercice de bande dessinée"
+      },
+      {
+       "document": "Descriptif Learn ECRI1118-2026-2027.docx",
+       "pages": "évaluation de la partie langue"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "titre": "Les fautes courantes (la source des dictées)",
+     "duree": 40,
+     "resume": "## Pourquoi ce document est capital\n\n- C'est le **« guide des erreurs courantes »**, présenté comme ==la **source pour la création des dictées**==. En jaune dans l'original : les **fautes impardonnables**.\n- Une dictée « type » contient **17 difficultés** volontairement intégrées :\n  - **3** en *ponctuation / accents / traits d'union* (dont 2 impardonnables) ;\n  - **4** en *orthographe lexicale* (dont 2 impardonnables) ;\n  - **5** en *orthographe grammaticale* (dont 3 impardonnables : 2 homonymes grammaticaux et 1 accord logique) ;\n  - **5** en *conjugaison* (dont 4 impardonnables : 1 inversion sujet-verbe, 2 participes passés, 1 verbe irrégulier courant).\n\n## 1. Ponctuation, accents, traits d'union\n\n| Faute | Correct | Règle |\n|---|---|---|\n| cette ville là | **cette ville-là** | « là » toujours relié par trait d'union |\n| Eux même | **Eux-mêmes** | trait d'union après pronom + accord |\n| non-efficace | **non efficace** | non + adjectif : pas de trait d'union |\n| non prolifération | **non-prolifération** | non + nom : trait d'union |\n| Union Européenne | **Union européenne** | pas de majuscule aux adjectifs |\n| les belges / un jeu Belge | **les Belges / un jeu belge** | majuscule aux habitants |\n| Un Labrador | **un labrador** | races : minuscule |\n| Y a-t'il / Il y a-t-il | **Y a-t-il** | jamais d'apostrophe |\n| Une famille qui ne partage pas…, ne peut être soudée. | sans virgule (ou deux virgules) | ==ne pas séparer le sujet du verbe par une virgule== |\n\n## 2. Orthographe d'usage (« c'est comme ça, il faut le savoir »)\n\n- en soi · en **termes** de · entre **autres** · un, **voire** deux · **davantage** · **M.** (pas Mr) · **s'il** · haut en **couleur** · des photos **couleur** · il n'est pas **près** de · **plus d'un élève songe** · **la plupart ont** cessé\n- le **langage** · une **connexion** · la **parité**, l'**équité** · le **côté**, le **château** · le **héros** · **le** harcèlement (h aspiré) · aucun **souci** · un **dilemme** · **accueil** · on **n'**a pris que… · **d'ores et déjà** · **parmi** · **hormis** · **peu** importe · un **différend** · **d'aucuns pensent** · **soi-disant** · un chiffre d'**affaires** · la date **butoir**\n- une **balade** (promenade) ≠ une **ballade** (chanson) · aux **dépens** de · **entrepreneuriat** · par **jour**, de **jour** en **jour** · **sens** dessus dessous · **plein** de choses · ils **rejoignent** · le **public** · à **pied** · le **balai** · **incluse / exclue** · être **en train** de · par **moments** · **cauchemar** · **maligne** · le **chas** de l'aiguille · **succinct** · **rattrapage** · aller de **pair** · le jour de l'**An** · le **Nouvel An** · **face à face** (mais *un face-à-face*) · **aggraver** · **quotidien**, **maintien** · **au temps pour moi**\n\n## 3. Orthographe grammaticale\n\n- Homonymes à vérifier : **leur/leurs, ça/sa, ces/ses/c'est/s'est, se/ce, a/à, or/hors, du/dû, peut-être/peut être, tout/tous, censé/sensé, quand/quant, auquel/auxquelles…**\n- **fatigant** (adjectif) / **fatiguant** (participe) ; **convaincant** / **convainquant**.\n- **quels qu'ils soient** · **chacune d'elles** · des balles **orange** · des tons **pastel** · **chaque mot** (toujours singulier) · **notamment** · **cent euros** · les **mardis matin** · des **porte-parole(s)** · on est **prêts** · elle coûte **cher** · **prises** de sang à répétition · une **tout** autre action · les plus beaux **possible** · un homme **strict** · **peu en doutaient** · une **demi-heure**.\n\n## 4. Conjugaison\n\n| Faute | Correct | Règle |\n|---|---|---|\n| J'ai demander | **J'ai demandé** | é / er |\n| Les pommes, il les a mangé | **mangées** | PP avec avoir, COD avant |\n| Des pommes, il en a mangées | **mangé** | avec « en » : invariable |\n| Elle est parti | **partie** | PP avec être |\n| Elle s'est lavée les mains | **lavé** | COD après (les mains) |\n| Ils se sont rendus compte / succédés | **rendu compte / succédé** | toujours invariables |\n| J'ai dis · On a réfléchit · J'ai du | **dit · réfléchi · dû** | terminaisons des PP |\n| Il prendit · Il allât demander | **prit · alla** | verbes irréguliers |\n| Ils se sont vus attribuer | **vu** | vu + infinitif |\n| C'est toi qui est | **qui es** | accord sujet-verbe |\n| Il mets · qu'il aie pris | **met · ait** | accord sujet-verbe |\n| Toi que persécutes tes amis | **persécutent** | sujet inversé |\n| L'enfant et la mère ne dormait pas | **dormaient** | plusieurs sujets |\n| Les élèves, hors de vue…, poursuivait | **poursuivaient** | verbe éloigné / incise |\n| S'y ajoutait de légers vertiges | **ajoutaient** | inversion |\n| Manges ta soupe ! | **Mange** | impératif des verbes en -er |\n| les phrases crées | **créées** | |\n| Il cout · Ils sont atteinds | **coud · atteints** | |\n| Elle fût surprise | **fut** | passé simple ≠ subjonctif imparfait |\n| Il sera faire | **saura** | savoir ≠ être |\n| Bien que j'ai | **j'aie** | bien que + subjonctif |\n| prendrai / prendrais | | futur ≠ conditionnel |",
+     "pointsCles": [
+      "Ce document est la source des dictées : apprends-le en priorité.",
+      "Une dictée type cache 17 difficultés : 3 ponctuation, 4 lexique, 5 grammaire, 5 conjugaison.",
+      "Ne jamais séparer le sujet du verbe par une seule virgule.",
+      "Majuscule aux habitants (les Belges), minuscule à l'adjectif (belge).",
+      "Ils se sont rendu compte / succédé : toujours invariable.",
+      "Bien que + subjonctif : bien que j'aie."
+     ],
+     "definitions": [
+      {
+       "terme": "Faute impardonnable",
+       "def": "Faute marquée en jaune dans le document : celles qu'on ne pardonne pas à l'examen."
+      },
+      {
+       "terme": "Accord logique",
+       "def": "Accord commandé par le sens (prises de sang à répétition ; on est prêts)."
+      },
+      {
+       "terme": "Inversion sujet-verbe",
+       "def": "Le sujet est placé après le verbe (S'y ajoutaient de légers vertiges) : piège d'accord."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:ecri:c3:001",
+       "q": "Combien de difficultés une dictée type contient-elle ?",
+       "r": "17 : 3 ponctuation/accents/traits d'union, 4 orthographe lexicale, 5 orthographe grammaticale, 5 conjugaison."
+      },
+      {
+       "id": "card:ecri:c3:002",
+       "q": "« cette ville là » ?",
+       "r": "cette ville-là (« là » toujours relié par un trait d'union)."
+      },
+      {
+       "id": "card:ecri:c3:003",
+       "q": "« non-efficace » ou « non efficace » ?",
+       "r": "non efficace : non + adjectif, pas de trait d'union (mais non-prolifération : non + nom)."
+      },
+      {
+       "id": "card:ecri:c3:004",
+       "q": "« les belges » / « un jeu Belge » ?",
+       "r": "les Belges (habitants : majuscule) / un jeu belge (adjectif : minuscule)."
+      },
+      {
+       "id": "card:ecri:c3:005",
+       "q": "« Y a-t'il » ?",
+       "r": "Y a-t-il : jamais d'apostrophe."
+      },
+      {
+       "id": "card:ecri:c3:006",
+       "q": "« en terme de » ?",
+       "r": "en termes de."
+      },
+      {
+       "id": "card:ecri:c3:007",
+       "q": "« un, voir deux » ?",
+       "r": "un, voire deux."
+      },
+      {
+       "id": "card:ecri:c3:008",
+       "q": "« d'avantage » ?",
+       "r": "davantage."
+      },
+      {
+       "id": "card:ecri:c3:009",
+       "q": "« La plupart a cessé de fumer » ?",
+       "r": "La plupart ont cessé de fumer."
+      },
+      {
+       "id": "card:ecri:c3:010",
+       "q": "« Plus d'un élève songent » ?",
+       "r": "Plus d'un élève songe."
+      },
+      {
+       "id": "card:ecri:c3:011",
+       "q": "« aucun soucis » ?",
+       "r": "aucun souci."
+      },
+      {
+       "id": "card:ecri:c3:012",
+       "q": "« un dilemne » ?",
+       "r": "un dilemme."
+      },
+      {
+       "id": "card:ecri:c3:013",
+       "q": "« dores et déjà » ?",
+       "r": "d'ores et déjà."
+      },
+      {
+       "id": "card:ecri:c3:014",
+       "q": "« soit-disant » ?",
+       "r": "soi-disant."
+      },
+      {
+       "id": "card:ecri:c3:015",
+       "q": "« un chiffre d'affaire » ?",
+       "r": "un chiffre d'affaires."
+      },
+      {
+       "id": "card:ecri:c3:016",
+       "q": "balade ou ballade ?",
+       "r": "balade = promenade ; ballade = chanson."
+      },
+      {
+       "id": "card:ecri:c3:017",
+       "q": "« aux dépends de » ?",
+       "r": "aux dépens de."
+      },
+      {
+       "id": "card:ecri:c3:018",
+       "q": "« sans dessus dessous » ?",
+       "r": "sens dessus dessous."
+      },
+      {
+       "id": "card:ecri:c3:019",
+       "q": "« Être entrain de » ?",
+       "r": "Être en train de."
+      },
+      {
+       "id": "card:ecri:c3:020",
+       "q": "« Autant pour moi » ?",
+       "r": "Au temps pour moi."
+      },
+      {
+       "id": "card:ecri:c3:021",
+       "q": "« des balles oranges » ?",
+       "r": "des balles orange (adjectif de couleur issu d'un nom : invariable)."
+      },
+      {
+       "id": "card:ecri:c3:022",
+       "q": "« cents euros » ?",
+       "r": "cent euros."
+      },
+      {
+       "id": "card:ecri:c3:023",
+       "q": "« Elle coûte chère » ?",
+       "r": "Elle coûte cher (adverbe, invariable)."
+      },
+      {
+       "id": "card:ecri:c3:024",
+       "q": "« une toute autre action » ?",
+       "r": "une tout autre action (tout adverbe, invariable)."
+      },
+      {
+       "id": "card:ecri:c3:025",
+       "q": "« Une demie-heure » ?",
+       "r": "Une demi-heure."
+      },
+      {
+       "id": "card:ecri:c3:026",
+       "q": "« Des pommes, il en a mangées » ?",
+       "r": "Des pommes, il en a mangé (avec « en », pas d'accord)."
+      },
+      {
+       "id": "card:ecri:c3:027",
+       "q": "« Elle s'est lavée les mains » ?",
+       "r": "Elle s'est lavé les mains (COD « les mains » après le verbe)."
+      },
+      {
+       "id": "card:ecri:c3:028",
+       "q": "« Ils se sont rendus compte » ?",
+       "r": "Ils se sont rendu compte (invariable)."
+      },
+      {
+       "id": "card:ecri:c3:029",
+       "q": "« C'est toi qui est » ?",
+       "r": "C'est toi qui es."
+      },
+      {
+       "id": "card:ecri:c3:030",
+       "q": "« Elle fût surprise » ?",
+       "r": "Elle fut surprise (passé simple, pas de subjonctif imparfait)."
+      },
+      {
+       "id": "card:ecri:c3:031",
+       "q": "« Bien que j'ai » ?",
+       "r": "Bien que j'aie (bien que + subjonctif)."
+      },
+      {
+       "id": "card:ecri:c3:032",
+       "q": "« Manges ta soupe ! » ?",
+       "r": "Mange ta soupe ! (impératif des verbes en -er : pas de s)."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:ecri:c3:001",
+       "q": "Quelle graphie est correcte ?",
+       "choix": [
+        "en terme de",
+        "en termes de",
+        "en termes des",
+        "en therme de"
+       ],
+       "bonne": 1,
+       "explication": "Toujours au pluriel."
+      },
+      {
+       "id": "question:ecri:c3:002",
+       "q": "Quelle graphie est correcte ?",
+       "choix": [
+        "d'avantage",
+        "davantage",
+        "d'avantages",
+        "da vantage"
+       ],
+       "bonne": 1,
+       "explication": "En un mot."
+      },
+      {
+       "id": "question:ecri:c3:003",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Ils se sont rendus compte.",
+        "Ils se sont rendu compte.",
+        "Ils se sont rendus comptes.",
+        "Ils ce sont rendu compte."
+       ],
+       "bonne": 1,
+       "explication": "Toujours invariable."
+      },
+      {
+       "id": "question:ecri:c3:004",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Elle s'est lavée les mains.",
+        "Elle s'est lavé les mains.",
+        "Elle c'est lavé les mains.",
+        "Elle s'est lavés les mains."
+       ],
+       "bonne": 1,
+       "explication": "Le COD (les mains) est après le verbe."
+      },
+      {
+       "id": "question:ecri:c3:005",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Bien que j'ai faim.",
+        "Bien que j'aie faim.",
+        "Bien que j'ais faim.",
+        "Bien que j'eus faim."
+       ],
+       "bonne": 1,
+       "explication": "Bien que + subjonctif."
+      },
+      {
+       "id": "question:ecri:c3:006",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "S'y ajoutait de légers vertiges.",
+        "S'y ajoutaient de légers vertiges.",
+        "Si ajoutaient de légers vertiges.",
+        "S'y ajoutait de léger vertiges."
+       ],
+       "bonne": 1,
+       "explication": "Sujet inversé pluriel."
+      },
+      {
+       "id": "question:ecri:c3:007",
+       "q": "Quelle graphie est correcte ?",
+       "choix": [
+        "un jeu Belge",
+        "un jeu belge",
+        "les belges",
+        "l'Union Européenne"
+       ],
+       "bonne": 1,
+       "explication": "Adjectif = minuscule."
+      },
+      {
+       "id": "question:ecri:c3:008",
+       "q": "Quelle graphie est correcte ?",
+       "choix": [
+        "des balles oranges",
+        "des balles orange",
+        "des tons pastels",
+        "chaque mots"
+       ],
+       "bonne": 1,
+       "explication": "Couleur issue d'un nom : invariable."
+      },
+      {
+       "id": "question:ecri:c3:009",
+       "q": "Quelle graphie est correcte ?",
+       "choix": [
+        "Y a-t'il",
+        "Il y a-t-il",
+        "Y a-t-il",
+        "Y-a-t-il"
+       ],
+       "bonne": 2,
+       "explication": "Jamais d'apostrophe."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecri:c3:001",
+       "q": "Corrige les fautes : « Les pommes, il les a mangé. Elle s'est lavée les mains. Ils se sont rendus compte de leur erreur. »",
+       "r": "« Les pommes, il les a mangées » (avoir, COD « les » placé avant → accord) ; « Elle s'est lavé les mains » (COD « les mains » après le verbe → pas d'accord) ; « Ils se sont rendu compte » (toujours invariable)."
+      },
+      {
+       "id": "exam:ecri:c3:002",
+       "q": "Corrige : « Une famille qui ne partage pas ensemble le moment du repas, ne peut être soudée. »",
+       "r": "On supprime la virgule (ou on en met deux autour de la relative) : il ne faut jamais séparer le sujet de son verbe par une seule virgule."
+      },
+      {
+       "id": "exam:ecri:c3:003",
+       "q": "Comment se répartissent les 17 difficultés d'une dictée type ?",
+       "r": "3 en ponctuation/accents/traits d'union (2 impardonnables), 4 en orthographe lexicale (2 impardonnables), 5 en orthographe grammaticale (3 impardonnables : 2 homonymes grammaticaux et 1 accord logique), 5 en conjugaison (4 impardonnables : 1 inversion sujet-verbe, 2 participes passés, 1 verbe irrégulier courant)."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Fautes courantes (document évolutif).docx",
+       "pages": "document complet"
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "titre": "Les signes orthographiques : accents, tréma, trait d'union, majuscule",
+     "duree": 40,
+     "resume": "## Les accents aigu et grave\n\n- Une **syllabe** se termine par une voyelle ou une consonne ; quand deux consonnes se suivent, la coupure les sépare (*col-lè-ge*).\n- ==L'accent ne frappe que le « e » qui **termine une syllabe**== (*é-tu-dier*, mais *es-tu-dian-tin* sans accent).\n- **Aigu** = son [e] fermé (*été*) ; **grave** = son [ɛ] ouvert (*crème*).\n- ==L'accent **grave** frappe la syllabe masculine qui précède une **syllabe féminine** (contenant un e muet) en fin de mot== : *collège*, *mèche*, *fidèle*.\n- L'accent grave frappe aussi les finales en **-ès** : *accès, succès, congrès, abcès, décès, excès, procès, exprès, progrès, cyprès* ; invariables : *après, près, auprès, très*. Exceptions prononcées [ɛs] : *faciès, cacatoès, palmarès, herpès*.\n- L'accent sert à **distinguer des homonymes** : *a / à, ou / où, la / là, des / dès, gré / grès*.\n- Depuis 1990, *évènement* (accent grave) est accepté à côté d'*événement*.\n- Tous les mots en **-ège** prennent un accent grave : *siège, privilège, sacrilège*.\n\n## L'accent circonflexe\n\n- Il signale souvent ==la **disparition d'une lettre**== : *bastir → bâtir, teste → tête, hospital → hôpital, eage → âge, seureté → sûreté*.\n- Il marque une **voyelle longue** (*diplôme, extrême, infâme*) et **distingue des homonymes** (*jeûne/jeune, tâche/tache, mûr/mur, sûr/sur, dû/du, il croît/il croit*).\n- Obligatoire : sur le **i devant t** dans les verbes en **-aître / -oître** (*il naît, il croît*) ; au **subjonctif imparfait** (*qu'il chantât*) ; aux 1re et 2e pers. du pluriel du **passé simple** (*nous chantâmes, vous chantâtes*).\n- Piège : certains mots ont l'accent mais **pas les autres mots de leur famille** : *suprême / suprématie, extrême / extrémité, fantôme / fantomatique, infâme / infamie, diffamation, fameux*.\n- Moyen mnémotechnique : « Le chapeau de la cime est tombé dans l'abîme ; celui du boiteux est tombé dans la boîte. »\n- 1990 : circonflexe **facultatif sur i et u** (*plaît/plait, traître/traitre, assidûment/assidument*) — sauf cas d'ambiguïté (voir chapitre 11).\n\n## Le tréma\n\n- Deux points sur **e, i, u** : il indique que deux voyelles se prononcent **séparément** (*naïf, héroïque, Noël, canoë, Israël*).\n- Sur le i dans *aïeul, glaïeul, faïence*.\n- Finale **-guë** : prononciation [gy] (*ambiguë, aiguë*) ; depuis 1990, le tréma peut aller **sur le u** (*ambigüe, aigüe*) ; aussi *gageüre, argüer*.\n\n## Le trait d'union\n\n- **Obligatoire** :\n  - après **semi, demi, mi, nu** devant le nom : *semi-rigide, demi-heure, mi-jambe, nu-pieds* ;\n  - avec certaines prépositions : *par-dessus, au-dessous, sous-préfet, après-midi, avant-coureur, arrière-plan, entre-deux, sans-gêne* ;\n  - quand le **pronom suit le verbe** : *dit-il, prends-le, crois-moi, allons-y, laisse-le-moi, y a-t-il ?* ;\n  - devant **même** : *lui-même, eux-mêmes* ;\n  - après **non** suivi d'un **nom** : *non-sens, non-violence* ; après **quasi** suivi d'un nom : *quasi-certitude* ;\n  - devant et derrière **ci** et **là** : *ci-joint, ci-contre, là-haut, là-bas, par-là*.\n- **Pas de trait d'union** : expressions avec **tout** (*tout à l'heure, tout de suite, tout à fait, tout de même*) ; **sigles** (*OTAN, UNESCO*) ; après les **préfixes savants** (*anti, archi, auto, bi, co, hyper, inter, micro, multi, post, pré, télé, ultra…*) ; la plupart des composés récents (*film culte, effet papillon*) — certains acceptent les deux (*mot clé / mot-clé*).\n- Les **numéraux** inférieurs à cent sont reliés par un trait d'union, sauf avec « et » (*quatre-vingt-dix, vingt et un*) ; depuis 1990, trait d'union partout (*vingt-et-un, deux-mille-deux-cent-quatre-vingt-dix*).\n- Astuces : *garde* + **adjectif** = sans trait d'union (*garde champêtre, garde forestier*) ; *garde* + nom = trait d'union (*garde-chasse, garde-robe, garde-malade*). **Maître-chien** est le seul composé humain avec *maître* qui prend un trait d'union (*maître nageur, maître chanteur*).\n\n## La majuscule\n\n- **Nom générique** en minuscule, **nom spécifique** en majuscule : *la rue Lepic, l'océan Pacifique, la mer Rouge, le mont Blanc*.\n- Majuscule : noms propres ; **époques et événements historiques** (*l'Antiquité, le Moyen Âge, la Révolution, la Seconde Guerre mondiale*) ; ==**habitants et nationalités** (*les Français, les Belges*)== ; **institutions** (*l'État, le Conseil constitutionnel, le Sénat*) ; **bâtiments officiels uniques** (*le Louvre, le Panthéon*).\n- ==Minuscule : **langues** (*apprendre le chinois*) et **adjectifs de nationalité** (*le drapeau allemand*).==\n- Points cardinaux : majuscule pour une **région** (*la Corée du Nord, les pays de l'Est*), minuscule pour une **orientation** (*vers l'ouest*).\n- *Saint* : majuscule dans les noms de lieu et les fêtes (*Saint-Émilion, la Saint-Valentin*), minuscule pour un label (*un saint-émilion*).\n- Titres d'œuvres : le **premier mot** prend la majuscule ; si c'est un article, aussi le nom (et l'adjectif qui le précède) : *Le Grand Bleu* ; titre-phrase : seul le premier mot ; deux mots coordonnés : les deux (*Le Rouge et le Noir*).\n- Titre de fonction : minuscule (*la présidente de la République*), majuscule dans une adresse ou formule de politesse (*Madame la Présidente*).\n- Homonymes : *l'État* (pouvoir) / *l'état* (situation) ; *la Libération* (1944) / *la libération*.",
+     "pointsCles": [
+      "L'accent ne frappe que le e qui termine une syllabe.",
+      "Accent grave devant une syllabe muette finale : collège, fidèle ; tous les -ège.",
+      "Circonflexe = souvent une lettre disparue (hospital → hôpital).",
+      "Trait d'union : verbe-pronom (dit-il), -même, ci/là, non + nom, demi/mi/semi/nu devant le nom.",
+      "Pas de trait d'union après les préfixes savants ni dans « tout à fait ».",
+      "Majuscule aux habitants (les Belges), minuscule aux langues et adjectifs (le belge, belge)."
+     ],
+     "definitions": [
+      {
+       "terme": "Syllabe féminine",
+       "def": "Syllabe qui contient un e muet (bou-le-ver-se-ment)."
+      },
+      {
+       "terme": "Tréma",
+       "def": "Deux points sur e, i, u indiquant que la voyelle se prononce séparément de la précédente (naïf)."
+      },
+      {
+       "terme": "Préfixe savant",
+       "def": "Préfixe d'origine grecque ou latine (anti, auto, micro, télé…) qui se soude sans trait d'union."
+      },
+      {
+       "terme": "Nom générique / spécifique",
+       "def": "Le générique (rue, mer, mont) prend la minuscule, le spécifique (Lepic, Rouge, Blanc) la majuscule."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:ecri:c4:001",
+       "q": "Quand le e prend-il un accent ?",
+       "r": "Seulement quand il termine une syllabe (é-tu-dier, mais es-tu-diant)."
+      },
+      {
+       "id": "card:ecri:c4:002",
+       "q": "Pourquoi « collège » prend-il un accent grave ?",
+       "r": "Le e précède une syllabe féminine (avec e muet) en fin de mot."
+      },
+      {
+       "id": "card:ecri:c4:003",
+       "q": "Quels mots en -ès se prononcent [ɛs] ?",
+       "r": "Faciès, cacatoès, palmarès, herpès."
+      },
+      {
+       "id": "card:ecri:c4:004",
+       "q": "Quelle lettre a disparu dans « hôpital » ?",
+       "r": "Le s (hospital)."
+      },
+      {
+       "id": "card:ecri:c4:005",
+       "q": "Où le circonflexe est-il obligatoire dans la conjugaison ?",
+       "r": "Sur le i devant t des verbes en -aître/-oître (il naît), au subjonctif imparfait (qu'il chantât), aux 1re et 2e pers. pluriel du passé simple (nous chantâmes)."
+      },
+      {
+       "id": "card:ecri:c4:006",
+       "q": "Suprême / suprématie : quel piège ?",
+       "r": "Le circonflexe n'est pas dans tous les mots de la famille (extrême/extrémité, fantôme/fantomatique, infâme/infamie)."
+      },
+      {
+       "id": "card:ecri:c4:007",
+       "q": "À quoi sert le tréma ?",
+       "r": "À indiquer que deux voyelles se prononcent séparément (naïf, Noël)."
+      },
+      {
+       "id": "card:ecri:c4:008",
+       "q": "Où le tréma peut-il aller depuis 1990 dans « ambiguë » ?",
+       "r": "Sur le u : ambigüe."
+      },
+      {
+       "id": "card:ecri:c4:009",
+       "q": "Trait d'union avec demi ?",
+       "r": "Oui devant le nom : une demi-heure (comme semi, mi, nu)."
+      },
+      {
+       "id": "card:ecri:c4:010",
+       "q": "« tout à fait » prend-il des traits d'union ?",
+       "r": "Non : les expressions avec « tout » n'en prennent pas."
+      },
+      {
+       "id": "card:ecri:c4:011",
+       "q": "non + adjectif / non + nom ?",
+       "r": "Non + nom : trait d'union (non-sens) ; non + adjectif : pas de trait d'union (non efficace)."
+      },
+      {
+       "id": "card:ecri:c4:012",
+       "q": "Les préfixes savants prennent-ils un trait d'union ?",
+       "r": "Non (anti, auto, micro, multi, post, télé, ultra…)."
+      },
+      {
+       "id": "card:ecri:c4:013",
+       "q": "Garde champêtre ou garde-champêtre ?",
+       "r": "Garde champêtre : quand le mot qui suit garde est un adjectif, pas de trait d'union."
+      },
+      {
+       "id": "card:ecri:c4:014",
+       "q": "Quel composé avec « maître » désignant une personne prend un trait d'union ?",
+       "r": "Maître-chien (mais maître nageur, maître chanteur)."
+      },
+      {
+       "id": "card:ecri:c4:015",
+       "q": "Les langues prennent-elles une majuscule ?",
+       "r": "Non : apprendre le chinois."
+      },
+      {
+       "id": "card:ecri:c4:016",
+       "q": "le drapeau Allemand ou allemand ?",
+       "r": "allemand : les adjectifs de nationalité s'écrivent en minuscule."
+      },
+      {
+       "id": "card:ecri:c4:017",
+       "q": "La Corée du Nord / vers l'ouest : pourquoi la différence ?",
+       "r": "Majuscule quand le point cardinal désigne une région, minuscule pour une orientation."
+      },
+      {
+       "id": "card:ecri:c4:018",
+       "q": "la Saint-Valentin / un saint-émilion ?",
+       "r": "Majuscule pour la fête et le lieu, minuscule pour le label (le vin)."
+      },
+      {
+       "id": "card:ecri:c4:019",
+       "q": "Majuscule dans « la présidente de la République » ?",
+       "r": "Non pour la fonction ; oui dans une adresse : Madame la Présidente."
+      },
+      {
+       "id": "card:ecri:c4:020",
+       "q": "Moyen mnémotechnique pour cime/abîme ?",
+       "r": "« Le chapeau de la cime est tombé dans l'abîme. »"
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:ecri:c4:001",
+       "q": "Quel mot est correctement accentué ?",
+       "choix": [
+        "éstudiantin",
+        "collége",
+        "collège",
+        "colège"
+       ],
+       "bonne": 2,
+       "explication": "Accent grave devant une syllabe muette."
+      },
+      {
+       "id": "question:ecri:c4:002",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "nous chantames",
+        "nous chantâmes",
+        "nous chantâmmes",
+        "nous chantamês"
+       ],
+       "bonne": 1,
+       "explication": "Circonflexe obligatoire au passé simple (1re/2e pl.)."
+      },
+      {
+       "id": "question:ecri:c4:003",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "une demie-heure",
+        "une demi heure",
+        "une demi-heure",
+        "une demiheure"
+       ],
+       "bonne": 2,
+       "explication": "Demi devant le nom : invariable + trait d'union."
+      },
+      {
+       "id": "question:ecri:c4:004",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "tout-à-fait",
+        "tout à fait",
+        "tout-à fait",
+        "toutafait"
+       ],
+       "bonne": 1,
+       "explication": "Pas de trait d'union avec « tout »."
+      },
+      {
+       "id": "question:ecri:c4:005",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "le non sens",
+        "le non-sens",
+        "non-efficace",
+        "une quasi certitude"
+       ],
+       "bonne": 1,
+       "explication": "Non + nom = trait d'union (et quasi-certitude)."
+      },
+      {
+       "id": "question:ecri:c4:006",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "parler l'Espagnol",
+        "parler l'espagnol",
+        "les espagnols (habitants)",
+        "le drapeau Espagnol"
+       ],
+       "bonne": 1,
+       "explication": "Les langues en minuscule."
+      },
+      {
+       "id": "question:ecri:c4:007",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "la Corée du nord",
+        "la Corée du Nord",
+        "se diriger vers l'Ouest",
+        "les pays de l'est"
+       ],
+       "bonne": 1,
+       "explication": "Région = majuscule."
+      },
+      {
+       "id": "question:ecri:c4:008",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "garde-champêtre",
+        "garde champêtre",
+        "maître-nageur",
+        "maître chien"
+       ],
+       "bonne": 1,
+       "explication": "Garde + adjectif : sans trait d'union."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecri:c4:001",
+       "q": "Explique les règles du trait d'union avec « non », « demi » et le pronom après le verbe, avec un exemple pour chacune.",
+       "r": "Non + nom : trait d'union (non-violence), non + adjectif : pas de trait d'union (non efficace). Demi, semi, mi, nu devant le nom : trait d'union et invariables (une demi-heure, nu-pieds). Pronom personnel placé derrière le verbe : trait d'union (dit-il, prends-le, allons-y, y a-t-il ?)."
+      },
+      {
+       "id": "exam:ecri:c4:002",
+       "q": "Quand met-on une majuscule à un nom de nationalité, de langue ou de point cardinal ?",
+       "r": "Les habitants et nationalités prennent la majuscule (les Belges) ; les langues (le chinois) et les adjectifs de nationalité (le drapeau allemand) prennent la minuscule. Les points cardinaux prennent la majuscule quand ils désignent une région (la Corée du Nord), la minuscule pour une orientation (vers l'ouest)."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Semaine 1 (fiches mémo : signes orthographiques)",
+       "pages": "C1 accents, C2 circonflexe, C3 tréma, C4 trait d'union, C5 majuscule, trucs et astuces"
+      }
+     ]
+    },
+    {
+     "id": "c5",
+     "titre": "Orthographe lexicale : consonnes doubles, finales des noms, adverbes en -ment",
+     "duree": 40,
+     "resume": "## Le doublement des consonnes : principes\n\n- ==Seules **C, F, L, M, N, P, R, S, T** peuvent doubler== ; **B, D, G** doublent exceptionnellement (*abbé, addition, aggraver*).\n- Seules les consonnes **entre deux voyelles** (intervocaliques) peuvent doubler (*a-pp-arence*).\n- **Après U, pas de doublement** (exception : *uppercut*).\n- **E + une seule consonne** N/M se prononce [e] (*émerveiller, énerver*) ; **E + NN/MM** se prononce [ɑ̃] (*emmener, ennui*).\n- ==Un mot qui commence par **é** n'est **jamais suivi** d'une consonne double== (*éc-, ém-, ét-…*).\n\n## En début de mot\n\n- **C** double après **A** et **O** (*accabler, occasion, occuper*), pas après E et I (exceptions : *ecchymose, ecclésiastique*).\n- **D** : pas de doublement (exceptions : *addition, addiction*).\n- **F** double toujours dans les mots en **af-, ef-, of-** (exceptions : *afin, Afrique*).\n- **G** double seulement devant **L** et **R** (*aggraver, agglomérer, agglutiner*).\n- **L** double après **I** (*illuminer, illogique, illustration*), pas après E et O (exceptions : *ellipse, elle*).\n- **M** double après **I** dans les antonymes (*immoral, immature, imminent*) ; pas après O ; double quand le E se prononce [ɑ̃] (*emmener, emmitoufler*).\n- **N** : après A seulement dans quelques cas (*année, anneau, annexe, annoncer, annuler*) ; après E généralement un seul (exceptions : *ennemi, ennui, ennoblir, enneiger*).\n- Préfixe **in-** : un seul N devant voyelle (*inavouable, inadapté*), ==doublement **inn-/imm-** devant consonne== (*innommable, immobile, immature*).\n- Préfixe privatif **a-** : un seul P (*apathie, apatride, apolitique*).\n- **P** double seulement après A et O (*apparence, opposer, opprimer, opportun*). Mnémotechnique : « Pour l'**ap**iculteur à l'**ap**ogée de sa vie… » (mots en *ap-* à un seul p : *apercevoir, apaiser, apéritif, apologie*).\n- **R** double après A dans quelques cas (*arracher, arriver, arrogant, arroser*), fréquemment après I (*irrégulier*, exceptions : *irascible, ironie*).\n- **T** ne double qu'après **A** (*attirer*).\n- Moyen mnémotechnique « maladies du doublement » : *hémorroïde, hémorragie, diarrhée, ecchymose… J'en ai marre de ces mots compliqués : j'arrête la médecine.*\n- Mathématiques orthographiques : **in + n = inn** (*innombrables*) ; **in + m = imm** (*immodéré*).\n\n## À l'intérieur du mot\n\n- **F** double souvent (*souffler, buffet, bouffon*) mais pas toujours (*rafistoler, cafard, blafard*).\n- **M** ne double pas après **ca** (*camarade*) ; double **toujours** après **co** (*commun, commettre, commémorer*).\n- **R** ne double pas après **di-, de-, se-** (exceptions : *derrière, serrer, serrure*) ; double toujours après **co** (*corriger* ; exceptions : *coriace, coriandre*) ; familles en **rr** : *terre, terreur, terrible, territoire, charrette* (mais *chariot*).\n- **Féminin** : seuls les mots en **-on** et **-en** doublent le N (*chienne, lycéenne, ancienne, mignonne*) ; ceux en **-an, -in, -un** ne doublent pas (*paysanne* est l'exception).\n- Dérivés des mots en **-ion** : doublement (*abstentionnisme, espionnage, exceptionnel*), mais le morphème **-al** le bloque souvent (*traditionnel / traditionaliste, rationnel / rationalité*).\n- ==**Adverbes** : seuls les adjectifs en **-ant / -ent** donnent **-amment / -emment**== (*intelligent → intelligemment, galant → galamment*).\n\n## Les adverbes en -ment (exercice CCDMD)\n\n- -ent → **-emment** : *consciemment, récemment, éminemment, ardemment, différemment, fréquemment, évidemment, patiemment, violemment, insolemment, négligemment*.\n- -ant → **-amment** : *pesamment, bruyamment, obligeamment, constamment, abondamment, plaisamment*.\n- Adjectif en -é / -i / -u : on ajoute -ment au **masculin** : *aisément, passionnément, censément, désespérément, gentiment, étourdiment, impoliment, infiniment, absolument, vraiment, incongrûment*.\n- Pièges : *bref → brièvement*, *traître → traîtreusement*, *abrupt → abruptement*, *troisième → troisièmement*.\n\n## La finale des noms et adjectifs\n\n- Noms **féminins en [e]** : **-ée** (*mêlée, poupée, idée, année, pensée*) ; exceptions : *acné, psyché, clé (clef)*.\n- Féminins en **[te]/[tje]** : **-té / -tié** (*beauté, amitié*) ; exceptions en **-tée** : *dictée, jetée, portée, montée, butée, pâtée* et les noms de **contenu** (*pelletée, assiettée, brouettée*).\n- Masculins en **[waʁ]** : **-oir** (*dortoir, couloir, trottoir, tiroir*) ; exceptions en **-oire** : *laboratoire, observatoire, territoire, auditoire, réfectoire, répertoire, conservatoire, accessoire, pourboire, ivoire, interrogatoire…*\n- Noms en **[œʁ]** : **-eur** (*ampleur, douleur, acteur*) ; exceptions : *beurre, leurre, demeure, heure, heurt*.\n- **[sjɔ̃]** : la grande majorité en **-tion** ; **-sion** après L, N, R (*pension, version, excursion, pulsion*) ; **-ssion** dans dix mots (*confession, discussion, obsession, passion, percussion, concussion, possession, profession, scission, session*) ; puis les familles *-cession, -gression, -pression, -mission*.\n- [œj] s'écrit **-euil** (*deuil, seuil*), mais **-ueil** après c et g (*cercueil, recueil, accueil, orgueil*).\n- **Lettres muettes finales** : trouve-les par un **dérivé** (*plomb → plombage, blanc → blancheur, nid → nidification, sang → sanguin, drap → draper, bruit → bruitage, riz → rizière*) ; homonymes : *banc/bancal, chant/chanter, champ/champêtre, vend/vendre, vent/venteux, faim/famélique, fin/final, crin/crinière*.",
+     "pointsCles": [
+      "Seules C, F, L, M, N, P, R, S, T doublent ; jamais après u ; jamais après é- initial.",
+      "in- + voyelle = un n (inavouable) ; in- + n/m = inn/imm (innombrable, immobile).",
+      "-ant → -amment ; -ent → -emment (évidemment, constamment).",
+      "Féminin en -ée sauf acné, psyché, clé ; -té/-tié sauf dictée, jetée, portée… et les contenus (pelletée).",
+      "Lettre muette finale : chercher un dérivé (plomb → plombage)."
+     ],
+     "definitions": [
+      {
+       "terme": "Consonne intervocalique",
+       "def": "Consonne placée entre deux voyelles : seules celles-ci peuvent doubler."
+      },
+      {
+       "terme": "Préfixe privatif a-",
+       "def": "Préfixe négatif qui ne double pas le p (apolitique, apatride)."
+      },
+      {
+       "terme": "Dérivé",
+       "def": "Mot de la même famille qui révèle la lettre muette (sang → sanguin)."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:ecri:c5:001",
+       "q": "Quelles consonnes peuvent doubler ?",
+       "r": "C, F, L, M, N, P, R, S, T (B, D, G exceptionnellement)."
+      },
+      {
+       "id": "card:ecri:c5:002",
+       "q": "Une consonne double-t-elle après u ?",
+       "r": "Non (exception : uppercut)."
+      },
+      {
+       "id": "card:ecri:c5:003",
+       "q": "Après un é initial, y a-t-il doublement ?",
+       "r": "Jamais (éc-, ém-, ét-…)."
+      },
+      {
+       "id": "card:ecri:c5:004",
+       "q": "in + voyelle / in + consonne ?",
+       "r": "Un seul n devant voyelle (inavouable) ; doublement devant n ou m (innommable, immobile)."
+      },
+      {
+       "id": "card:ecri:c5:005",
+       "q": "apolitique ou appolitique ?",
+       "r": "apolitique : le préfixe privatif a- ne double pas le p."
+      },
+      {
+       "id": "card:ecri:c5:006",
+       "q": "Après quelle syllabe M double-t-il toujours ?",
+       "r": "co- (commun, commettre, commémorer)."
+      },
+      {
+       "id": "card:ecri:c5:007",
+       "q": "Après quelles syllabes R ne double-t-il pas ?",
+       "r": "di-, de-, se- (exceptions : derrière, serrer, serrure)."
+      },
+      {
+       "id": "card:ecri:c5:008",
+       "q": "chienne mais paysanne : quelle règle ?",
+       "r": "Au féminin, -on et -en doublent le n ; -an, -in, -un non (paysanne est une exception)."
+      },
+      {
+       "id": "card:ecri:c5:009",
+       "q": "traditionnel / traditionaliste : pourquoi ?",
+       "r": "Les dérivés de -ion doublent le n, mais le morphème -al bloque souvent le doublement."
+      },
+      {
+       "id": "card:ecri:c5:010",
+       "q": "Adverbe de « évident » ?",
+       "r": "évidemment (-ent → -emment)."
+      },
+      {
+       "id": "card:ecri:c5:011",
+       "q": "Adverbe de « constant » ?",
+       "r": "constamment (-ant → -amment)."
+      },
+      {
+       "id": "card:ecri:c5:012",
+       "q": "Adverbe de « bref » ?",
+       "r": "brièvement."
+      },
+      {
+       "id": "card:ecri:c5:013",
+       "q": "Adverbe de « gentil » ?",
+       "r": "gentiment."
+      },
+      {
+       "id": "card:ecri:c5:014",
+       "q": "Adverbe de « passionné » ?",
+       "r": "passionnément."
+      },
+      {
+       "id": "card:ecri:c5:015",
+       "q": "Noms féminins en [e] sans -ée ?",
+       "r": "acné, psyché, clé (clef)."
+      },
+      {
+       "id": "card:ecri:c5:016",
+       "q": "Noms féminins en -tée ?",
+       "r": "dictée, jetée, portée, montée, butée, pâtée, et les contenus : pelletée, assiettée, brouettée."
+      },
+      {
+       "id": "card:ecri:c5:017",
+       "q": "Noms masculins en [waʁ] : -oir ou -oire ?",
+       "r": "-oir en général (couloir), mais laboratoire, territoire, auditoire, répertoire, accessoire, pourboire, ivoire…"
+      },
+      {
+       "id": "card:ecri:c5:018",
+       "q": "Noms en [œʁ] qui ne s'écrivent pas -eur ?",
+       "r": "beurre, leurre, demeure, heure, heurt."
+      },
+      {
+       "id": "card:ecri:c5:019",
+       "q": "Les dix mots en -ssion ?",
+       "r": "confession, discussion, obsession, passion, percussion, concussion, possession, profession, scission, session."
+      },
+      {
+       "id": "card:ecri:c5:020",
+       "q": "accueil : pourquoi -ueil ?",
+       "r": "Après c et g, [œj] s'écrit -ueil (cercueil, recueil, orgueil)."
+      },
+      {
+       "id": "card:ecri:c5:021",
+       "q": "Comment trouver la lettre muette de « plomb » ?",
+       "r": "Par un dérivé : plombage."
+      },
+      {
+       "id": "card:ecri:c5:022",
+       "q": "Moyen mnémotechnique des consonnes doubles en médecine ?",
+       "r": "« Hémorroïde, hémorragie, diarrhée, ecchymose… j'en ai marre de ces mots compliqués : j'arrête la médecine. »"
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:ecri:c5:001",
+       "q": "Quelle graphie est correcte ?",
+       "choix": [
+        "innavouable",
+        "inavouable",
+        "innavouables",
+        "inavoüable"
+       ],
+       "bonne": 1,
+       "explication": "in + voyelle : un seul n."
+      },
+      {
+       "id": "question:ecri:c5:002",
+       "q": "Quelle graphie est correcte ?",
+       "choix": [
+        "évidamment",
+        "évidemment",
+        "évidement",
+        "évidament"
+       ],
+       "bonne": 1,
+       "explication": "évident → -emment."
+      },
+      {
+       "id": "question:ecri:c5:003",
+       "q": "Quelle graphie est correcte ?",
+       "choix": [
+        "bruyemment",
+        "bruyamment",
+        "bruyament",
+        "bruiamment"
+       ],
+       "bonne": 1,
+       "explication": "bruyant → -amment."
+      },
+      {
+       "id": "question:ecri:c5:004",
+       "q": "Quelle graphie est correcte ?",
+       "choix": [
+        "une dicté",
+        "une dictée",
+        "une dictéé",
+        "une dictè"
+       ],
+       "bonne": 1,
+       "explication": "Exception -tée."
+      },
+      {
+       "id": "question:ecri:c5:005",
+       "q": "Quelle graphie est correcte ?",
+       "choix": [
+        "un couloire",
+        "un couloir",
+        "un territoir",
+        "un laboratoir"
+       ],
+       "bonne": 1,
+       "explication": "Masculin en [waʁ] : -oir en général."
+      },
+      {
+       "id": "question:ecri:c5:006",
+       "q": "Quelle graphie est correcte ?",
+       "choix": [
+        "accueil",
+        "acceuil",
+        "accueuil",
+        "acueil"
+       ],
+       "bonne": 0,
+       "explication": "Après c : -ueil."
+      },
+      {
+       "id": "question:ecri:c5:007",
+       "q": "Quelle graphie est correcte ?",
+       "choix": [
+        "appolitique",
+        "apolitique",
+        "a-politique",
+        "apollitique"
+       ],
+       "bonne": 1,
+       "explication": "Préfixe privatif a-."
+      },
+      {
+       "id": "question:ecri:c5:008",
+       "q": "Quelle graphie est correcte ?",
+       "choix": [
+        "aggraver",
+        "agraver",
+        "agravver",
+        "aggravver"
+       ],
+       "bonne": 0,
+       "explication": "G double devant r."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecri:c5:001",
+       "q": "Comment forme-t-on les adverbes en -ment ? Donne la règle et deux exemples de chaque cas.",
+       "r": "Adjectif en -ant → -amment (constant → constamment, bruyant → bruyamment) ; en -ent → -emment (évident → évidemment, fréquent → fréquemment) ; adjectif en -é, -i, -u → -ment ajouté au masculin (aisé → aisément, vrai → vraiment, absolu → absolument) ; cas particuliers : bref → brièvement, gentil → gentiment."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Semaine 2 (fiches mémo : orthographe lexicale)",
+       "pages": "C1 à C5 et trucs et astuces"
+      },
+      {
+       "document": "Exercices d'orthographe (CCDMD, avec corrigés)",
+       "pages": "Les adverbes en -ment (corrigé)"
+      }
+     ]
+    },
+    {
+     "id": "c6",
+     "titre": "Les accords en genre et en nombre (noms, adjectifs, couleurs, numéraux)",
+     "duree": 45,
+     "resume": "## Genre\n\n- Les règles d'accord concernent les **mots variables non verbaux** : déterminants, noms, adjectifs, pronoms.\n- Un **nom a un genre unique** ; certains homonymes ne se distinguent que par le genre (*un/une manche, un/une moule, un/une poêle*).\n- ==Coordination de deux noms de genres différents → accord au **masculin pluriel**== (*une robe et un veston **neufs***).\n- **Gens** : féminin si l'adjectif est **avant** (*les bonnes gens*), masculin après (*les gens sont déçus*).\n- Mots **féminins** souvent erronés : *une acné, une alcôve, une apothéose, une autoroute, une octave, une orbite, une scolopendre*.\n- Mots **masculins** souvent erronés : ==*un antre, un apogée, un armistice, un astérisque, un augure, un hémisphère, un planisphère, un tentacule*==.\n- Les deux genres : *après-midi, alvéole, effluve, enzyme, météorite, palabre, pamplemousse*.\n- Féminisation : *-eur → -eure* (procureure), *-teur → -teure / -trice* (auteure, autrice), *-deur → -deuse / -drice* (vendeuse, ambassadrice).\n\n## Nombre : les noms\n\n- Pluriel en **-s** en général.\n- ==Sept noms en **-ou** prennent **x** : *bijou, caillou, chou, genou, hibou, joujou, pou*.==\n- Sept noms en **-ail** font **-aux** : *bail, travail, corail, émail, soupirail, vantail, vitrail*.\n- Les noms en **-al** font **-aux** (*cheval → chevaux*), sauf six : *bals, carnavals, chacals, festivals, récitals, régals*.\n- Toujours au pluriel : *alentours, affres, arrhes, condoléances, environs, félicitations, funérailles, honoraires, mœurs, obsèques, pourparlers, ténèbres…*\n- **Noms composés** :\n  - nom + adjectif : les deux s'accordent (*des coffres-forts, des belles-sœurs*) ;\n  - ==**verbe** + nom : le verbe reste **invariable**== (*des tire-bouchons, des pèse-personnes*) ;\n  - adverbe / préposition + nom : seul le nom varie (*des avant-goûts, des à-côtés*) ;\n  - nom + préposition + nom : le **premier** s'accorde (*des chefs-d'œuvre, des arcs-en-ciel*) ;\n  - le **sens** commande souvent (*des chasse-neige* : qui chassent la neige ; *des compte-gouttes*) ; depuis 1990 : *des après-midis, des compte-gouttes*.\n\n## Nombre : les adjectifs\n\n- Adjectifs en **-al** → **-aux** (*égaux, brutaux*) sauf *bancals, banals, fatals, finals, natals, navals*.\n- Adjectifs en -s ou -x : **pas d'ajout** (*mauvais, heureux*) ; *beau, nouveau, jumeau* → **x** ; *hébreu* → **x**.\n- Deux adjectifs composés s'accordent (*sourdes-muettes, aigres-douces*) ; si le premier a un sens **adverbial**, il reste invariable (*des enfants nouveau-nés, des relations haut placées*) — sauf « anciens pluriels » (*des fenêtres grandes ouvertes*).\n- **Préfixe savant** + adjectif : le préfixe est invariable (*franco-marocains, extra-fins*).\n\n## Les adjectifs de couleur\n\n- Couleur simple : accord normal (*une robe verte*).\n- ==Couleur issue d'un **nom** (fruit, plante, pierre…) : **invariable**== (*orange, marron, cerise, ocre, noisette, aubergine, turquoise, chocolat, lilas…*).\n- ==Sauf cinq qui s'accordent : *rose, mauve, pourpre, écarlate, fauve* (le Fautomaton cite aussi *vermeil*).==\n- **Couleurs composées : invariables** (*une veste bleu marine, des chemises vert clair, des yeux gris-bleu, des cravates jaune citron, des murs vert bouteille*).\n\n## Les numéraux\n\n- Les numéraux cardinaux sont **invariables**, sauf **un** (genre : *vingt-et-une pages*), **vingt** et **cent**.\n- ==**Vingt** et **cent** prennent un **s** s'ils sont **multipliés** et **terminent** le nombre== : *quatre-vingts euros*, *deux-cents*, mais *trois-cent-quinze*, *quatre-vingt-dix*. Sens **ordinal** → invariable : *la page quatre-vingt*.\n- **Mille** est invariable ; variante **mil** dans les dates de l'ère chrétienne.\n- Orthographe rectifiée : traits d'union entre tous les éléments (*deux-mille-trois-cent-soixante-et-un*).\n\n## Autres accords en nombre\n\n- **Nu** et **demi** devant le nom : invariables + trait d'union (*nu-pieds, des demi-heures*) ; après le nom : accord (*pieds nus, une heure et demie*).\n- Collectif avec déterminant **défini** → singulier (*La foule des visiteurs se dirigea…*) ; **indéfini** → singulier ou pluriel (*Une nuée d'oiseaux s'envola / s'envolèrent*).\n- *Ni… ni…* : pluriel si les deux noms sont sujets (*Ni l'argent ni la puissance ne nous apportent le bonheur*), singulier s'il y a choix (*…ne sera président*) ; *ni l'un ni l'autre* : libre.\n- Adjectif après deux noms coordonnés : pluriel s'il s'applique aux deux (*un veston et une cravate bleus*), singulier s'il ne vise que le second (*bleue*).\n- Sens **distributif** : *les codes civil et pénal, les dix-huitième et dix-neuvième siècles*.",
+     "pointsCles": [
+      "Masculin + féminin → accord au masculin pluriel.",
+      "bijou, caillou, chou, genou, hibou, joujou, pou → x.",
+      "Couleur issue d'un nom : invariable (orange, marron) sauf rose, mauve, pourpre, écarlate, fauve.",
+      "Couleur composée : invariable (bleu marine, vert clair).",
+      "Vingt et cent : s s'ils sont multipliés et terminent le nombre (quatre-vingts, deux-cents ; trois-cent-quinze).",
+      "Nom composé : le verbe reste invariable (des tire-bouchons)."
+     ],
+     "definitions": [
+      {
+       "terme": "Accord distributif",
+       "def": "Le pluriel du nom se répartit sur plusieurs adjectifs au singulier (les codes civil et pénal)."
+      },
+      {
+       "terme": "Adjectif adverbialisé",
+       "def": "Adjectif employé avec la valeur d'un adverbe, donc invariable (nouveau-nés = nouvellement nés)."
+      },
+      {
+       "terme": "Sens ordinal",
+       "def": "Le numéral indique un rang (page quatre-vingt) : il reste invariable."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:ecri:c6:001",
+       "q": "Une robe et un veston … (neuf) ?",
+       "r": "neufs : accord au masculin pluriel."
+      },
+      {
+       "id": "card:ecri:c6:002",
+       "q": "Les sept noms en -ou qui prennent x ?",
+       "r": "bijou, caillou, chou, genou, hibou, joujou, pou."
+      },
+      {
+       "id": "card:ecri:c6:003",
+       "q": "Les noms en -ail en -aux ?",
+       "r": "bail, travail, corail, émail, soupirail, vantail, vitrail."
+      },
+      {
+       "id": "card:ecri:c6:004",
+       "q": "Les six noms en -al qui prennent s ?",
+       "r": "bal, carnaval, chacal, festival, récital, régal."
+      },
+      {
+       "id": "card:ecri:c6:005",
+       "q": "Les six adjectifs en -al qui prennent s ?",
+       "r": "bancal, banal, fatal, final, natal, naval."
+      },
+      {
+       "id": "card:ecri:c6:006",
+       "q": "Un ou une apogée ?",
+       "r": "Un apogée (masculin)."
+      },
+      {
+       "id": "card:ecri:c6:007",
+       "q": "Un ou une armistice ?",
+       "r": "Un armistice."
+      },
+      {
+       "id": "card:ecri:c6:008",
+       "q": "Un ou une autoroute ?",
+       "r": "Une autoroute."
+      },
+      {
+       "id": "card:ecri:c6:009",
+       "q": "Les bonnes gens / les gens sont déçus : pourquoi ?",
+       "r": "Gens est féminin si l'adjectif est avant, masculin après."
+      },
+      {
+       "id": "card:ecri:c6:010",
+       "q": "des tire-bouchons : pourquoi tire est invariable ?",
+       "r": "Dans un nom composé, le verbe reste invariable."
+      },
+      {
+       "id": "card:ecri:c6:011",
+       "q": "Pluriel de chef-d'œuvre ?",
+       "r": "des chefs-d'œuvre : nom + préposition + nom, le premier s'accorde."
+      },
+      {
+       "id": "card:ecri:c6:012",
+       "q": "des yeux marron ou marrons ?",
+       "r": "marron : couleur issue d'un nom, invariable."
+      },
+      {
+       "id": "card:ecri:c6:013",
+       "q": "Les couleurs issues d'un nom qui s'accordent ?",
+       "r": "rose, mauve, pourpre, écarlate, fauve (et vermeil)."
+      },
+      {
+       "id": "card:ecri:c6:014",
+       "q": "des chemises vert clair ou verts clairs ?",
+       "r": "vert clair : couleur composée, invariable."
+      },
+      {
+       "id": "card:ecri:c6:015",
+       "q": "quatre-vingt euros ou quatre-vingts euros ?",
+       "r": "quatre-vingts : vingt multiplié et en fin de nombre."
+      },
+      {
+       "id": "card:ecri:c6:016",
+       "q": "trois cents quinze pages ?",
+       "r": "trois-cent-quinze : cent n'est pas en fin de nombre."
+      },
+      {
+       "id": "card:ecri:c6:017",
+       "q": "la page quatre-vingts ?",
+       "r": "la page quatre-vingt : sens ordinal, invariable."
+      },
+      {
+       "id": "card:ecri:c6:018",
+       "q": "Mille prend-il un s ?",
+       "r": "Non, jamais (variante mil dans les dates)."
+      },
+      {
+       "id": "card:ecri:c6:019",
+       "q": "des demi-heures / une heure et demie : la règle ?",
+       "r": "Devant le nom : invariable avec trait d'union ; après le nom : accord en genre."
+      },
+      {
+       "id": "card:ecri:c6:020",
+       "q": "La foule des visiteurs se dirigea / se dirigèrent ?",
+       "r": "se dirigea : déterminant défini → singulier."
+      },
+      {
+       "id": "card:ecri:c6:021",
+       "q": "Ni l'argent ni la puissance ne nous (apporter) le bonheur ?",
+       "r": "apportent : les deux noms sont sujets → pluriel."
+      },
+      {
+       "id": "card:ecri:c6:022",
+       "q": "des enfants nouveau-nés : pourquoi nouveau est invariable ?",
+       "r": "Il a un sens adverbial (nouvellement)."
+      },
+      {
+       "id": "card:ecri:c6:023",
+       "q": "des voisins franco-marocains : quelle partie varie ?",
+       "r": "marocains ; le préfixe savant franco- est invariable."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:ecri:c6:001",
+       "q": "Quel pluriel est correct ?",
+       "choix": [
+        "des bijous",
+        "des bijoux",
+        "des bijouxs",
+        "des bijou"
+       ],
+       "bonne": 1,
+       "explication": "Un des sept -ou en x."
+      },
+      {
+       "id": "question:ecri:c6:002",
+       "q": "Quel pluriel est correct ?",
+       "choix": [
+        "des festivaux",
+        "des festivals",
+        "des festivales",
+        "des festivauls"
+       ],
+       "bonne": 1,
+       "explication": "Exception des noms en -al."
+      },
+      {
+       "id": "question:ecri:c6:003",
+       "q": "Quel accord est correct ?",
+       "choix": [
+        "des robes jaunes foncées",
+        "des robes jaune foncé",
+        "des robes jaunes foncé",
+        "des robe jaune foncé"
+       ],
+       "bonne": 1,
+       "explication": "Couleur composée : invariable."
+      },
+      {
+       "id": "question:ecri:c6:004",
+       "q": "Quel accord est correct ?",
+       "choix": [
+        "des eaux turquoises",
+        "des eaux turquoise",
+        "des eaux turquoisent",
+        "des eau turquoise"
+       ],
+       "bonne": 1,
+       "explication": "Couleur issue d'un nom."
+      },
+      {
+       "id": "question:ecri:c6:005",
+       "q": "Quel accord est correct ?",
+       "choix": [
+        "des rubans roses",
+        "des rubans rose",
+        "des ruban roses",
+        "des rubans rosent"
+       ],
+       "bonne": 0,
+       "explication": "Rose fait partie des cinq exceptions."
+      },
+      {
+       "id": "question:ecri:c6:006",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "quatre-vingt euros",
+        "quatre-vingts euros",
+        "quatres-vingts euros",
+        "quatre-vingts-euros"
+       ],
+       "bonne": 1,
+       "explication": "Vingt multiplié en fin de nombre."
+      },
+      {
+       "id": "question:ecri:c6:007",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "des tires-bouchons",
+        "des tire-bouchons",
+        "des tire-bouchon",
+        "des tires-bouchon"
+       ],
+       "bonne": 1,
+       "explication": "Verbe invariable."
+      },
+      {
+       "id": "question:ecri:c6:008",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "un astérisque",
+        "une astérisque",
+        "un astérique",
+        "une astérique"
+       ],
+       "bonne": 0,
+       "explication": "Masculin."
+      },
+      {
+       "id": "question:ecri:c6:009",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "des saveurs aigre-douces",
+        "des saveurs aigres-douces",
+        "des saveurs aigre-douce",
+        "des saveurs aigres-douce"
+       ],
+       "bonne": 1,
+       "explication": "Deux adjectifs sur le même plan : les deux s'accordent."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecri:c6:001",
+       "q": "Explique la règle d'accord des adjectifs de couleur et donne des exemples.",
+       "r": "Une couleur simple s'accorde (une robe verte). Une couleur issue d'un nom (orange, marron, cerise, turquoise…) reste invariable (des balles orange), sauf rose, mauve, pourpre, écarlate et fauve qui s'accordent (des rubans roses). Une couleur composée reste invariable (des chemises vert clair, une veste bleu marine)."
+      },
+      {
+       "id": "exam:ecri:c6:002",
+       "q": "Quand vingt et cent prennent-ils un s ?",
+       "r": "Quand ils sont multipliés et terminent le numéral : quatre-vingts euros, deux-cents ; mais quatre-vingt-dix, trois-cent-quinze. Employés au sens ordinal (la page quatre-vingt), ils restent invariables. Mille ne prend jamais de s."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Semaine 3 (fiches mémo : orthographe grammaticale)",
+       "pages": "C1 accord en genre, C2 accord en nombre, trucs et astuces"
+      },
+      {
+       "document": "Fautomaton - règles d'orthographe (récapitulations et référentiel)",
+       "pages": "accord des adjectifs, adjectifs de couleur, composés, numéraux"
+      }
+     ]
+    },
+    {
+     "id": "c7",
+     "titre": "Les indéfinis et les homonymes grammaticaux",
+     "duree": 40,
+     "resume": "## Tout\n\n- **Déterminant** : s'accorde avec le nom (*tout individu, toute femme*) ou avec l'article qui suit (*tous les élèves, toutes les filles*).\n- **Pronom** : varie et se déplace (*Toutes ne sont pas venues / Elles ne sont pas toutes venues*) ; complément invariable (*Je n'ai pas tout compris*).\n- ==**Adverbe** (= tout à fait) : **invariable** devant un adjectif féminin commençant par une **voyelle ou un h muet** (*une jambe tout écorchée, une famille tout heureuse*), mais il **s'accorde** devant une **consonne ou un h aspiré** (*des voitures toutes neuves, elle est toute honteuse*).==\n- Test du h aspiré : si l'article est **élidé** (*l'herbe*) → h muet ; sinon (*la honte*) → h aspiré.\n- Expressions au singulier : *à tout hasard, en tout cas, en tout genre, en tout lieu, à tout propos* ; au choix : *de tout côté / de tous côtés, à tout moment / à tous moments, de toute sorte / de toutes sortes*.\n- ==**Chaque** est toujours **singulier** (et invariable).==\n\n## Tel, quelque, même\n\n- **Tel** s'accorde avec le nom qu'il détermine (*telle impression*) ; **tel que** s'accorde avec le nom **qui précède** (*des oiseaux communs, tels que la mésange*).\n- **Quelque(s)** : pluriel au sens de **plusieurs** (*quelques fruits*), singulier pour une grande indétermination (*quelque part, quelque repos*). Devant un **adjectif** (*quelque intelligents que soient…*) ou un nombre : **invariable** (adverbe). *Quelques raisons que vous invoquiez* : accord avec le nom.\n- **Quel que** (en deux mots, devant *être*) s'accorde avec le **sujet** : *Quels que soient vos sentiments, Quelle que soit ton opinion*.\n- **Même** : adjectif → accord (*les mêmes causes, eux-mêmes, la sincérité et la probité mêmes*) ; ==adverbe (= aussi, jusqu'à) → invariable et déplaçable== (*Même les innocents furent châtiés*). Parfois, les deux sont possibles selon le sens (*Ces murs même(s) ont des oreilles*).\n\n## a / à\n\n- **a** = verbe avoir : ==on peut le remplacer par **avait**== (*Il a peur → Il avait peur*).\n- **à** = préposition, suivie d'un nom, d'un pronom ou d'un verbe (*une tasse à café, parler à quelqu'un, commencer à comprendre*).\n- Piège : **on a / on n'a** : la négation ne s'entend pas, seul le contexte décide (*On n'a pas faim*).\n\n## ou / où\n\n- **ou** = conjonction, remplaçable par **ou bien** (*noir ou blanc*).\n- **où** = lieu ou temps (*le village où j'habite, la saison où il pleut*) ou interrogation (*Où habitez-vous ?*).\n\n## se / ce, s'est / c'est\n\n- **se** = pronom réfléchi devant un **verbe** (*il se bat, se souvenir*) ; **ce** = déterminant devant un **nom** (remplaçable par *le, un, son* : *ce chien*) ou pronom devant *être* (*ce sera, ce sont*).\n- ==**s'est** est **toujours suivi d'un participe passé**== (*elle s'est perdue, il s'est souvenu*) ; **c'est** (= cela est) est suivi d'un nom, d'un pronom ou d'un adjectif (*c'est ma mère, c'est moi, c'est admirable*) ; *c'est… qui/que* met en relief.\n\n## quoique / quoi que\n\n- **quoique** = **bien que** (*Quoique les magasins soient fermés…*).\n- **quoi que** = quelle que soit la chose que (*Quoi qu'il dise, on ne l'écoute pas*) : le remplacement par *bien que* est **impossible**.\n\n## Exercices CCDMD : réponses à connaître\n\n- *Ma tante, qui **peut être** aussi pénible… se lamentait **qu'elle** ne vivrait pas… **Quant** à notre oncle… comme **ci** ou comme **ça**, du chalet **où** nous irions… il **n'y** connaissait rien, **ni** mon père, qui **s'en** mêlait… **tant** et si bien… C'était **peu** de temps avant Noël, **peut-être** même la veille, **quand**… pour **qu'en** même temps le vent **s'y** brûle… **sa** plainte… **mais** si déroutant… **Qu'en** savons-nous… **dans** une cheminée, c'était **là** toute la question.*\n- *On était une bande d'amis… tous mis **à** l'entendre, **quoique** nous le sentions **plutôt**… le bruit **se** taisait… **Quelquefois**… **quels** qu'ils soient… **Aussitôt** que… **quand** nous nous assoyions… on aurait pu penser **qu'elles** vibraient en harmonie avec **quelques** mots… **Quoi qu'**il en soit… **prêts** à tout envisager… **Ce** que nous avons fait. **Bientôt**… bien **qu'elle** nous ait tourmentés **tant** de fois… **C'est** une fable… ces verbes **ont** disparu… le peu de bruit qu'on **leur** imagine.*",
+     "pointsCles": [
+      "Tout adverbe : invariable devant voyelle ou h muet, accordé devant consonne ou h aspiré (toute honteuse, tout heureuse).",
+      "Chaque : toujours singulier.",
+      "Quoique = bien que ; quoi que = quelle que soit la chose que.",
+      "a = avait ; ou = ou bien ; s'est + participe passé.",
+      "Quel que + être : accord avec le sujet (quelles que soient).",
+      "Même adverbe (= aussi) : invariable."
+     ],
+     "definitions": [
+      {
+       "terme": "Indéfini",
+       "def": "Classe de déterminants et pronoms (tout, chaque, plusieurs, quelque, même…)."
+      },
+      {
+       "terme": "Homonymes",
+       "def": "Mots qui se prononcent de la même façon mais s'écrivent différemment (vin, vingt, vain…)."
+      },
+      {
+       "terme": "H aspiré",
+       "def": "H devant lequel on ne fait ni élision ni liaison (la honte) ; s'oppose au h muet (l'herbe)."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:ecri:c7:001",
+       "q": "Une famille tout heureuse ou toute heureuse ?",
+       "r": "tout heureuse : h muet, tout adverbe invariable."
+      },
+      {
+       "id": "card:ecri:c7:002",
+       "q": "Elle est tout honteuse ou toute honteuse ?",
+       "r": "toute honteuse : h aspiré, tout s'accorde."
+      },
+      {
+       "id": "card:ecri:c7:003",
+       "q": "Des voitures tout neuves ou toutes neuves ?",
+       "r": "toutes neuves : devant consonne, tout s'accorde."
+      },
+      {
+       "id": "card:ecri:c7:004",
+       "q": "Comment tester un h aspiré ?",
+       "r": "Si l'article est élidé (l'herbe), h muet ; sinon (la honte), h aspiré."
+      },
+      {
+       "id": "card:ecri:c7:005",
+       "q": "Chaque peut-il être au pluriel ?",
+       "r": "Non, chaque est toujours singulier."
+      },
+      {
+       "id": "card:ecri:c7:006",
+       "q": "Des oiseaux communs, tel(s) que la mésange ?",
+       "r": "tels que : tel que s'accorde avec le nom qui précède."
+      },
+      {
+       "id": "card:ecri:c7:007",
+       "q": "Quel(le)s que soient vos sentiments ?",
+       "r": "Quels que soient : accord avec le sujet (sentiments)."
+      },
+      {
+       "id": "card:ecri:c7:008",
+       "q": "Quoique ou quoi que : le test ?",
+       "r": "Si on peut remplacer par « bien que », c'est quoique ; sinon, quoi que."
+      },
+      {
+       "id": "card:ecri:c7:009",
+       "q": "Quoi qu'il en soit : pourquoi en deux mots ?",
+       "r": "On ne peut pas dire « bien qu'il en soit »."
+      },
+      {
+       "id": "card:ecri:c7:010",
+       "q": "a ou à : le test ?",
+       "r": "Remplacer par « avait » : si c'est possible, c'est a."
+      },
+      {
+       "id": "card:ecri:c7:011",
+       "q": "ou ou où : le test ?",
+       "r": "Remplacer par « ou bien » : si c'est possible, ou sans accent."
+      },
+      {
+       "id": "card:ecri:c7:012",
+       "q": "se ou ce ?",
+       "r": "se devant un verbe (pronom réfléchi) ; ce devant un nom (remplaçable par le/un/son) ou devant être."
+      },
+      {
+       "id": "card:ecri:c7:013",
+       "q": "s'est ou c'est ?",
+       "r": "s'est est toujours suivi d'un participe passé ; c'est (= cela est) d'un nom, pronom ou adjectif."
+      },
+      {
+       "id": "card:ecri:c7:014",
+       "q": "Même les innocents furent châtiés : même varie-t-il ?",
+       "r": "Non, c'est un adverbe (= aussi), invariable."
+      },
+      {
+       "id": "card:ecri:c7:015",
+       "q": "eux-même ou eux-mêmes ?",
+       "r": "eux-mêmes : adjectif, accord avec le pronom."
+      },
+      {
+       "id": "card:ecri:c7:016",
+       "q": "Quelque intelligents que soient ces élèves : pourquoi quelque est invariable ?",
+       "r": "Devant un adjectif, il est adverbe."
+      },
+      {
+       "id": "card:ecri:c7:017",
+       "q": "à tout hasard ou à tous hasards ?",
+       "r": "à tout hasard (toujours au singulier)."
+      },
+      {
+       "id": "card:ecri:c7:018",
+       "q": "On a ou on n'a pas faim ?",
+       "r": "On n'a pas faim : la négation ne s'entend pas mais doit s'écrire."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:ecri:c7:001",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Elle est tout honteuse.",
+        "Elle est toute honteuse.",
+        "Elle est toutes honteuse.",
+        "Elle est tous honteuse."
+       ],
+       "bonne": 1,
+       "explication": "H aspiré : accord."
+      },
+      {
+       "id": "question:ecri:c7:002",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Une famille toute heureuse.",
+        "Une famille tout heureuse.",
+        "Une famille tous heureuse.",
+        "Une famille tout heureux."
+       ],
+       "bonne": 1,
+       "explication": "H muet : invariable."
+      },
+      {
+       "id": "question:ecri:c7:003",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Quoiqu'il en soit, …",
+        "Quoi qu'il en soit, …",
+        "Quoi-qu'il en soit, …",
+        "Quoique il en soit, …"
+       ],
+       "bonne": 1,
+       "explication": "Impossible de remplacer par « bien que »."
+      },
+      {
+       "id": "question:ecri:c7:004",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Quelque soient vos raisons",
+        "Quelles que soient vos raisons",
+        "Quels que soient vos raisons",
+        "Quelques soient vos raisons"
+       ],
+       "bonne": 1,
+       "explication": "Accord avec le sujet raisons (féminin pluriel)."
+      },
+      {
+       "id": "question:ecri:c7:005",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Elle c'est perdue.",
+        "Elle s'est perdue.",
+        "Elle ses perdue.",
+        "Elle sait perdue."
+       ],
+       "bonne": 1,
+       "explication": "s'est + participe passé."
+      },
+      {
+       "id": "question:ecri:c7:006",
+       "q": "« … savons-nous en somme ? » (texte CCDMD)",
+       "choix": [
+        "Quand",
+        "Quant",
+        "Qu'en",
+        "Camp"
+       ],
+       "bonne": 2,
+       "explication": "Que savons-nous de cela → qu'en."
+      },
+      {
+       "id": "question:ecri:c7:007",
+       "q": "« … à notre oncle, il ne parlait que du chalet »",
+       "choix": [
+        "Quand",
+        "Quant",
+        "Qu'en",
+        "Qu'an"
+       ],
+       "bonne": 1,
+       "explication": "Quant à = en ce qui concerne."
+      },
+      {
+       "id": "question:ecri:c7:008",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "chaques élèves",
+        "chaque élève",
+        "chaque élèves",
+        "chaques élève"
+       ],
+       "bonne": 1,
+       "explication": "Chaque est toujours singulier."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecri:c7:001",
+       "q": "Explique l'accord de « tout » devant un adjectif féminin, avec des exemples.",
+       "r": "Tout adverbe (= tout à fait) est invariable devant un adjectif féminin commençant par une voyelle ou un h muet (une jambe tout écorchée, une famille tout heureuse), mais il s'accorde devant une consonne ou un h aspiré (des voitures toutes neuves, elle est toute honteuse). Test du h aspiré : l'article n'est pas élidé (la honte)."
+      },
+      {
+       "id": "exam:ecri:c7:002",
+       "q": "Comment distinguer quoique / quoi que et quel que / quelque ?",
+       "r": "Quoique peut être remplacé par « bien que » (quoique les magasins soient fermés) ; sinon on écrit quoi que (quoi qu'il dise). Quel que, devant le verbe être, s'accorde avec le sujet (quelles que soient vos raisons) ; quelque devant un nom s'accorde avec lui (quelques raisons que vous invoquiez) et devant un adjectif reste invariable (quelque intelligents que soient ces élèves)."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Semaine 3 (fiches mémo : orthographe grammaticale)",
+       "pages": "C3 indéfinis, C4 a/à, se/ce, ou/où, C5 quoique/quoi que, trucs et astuces"
+      },
+      {
+       "document": "Exercices de grammaire (CCDMD, avec corrigés)",
+       "pages": "Homophones, récapitulations 3 et 5 (corrigés)"
+      }
+     ]
+    },
+    {
+     "id": "c8",
+     "titre": "La conjugaison : groupes, 3e groupe, conditionnel, subjonctif, accord du verbe",
+     "duree": 40,
+     "resume": "## Les trois groupes\n\n- **1er groupe** : infinitif en **-er** (*parler, chanter*) — sauf **aller** (3e groupe). Présent régulier : *-e, -es, -e, -ons, -ez, -ent*.\n- **2e groupe** : infinitif en **-ir** et participe présent en **-issant** (*finir/finissant, vieillir, agir*). Présent : *-is, -is, -it, -issons, -issez, -issent*.\n- **3e groupe** : plusieurs infinitifs (*croire, cuire, partir, plaire, rendre, choir, joindre, naître, absoudre*).\n- **Être** et **avoir** ne sont dans aucun groupe.\n\n## Les pièges du 1er groupe\n\n- **-yer** : ==le **i** apparaît aux 1re et 2e pers. du pluriel de l'**imparfait**== (*nous payions, vous payiez, nous envoyions*) ; ne pas confondre *il envoie, il ennuie* avec *il voit, il fuit*.\n- **-eler / -eter** : *appeler, jeter* (et composés) **doublent** la consonne devant e muet (*il appelle, il jette*) ; les autres prennent un **accent grave** (*il décèle, il harcèle, il achète, il martèle*). Les fiches citent aussi *il chancelle, il épelle, il décachette, il étiquette* (doublement).\n- **Créer** garde *cré-* partout : *il crée, je créerai, vous créeriez, elle a été créée*.\n\n## Le 3e groupe\n\n- Terminaisons *-s, -s, -t* comme le 2e groupe (*je dors, tu dors, il dort*), ou *-e, -es, -e* comme le 1er (*je couvre*).\n- ==**pouvoir, vouloir, valoir** → **-x**== : *je peux, tu peux, je veux, je vaux*.\n- **-indre** et **-soudre** perdent le d : *je peins, il peint, je résous, il résout*.\n- Les autres **-dre gardent le d** : ==*il prend, il coud, il pend*== (pas de t).\n- Consonne finale : *je convaincs, il convainc ; je romps, il rompt ; je mets, il met ; je bats, il bat*.\n- **Asseoir** a deux conjugaisons (*je m'assieds / je m'assois*) ; **pouvoir** : *je peux / je puis, puis-je ?* ; **aller** alterne trois radicaux (*je vais, nous allons, j'irai*).\n- Changement de radical : *je peux / nous pouvons, je veux / nous voulons, je meus / nous mouvons, je résous / nous résolvons*.\n\n## Le conditionnel\n\n- Forme en **-rais** : morphème du futur **r** + terminaisons de l'imparfait (*-ais, -ais, -ait, -ions, -iez, -aient*).\n- Emplois : **politesse / atténuation** (*Je souhaiterais vous voir, Pourriez-vous…*) ; **hypothèse** : ==*Si* + **imparfait** → **conditionnel**== (*Si j'étais plus courageux, je réviserais mon Bescherelle*) ; jamais *si j'aurais*.\n- ==Ne pas confondre **futur** *je souhaiterai* et **conditionnel** *je souhaiterais*== (truc : remplacer par *nous* : *nous souhaiterons / nous souhaiterions*).\n\n## Le subjonctif\n\n- Toujours précédé de **que** ; terminaisons *-e, -es, -e, -ions, -iez, -ent*.\n- **Obligatoire** après : *il est important / nécessaire / préférable / essentiel / impossible / juste que* ; *vouloir, souhaiter, ordonner, craindre, douter que* ; les négations *ne pas penser / ne pas croire / n'être pas certain que* ; *afin que, bien que, quoi que*.\n- Le **i** des 1re et 2e pers. du pluriel est écrit même s'il ne s'entend pas : *que nous payions, que vous appréciiez, que vous cueilliez, que nous fuyions*.\n- Radical en voyelle : *que tu conclues, que je rie*.\n- Radicaux qui changent : *que je veuille, que je puisse, que je sache, que je haïsse, que j'aille, que je vaille*.\n- ==Pas de i dans être et avoir : *que nous ayons, que vous ayez, que nous soyons, que vous soyez*.==\n\n## L'accord sujet-verbe (exercices CCDMD)\n\n- *C'est toi qui **représentes*** ; *c'est moi qui **occuperai*** ; *C'était moi qui **faisais*** (accord avec l'antécédent du qui).\n- **Sujet inversé** : *Voici ce que **réclament** les joueurs* ; *les clients que m'**amène** Marcel* ; *le poste que **revendiquaient** mes adversaires* ; *Et maintenant **commence** le récital*.\n- *Paul et toi **hésitez*** ; *toi et moi **sommes*** ; *vous et vos enfants **pouviez*** ; *Mes deux frères et moi **partagions***.\n- **On** : verbe au singulier (*on hésite*), mais l'attribut peut être au pluriel (*on était tous très chargés*).\n- *Sarven, comme tous ses amis, **porte*** (le complément entre virgules ne compte pas).",
+     "pointsCles": [
+      "Si + imparfait → conditionnel (jamais « si j'aurais »).",
+      "Futur -rai ≠ conditionnel -rais : tester avec « nous ».",
+      "pouvoir, vouloir, valoir : je peux, je veux, je vaux.",
+      "Les verbes en -dre gardent le d (il prend, il coud) sauf -indre/-soudre (il peint, il résout).",
+      "Subjonctif : que nous ayons / soyons sans i ; que nous payions avec i.",
+      "C'est toi qui es / représentes : accord avec l'antécédent de qui."
+     ],
+     "definitions": [
+      {
+       "terme": "Radical / terminaison",
+       "def": "Le radical porte le sens (chant-), la terminaison la personne et le temps (-ons)."
+      },
+      {
+       "terme": "Conditionnel de politesse",
+       "def": "Emploi du conditionnel pour atténuer une demande (je voudrais, pourriez-vous)."
+      },
+      {
+       "terme": "Proposition complétive",
+       "def": "Subordonnée introduite par que, complément d'un verbe (je veux que…), qui impose souvent le subjonctif."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:ecri:c8:001",
+       "q": "Quel verbe en -er n'est pas du 1er groupe ?",
+       "r": "Aller (3e groupe)."
+      },
+      {
+       "id": "card:ecri:c8:002",
+       "q": "Comment reconnaît-on le 2e groupe ?",
+       "r": "Infinitif en -ir et participe présent en -issant (finir, finissant)."
+      },
+      {
+       "id": "card:ecri:c8:003",
+       "q": "nous payons / nous payions : quelle différence ?",
+       "r": "Présent / imparfait : le i des verbes en -yer apparaît à l'imparfait (nous payions, vous payiez)."
+      },
+      {
+       "id": "card:ecri:c8:004",
+       "q": "il appelle / il achète : pourquoi pas la même chose ?",
+       "r": "Appeler et jeter doublent la consonne ; les autres verbes en -eler/-eter prennent un accent grave."
+      },
+      {
+       "id": "card:ecri:c8:005",
+       "q": "Futur de créer, 1re pers. ?",
+       "r": "je créerai."
+      },
+      {
+       "id": "card:ecri:c8:006",
+       "q": "je peus ou je peux ?",
+       "r": "je peux (pouvoir, vouloir, valoir : -x)."
+      },
+      {
+       "id": "card:ecri:c8:007",
+       "q": "il peind ou il peint ?",
+       "r": "il peint (les -indre perdent le d)."
+      },
+      {
+       "id": "card:ecri:c8:008",
+       "q": "il prent ou il prend ?",
+       "r": "il prend (les autres -dre gardent le d)."
+      },
+      {
+       "id": "card:ecri:c8:009",
+       "q": "il coud ou il coût ?",
+       "r": "il coud."
+      },
+      {
+       "id": "card:ecri:c8:010",
+       "q": "il convaint ou il convainc ?",
+       "r": "il convainc."
+      },
+      {
+       "id": "card:ecri:c8:011",
+       "q": "Comment forme-t-on le conditionnel présent ?",
+       "r": "r du futur + terminaisons de l'imparfait : je chanterais."
+      },
+      {
+       "id": "card:ecri:c8:012",
+       "q": "Si j'aurais su : correct ?",
+       "r": "Non : si + imparfait (ou plus-que-parfait) : si j'avais su."
+      },
+      {
+       "id": "card:ecri:c8:013",
+       "q": "je souhaiterai ou je souhaiterais vous voir (politesse) ?",
+       "r": "je souhaiterais (conditionnel)."
+      },
+      {
+       "id": "card:ecri:c8:014",
+       "q": "Il est important que tu (venir) ?",
+       "r": "viennes (subjonctif obligatoire)."
+      },
+      {
+       "id": "card:ecri:c8:015",
+       "q": "que nous ayions ou que nous ayons ?",
+       "r": "que nous ayons (pas de i pour être et avoir)."
+      },
+      {
+       "id": "card:ecri:c8:016",
+       "q": "que vous appréciez ou appréciiez ?",
+       "r": "que vous appréciiez (le i du subjonctif est écrit)."
+      },
+      {
+       "id": "card:ecri:c8:017",
+       "q": "Subjonctif de savoir, 1re pers. ?",
+       "r": "que je sache."
+      },
+      {
+       "id": "card:ecri:c8:018",
+       "q": "C'est toi qui (représenter) ?",
+       "r": "C'est toi qui représentes."
+      },
+      {
+       "id": "card:ecri:c8:019",
+       "q": "Voici ce que (réclamer) les joueurs ?",
+       "r": "réclament : sujet inversé « les joueurs »."
+      },
+      {
+       "id": "card:ecri:c8:020",
+       "q": "Paul et toi (hésiter) ?",
+       "r": "hésitez (toi + autre = vous)."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:ecri:c8:001",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "il prent",
+        "il prend",
+        "il prends",
+        "il prand"
+       ],
+       "bonne": 1,
+       "explication": "Les -dre gardent le d."
+      },
+      {
+       "id": "question:ecri:c8:002",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "il résoud",
+        "il résout",
+        "il résous",
+        "il résoût"
+       ],
+       "bonne": 1,
+       "explication": "Les -soudre perdent le d."
+      },
+      {
+       "id": "question:ecri:c8:003",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "Si j'aurais su, …",
+        "Si j'avais su, …",
+        "Si j'aurai su, …",
+        "Si j'eusse su, …"
+       ],
+       "bonne": 1,
+       "explication": "Si + imparfait / plus-que-parfait."
+      },
+      {
+       "id": "question:ecri:c8:004",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "que nous ayions",
+        "que nous ayons",
+        "que nous aillons",
+        "que nous ayont"
+       ],
+       "bonne": 1,
+       "explication": "Pas de i dans avoir."
+      },
+      {
+       "id": "question:ecri:c8:005",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "nous payons (imparfait)",
+        "nous payions (imparfait)",
+        "nous paions (imparfait)",
+        "nous payâmes (imparfait)"
+       ],
+       "bonne": 1,
+       "explication": "-yer : i à l'imparfait."
+      },
+      {
+       "id": "question:ecri:c8:006",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "C'est toi qui est venu.",
+        "C'est toi qui es venu.",
+        "C'est toi qui ai venu.",
+        "C'est toi qui et venu."
+       ],
+       "bonne": 1,
+       "explication": "Accord avec toi."
+      },
+      {
+       "id": "question:ecri:c8:007",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "je peus",
+        "je peux",
+        "je peut",
+        "je peu"
+       ],
+       "bonne": 1,
+       "explication": "-x."
+      },
+      {
+       "id": "question:ecri:c8:008",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "il harcelle",
+        "il harcèle",
+        "il harcéle",
+        "il harcêle"
+       ],
+       "bonne": 1,
+       "explication": "Accent grave pour les autres -eler."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecri:c8:001",
+       "q": "Comment distinguer le futur du conditionnel présent, et quand emploie-t-on le conditionnel ?",
+       "r": "Le conditionnel = r du futur + terminaisons de l'imparfait (je souhaiterais) ; le futur se termine par -rai (je souhaiterai). Astuce : passer à « nous » (souhaiterons / souhaiterions). Le conditionnel sert à la politesse ou à l'atténuation (je souhaiterais vous voir, pourriez-vous) et à l'hypothèse après si + imparfait (si j'étais plus courageux, je réviserais) ; jamais de conditionnel après si."
+      },
+      {
+       "id": "exam:ecri:c8:002",
+       "q": "Cite quatre cas où le subjonctif est obligatoire et deux pièges d'orthographe.",
+       "r": "Après un verbe impersonnel (il est important que), après une complétive de volonté ou de crainte (vouloir, souhaiter, craindre que), après certaines négations (ne pas penser que), après certaines subordonnées (afin que, bien que, quoi que). Pièges : le i des 1re et 2e pers. du pluriel s'écrit même s'il ne s'entend pas (que nous payions, que vous appréciiez), mais il est exclu pour être et avoir (que nous ayons, que nous soyons)."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Semaine 4 (fiches mémo : conjugaison)",
+       "pages": "C1 trois groupes, C2 3e groupe, C3 conditionnel, C4 subjonctif"
+      },
+      {
+       "document": "Exercices de grammaire (CCDMD, avec corrigés)",
+       "pages": "Accord du verbe (corrigé)"
+      }
+     ]
+    },
+    {
+     "id": "c9",
+     "titre": "Le participe passé : terminaisons et accord",
+     "duree": 45,
+     "resume": "## Terminaisons\n\n- 1er groupe : **-é** (*chanté, parlé, envoyé*) ; 2e groupe : **-i** (*fini, grandi, pâli*) ; 3e groupe : voyelle (*senti, bu*) ou consonne (*acquis, craint, ouvert*).\n- ==Truc : **mettre le participe au féminin** pour entendre la consonne finale== : *craint → crainte, acquis → acquise, voulu → voulue* ; *dit* (une chose dite), *mis*, *pris*.\n- ==**-é ou -er** ? Remplace par un verbe du 3e groupe== (*craindre / craint*) : si tu entends l'infinitif, c'est -er (*J'ai tout lieu de redouter → craindre*) ; sinon -é (*Redoutée → Crainte*).\n- Le participe passé employé comme adjectif s'accorde comme un adjectif (*un joueur accompli*).\n\n## Les règles d'accord (fiche mémo S4-C6)\n\n| Cas | Règle | Exemple |\n|---|---|---|\n| Avec **être** | ==accord avec le **sujet**== | *Elle est parti**e**. Ils sont mort**s** au combat.* |\n| Avec **avoir**, COD **avant** | ==accord avec le **COD**== | *Ces voitures, ils les ont conduit**es**.* |\n| Avec **avoir**, COD après ou pas de COD | invariable | *Il a conduit ces voitures. Elles ont chanté.* |\n| Avec avoir, **COI** avant | jamais d'accord | *Des solutions auxquelles j'ai pensé.* |\n| **Essentiellement pronominal** (s'évanouir, s'enfuir, se souvenir, s'absenter) | accord avec le **sujet** | *Elles se sont enfui**es**. Ils se sont souvenu**s**.* |\n| Pronominal, **se = COD** | accord avec se | *Ils se sont vu**s** dans la glace. Les chats se sont battu**s**.* |\n| Pronominal, **se = COI** et COD **après** | invariable | *Elle s'est **lavé** les mains.* |\n\n## Les cas des exercices CCDMD\n\n- **COD avant** (pronom *l', les, que, m'*) → accord : *le croquis que vous m'aviez remis*, *je l'ai trouvé*, *Le conseil que vous m'aviez donné*.\n- *Isabelle a perdu beaucoup de **temps*** (COD après) ; *Quand vous avez parlé de cette question* (pas de COD) → invariable.\n- Occasionnellement pronominaux, **COD après** → invariable : *Hélène s'est fabriqué **un étui*** ; *Julie s'est apporté du travail* ; *les invités se sont cueilli quelques pommes* ; *Ils se sont raconté des histoires* ; *Mes parents se sont construit un chalet* ; *Les partisans se sont arraché les derniers billets*.\n- **Pas de COD** → invariable : *Ces promoteurs se sont **nui*** ; *ils se sont **parlé*** (on parle *à* quelqu'un).\n- **COD avant** : *Voici la maison que mes voisins se sont **achetée*** ; *André et Isabelle se sont **attendus*** (se = COD).\n- Essentiellement pronominaux : *ils se sont **évanouis***, *Hélène s'est **absentée***.\n- Avec être : *Ces spécimens lui ont été **envoyés***, *les parcs sont **envahis***, *Cela vous est-il déjà **arrivé***.\n- Fautes courantes : *Ils se sont **succédé*** (invariable), *Ils se sont **vu** attribuer* (vu + infinitif), *Des pommes, il en a **mangé*** (avec en : pas d'accord).\n- Nouvelle orthographe : *laissé* + infinitif est invariable (*je les ai **laissé** partir*), comme *fait*.\n\n## La méthode du Fautomaton (Van Raemdonck) en 5 étapes\n\n1. Trouver le **support** : « **Qui / qu'est-ce qui est** + participe ? » ; pas de réponse → pas d'accord.\n2. Le support est-il **devant** (→ étape 4) ou **derrière** (→ étape 3) ?\n3. Participe seul, avec **être** ou verbe essentiellement pronominal → étape 4 ; avec **avoir** ou pronominal analysable → **pas d'accord**.\n4. Vérifier les facteurs qui **bloquent** l'accord (pronom neutre *cela*, tournure impersonnelle…).\n5. **Accorder** en genre et en nombre avec le support.",
+     "pointsCles": [
+      "Être : accord avec le sujet.",
+      "Avoir : accord avec le COD seulement s'il est placé avant.",
+      "Pronominal : se = COD → accord ; COD après (s'est lavé les mains) → invariable.",
+      "Essentiellement pronominal (s'enfuir, s'évanouir) : accord avec le sujet.",
+      "Se sont succédé / nui / parlé / plu : invariables (pas de COD).",
+      "Mettre au féminin pour trouver la terminaison (craint → crainte)."
+     ],
+     "definitions": [
+      {
+       "terme": "COD",
+       "def": "Complément d'objet direct : répond à « qui ? / quoi ? » sans préposition."
+      },
+      {
+       "terme": "COI",
+       "def": "Complément d'objet indirect : introduit par une préposition (penser à quelque chose)."
+      },
+      {
+       "terme": "Verbe essentiellement pronominal",
+       "def": "Verbe qui n'existe qu'à la forme pronominale (s'évanouir, s'enfuir, s'absenter, se souvenir)."
+      },
+      {
+       "terme": "Verbe occasionnellement pronominal",
+       "def": "Verbe qui existe aussi sans se (se laver, se parler) : il suit la règle du COD placé avant."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:ecri:c9:001",
+       "q": "Truc pour trouver la consonne finale d'un participe passé ?",
+       "r": "Le mettre au féminin : crainte, acquise, dite, mise."
+      },
+      {
+       "id": "card:ecri:c9:002",
+       "q": "J'ai tout lieu de (redouter / redouté) ?",
+       "r": "redouter : on peut remplacer par craindre (infinitif)."
+      },
+      {
+       "id": "card:ecri:c9:003",
+       "q": "Accord avec être ?",
+       "r": "Avec le sujet : elle est partie."
+      },
+      {
+       "id": "card:ecri:c9:004",
+       "q": "Accord avec avoir ?",
+       "r": "Avec le COD s'il est placé avant l'auxiliaire ; sinon invariable."
+      },
+      {
+       "id": "card:ecri:c9:005",
+       "q": "Ces voitures, ils les ont (conduit) ?",
+       "r": "conduites : COD « les » (voitures) placé avant."
+      },
+      {
+       "id": "card:ecri:c9:006",
+       "q": "Des solutions auxquelles j'ai (penser) ?",
+       "r": "pensé : auxquelles est COI, jamais d'accord."
+      },
+      {
+       "id": "card:ecri:c9:007",
+       "q": "Elles se sont (enfuir) ?",
+       "r": "enfuies : essentiellement pronominal, accord avec le sujet."
+      },
+      {
+       "id": "card:ecri:c9:008",
+       "q": "Elle s'est (laver) les mains ?",
+       "r": "lavé : le COD les mains est après."
+      },
+      {
+       "id": "card:ecri:c9:009",
+       "q": "Ils se sont (voir) dans la glace ?",
+       "r": "vus : se est COD."
+      },
+      {
+       "id": "card:ecri:c9:010",
+       "q": "Ces promoteurs se sont (nuire) ?",
+       "r": "nui : nuire à quelqu'un, pas de COD."
+      },
+      {
+       "id": "card:ecri:c9:011",
+       "q": "Ils se sont (parler) ?",
+       "r": "parlé : parler à quelqu'un, pas de COD."
+      },
+      {
+       "id": "card:ecri:c9:012",
+       "q": "Voici la maison que mes voisins se sont (acheter) ?",
+       "r": "achetée : COD « que » (maison) placé avant."
+      },
+      {
+       "id": "card:ecri:c9:013",
+       "q": "Hélène s'est (fabriquer) un étui ?",
+       "r": "fabriqué : COD étui après."
+      },
+      {
+       "id": "card:ecri:c9:014",
+       "q": "Les ministres se sont (succéder) ?",
+       "r": "succédé : toujours invariable."
+      },
+      {
+       "id": "card:ecri:c9:015",
+       "q": "Des pommes, il en a (manger) ?",
+       "r": "mangé : pas d'accord avec en."
+      },
+      {
+       "id": "card:ecri:c9:016",
+       "q": "Ils se sont (voir) attribuer un prix ?",
+       "r": "vu : vu + infinitif invariable."
+      },
+      {
+       "id": "card:ecri:c9:017",
+       "q": "Je les ai (laisser) partir (nouvelle orthographe) ?",
+       "r": "laissé : invariable devant un infinitif, comme fait."
+      },
+      {
+       "id": "card:ecri:c9:018",
+       "q": "Première étape de la méthode Fautomaton ?",
+       "r": "Trouver le support : « Qui / qu'est-ce qui est + participe ? »"
+      },
+      {
+       "id": "card:ecri:c9:019",
+       "q": "Le conseil que vous m'aviez (donner) ne m'a pas beaucoup (aider) (femme qui parle) ?",
+       "r": "donné (COD que = conseil, masculin) et aidée (COD m' = une femme, placé avant)."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:ecri:c9:001",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Les pommes, il les a mangé.",
+        "Les pommes, il les a mangées.",
+        "Les pommes, il les a mangés.",
+        "Les pommes, il les a manger."
+       ],
+       "bonne": 1,
+       "explication": "COD les avant."
+      },
+      {
+       "id": "question:ecri:c9:002",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Elles se sont enfuis.",
+        "Elles se sont enfuies.",
+        "Elles se sont enfui.",
+        "Elles ce sont enfuies."
+       ],
+       "bonne": 1,
+       "explication": "Essentiellement pronominal."
+      },
+      {
+       "id": "question:ecri:c9:003",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Ils se sont parlés.",
+        "Ils se sont parlé.",
+        "Ils se sont parlées.",
+        "Ils ce sont parlé."
+       ],
+       "bonne": 1,
+       "explication": "Parler à : pas de COD."
+      },
+      {
+       "id": "question:ecri:c9:004",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Julie s'est apportée du travail.",
+        "Julie s'est apporté du travail.",
+        "Julie s'est apportés du travail.",
+        "Julie c'est apporté du travail."
+       ],
+       "bonne": 1,
+       "explication": "COD après."
+      },
+      {
+       "id": "question:ecri:c9:005",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "André et Isabelle se sont attendu.",
+        "André et Isabelle se sont attendus.",
+        "André et Isabelle se sont attendues.",
+        "André et Isabelle ce sont attendus."
+       ],
+       "bonne": 1,
+       "explication": "Se = COD."
+      },
+      {
+       "id": "question:ecri:c9:006",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Elle a chantée.",
+        "Elle a chanté.",
+        "Elle a chanter.",
+        "Elle a chantés."
+       ],
+       "bonne": 1,
+       "explication": "Pas de COD avant."
+      },
+      {
+       "id": "question:ecri:c9:007",
+       "q": "Quelle forme est correcte ?",
+       "choix": [
+        "une notion acquie",
+        "une notion acquise",
+        "une notion aquise",
+        "une notion acquis"
+       ],
+       "bonne": 1,
+       "explication": "Acquis → acquise."
+      },
+      {
+       "id": "question:ecri:c9:008",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Les ministres se sont succédés.",
+        "Les ministres se sont succédé.",
+        "Les ministres se sont succédées.",
+        "Les ministres ce sont succédé."
+       ],
+       "bonne": 1,
+       "explication": "Succéder à : invariable."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecri:c9:001",
+       "q": "Énonce les règles d'accord du participe passé avec être, avec avoir et pour les verbes pronominaux, avec un exemple pour chaque cas.",
+       "r": "Avec être : accord avec le sujet (elle est partie). Avec avoir : accord avec le COD seulement s'il est placé avant l'auxiliaire (ces voitures, ils les ont conduites), sinon invariable (il a conduit ces voitures) ; jamais d'accord avec un COI. Verbes essentiellement pronominaux : accord avec le sujet (elles se sont enfuies). Verbes occasionnellement pronominaux : accord avec le COD placé avant (ils se sont vus dans la glace, la maison qu'ils se sont achetée), invariable si le COD est après ou absent (elle s'est lavé les mains, ils se sont parlé)."
+      },
+      {
+       "id": "exam:ecri:c9:002",
+       "q": "Corrige : « Les ministres se sont succédés. Elle s'est lavée les mains. Des pommes, il en a mangées. »",
+       "r": "« se sont succédé » (succéder à : pas de COD, invariable) ; « s'est lavé les mains » (COD après) ; « il en a mangé » (pas d'accord avec en)."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Semaine 4 (fiches mémo : conjugaison)",
+       "pages": "C5 terminaisons du participe passé, C6 accord"
+      },
+      {
+       "document": "Fautomaton - règles d'orthographe (récapitulations et référentiel)",
+       "pages": "mémento sur l'accord du participe passé"
+      },
+      {
+       "document": "Exercices de grammaire (CCDMD, avec corrigés)",
+       "pages": "Accord du PP avec avoir ; avec être ou pronominaux (corrigés)"
+      }
+     ]
+    },
+    {
+     "id": "c10",
+     "titre": "Écarts de langue, faiblesses de style, participe présent et paronymes",
+     "duree": 35,
+     "resume": "## Module 1 : les lexicismes (écarts de vocabulaire)\n\n| Type | Définition | Exemple du cours |\n|---|---|---|\n| **Impropriété** | un mot pris pour un autre | *Il y a eu des morts lors de cet incident.* |\n| **Mot altéré** | un mot mal orthographié | *Je vais à l'aréoport.* |\n| **Ambiguïté lexicale** | un mot à deux sens qui crée un malentendu | *Si votre chien fait caca, mettez-le dans la poubelle.* |\n| **Anglicisme** | mot ou structure venus de l'anglais | *Le directeur m'a donné son feedback.* |\n| **Néologisme** | mot qui n'existe pas (encore ?) | *J'ai mis le document dans ma fardette.* |\n| **Diatopisme** | mot propre à une région (belgicisme, québécisme…) | *Il n'a plus rangé son brol depuis les années nonante.* |\n\n## Module 2 : les syntaxismes (écarts de construction)\n\n| Type | Définition | Exemple |\n|---|---|---|\n| **Syllepse** | accord par le sens | *L'équipe a remporté tous les matchs et leur victoire est bien méritée.* |\n| **Zeugme syntaxique** | association de deux éléments syntaxiquement incompatibles | *Marie déteste et divorce de Pierre.* |\n| **Anacoluthe** | rupture de construction | *Dans l'attente de vous rencontrer, veuillez croire…* |\n| **Anantapodoton** | construction corrélative inachevée | *Soit vous venez ou bien vous restez.* |\n| **Confusion DD / DI** | discours direct et indirect mélangés | *Pierre me demande qu'est-ce qui se passe.* (→ *ce qui se passe*) |\n| **Pléonasme syntaxique** | redondance syntaxique | *Nous aimons la France où nous y allons souvent.* |\n| **Ambiguïté syntaxique** | deux interprétations possibles | *Je conduis le maire de Paris à Lille.* |\n| **Autres** | | ==*pallier à* (→ pallier qqch), *aller au coiffeur* (→ chez le coiffeur), *si j'aurais su* (→ si j'avais su), *ce qu'il a besoin* (→ ce dont il a besoin)== |\n\n## Module 3 : écarts d'orthographe grammaticale (exemples fautifs)\n\n- Pluriel des noms : *festivaux, corails* (→ festivals, coraux).\n- Couleurs, numéraux, composés : *des eaux turquoises, des robes jaunes foncées, mil-cinq-cents-quinze, saveurs aigre-douces* (→ turquoise, jaune foncé, mil-cinq-cent-quinze, aigres-douces).\n- Participe passé : *Les ministres se sont succédés* (→ succédé).\n- Homophones : *Il a couru quelques vingt mètres* (→ quelque vingt mètres : environ, invariable).\n- Participe présent / adjectif verbal : *opinions contingeantes, exercices contraignant* (→ contingentes, contraignants).\n\n## Module 4 : les faiblesses de style\n\n- **Pléonasme lexical** : un mot répète un sens déjà contenu dans un autre (*bruit sonore*).\n- **Répétition** d'un mot ou d'un dérivé (*Je dis qu'il faut dire la vérité*).\n- **Termes incolores**, passe-partout : *être, avoir, faire, dire, il y a*.\n- **Inadéquation de registre** : *Pourriez-vous me communiquer ces données, ce serait cool ?*\n\n## Participe présent (invariable) ou adjectif verbal (variable) ?\n\n- Le **participe présent** (forme verbale) est **invariable** et finit toujours en **-ant** ; l'**adjectif verbal** s'accorde et a parfois une **autre orthographe** :\n  - -ant → **-ent** : *adhérent, affluent, coïncident, convergent, déférent, différent, divergent, émergent, excellent, négligent, précédent, somnolent, équivalent* (participes : *adhérant, différant, négligeant, précédant…*) ;\n  - -quant → **-cant** : ==*communicant, provocant, suffocant, vacant, convaincant*== (participes : *provoquant, convainquant…*) ;\n  - -guant → **-gant** : ==*délégant, intrigant, fatigant, navigant, zigzagant*== (participes : *fatiguant, intriguant…*).\n- Supports multiples : masculin + féminin → masculin pluriel (*une femme et un homme doués*) ; *ou* = *et* → pluriel, *ou* = *ou bien* → singulier ; gradation ou synonymes → accord avec le dernier (*une colère, une fureur terrible*).\n\n## Paronymes et confusions lexicales (exercice CCDMD)\n\n- *priorité* (passer avant) ≠ *primauté* (supériorité, la primauté du pape).\n- *solder* (vendre à prix réduit) ≠ *brader* (vendre à bas prix par besoin d'argent).\n- ==*pronostic* (prévision) ≠ *diagnostic* (identification d'après les symptômes).==\n- ==*bimensuel* (deux fois par mois) ≠ *bimestriel* (tous les deux mois).==\n- *mutuel* / *réciproque* ; *déficient* (insuffisant) ≠ *défectueux* (qui a un défaut de fabrication).\n- ==*protagoniste* (personnage principal) ≠ *antagoniste* (adversaire).==\n- *translucide* (laisse passer la lumière, on voit à peine) ≠ *transparent* (on voit nettement).\n- *postdaté* (date future) ≠ *antidaté* (date passée) ; *somnambule* (marche en dormant) ≠ *noctambule* (fait la fête la nuit).",
+     "pointsCles": [
+      "Lexicismes : impropriété, mot altéré, ambiguïté, anglicisme, néologisme, diatopisme.",
+      "Pallier qqch (pas « à »), chez le coiffeur, si j'avais su, ce dont il a besoin.",
+      "Pléonasme, répétition, mots incolores, registre inadapté = faiblesses de style.",
+      "Adjectif verbal : fatigant, convaincant, différent, négligent ; participe : fatiguant, convainquant, différant, négligeant.",
+      "Pronostic ≠ diagnostic ; bimensuel ≠ bimestriel ; protagoniste ≠ antagoniste."
+     ],
+     "definitions": [
+      {
+       "terme": "Impropriété",
+       "def": "Emploi d'un mot à la place d'un autre."
+      },
+      {
+       "terme": "Diatopisme",
+       "def": "Mot propre à une région : belgicisme (brol, nonante), québécisme, suissisme."
+      },
+      {
+       "terme": "Syllepse",
+       "def": "Accord selon le sens plutôt que selon la grammaire."
+      },
+      {
+       "terme": "Zeugme syntaxique",
+       "def": "Coordination de deux éléments qui ne se construisent pas de la même façon (détester qqn / divorcer de qqn)."
+      },
+      {
+       "terme": "Anacoluthe",
+       "def": "Rupture de construction : le sujet sous-entendu de la première partie n'est pas celui de la seconde."
+      },
+      {
+       "terme": "Pléonasme",
+       "def": "Répétition inutile d'une idée déjà exprimée (bruit sonore)."
+      },
+      {
+       "terme": "Adjectif verbal",
+       "def": "Forme en -ant/-ent employée comme adjectif, variable (une personne fatigante)."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:ecri:c10:001",
+       "q": "Qu'est-ce qu'une impropriété ?",
+       "r": "Un mot pris pour un autre."
+      },
+      {
+       "id": "card:ecri:c10:002",
+       "q": "Qu'est-ce qu'un diatopisme ?",
+       "r": "Un mot utilisé dans une zone géographique précise (belgicisme, québécisme, suissisme)."
+      },
+      {
+       "id": "card:ecri:c10:003",
+       "q": "Quel écart dans « Marie déteste et divorce de Pierre » ?",
+       "r": "Un zeugme syntaxique : détester qqn / divorcer de qqn ne se construisent pas pareil."
+      },
+      {
+       "id": "card:ecri:c10:004",
+       "q": "Quel écart dans « Dans l'attente de vous rencontrer, veuillez croire… » ?",
+       "r": "Une anacoluthe (rupture de construction)."
+      },
+      {
+       "id": "card:ecri:c10:005",
+       "q": "Corrige : « Pierre me demande qu'est-ce qui se passe. »",
+       "r": "Pierre me demande ce qui se passe (confusion discours direct / indirect)."
+      },
+      {
+       "id": "card:ecri:c10:006",
+       "q": "pallier à un problème ?",
+       "r": "pallier un problème (transitif direct)."
+      },
+      {
+       "id": "card:ecri:c10:007",
+       "q": "aller au coiffeur ?",
+       "r": "aller chez le coiffeur."
+      },
+      {
+       "id": "card:ecri:c10:008",
+       "q": "ce qu'il a besoin ?",
+       "r": "ce dont il a besoin."
+      },
+      {
+       "id": "card:ecri:c10:009",
+       "q": "Qu'est-ce qu'un pléonasme lexical ?",
+       "r": "Un mot qui répète un sens déjà contenu dans un autre (bruit sonore)."
+      },
+      {
+       "id": "card:ecri:c10:010",
+       "q": "Quels sont les termes incolores cités ?",
+       "r": "être, avoir, faire, dire, il y a."
+      },
+      {
+       "id": "card:ecri:c10:011",
+       "q": "fatiguant ou fatigant (adjectif) ?",
+       "r": "fatigant ; fatiguant est le participe présent."
+      },
+      {
+       "id": "card:ecri:c10:012",
+       "q": "convainquant ou convaincant (adjectif) ?",
+       "r": "convaincant ; convainquant est le participe présent."
+      },
+      {
+       "id": "card:ecri:c10:013",
+       "q": "négligeant ou négligent (adjectif) ?",
+       "r": "négligent ; négligeant est le participe présent."
+      },
+      {
+       "id": "card:ecri:c10:014",
+       "q": "Pronostic ou diagnostic ?",
+       "r": "Pronostic = prévision ; diagnostic = identification à partir des symptômes."
+      },
+      {
+       "id": "card:ecri:c10:015",
+       "q": "Bimensuel ou bimestriel ?",
+       "r": "Bimensuel = deux fois par mois ; bimestriel = tous les deux mois."
+      },
+      {
+       "id": "card:ecri:c10:016",
+       "q": "Protagoniste ou antagoniste ?",
+       "r": "Protagoniste = personnage principal ; antagoniste = adversaire."
+      },
+      {
+       "id": "card:ecri:c10:017",
+       "q": "Translucide ou transparent ?",
+       "r": "Translucide : la lumière passe mais on voit à peine ; transparent : on voit nettement."
+      },
+      {
+       "id": "card:ecri:c10:018",
+       "q": "Somnambule ou noctambule ?",
+       "r": "Somnambule : marche en dormant ; noctambule : sort la nuit."
+      },
+      {
+       "id": "card:ecri:c10:019",
+       "q": "« Il a couru quelques vingt mètres » ?",
+       "r": "quelque vingt mètres (quelque = environ, invariable devant un nombre)."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:ecri:c10:001",
+       "q": "« Le directeur m'a donné son feedback » est :",
+       "choix": [
+        "un néologisme",
+        "un anglicisme",
+        "un diatopisme",
+        "un pléonasme"
+       ],
+       "bonne": 1,
+       "explication": "Mot venu de l'anglais."
+      },
+      {
+       "id": "question:ecri:c10:002",
+       "q": "« J'ai rangé mon brol » est :",
+       "choix": [
+        "un anglicisme",
+        "un diatopisme (belgicisme)",
+        "une anacoluthe",
+        "une syllepse"
+       ],
+       "bonne": 1,
+       "explication": "Mot propre à la Belgique."
+      },
+      {
+       "id": "question:ecri:c10:003",
+       "q": "Quelle phrase est correcte ?",
+       "choix": [
+        "Il faut pallier à ce problème.",
+        "Il faut pallier ce problème.",
+        "Il faut palier ce problème.",
+        "Il faut pallier de ce problème."
+       ],
+       "bonne": 1,
+       "explication": "Transitif direct."
+      },
+      {
+       "id": "question:ecri:c10:004",
+       "q": "Quelle forme est l'adjectif ?",
+       "choix": [
+        "fatiguant",
+        "fatigant",
+        "fatigeant",
+        "fatigan"
+       ],
+       "bonne": 1,
+       "explication": "-guant → -gant pour l'adjectif."
+      },
+      {
+       "id": "question:ecri:c10:005",
+       "q": "Une revue qui paraît tous les deux mois est :",
+       "choix": [
+        "bimensuelle",
+        "bimestrielle",
+        "bisannuelle",
+        "hebdomadaire"
+       ],
+       "bonne": 1,
+       "explication": "Bimensuelle = deux fois par mois."
+      },
+      {
+       "id": "question:ecri:c10:006",
+       "q": "« Bruit sonore » est :",
+       "choix": [
+        "un pléonasme",
+        "une anacoluthe",
+        "un zeugme",
+        "un diatopisme"
+       ],
+       "bonne": 0,
+       "explication": "Un bruit est forcément sonore."
+      },
+      {
+       "id": "question:ecri:c10:007",
+       "q": "Le médecin établit, d'après les symptômes, un :",
+       "choix": [
+        "pronostic",
+        "diagnostic",
+        "protagoniste",
+        "prognostic"
+       ],
+       "bonne": 1,
+       "explication": "Le pronostic est la prévision."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecri:c10:001",
+       "q": "Définis et illustre trois syntaxismes vus au cours.",
+       "r": "La syllepse : accord par le sens (L'équipe a remporté tous les matchs et leur victoire est méritée). Le zeugme syntaxique : coordination de deux éléments incompatibles (Marie déteste et divorce de Pierre). L'anacoluthe : rupture de construction (Dans l'attente de vous rencontrer, veuillez croire…). Aussi : confusion DD/DI (Pierre me demande qu'est-ce qui se passe → ce qui se passe), pléonasme syntaxique, ambiguïté syntaxique."
+      },
+      {
+       "id": "exam:ecri:c10:002",
+       "q": "Comment distinguer participe présent et adjectif verbal ? Donne trois couples.",
+       "r": "Le participe présent est une forme verbale invariable en -ant ; l'adjectif verbal caractérise un nom et s'accorde, parfois avec une autre orthographe : fatiguant / fatigant, convainquant / convaincant, négligeant / négligent (aussi différant / différent, provoquant / provocant)."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Fautomaton - règles d'orthographe (récapitulations et référentiel)",
+       "pages": "récapitulations théoriques des modules 1 à 4, participe présent"
+      },
+      {
+       "document": "Exercices de grammaire (CCDMD, avec corrigés)",
+       "pages": "Confusions lexicales et paronymie (corrigé)"
+      }
+     ]
+    },
+    {
+     "id": "c11",
+     "titre": "La nouvelle orthographe (rectifications de 1990)",
+     "duree": 25,
+     "resume": "## Le principe\n\n- Proposées par les instances francophones (dont l'**Académie française**), les rectifications ne sont **pas imposées mais recommandées**. ==Les deux orthographes sont acceptées.==\n\n## Les règles\n\n1. ==**Numéraux composés** : traits d'union partout== : *vingt-et-un, deux-cents, un-million-cent, trente-et-unième*.\n2. **Noms composés** verbe + nom ou préposition + nom : le second élément prend la marque du pluriel **seulement et toujours** au pluriel : *un compte-goutte, des compte-gouttes ; des après-midis* (sauf *prie-Dieu*, *trompe-la-mort*).\n3. **Accent grave** au lieu de l'aigu devant une syllabe muette : *évènement, règlementaire*, et au futur/conditionnel des verbes comme *céder* : *je cèderai, ils règleraient* (sauf préfixes dé-, pré-, é- initial, *médecin*).\n4. ==**L'accent circonflexe disparaît sur i et u**== (*cout, entrainer, paraitre, il parait*) — **sauf** : terminaisons du passé simple et du subjonctif, et cinq cas d'ambiguïté : ==*dû, mûr, sûr* (masculin singulier), *jeûne(s)*, et les formes de *croître*== (*je croîs*). On le garde sur **â, ê, ô** (*nôtre, prêt, côtoyer, âcre*).\n5. Verbes en **-eler / -eter** sur le modèle de *peler / acheter* (accent grave) : *j'amoncèle, tu époussèteras* — sauf **appeler, jeter** et leurs composés.\n6. **Mots empruntés** : pluriel et accents français : *des matchs, des miss, révolver, des sandwichs*.\n7. **Soudure** : *contr(e)-, entr(e)-* (*contrappel, entretemps*), *extra-, infra-, intra-, ultra-* (*extraterrestre*), éléments savants (*hydroélectricité, audiovisuel*), onomatopées et mots étrangers (*tictac, weekend, basketball*), *portemonnaie*.\n8. **-olle / -otter** → consonne simple : *corole, frisoter* (sauf *colle, folle, molle*, et les familles en *-otte* comme *botter*).\n9. **Tréma** déplacé sur le u prononcé : *aigüe, ambigüe, ambigüité* ; ajouté : *argüer, gageüre*.\n10. ==**Laissé + infinitif invariable**== (comme *fait*) : *elle s'est laissé maigrir, je les ai laissé partir*.\n11. Anomalies corrigées : *assoir, ognon, nénufar, charriot, combattif, relai, dissout, bonhommie, imbécilité…*\n\n## Le texte à corriger (CCDMD) : ce qui change… et ce qui ne change pas\n\n- Change : *reconnait, évènement, extraterrestre, ambigüité, muris, audiovisuel, assoir, hydroélectricité, entretemps, arrière-gout, ognon, brule, sandwichs, trente-et-un, trois-cent-quatorze, chasse-neiges, basketball, entrainent, laissé (pénétrer), célèbrerons*.\n- **Ne change pas** : les circonflexes sur **â, ê, ô** ; le tréma de *haïtiens* (aucun tréma ne disparaît) ; *rappelle, jettent* ; ==*chevaux* (le pluriel en -al n'a pas changé)== ; les **noms propres** (*Hydro-Québec*) ; *éléphant, photo* (seul *nénufar* perd son ph) ; *dû, mûr, sûr* (donc *bien sûr*).",
+     "pointsCles": [
+      "Recommandée, pas imposée : les deux orthographes sont admises.",
+      "Traits d'union dans tous les numéraux : vingt-et-un, deux-cents.",
+      "Circonflexe supprimé sur i et u, sauf dû, mûr, sûr, jeûne, croître, passé simple et subjonctif.",
+      "Laissé + infinitif invariable.",
+      "Évènement, règlementaire, je cèderai.",
+      "Les noms propres et le pluriel en -al (chevaux) ne changent pas."
+     ],
+     "definitions": [
+      {
+       "terme": "Rectifications orthographiques",
+       "def": "Propositions de 1990 (dont l'Académie française) simplifiant certaines graphies ; recommandées, non imposées."
+      },
+      {
+       "terme": "Soudure",
+       "def": "Écriture en un seul mot d'un ancien composé (weekend, extraterrestre)."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:ecri:c11:001",
+       "q": "La nouvelle orthographe est-elle obligatoire ?",
+       "r": "Non, elle est recommandée : les deux orthographes sont acceptées."
+      },
+      {
+       "id": "card:ecri:c11:002",
+       "q": "Vingt et un en nouvelle orthographe ?",
+       "r": "vingt-et-un."
+      },
+      {
+       "id": "card:ecri:c11:003",
+       "q": "Pluriel de compte-gouttes et singulier en nouvelle orthographe ?",
+       "r": "un compte-goutte, des compte-gouttes."
+      },
+      {
+       "id": "card:ecri:c11:004",
+       "q": "Événement en nouvelle orthographe ?",
+       "r": "évènement."
+      },
+      {
+       "id": "card:ecri:c11:005",
+       "q": "Je céderai en nouvelle orthographe ?",
+       "r": "je cèderai."
+      },
+      {
+       "id": "card:ecri:c11:006",
+       "q": "Où l'accent circonflexe disparaît-il ?",
+       "r": "Sur i et u (cout, paraitre, entrainer)."
+      },
+      {
+       "id": "card:ecri:c11:007",
+       "q": "Où le garde-t-on sur u ?",
+       "r": "dû, mûr, sûr, jeûne, croître (je croîs), et dans les terminaisons du passé simple et du subjonctif."
+      },
+      {
+       "id": "card:ecri:c11:008",
+       "q": "Le circonflexe de « prêt » ou « nôtre » disparaît-il ?",
+       "r": "Non, seulement sur i et u."
+      },
+      {
+       "id": "card:ecri:c11:009",
+       "q": "J'amoncelle en nouvelle orthographe ?",
+       "r": "j'amoncèle (sauf appeler, jeter et leurs composés)."
+      },
+      {
+       "id": "card:ecri:c11:010",
+       "q": "Pluriel de match ?",
+       "r": "des matchs."
+      },
+      {
+       "id": "card:ecri:c11:011",
+       "q": "Week-end en nouvelle orthographe ?",
+       "r": "weekend."
+      },
+      {
+       "id": "card:ecri:c11:012",
+       "q": "Ambiguïté en nouvelle orthographe ?",
+       "r": "ambigüité."
+      },
+      {
+       "id": "card:ecri:c11:013",
+       "q": "Je les ai laissés partir en nouvelle orthographe ?",
+       "r": "Je les ai laissé partir."
+      },
+      {
+       "id": "card:ecri:c11:014",
+       "q": "Oignon en nouvelle orthographe ?",
+       "r": "ognon."
+      },
+      {
+       "id": "card:ecri:c11:015",
+       "q": "Asseoir en nouvelle orthographe ?",
+       "r": "assoir."
+      },
+      {
+       "id": "card:ecri:c11:016",
+       "q": "Le pluriel de cheval change-t-il ?",
+       "r": "Non, toujours chevaux."
+      },
+      {
+       "id": "card:ecri:c11:017",
+       "q": "Les noms propres sont-ils rectifiés ?",
+       "r": "Non (Hydro-Québec reste tel quel)."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:ecri:c11:001",
+       "q": "En nouvelle orthographe, « il paraît » devient :",
+       "choix": [
+        "il parait",
+        "il paraît (inchangé)",
+        "il parraît",
+        "il parèt"
+       ],
+       "bonne": 0,
+       "explication": "Circonflexe supprimé sur i."
+      },
+      {
+       "id": "question:ecri:c11:002",
+       "q": "Quel mot garde son circonflexe ?",
+       "choix": [
+        "coût",
+        "mûr",
+        "entraîner",
+        "brûler"
+       ],
+       "bonne": 1,
+       "explication": "Distinction mûr / mur."
+      },
+      {
+       "id": "question:ecri:c11:003",
+       "q": "En nouvelle orthographe, « deux cents » s'écrit :",
+       "choix": [
+        "deux cents",
+        "deux-cents",
+        "deux-cent",
+        "deuxcents"
+       ],
+       "bonne": 1,
+       "explication": "Traits d'union partout."
+      },
+      {
+       "id": "question:ecri:c11:004",
+       "q": "Quel verbe garde la double consonne ?",
+       "choix": [
+        "amonceler",
+        "épousseter",
+        "appeler",
+        "chanceler"
+       ],
+       "bonne": 2,
+       "explication": "Appeler et jeter font exception."
+      },
+      {
+       "id": "question:ecri:c11:005",
+       "q": "« Je les ai laissé partir » est :",
+       "choix": [
+        "une faute",
+        "correct en nouvelle orthographe",
+        "un anglicisme",
+        "un pléonasme"
+       ],
+       "bonne": 1,
+       "explication": "Laissé + infinitif invariable."
+      },
+      {
+       "id": "question:ecri:c11:006",
+       "q": "Le tréma de « haïtiens » :",
+       "choix": [
+        "disparaît",
+        "est conservé",
+        "va sur le t",
+        "devient un accent"
+       ],
+       "bonne": 1,
+       "explication": "Aucun tréma ne disparaît."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecri:c11:001",
+       "q": "Cite cinq rectifications de l'orthographe de 1990 avec un exemple chacune, et deux choses qui ne changent pas.",
+       "r": "Traits d'union dans les numéraux (vingt-et-un) ; pluriel régulier des composés verbe + nom (un compte-goutte, des compte-gouttes) ; accent grave devant syllabe muette (évènement, je cèderai) ; circonflexe supprimé sur i et u (paraitre, cout) sauf dû, mûr, sûr, jeûne, croître ; soudure (weekend, extraterrestre) ; laissé + infinitif invariable ; pluriel francisé des mots étrangers (des matchs). Ne changent pas : les circonflexes sur â, ê, ô (prêt) et le pluriel en -al (chevaux), ni les noms propres."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Fiches de grammaire : Règles de la nouvelle orthographe",
+       "pages": "document complet"
+      },
+      {
+       "document": "Exercices d'orthographe (CCDMD, avec corrigés)",
+       "pages": "Texte à corriger (corrigé et rétroactions)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

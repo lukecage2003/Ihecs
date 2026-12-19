@@ -92,6 +92,15 @@ export function validatePack(pack, opts = {}) {
         else if (itemIds.has(q.id)) push(C, Q + " : identifiant « " + q.id + " » en double");
         else itemIds.add(q.id);
       });
+      const qe = c.questionsExamen || [];
+      if (!Array.isArray(qe) || qe.length > LIMITS.questions) push(C, "questions d'examen invalides");
+      else qe.forEach((q, qi) => {
+        const Q = "question d'examen " + (qi + 1);
+        if (!isObj(q) || !isStr(q.q) || !q.q.trim() || !isStr(q.r) || !q.r.trim()) push(C, Q + " : énoncé ou réponse modèle manquants");
+        else if (!isStr(q.id) || !ITEM_ID.test(q.id)) push(C, Q + " : identifiant stable manquant ou invalide");
+        else if (itemIds.has(q.id)) push(C, Q + " : identifiant « " + q.id + " » en double");
+        else itemIds.add(q.id);
+      });
     });
   });
   return e;
@@ -101,7 +110,7 @@ export function validatePack(pack, opts = {}) {
 function normalizeSubject(s, meta) {
   const pick = (o, keys) => Object.fromEntries(keys.filter((k) => o[k] !== undefined).map((k) => [k, o[k]]));
   return Object.assign(pick(s, ["id", "nom", "prof", "credits", "quadrimestre", "couleur", "icone", "examen", "documents"]), {
-    chapitres: s.chapitres.map((c) => pick(c, ["id", "titre", "duree", "resume", "pointsCles", "definitions", "fiches", "quiz", "sources"])),
+    chapitres: s.chapitres.map((c) => pick(c, ["id", "titre", "duree", "resume", "pointsCles", "definitions", "fiches", "quiz", "questionsExamen", "sources"])),
     importedFrom: meta
   });
 }
@@ -169,7 +178,7 @@ export function mergePacks(files) {
 }
 
 /** Identifiants de fiches et de questions d'une matière (structure). */
-const itemIdsOf = (s) => (s.chapitres || s.chapters || []).flatMap((c) => [...(c.fiches || []), ...(c.quiz || [])].map((x) => x && x.id).filter(Boolean));
+const itemIdsOf = (s) => (s.chapitres || s.chapters || []).flatMap((c) => [...(c.fiches || []), ...(c.quiz || []), ...(c.questionsExamen || [])].map((x) => x && x.id).filter(Boolean));
 
 /**
  * Calcule le résultat d'un import sans rien écrire.
@@ -197,7 +206,7 @@ export function planImport(structure, pack, opts) {
   // Les identifiants de fiches doivent rester uniques dans tout l'espace.
   const kept = (structure.subjects || []).filter((s) => !replaced.some((r) => r.id.toLowerCase() === String(s.id).toLowerCase()));
   const taken = new Set(kept.flatMap(itemIdsOf));
-  const clashes = [...added, ...replaced].flatMap((s) => s.chapitres.flatMap((c) => [...(c.fiches || []), ...(c.quiz || [])].map((x) => x.id))).filter((id) => taken.has(id));
+  const clashes = [...added, ...replaced].flatMap((s) => s.chapitres.flatMap((c) => [...(c.fiches || []), ...(c.quiz || []), ...(c.questionsExamen || [])].map((x) => x.id))).filter((id) => taken.has(id));
   if (clashes.length) return { ok: false, errors: ["Identifiants déjà utilisés par une autre matière de ton espace : " + [...new Set(clashes)].slice(0, 10).join(", ")] };
   // Les modifications faites dans le site (date d'examen, crédits…) survivent au remplacement.
   const replacedMap = new Map(replaced.map((s) => [s.id.toLowerCase(), applyUserEdits(normalizeSubject(s, metaOf(s)), existing.get(s.id.toLowerCase()).userEdits)]));

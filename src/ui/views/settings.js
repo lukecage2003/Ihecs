@@ -18,7 +18,7 @@ export function settingsView() {
     '<div class="card" id="ws-card"><h2 class="h-card">Mon espace académique</h2><div id="ws-body"><p class="muted small">Chargement…</p></div></div>' +
     '<div class="card section"><div class="form-row"><div class="fl"><label for="set-name"><b>Prénom</b></label><span>Affiché sur le tableau de bord.</span></div><input class="input" id="set-name" type="text" autocomplete="given-name" maxlength="80" value="' + esc(S.prenom) + '" placeholder="Ton prénom"></div>' +
     '<div class="form-row"><div class="fl"><b id="theme-label">Apparence</b><span>Automatique suit le réglage de ton appareil.</span></div><div class="seg" id="set-theme" role="group" aria-labelledby="theme-label">' + [["auto", "Automatique"], ["light", "Clair"], ["dark", "Sombre"]].map((t) => '<button type="button" data-theme-set="' + t[0] + '" aria-pressed="' + (S.theme === t[0]) + '" class="' + (S.theme === t[0] ? "on" : "") + '">' + t[1] + "</button>").join("") + "</div></div>" +
-    '<div class="form-row"><div class="fl"><b>Sauvegarder ma progression</b><span>Copie un code à garder, ou télécharge un fichier, pour la retrouver sur un autre appareil.</span></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-plain btn-sm" id="exp-copy" type="button">Copier</button><button class="btn btn-plain btn-sm" id="exp-dl" type="button">Télécharger</button></div></div>' +
+    '<div class="form-row"><div class="fl"><b>Sauvegarder ma progression</b><span>Copie un code à garder, ou télécharge un fichier, pour la retrouver sur un autre appareil.</span></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-plain btn-sm" id="exp-copy" type="button">Copier</button><button class="btn btn-plain btn-sm" id="exp-dl" type="button">Télécharger</button><button class="btn btn-sm" id="exp-share" type="button" hidden>Envoyer vers mon autre appareil</button></div></div>' +
     '<div class="form-row"><div class="fl"><label for="imp-text"><b>Restaurer une sauvegarde</b></label><span>Colle le code copié ou choisis le fichier. Une sauvegarde invalide est refusée sans toucher à ta progression.</span></div><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><input class="input" id="imp-text" type="text" placeholder="Colle le code ici"><button class="btn btn-plain btn-sm" id="imp-go" type="button">Restaurer</button><label class="btn btn-plain btn-sm" for="imp-file">Fichier…</label><input id="imp-file" type="file" accept="application/json,.json" hidden></div></div>' +
     '<div class="form-row"><div class="fl"><b>Réinitialiser</b><span>Efface toute la progression (fiches, quiz, planning).</span></div><div class="confirm" id="reset-zone"><button class="btn btn-danger btn-sm" id="reset" type="button">Réinitialiser</button></div></div></div>' +
     '<div class="card section"><h2 class="h-card">Raccourcis clavier</h2><dl class="kv"><dt><kbd>⌘</kbd> <kbd>K</kbd></dt><dd>Rechercher partout</dd><dt><kbd>Espace</kbd></dt><dd>Retourner une fiche</dd><dt><kbd>1</kbd> à <kbd>4</kbd></dt><dd>Noter une fiche (à revoir, difficile, bien, facile)</dd><dt><kbd>A</kbd> à <kbd>D</kbd></dt><dd>Répondre à une question de quiz</dd><dt><kbd>Entrée</kbd></dt><dd>Question suivante</dd><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Changer d\'onglet dans un chapitre</dd></dl></div>';
@@ -156,6 +156,16 @@ function bindSettings() {
       a.download = "revisions-progression-" + dayKey(app.now()) + ".json";
       document.body.appendChild(a); a.click(); a.remove();
     } catch (e) { toast("Téléchargement impossible ici. Utilise Copier."); }
+  };
+  // Partage natif (téléphone, Mac, Windows) : envoie le fichier de sauvegarde par AirDrop,
+  // WhatsApp, mail… à soi-même. Bouton affiché seulement si le navigateur sait partager un fichier.
+  const share = $("#exp-share");
+  const makeFile = () => new File([JSON.stringify(exported())], "revisions-progression-" + dayKey(app.now()) + ".json", { type: "application/json" });
+  try { if (share && navigator.canShare && typeof File === "function" && navigator.canShare({ files: [makeFile()] })) share.hidden = false; } catch (e) { /* partage indisponible */ }
+  if (share) share.onclick = () => {
+    navigator.share({ files: [makeFile()], title: "Ma progression IHECS STUDY OS", text: "Sur l'autre appareil : Réglages → Restaurer une sauvegarde → Fichier…" })
+      .then(() => toast("Sauvegarde envoyée. Sur l'autre appareil : Réglages → Restaurer → Fichier…"))
+      .catch((e) => { if (!e || e.name !== "AbortError") toast("Partage impossible ici. Utilise Télécharger ou Copier."); });
   };
   const restore = (txt) => {
     const raw = decodeBackup(txt);

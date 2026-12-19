@@ -2,6 +2,7 @@
 import { test, expect } from "@playwright/test";
 import { pathToFileURL } from "node:url";
 import { resolve } from "node:path";
+import { readFileSync } from "node:fs";
 
 // Le fichier testé est exactement celui que l'on ouvre par double-clic.
 const APP = pathToFileURL(resolve("IHECS-STUDY-OS.html")).href;
@@ -24,7 +25,7 @@ test.afterEach(async ({}, info) => {
   expect(info.external, "requêtes externes").toEqual([]);
 });
 
-const ROUTES = ["accueil", "matieres", "m-socio", "m-anglais", "c-socio-c1-resume", "c-socio-c1-essentiel", "c-socio-c1-fiches", "c-socio-c1-quiz", "blanc-droit", "revision", "examens", "planning", "methode", "parametres"];
+const ROUTES = ["accueil", "matieres", "m-socio", "m-anglais", "c-socio-c1-resume", "c-socio-c1-essentiel", "c-socio-c1-fiches", "c-socio-c1-quiz", "c-socio-c1-examen", "blanc-droit", "revision", "examens", "planning", "methode", "parametres"];
 
 test("toutes les pages s'affichent, sans défilement horizontal", async ({ page }) => {
   for (const r of ROUTES) {
@@ -210,4 +211,49 @@ test("méthode : la page présente le calendrier et les techniques", async ({ pa
   await page.goto(APP + "#methode");
   await expect(page.getByRole("heading", { name: "Tout apprendre en deux semaines" })).toBeVisible();
   await expect(page.getByText("Pratique de récupération")).toBeVisible();
+});
+
+test("questions d'examen : écrire, voir la réponse modèle, s'auto-évaluer", async ({ page }) => {
+  await page.goto(APP + "#c-socio-c1-resume");
+  await page.getByRole("tab", { name: /Examen · 1/ }).click();
+  await expect(page).toHaveURL(/#c-socio-c1-examen$/);
+  await page.locator("#qe-text-0").fill("Qui dit quoi…");
+  await expect(page.locator("#qe-answer-0")).toBeHidden();
+  await page.getByRole("button", { name: "Voir la réponse modèle" }).click();
+  await expect(page.locator("#qe-answer-0")).toContainText("Lasswell (1948)");
+  await page.getByRole("button", { name: "Oui", exact: true }).click();
+  await expect(page.locator("[data-qe-ok]")).toBeVisible();
+  expect((await state(page)).plan["qe|socio|c1|0"]).toBe(true);
+  await page.getByRole("button", { name: "En partie" }).click();
+  await expect(page.locator("[data-qe-ok]")).toHaveCount(0);
+  expect((await state(page)).plan["qe|socio|c1|0"]).toBeUndefined();
+});
+
+test("écouter le résumé : lecture, pause, arrêt (synthèse vocale simulée)", async ({ page }) => {
+  await page.addInitScript(() => {
+    window.__spoken = [];
+    const synth = { speaking: false, paused: false, getVoices: () => [{ lang: "fr-FR", name: "Test" }],
+      speak(u) { window.__spoken.push(u.text); setTimeout(() => u.onend && u.onend(), 5); },
+      pause() { this.paused = true; }, resume() { this.paused = false; }, cancel() { window.__cancelled = (window.__cancelled || 0) + 1; } };
+    Object.defineProperty(window, "speechSynthesis", { value: synth, configurable: true });
+    window.SpeechSynthesisUtterance = function (t) { this.text = t; };
+  });
+  await page.goto(APP + "#c-socio-c1-resume");
+  await page.getByRole("button", { name: "Écouter le résumé" }).click();
+  await expect.poll(() => page.evaluate(() => window.__spoken.length)).toBeGreaterThan(3);
+  const first = await page.evaluate(() => window.__spoken[0]);
+  expect(first).toContain("Pourquoi des modèles");
+  expect(await page.evaluate(() => window.__spoken.every((t) => t.length <= 220))).toBe(true);
+  await expect(page.getByRole("button", { name: "Écouter le résumé" })).toBeVisible();
+});
+
+test("planning : export du planning en fichier d'agenda (.ics)", async ({ page }) => {
+  await page.goto(APP + "#planning");
+  await page.locator("#ics-hour").selectOption("14");
+  const [dl] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Télécharger (.ics)" }).click()]);
+  expect(dl.suggestedFilename()).toMatch(/^revisions-ihecs-\d{4}-\d{2}-\d{2}\.ics$/);
+  const txt = readFileSync(await dl.path(), "utf8");
+  expect(txt.startsWith("BEGIN:VCALENDAR")).toBe(true);
+  expect(txt).toMatch(/DTSTART:\d{8}T140000\r\n/);
+  expect(txt).toContain("SUMMARY:Examen : ");
 });

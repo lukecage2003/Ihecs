@@ -1,5 +1,15 @@
 # Journal des modifications
 
+## 0.16.0 — Expression écrite, questions d'examen, écoute, agenda
+
+### Ajouté
+- Nouvelle matière **Expression écrite 1** (ECRI1118, partie langue, Jonathan Buscarlet), à partir des documents ajoutés au Drive : présentation EE1, descriptif, « Fautes courantes », fiches mémo des semaines 1 à 4, Fautomaton, nouvelle orthographe et exercices CCDMD corrigés. 11 chapitres, 213 fiches, 83 questions de quiz, 20 questions d'examen. Examen (exercice dispensatoire : dictée + récit de BD en 6 phrases) le jeudi 7 janvier 2027, 9 h - 11 h, B155.
+- Onglet **Examen** dans les chapitres : questions ouvertes de type examen, on écrit sa réponse, on révèle la réponse modèle (tirée du cours) et on s'auto-évalue. 98 questions pour Code, image & son, Histoire, Philosophie, Médias, Critique des sources et Expression écrite. Nouveau champ facultatif `questionsExamen` dans les fichiers de cours.
+- Bouton **« Écouter le résumé »** : lecture à voix haute en français par la synthèse vocale de l'appareil (hors ligne), avec pause et arrêt.
+- Planning : **« Ajouter le planning à mon agenda »** télécharge un fichier .ics (une séance de révision par jour à l'heure choisie avec la liste des tâches, et les examens), avec rappels.
+- Réglages : **« Envoyer vers mon autre appareil »** (partage natif : AirDrop, WhatsApp, mail…) quand le navigateur sait partager un fichier. Un QR code n'est pas possible : la progression est bien trop volumineuse.
+- `exports/` : cours complets en PDF pour Critique des sources, Histoire, Philosophie, Médias et Expression écrite (fiches à réciter, tests, questions d'examen avec réponse modèle, fiche de dernière minute, corrigés).
+
 ## 0.15.1 — Interface : mission du jour
 
 ### Modifié

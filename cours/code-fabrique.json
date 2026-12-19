@@ -707,6 +707,18 @@
        "explication": "Les algorithmes explicites ont une logique programmée par l'humain."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:code:c4:001",
+       "q": "Qu'est-ce qu'un algorithme ? Illustrez par la recherche dichotomique.",
+       "r": "Une suite finie d'étapes qui transforme des données d'entrée en un résultat (Al-Khwârizmî). Recherche dichotomique : pour deviner un nombre de 1 à 100, on propose toujours le milieu de l'intervalle restant ; 7 essais suffisent au maximum."
+      },
+      {
+       "id": "exam:code:c4:002",
+       "q": "Comment fonctionnent le repère et la couleur dans p5.js ?",
+       "r": "L'origine (0,0) est en haut à gauche et y augmente vers le bas ; circle/ellipse sont ancrés au centre, rect/square au coin supérieur gauche. setup() s'exécute une fois, draw() 60 fois par seconde. Couleur RVB de 0 à 255 (synthèse additive), alpha de 0 à 255."
+      }
+     ],
      "sources": [
       {
        "document": "CIS - Code - code2627_0_21septembre2026_updated011026-v2.pdf",
@@ -896,6 +908,13 @@
        ],
        "bonne": 2,
        "explication": "Ex. 0.5 pour 50 %."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:code:c5:001",
+       "q": "Distinguez variable globale et variable locale.",
+       "r": "Une variable globale persiste entre les passages de draw() ; une variable locale est recréée à chaque passage. let déclare, = affecte la valeur calculée à droite à la variable de gauche."
       }
      ],
      "sources": [
@@ -1126,6 +1145,13 @@
        "explication": "Rien ne remet la couleur d'origine : il faut un else."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:code:c6:001",
+       "q": "Comment programmer le rebond d'une balle ?",
+       "r": "Avec une condition testée à chaque passage : if (x > width || x < 0) { vitesse = -vitesse; }. = affecte, === compare ; || est vrai si au moins un test est vrai, && si les deux."
+      }
+     ],
      "sources": [
       {
        "document": "CIS - Code - code2627_3_12octobre2026.pdf",
@@ -1331,6 +1357,13 @@
        ],
        "bonne": 0,
        "explication": "diametres[5] n'existe pas."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:code:c7:001",
+       "q": "Expliquez la boucle for et ses pièges.",
+       "r": "for (initialisation; test; mise à jour) exécute tous les tours dans un seul passage de draw(). Avec i de 0 et i < 10, on fait 10 tours (i de 0 à 9) ; <= ajoute un tour. Boucle infinie si la mise à jour éloigne de la limite ; zéro tour si le test est faux au départ."
       }
      ],
      "sources": [
@@ -1687,6 +1720,13 @@
        "explication": "square part de son coin supérieur gauche, circle de son centre ; le cercle est dessiné après."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:code:c8:001",
+       "q": "Distinguez mousePressed() et mouseIsPressed, random() et noise().",
+       "r": "mousePressed() s'exécute une fois par clic ; mouseIsPressed est vrai tant que le bouton est enfoncé. random(min, max) donne des décimales au hasard (limite haute exclue) ; noise(t) donne des valeurs proches les unes des autres entre 0 et 1, en faisant évoluer t."
+      }
+     ],
      "sources": [
       {
        "document": "CIS - Code - code2627_7_16novembre2026.pdf",
@@ -1984,6 +2024,13 @@
        "explication": "Le son crée des images mentales sans cadre."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:code:c9:001",
+       "q": "Distinguez géophonie, biophonie et anthropophonie, et définissez l'acousmatique.",
+       "r": "Selon Bernie Krause : géophonie = sons non biologiques (vent, eau), biophonie = sons des vivants non humains, anthropophonie = sons humains. L'acousmatique, c'est entendre sans voir la source (voile de Pythagore), à la base de la radio et de la musique concrète (Schaeffer)."
+      }
+     ],
      "sources": [
       {
        "document": "CIS - Son - Essence et Sens du Son_S.SCHMITZ_2026-27.pdf",
@@ -2270,6 +2317,18 @@
        "explication": "Elles transforment le signal en électricité."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:code:c10:001",
+       "q": "Quelles sont les quatre propriétés du son et comment fonctionne l'oreille ?",
+       "r": "Hauteur (Hz), intensité (dB), durée, timbre (harmoniques). L'oreille humaine entend de 20 Hz à 20 kHz, douleur à 130 dB ; tympan → osselets → cochlée (cellules ciliées) → nerf auditif."
+      },
+      {
+       "id": "exam:code:c10:002",
+       "q": "Distinguez entendre et écouter selon Barthes.",
+       "r": "Entendre est physiologique ; écouter est intentionnel et vise des indices, des signes ou l'autre. Schaeffer distingue écouter, ouïr, entendre, comprendre."
+      }
+     ],
      "sources": [
       {
        "document": "CIS - Son - Essence et Sens du Son_S.SCHMITZ_2026-27.pdf",
@@ -2474,6 +2533,13 @@
        ],
        "bonne": 1,
        "explication": "C'est le disque qui a fixé la durée des morceaux."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:code:c11:001",
+       "q": "Distinguez sonorisation et sonification, et donnez les fonctions du son publicitaire.",
+       "r": "Sonoriser, c'est ajouter une bande-son ; sonifier, c'est concevoir le son d'un objet pour lui donner du sens (Bobrie). Fonctions du son en publicité : narrative, émotionnelle, attentionnelle, identitaire (sonal = logo sonore)."
       }
      ],
      "sources": [
@@ -2701,6 +2767,13 @@
        "explication": "Le signe libre des peintres (Kandinsky, Arp)."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:code:c12:001",
+       "q": "Expliquez le triangle du signe et l'échelle d'iconicité.",
+       "r": "Signifiant (perçu), signifié (contenu psychique), référent (objet réel) ; pour Saussure, le signe a deux faces (signifiant + signifié). L'échelle d'iconicité de Moles mesure le degré de ressemblance au référent, inversement proportionnel à la schématisation ; schématiser rend le signe plus lisible et générique mais ne l'augmente pas en iconicité."
+      }
+     ],
      "sources": [
       {
        "document": "CIS - Image - SENS et ESSSENCE DE LIMAGE LOW Syllabus 2026-27 .pdf",
@@ -2905,6 +2978,13 @@
        ],
        "bonne": 1,
        "explication": "Puis Dessau, puis Berlin."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:code:c13:001",
+       "q": "Qu'est-ce que la Gestalt et la loi de prégnance ?",
+       "r": "La Gestalt organise la perception (pas le sens) ; la prégnance est la loi dominante : on perçoit d'abord la structure la plus simple et stable. Autres lois : fond-forme, proximité, similarité, continuité/fermeture, symétrie…"
       }
      ],
      "sources": [
@@ -3132,6 +3212,13 @@
        ],
        "bonne": 1,
        "explication": "Aussi 1/4, 1/5, 1/6…"
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:code:c14:001",
+       "q": "Distinguez dénotation et connotation, et les rapports texte-image.",
+       "r": "Dénotation = sens littéral ; connotation = sens ajouté, jamais fixé. Rapports texte-image : redondance, complémentarité (le plus courant), discordance."
       }
      ],
      "sources": [
@@ -3395,6 +3482,13 @@
        "explication": "La partie pour le tout, couplée à une analogie formelle."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:code:c15:001",
+       "q": "Définissez métonymie, hyperbole, litote et analogie formelle, avec un exemple d'image.",
+       "r": "Métonymie : un élément pour un autre qui lui est lié (possession, effet, fonction, partie pour le tout) ; hyperbole : exagérer ; litote : dire moins pour suggérer plus ; analogie formelle : rapprocher deux formes semblables (figure préférée de l'art director). Dans le correctif Nescafé : métaphore café-parfum, analogie formelle, mystification, hyperbole, litote."
+      }
+     ],
      "sources": [
       {
        "document": "CIS - Image - SENS et ESSSENCE DE LIMAGE LOW Syllabus 2026-27 .pdf",
@@ -3618,6 +3712,13 @@
        ],
        "bonne": 2,
        "explication": "Elle ponctue la lecture."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:code:c16:001",
+       "q": "Quelles sont les étapes de la croix d'analyse d'une image ?",
+       "r": "Information, description, perception, signification(s), conclusion. Lecture habituelle : de haut en bas, de gauche à droite, signature en bas à droite. Variables visuelles de Bertin : forme, couleur, taille, valeur, texture, orientation, position (+ le temps)."
       }
      ],
      "sources": [

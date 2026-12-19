@@ -161,6 +161,18 @@
        "explication": "Un procédé qui oriente le spectateur."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:crit:c1:001",
+       "q": "Critiquer, est-ce rejeter ? Définissez la critique des sources.",
+       "r": "Non : critiquer, c'est faire preuve de vigilance (attitude ouverte), à l'opposé du dogmatisme (attitude fermée). La critique des sources est l'évaluation de la fiabilité d'une information ; une source, c'est le média et ce sur quoi il se base."
+      },
+      {
+       "id": "exam:crit:c1:002",
+       "q": "Quelles questions se poser face à un reportage ?",
+       "r": "La musique, le choix des mots, qui parle, à qui on donne la parole, l'équilibre des points de vue ; le contenu est indissociable de la manière dont l'actualité est racontée."
+      }
+     ],
      "sources": [
       {
        "document": "Critique des sources - CRIT-S001.pdf",
@@ -315,6 +327,13 @@
        ],
        "bonne": 1,
        "explication": "Chaque propagande se dit lutte contre la propagande adverse."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:crit:c2:001",
+       "q": "Pourquoi toute lecture critique n'est-elle pas inspirée ?",
+       "r": "Le critique n'a pas raison par principe, ni le média mainstream tort par principe ; il faut repérer les paradoxes d'un discours critique et toujours savoir qui parle (effet Dunning-Kruger : surconfiance). Chaque propagande se présente comme une lutte contre la propagande adverse."
       }
      ],
      "sources": [
@@ -495,6 +514,13 @@
        ],
        "bonne": 1,
        "explication": "On remplace souvent un point de vue par un autre."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:crit:c3:001",
+       "q": "Quelles sont les limites du décryptage ?",
+       "r": "Il faut décrypter les décryptages : ils utilisent parfois les méthodes qu'ils dénoncent (simplification, gentils contre méchants). Déconstruire un discours ne révèle pas forcément la vérité et ne le disqualifie pas ; on a souvent une opinion contre une autre. En dictature, la propagande dit que tout va bien ; en démocratie, la langue de bois dit que tout va mal."
       }
      ],
      "sources": [
@@ -687,6 +713,13 @@
        ],
        "bonne": 1,
        "explication": "Mars 1933."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:crit:c4:001",
+       "q": "Définissez la propagande et distinguez-la de l'apparat.",
+       "r": "Diffusion en masse d'une idéologie, par tous les moyens, pour influencer l'opinion : contrôle méthodique des esprits. Toute persuasion n'est pas propagande. Propagande : convaincre pour devenir ou rester dictateur ; apparat : manifester la splendeur parce qu'on est roi. Bases : culte du chef, eux/nous, diabolisation, mythes, euphémismes, symboles."
       }
      ],
      "sources": [
@@ -899,6 +932,13 @@
        "explication": "Critique sur France Culture."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:crit:c5:001",
+       "q": "Qu'est-ce que la LTI de Klemperer et la langue de bois ?",
+       "r": "La LTI est la langue du IIIe Reich : abréviations, ton déclamatoire, mots péjoratifs revalorisés (fanatique), néologismes, superlatifs ; les mots agissent comme de minuscules doses d'arsenic. La langue de bois est un discours tenu par personne, sans arrière-plan de réalité, de relation ni de sujet."
+      }
+     ],
      "sources": [
       {
        "document": "Critique des sources - CRIT-S001.pdf",
@@ -1082,6 +1122,13 @@
        ],
        "bonne": 1,
        "explication": "Entrée en guerre des États-Unis."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:crit:c6:001",
+       "q": "Qui est Bernays et quel est son apport ?",
+       "r": "Neveu de Freud, il fonde les relations publiques ; il travaille pour la commission Creel (1917) et organise l'opération des « flambeaux de la liberté » : c'est la fabrique du consentement."
       }
      ],
      "sources": [
@@ -1271,6 +1318,13 @@
        ],
        "bonne": 1,
        "explication": "Après injonction des autorités."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:crit:c7:001",
+       "q": "Qu'est-ce que l'effet d'illusion de vérité et que montrent les études sur les fake news ?",
+       "r": "La répétition rend une information plus crédible, même labellisée « douteuse ». Les plus analytiques sont les plus sceptiques face aux fake news, quelles que soient leurs opinions : le défaut de raisonnement explique mieux la crédulité que le raisonnement motivé ; la croyance aux fake news est associée au délire, au dogmatisme et au fondamentalisme."
       }
      ],
      "sources": [

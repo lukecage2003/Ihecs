@@ -301,6 +301,23 @@
        "explication": "Pour Aristote, la connaissance découle de l'observation et de l'expérience."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:filo:c1:001",
+       "q": "Expliquez la maïeutique et la méthode socratique.",
+       "r": "Comme sa mère sage-femme, Socrate « accouche les esprits » par le questionnement. Il part de « Je sais que je ne sais rien » (contre les sophistes) et de « Connais-toi toi-même ». Dans le Ménon, la méthode fait passer de la multiplicité des exemples à l'unicité de l'idée : c'est la dialectique."
+      },
+      {
+       "id": "exam:filo:c1:002",
+       "q": "Que signifie l'allégorie de la caverne ?",
+       "r": "Le monde sensible est illusion (les ombres) ; la philosophie conduit l'âme vers le monde intelligible et l'idée du Bien, représentée par le soleil."
+      },
+      {
+       "id": "exam:filo:c1:003",
+       "q": "Comparez Platon et Aristote.",
+       "r": "Platon est idéaliste (les Idées, monde intelligible) ; Aristote est empiriste, fonde la logique (syllogisme) et la métaphysique. Son éthique est celle du juste milieu (le courage entre lâcheté et témérité) ; le bonheur est la fin suprême ; l'homme est un « animal politique »."
+      }
+     ],
      "sources": [
       {
        "document": "FILO1114 - FILO114 Philosophie  26-27 Chabot.pdf",
@@ -544,6 +561,23 @@
        ],
        "bonne": 1,
        "explication": "Se divertir, c'est se détourner du spectacle de notre condition."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:filo:c2:001",
+       "q": "Expliquez le doute cartésien et le cogito.",
+       "r": "Descartes doute de manière systématique et universelle de tout ce qui n'est pas certain ; il ne reste que « Je pense donc je suis » (cogito ergo sum), point d'Archimède de la connaissance."
+      },
+      {
+       "id": "exam:filo:c2:002",
+       "q": "Que montre l'exemple du morceau de cire ?",
+       "r": "Malgré les changements d'apparence, c'est la même cire : la connaissance vient de l'entendement, pas des sens ni de l'imagination. Les qualités secondes (sensibles) changent ; la qualité première est l'étendue : la chose devient res extensa (critique : mathématisation du monde)."
+      },
+      {
+       "id": "exam:filo:c2:003",
+       "q": "Expliquez le pari de Pascal et le divertissement.",
+       "r": "Parier que Dieu existe, c'est tout gagner ou ne rien perdre : la foi devient un choix rationnel. Le divertissement (divertere, se détourner) consiste à fuir le spectacle de notre condition mortelle ; l'homme est un roseau pensant, dont la dignité vient de la pensée."
       }
      ],
      "sources": [
@@ -795,6 +829,23 @@
        "explication": "« Il est si commode d'être mineur. »"
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:filo:c3:001",
+       "q": "Qu'est-ce que la révolution copernicienne de Kant ?",
+       "r": "La raison (le sujet) est au centre de la connaissance et interroge la nature comme un juge. Nous ne connaissons que les phénomènes ; le noumène (chose en soi) est inconnaissable ; la métaphysique n'est pas une science."
+      },
+      {
+       "id": "exam:filo:c3:002",
+       "q": "Distinguez impératif hypothétique et impératif catégorique.",
+       "r": "L'impératif hypothétique est conditionnel (un moyen en vue d'une fin) ; l'impératif catégorique est sans condition : « Agis uniquement d'après la maxime qui fait que tu peux vouloir en même temps qu'elle devienne une loi universelle. » Le fondement de la morale est la bonne volonté. Objection de Péguy : « Le kantisme a les mains pures, mais il n'a pas de mains. »"
+      },
+      {
+       "id": "exam:filo:c3:003",
+       "q": "Que sont les Lumières selon Kant ?",
+       "r": "Sortir de la minorité ; « Sapere aude » (ose savoir) ; l'autonomie du sujet."
+      }
+     ],
      "sources": [
       {
        "document": "FILO1114 - FILO114 Philosophie  26-27 Chabot.pdf",
@@ -1033,6 +1084,18 @@
        "explication": "On ne peut tracer de chemin causal vers la propagande nazie, mais la pensée de Nietzsche donne prise à des récupérations."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:filo:c4:001",
+       "q": "Comparez la volonté chez Schopenhauer et chez Nietzsche.",
+       "r": "Pour Schopenhauer, la chose en soi est la volonté, vouloir-vivre aveugle et universel ; la vie oscille de la souffrance à l'ennui ; remèdes : l'art (la musique), la pitié, le détachement. Pour Nietzsche, la volonté de puissance est une force créatrice et destructrice ; il oppose morale des maîtres (affirmation) et morale des esclaves (ressentiment)."
+      },
+      {
+       "id": "exam:filo:c4:002",
+       "q": "Que signifie « Dieu est mort » chez Nietzsche ?",
+       "r": "La fin d'une morale de la culpabilité et la laïcisation, vécues comme un événement joyeux ; elle s'accompagne du nihilisme (les valeurs se déprécient, « À quoi bon ? ») que le surhomme doit dépasser ; l'homme est un pont et non un but."
+      }
+     ],
      "sources": [
       {
        "document": "FILO1114 - FILO114 Philosophie  26-27 Chabot.pdf",
@@ -1252,6 +1315,18 @@
        ],
        "bonne": 1,
        "explication": "1928 ; Les deux sources date de 1932 et il meurt en 1941."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:filo:c5:001",
+       "q": "Distinguez intelligence et intuition chez Bergson.",
+       "r": "L'intelligence est fabricatrice, adaptée à la matière, au solide, à l'action et à la science ; l'intuition est « la vision directe de l'esprit par l'esprit ». Le temps spatialisé (quantité, discontinu) s'oppose à la durée (qualité, continuité, comme une mélodie)."
+      },
+      {
+       "id": "exam:filo:c5:002",
+       "q": "Expliquez morale close et morale ouverte et la formule du « supplément d'âme ».",
+       "r": "La morale close soude un groupe contre un ennemi commun ; la morale ouverte est l'amour de l'humanité entière. Le corps agrandi par la technique réclame un supplément d'âme : la mécanique exige une mystique ; plus de puissance exige plus de sagesse."
       }
      ],
      "sources": [
@@ -1478,6 +1553,18 @@
        ],
        "bonne": 1,
        "explication": "L'action ouvre sur une quête d'immortalité par la nouveauté."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:filo:c6:001",
+       "q": "Qu'est-ce que la banalité du mal selon Arendt ?",
+       "r": "À propos d'Eichmann (procès de 1961), un fonctionnaire zélé qui a cessé de penser : coupable mais non monstrueux. Critiques : minimisation de la Shoah, sous-estimation de l'endoctrinement idéologique."
+      },
+      {
+       "id": "exam:filo:c6:002",
+       "q": "Expliquez les trois dimensions de la vita activa.",
+       "r": "Le travail (animal laborans) produit ce qui ne dure pas ; l'œuvre (homo faber) produit ce qui dure et un monde commun ; l'action (zoon politikon), publique, révèle « qui » nous sommes et actualise la pluralité."
       }
      ],
      "sources": [
@@ -1708,6 +1795,13 @@
        "explication": "L'acte libre ressemble à la personne « comme l'œuvre à l'artiste »."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:filo:c7:001",
+       "q": "Que signifie « élucider » et « libérer » en philosophie ?",
+       "r": "Élucider (lux, lumière) : changer le regard et le cadre d'un problème, notamment par la définition. Libérer est une opération négative : d'abord dire non, montrer que le roi est nu (Nietzsche : chameau, lion, enfant ; Épictète : distinguer ce qui dépend de nous)."
+      }
+     ],
      "sources": [
       {
        "document": "FILO1114 - FILO114 Philosophie  26-27 Chabot.pdf",
@@ -1926,6 +2020,13 @@
        ],
        "bonne": 1,
        "explication": "Transmission philosophique, politique, technique et scientifique."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:filo:c8:001",
+       "q": "Pourquoi se connaître est-il difficile et que veut dire transmettre ?",
+       "r": "« Connais-toi toi-même » donne prise sur son destin, mais la vie est labyrinthique ; Nietzsche : soixante-dix fois sept peaux. Montaigne : sincérité, l'universel dans le singulier ; Pascal : « Le moi est haïssable ». Transmettre est l'opération charnière : il n'y a pas de philosophie privée (Diderot et l'Encyclopédie)."
       }
      ],
      "sources": [
@@ -2198,6 +2299,18 @@
        "explication": "Valéry résume le divorce entre partisans et opposants du progrès."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:filo:c9:001",
+       "q": "Prospecter, est-ce prédire ? Illustrez avec l'utopie.",
+       "r": "Non : prospecter, c'est chercher ce qu'il pourrait y avoir d'autre et créer un monde par la pensée. Thomas More (Utopia, 1516 : ou-topos / eu-topos) critique le réel ; Kant (Projet de paix perpétuelle, 1795) propose un idéal régulateur. Mais les utopies peuvent devenir des cauchemars : responsabilité de la prospection."
+      },
+      {
+       "id": "exam:filo:c9:002",
+       "q": "Distinguez progrès utile et progrès subtil.",
+       "r": "Le progrès utile est multilinéaire et capitalisable (techniques, sciences) ; le progrès subtil est circulaire, initiatique et fragile (sagesse) : il faut les articuler."
+      }
+     ],
      "sources": [
       {
        "document": "FILO1114 - FILO114 Philosophie  26-27 Chabot.pdf",
@@ -2450,6 +2563,13 @@
        ],
        "bonne": 1,
        "explication": "Il s'agit de faire circuler du sens dans sa vie."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:filo:c10:001",
+       "q": "Expliquez le triangle du sens.",
+       "r": "Sensation (ce que je sens), signification (ce que je comprends), orientation (ce que je deviens) ; l'absurde apparaît quand ces pôles ne communiquent plus (Camus, Tolstoï, Frankl). Le sens est une circulation à entretenir, pas un objet."
       }
      ],
      "sources": [
@@ -2710,6 +2830,18 @@
        ],
        "bonne": 1,
        "explication": "Être heureux, c'est être relié aux autres, aux œuvres, au monde."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:filo:c11:001",
+       "q": "Quelles sont les causes du malheur et les sources du bonheur selon Russell ?",
+       "r": "Causes du malheur : égocentrisme, ennui ou agitation, compétition, envie, culpabilité et manie de la persécution. Sources du bonheur : enthousiasme, affection, travail, effort et résignation, intérêts impersonnels. Le malheur est un enfermement, le bonheur une ouverture (décentrement)."
+      },
+      {
+       "id": "exam:filo:c11:002",
+       "q": "Comparez la conception du bonheur chez Aristote et chez Kant.",
+       "r": "Aristote : le bonheur est le souverain bien, recherché pour lui-même, et s'éprouve dans l'activité. Kant : le bonheur est un idéal de l'imagination, non de la raison ; il faudrait l'omniscience pour le définir ; on ne peut donner que des conseils, pas des commandements."
       }
      ],
      "sources": [

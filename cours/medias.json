@@ -401,6 +401,13 @@
        "explication": "Une pratique liée à la traçabilité numérique."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c1:001",
+       "q": "Expliquez la différence entre Internet et le Web, et le principe de neutralité du Net.",
+       "r": "Internet est un réseau décentralisé de réseaux (ARPANET 1969, TCP/IP 1983) ; le Web (Berners-Lee, CERN, 1991) est un service qui repose sur URL + http + html. Neutralité du Net : aucun paquet ne doit être discriminé ; garantie en Europe depuis 2015."
+      }
+     ],
      "sources": [
       {
        "document": "MEDI1113 - IAMN - 26-27 - Cours 1 - Notions Techniques et données.doc"
@@ -702,6 +709,13 @@
        "explication": "Environ 60 %, au détriment des sites sources."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c2:001",
+       "q": "Comment fonctionne un moteur de recherche et quels effets a la personnalisation ?",
+       "r": "Le crawler parcourt les pages, les met en cache et les indexe ; le classement (ranking) tient compte des occurrences, des liens (PageRank, opaque), etc. ; on distingue résultats naturels et publicitaires. La personnalisation et l'homophilie créent des bulles de filtres ; les liens faibles (Granovetter) apportent de la nouveauté."
+      }
+     ],
      "sources": [
       {
        "document": "MEDI1113 - IAMN - 26-27 - Cours 2 - Recherche et circulation.doc"
@@ -962,6 +976,13 @@
        ],
        "bonne": 1,
        "explication": "Diffusion exclusivement numérique."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c3:001",
+       "q": "Quels nouveaux modes d'enquête le numérique a-t-il fait naître et quel débat oppose plateformes et éditeurs ?",
+       "r": "Fact-checking, data journalisme (leaks), OSINT (Bellingcat). Les plateformes se présentent comme hébergeurs et non éditeurs ; la directive de 2019 crée des droits voisins ; l'opacité se déplace vers les plateformes."
       }
      ],
      "sources": [
@@ -1236,6 +1257,13 @@
        "explication": "Diffusion massive à partir de 2012-2013."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c4:001",
+       "q": "Expliquez les quatre propriétés des publics en réseau selon danah boyd et leurs conséquences.",
+       "r": "Pérennité, réplication, extensibilité, recherche (searchability). Conséquences : audiences invisibles, effondrement des contextes, frontière public/privé floue."
+      }
+     ],
      "sources": [
       {
        "document": "MEDI1113 - IANM- Cours 4 - enjeux sociaux et identitaires.docx"
@@ -1500,6 +1528,13 @@
        ],
        "bonne": 2,
        "explication": "Mute : faire taire ; kick : suspension temporaire."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c5:001",
+       "q": "Quels droits le RGPD donne-t-il et que prévoit le DSA ?",
+       "r": "RGPD (25 mai 2018) : accès, rectification, effacement, limitation, portabilité, opposition ; amendes jusqu'à 4 % ; portée extraterritoriale. DSA (février 2024) : obligations pour les intermédiaires, surtout les très grandes plateformes (VLOP, 45 millions d'utilisateurs), trusted flaggers, transparence ; amendes jusqu'à 6 %."
       }
      ],
      "sources": [
@@ -1780,6 +1815,13 @@
        ],
        "bonne": 2,
        "explication": "Après le lancement de sa régie publicitaire en 2007."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c6:001",
+       "q": "Pourquoi les GAFAM dominent-ils (« winner takes all ») et comment l'Europe répond-elle ?",
+       "r": "Rendements croissants, effets de réseau, coûts de transaction, apprentissage → le gagnant rafle tout (gatekeepers). Les États-Unis envisagent le démantèlement (loi Sherman), l'Europe régule (DMA, 7 gatekeepers)."
       }
      ],
      "sources": [
@@ -2071,6 +2113,13 @@
        "explication": "Réservoir de citations, remix, couper/coller."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c7:001",
+       "q": "Qu'est-ce qu'un mème et en quoi diffère-t-il d'un buzz ?",
+       "r": "Un mème (Dawkins, 1976) est un schème culturel transmis par imitation ; contrairement au buzz, il est réapproprié et modifié par les internautes (détournement, remix, parodie)."
+      }
+     ],
      "sources": [
       {
        "document": "MEDI1113 - IAMN - 26-27 - Cours 7 - Usages culturels.doc"
@@ -2264,6 +2313,13 @@
        ],
        "bonne": 1,
        "explication": "Elles restituent le sens des images informatives."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c8:001",
+       "q": "Pourquoi Brotcorne et Faure disent-ils que la fracture numérique est « un mauvais terme pour une bonne question » ? Citez les trois degrés.",
+       "r": "La métaphore est binaire, figée et centrée sur la technique (info-riches / info-pauvres). On distingue la fracture de 1er degré (accès et qualité), de 2e degré (compétences et usages) et de 3e degré (participation sociale)."
       }
      ],
      "sources": [
@@ -2619,6 +2675,13 @@
        "explication": "Bentham a conçu le Panoptique ; Foucault l'analyse."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c14:001",
+       "q": "En quoi l'accès à Internet est-il lié à la liberté d'expression et comment des États le restreignent-ils ?",
+       "r": "Rapport La Rue (2011), article 19 de la DUDH, jurisprudence CEDH : l'accès à Internet relève de la liberté d'expression. Restrictions : Bouclier d'or chinois, coupures d'Internet, même en démocratie (TikTok en Nouvelle-Calédonie, 2024), filtrage."
+      }
+     ],
      "sources": [
       {
        "document": "Intro médias - IAMN - 26-27 - Syllabus - Partie 2.pdf",
@@ -2898,6 +2961,13 @@
        ],
        "bonne": 1,
        "explication": "Probabilité qu'un événement indésirable se produise."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c15:001",
+       "q": "Distinguez éducation par le numérique, au numérique et aux médias.",
+       "r": "Par le numérique : utiliser les outils pour apprendre ; au numérique : acquérir des compétences (DigComp : 5 domaines, 21 compétences) ; aux médias : dimension critique. Il faut questionner les paniques morales et penser en termes de risques."
       }
      ],
      "sources": [
@@ -3471,6 +3541,13 @@
        "explication": "Début du XXe siècle."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c10:001",
+       "q": "Comparez le fonctionnalisme et l'École de Francfort.",
+       "r": "Fonctionnalisme (Durkheim, Lasswell : qui dit quoi, par quel canal, à qui, avec quels effets ?) : les médias assurent cohésion, normes et contrôle social ; critique : il oublie conflits et inégalités. École de Francfort (Adorno, Horkheimer, Marcuse, Habermas) : industrie culturelle, conformisme ; critiques : elle nie la capacité d'interprétation des publics, n'a pas d'études empiriques et est pessimiste."
+      }
+     ],
      "sources": [
       {
        "document": "MEDI1113 - MEDI1113 Socio des médias 26-27 Raskin.pdf",
@@ -3721,6 +3798,18 @@
        "explication": "Public Opinion."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c11:001",
+       "q": "Expliquez le two-step flow, l'agenda setting et la spirale du silence.",
+       "r": "Two-step flow (Katz et Lazarsfeld, 1955) : médias → leaders d'opinion → groupes primaires. Agenda setting (McCombs et Shaw, 1972) : les médias disent à quoi penser, pas quoi penser. Spirale du silence (Noelle-Neumann, 1974) : par peur de l'isolement, on tait une opinion perçue comme minoritaire."
+      },
+      {
+       "id": "exam:medi:c11:002",
+       "q": "Pourquoi Bourdieu dit-il que « l'opinion publique n'existe pas » ?",
+       "r": "Parce que les sondages reposent sur trois postulats faux (tout le monde a une opinion, toutes les opinions se valent, il y a accord sur les questions à poser)."
+      }
+     ],
      "sources": [
       {
        "document": "MEDI1113 - MEDI1113 Socio des médias 26-27 Raskin.pdf",
@@ -3934,6 +4023,13 @@
        ],
        "bonne": 1,
        "explication": "Temps passé vs clics sur un article."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c12:001",
+       "q": "Quels points communs et quelles différences entre publicité et propagande ?",
+       "r": "Mêmes techniques, espaces différents : commercial pour la publicité, politique pour la propagande. La propagande est totale, continue, organisée ; procédés : simplification, grossissement, orchestration, transfusion, contagion."
       }
      ],
      "sources": [
@@ -4196,6 +4292,13 @@
        ],
        "bonne": 1,
        "explication": "Fouet, puis mort en cas de récidive pour les semeurs de libelles."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c13:001",
+       "q": "Que veut dire McLuhan par « le message, c'est le médium » et que sont les médias chauds et froids ?",
+       "r": "Le médium lui-même transforme la société, plus que le contenu transmis. Médias chauds (radio, cinéma) : un seul sens prolongé en haute définition, peu à compléter, ils découragent la participation ; médias froids (téléphone, télévision) : faible définition, le public doit compléter."
       }
      ],
      "sources": [

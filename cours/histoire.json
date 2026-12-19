@@ -232,6 +232,18 @@
        "explication": "Contre moins d'un milliard en 1800."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:hist:c1:001",
+       "q": "Pourquoi l'année 1789 est-elle retenue comme début de l'époque contemporaine, et quelle limite présente toute périodisation ?",
+       "r": "1789 marque une rupture politique et idéologique (pas économique). Toute périodisation est artificielle et occidentale : Antiquité (−3500-476), Moyen Âge (476-1453/1492), Temps modernes (jusqu'en 1789), époque contemporaine (depuis 1789)."
+      },
+      {
+       "id": "exam:hist:c1:002",
+       "q": "Quelles sont les trois grandes idéologies de l'époque contemporaine et quels sont les éléments de la démocratie ?",
+       "r": "Libéralisme, marxisme, fascisme. La démocratie passe d'Athènes (démocratie directe) à la démocratie représentative : libertés, droits, séparation des pouvoirs, État de droit, pluralisme."
+      }
+     ],
      "sources": [
       {
        "document": "HIST1117 - Syllabus Histoire 2026-2027.pdf",
@@ -443,6 +455,18 @@
        ],
        "bonne": 1,
        "explication": "Ils fondent l'État-providence."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:hist:c2:001",
+       "q": "Expliquez les causes de la Révolution française et ses grandes étapes de 1789 à 1799.",
+       "r": "Causes : contestation de l'absolutisme, idées nouvelles, crise sociale, crise économique et financière (1788) → convocation des États généraux ; décalage entre une société d'ordres et une bourgeoisie montante. Étapes : États généraux, Assemblée nationale (17 juin 1789), serment du Jeu de paume, prise de la Bastille (14 juillet), Déclaration des droits (26 août) ; monarchie constitutionnelle (1791), République (1792), exécution de Louis XVI (1793), Directoire (1795-1799)."
+      },
+      {
+       "id": "exam:hist:c2:002",
+       "q": "Quels principes la Déclaration des droits de l'homme et du citoyen pose-t-elle ?",
+       "r": "Droits naturels, libertés publiques, souveraineté nationale, séparation des pouvoirs, primauté de la loi ; elle est universelle et centrée sur l'individu. Elle ouvre les générations de droits : libertés-franchises, puis droits économiques et sociaux, droits collectifs, environnement."
       }
      ],
      "sources": [
@@ -667,6 +691,18 @@
        ],
        "bonne": 0,
        "explication": "Apparition d'États souverains."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:hist:c3:001",
+       "q": "Distinguez libéralisme et démocratie au XIXe siècle et illustrez par le cas belge.",
+       "r": "Le libéralisme défend la liberté, l'individu, un pouvoir limité, porté par la bourgeoisie, avec le suffrage censitaire ; la démocratie vise l'égalité, le suffrage universel et un État correcteur. En Belgique : Constitution du 7 février 1831, vote plural et obligatoire en 1893, suffrage universel masculin en 1921, vote des femmes en 1948, lois sociales 1866-1903."
+      },
+      {
+       "id": "exam:hist:c3:002",
+       "q": "Quels principes guident le congrès de Vienne et comment l'Europe évolue-t-elle ensuite ?",
+       "r": "Le congrès de Vienne (1814-1815) repose sur l'équilibre et la légitimité dynastique (retour à 1792), crée la Confédération germanique (39 États) et la Sainte-Alliance. Ensuite : révolutions de 1830 (Trois Glorieuses, indépendance belge) et 1848 (printemps des peuples), montée des nationalismes et unité allemande par la guerre (Bismarck, 1870-1871)."
       }
      ],
      "sources": [
@@ -896,6 +932,18 @@
        ],
        "bonne": 1,
        "explication": "10 % en 1800, 85 % en 2000."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:hist:c4:001",
+       "q": "Pourquoi l'Angleterre est-elle pionnière de la révolution industrielle et quelles en sont les conséquences sociales ?",
+       "r": "Marché unifié, corporations faibles, révolution agricole, machine à vapeur (Newcomen, Watt) ; elle fait 23 % de la production mondiale en 1880 (la Belgique est le premier pays industrialisé du continent). Conséquences : transition démographique, urbanisation, migrations (≈ 60 millions d'Européens), nouvelles classes (patronat paternaliste, prolétariat misérable)."
+      },
+      {
+       "id": "exam:hist:c4:002",
+       "q": "Expliquez les raisons de la colonisation et le cas du Congo.",
+       "r": "Raisons économiques, politiques et idéologiques ; la conférence de Berlin (1884-1885) organise le partage (colonie, protectorat, zone d'influence). Le Congo est l'État indépendant de Léopold II (1885) : violence systémique, qualifiée de crime contre l'humanité ; reprise par la Belgique en 1908, indépendance en 1960."
       }
      ],
      "sources": [
@@ -1166,6 +1214,18 @@
        "explication": "Commissaire à la guerre."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:hist:c5:001",
+       "q": "Pourquoi la Première Guerre mondiale est-elle une guerre « totale » et quelles en sont les causes ?",
+       "r": "Près de 20 millions de morts ; guerre longue, industrielle, mondiale, de masse, qui mobilise toute la société et renforce l'État (fin de la convertibilité, dettes, femmes au travail). Étincelle : Sarajevo (28 juin 1914) ; causes : nationalismes, rivalités, course aux armements, revendications territoriales, système d'alliances (Triplice contre Triple Entente)."
+      },
+      {
+       "id": "exam:hist:c5:002",
+       "q": "Quelles sont les conséquences de la guerre et du traité de Versailles ?",
+       "r": "Armistice du 11 novembre 1918 ; traité de Versailles (28 juin 1919) ; fin de quatre empires, problème des minorités, échec de la SDN ; génocide arménien (1915) ; révolution russe (1917) et naissance de l'URSS (1922)."
+      }
+     ],
      "sources": [
       {
        "document": "HIST1117 - Syllabus Histoire 2026-2027.pdf",
@@ -1376,6 +1436,18 @@
        ],
        "bonne": 1,
        "explication": "Contre 3 % en 1928."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:hist:c6:001",
+       "q": "Expliquez les causes de la crise de 1929 et son lien avec la montée des totalitarismes.",
+       "r": "Surproduction, inégalités, crédit, spéculation, protectionnisme, déséquilibres financiers ; jeudi noir (24 octobre 1929). Réponses : interventionnisme, dévaluations, New Deal. La crise, sur fond de démocraties fragiles et de réparations, est le détonateur qui mène au nazisme et à la guerre."
+      },
+      {
+       "id": "exam:hist:c6:002",
+       "q": "Comparez le fascisme italien et le stalinisme.",
+       "r": "Le fascisme mobilise les masses, naît du traumatisme de la guerre, se veut une troisième voie à ambition totalitaire (Mussolini, marche sur Rome 1922, dictature 1925). Le stalinisme : socialisme dans un seul pays, collectivisation, plans quinquennaux, goulag, procès de Moscou (1936) et grandes purges (1937)."
       }
      ],
      "sources": [
@@ -1612,6 +1684,18 @@
        ],
        "bonne": 2,
        "explication": "Juillet 1951, Baudouin devient roi."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:hist:c7:001",
+       "q": "Quelles sont les origines de la Seconde Guerre mondiale ?",
+       "r": "Le traité de Versailles, les fascismes, la guerre d'Espagne, puis les coups de force de Hitler : Rhénanie, Autriche, Sudètes, accords de Munich (29 septembre 1938) ; pacte germano-soviétique (août 1939) ; invasion de la Pologne le 1er septembre 1939."
+      },
+      {
+       "id": "exam:hist:c7:002",
+       "q": "Expliquez la Question royale.",
+       "r": "Léopold III capitule le 28 mai 1940 et reste en Belgique alors que le gouvernement part à Londres (rupture de Wijnendaele). Après-guerre, régence du prince Charles ; consultation populaire du 12 mars 1950 (57,68 % de oui), émeutes, puis abdication de Léopold III en 1951."
       }
      ],
      "sources": [
@@ -1871,6 +1955,13 @@
        ],
        "bonne": 1,
        "explication": "Perestroïka signifie reconstruction."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:hist:c8:001",
+       "q": "Définissez la guerre froide et citez ses grandes phases.",
+       "r": "1947-1989/1991 : pas d'affrontement direct entre États-Unis et URSS, menace nucléaire, guerres par alliés interposés, rivalité totale. Phases : origines (rideau de fer 1946, plan Marshall et containment 1947, blocus de Berlin), Corée (1950-1953), coexistence pacifique (Budapest 1956, Mur 1961, Cuba 1962), détente (Helsinki 1975), nouvelle tension puis fin (chute du Mur 9 novembre 1989, fin de l'URSS 25 décembre 1991)."
       }
      ],
      "sources": [
@@ -2264,6 +2355,13 @@
        "explication": "Le 1er janvier 1981, après la chute de la junte des colonels (1974)."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:hist:c9:001",
+       "q": "Retracez les grandes étapes de la construction européenne de 1950 à Maastricht.",
+       "r": "Déclaration Schuman (9 mai 1950, solidarité de fait, inspirée par Monnet) → CECA (traité de Paris 1951, six pays) ; échec de la CED (1954) ; Messine et comité Spaak → traités de Rome (1957 : CEE et Euratom) ; élargissements (1973, 1981, 1986) ; Conseil européen (1974), élections directes (1979) ; Maastricht (1992) crée l'UE et ses trois piliers."
+      }
+     ],
      "sources": [
       {
        "document": "HIST1117 - Syllabus Histoire 2026-2027.pdf",
@@ -2496,6 +2594,13 @@
        ],
        "bonne": 2,
        "explication": "Les quatre dragons : Hong Kong, Taïwan, Singapour, Corée du Sud."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:hist:c10:001",
+       "q": "Expliquez la décolonisation du Congo et le chaos qui suit.",
+       "r": "Émeutes du 4 janvier 1959, promesse du roi Baudouin le 13 janvier, Table ronde de 1960, indépendance le 30 juin 1960. Puis chaos : mutineries, intervention belge, sécession du Katanga, crise Kasa-Vubu – Lumumba ; Mobutu prend le pouvoir en 1965."
       }
      ],
      "sources": [
@@ -2794,6 +2899,13 @@
        ],
        "bonne": 2,
        "explication": "Il dénonce les avortements clandestins et dangereux."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:hist:c11:001",
+       "q": "Qu'appelle-t-on les Trente Glorieuses et pourquoi prennent-elles fin ?",
+       "r": "Période de croissance exceptionnelle : plein emploi, tertiarisation, société de consommation (télévision, voiture), baby-boom, État social. Elles prennent fin avec la stagflation et le choc pétrolier de 1973 (guerre du Kippour, l'OPEP augmente le prix, le baril passe de 3 à 10 dollars) ; en 1972, le Club de Rome publie Les limites à la croissance."
       }
      ],
      "sources": [

@@ -137,6 +137,9 @@ Autour de Gregory Bateson puis de Paul Watzlawick, des chercheurs californiens �
             { q: "Différence entre communication digitale et analogique ?", r: "Digitale : les mots, le code arbitraire. Analogique : le non-verbal (gestes, ton, posture)." },
             { q: "Modèle télégraphique contre modèle orchestral : qui fait cette opposition ?", r: "Yves Winkin, dans La nouvelle communication (1981)." }
           ],
+          questionsExamen: [
+            { q: "Présentez le modèle de Lasswell et ses limites.", r: "Lasswell (1948) : qui dit quoi, par quel canal, à qui, avec quel effet. Chaque question correspond à un champ d'étude ; le modèle reste linéaire." }
+          ],
           quiz: [
             { q: "Dans le modèle de Shannon et Weaver, le « bruit » désigne :", choix: ["Le volume sonore du message", "Toute perturbation du signal sur le canal", "Le désaccord entre émetteur et récepteur", "Les messages publicitaires"], bonne: 1, explication: "Le bruit est une notion technique : tout ce qui altère le signal pendant sa transmission." },
             { q: "« Allô ? Tu m'entends ? » illustre surtout la fonction :", choix: ["Conative", "Référentielle", "Phatique", "Expressive"], bonne: 2, explication: "La fonction phatique sert à établir ou vérifier le contact." },

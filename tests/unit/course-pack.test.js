@@ -168,3 +168,19 @@ test("editSubject : n'enregistre que les champs changés, valide et survit au r�
   assert.ok(editSubject(st, s0.id, { examen: { date: "demain" } }).errors.length);
   assert.ok(editSubject(st, "inconnue", {}).errors.length);
 });
+
+test("questions d'examen : validées, identifiants uniques, conservées à l'import", () => {
+  const p = clone(PACK);
+  const ch = p.subjects[0].chapitres[0];
+  ch.questionsExamen = [{ id: "exam:t:c1:001", q: "Explique la notion.", r: "Réponse modèle." }];
+  assert.deepEqual(validatePack(p, { iconNames: ICON_NAMES }), []);
+  const bad = (mut, re) => { const x = clone(p); mut(x.subjects[0].chapitres[0]); const e = validatePack(x, { iconNames: ICON_NAMES }); assert.ok(e.some((m) => re.test(m)), re + " → " + JSON.stringify(e)); };
+  bad((c) => { c.questionsExamen[0].r = " "; }, /réponse modèle manquants/);
+  bad((c) => { delete c.questionsExamen[0].id; }, /identifiant stable manquant/);
+  bad((c) => { c.questionsExamen[0].id = c.fiches[0].id; }, /en double/);
+  bad((c) => { c.questionsExamen = "x"; }, /questions d'examen invalides/);
+  const plan = planImport(empty(), p, opts());
+  assert.ok(plan.ok, (plan.errors || []).join(" "));
+  const sub = plan.nextStructure.subjects.find((s) => s.id === p.subjects[0].id);
+  assert.equal(sub.chapitres[0].questionsExamen[0].r, "Réponse modèle.");
+});

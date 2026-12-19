@@ -1,4 +1,4 @@
-// Chapitre : onglets Résumé, L'essentiel, Fiches, Quiz (motif ARIA « tabs »).
+// Chapitre : onglets Résumé, L'essentiel, Fiches, Quiz, Questions d'examen (motif ARIA « tabs »).
 
 import { esc, safeColor } from "../../core/html.js";
 import { ic } from "../../core/icons.js";
@@ -17,6 +17,8 @@ export function chapterView(m, c, tab) {
   const idx = ch.indexOf(c);
   const base = "#c-" + m.id + "-" + c.id + "-";
   const tabs = [["resume", "Résumé"], ["essentiel", "L'essentiel"], ["fiches", "Fiches · " + (c.fiches || []).length], ["quiz", "Quiz · " + (c.quiz || []).length]];
+  const nqe = (c.questionsExamen || []).length;
+  if (nqe || tab === "examen") tabs.push(["examen", "Examen · " + nqe]);
   const seg = '<div class="seg seg-lg" role="tablist" aria-label="Sections du chapitre">' + tabs.map((t) => {
     const on = t[0] === tab;
     return '<button type="button" role="tab" id="tab-' + t[0] + '" aria-controls="chap-panel" aria-selected="' + on + '" tabindex="' + (on ? 0 : -1) + '" class="' + (on ? "on" : "") + '" data-go="' + base + t[0] + '">' + t[1] + "</button>";
@@ -25,7 +27,10 @@ export function chapterView(m, c, tab) {
   let body = "";
   if (tab === "resume") {
     const r = md(c.resume);
-    body = '<div class="reader"><article class="card" style="padding:clamp(22px,4vw,44px);min-width:0"><div class="prose">' + r.html + "</div>" +
+    const tts = typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
+    body = '<div class="reader"><article class="card" style="padding:clamp(22px,4vw,44px);min-width:0">' +
+      (tts ? '<div class="tts" id="tts"><button class="btn btn-plain btn-sm" id="tts-play" type="button" aria-pressed="false">' + ic("play", 14) + '<span>Écouter le résumé</span></button><button class="btn btn-plain btn-sm" id="tts-stop" type="button" hidden>' + ic("reset", 14) + "Arrêter</button></div>" : "") +
+      '<div class="prose" id="prose">' + r.html + "</div>" +
       '<div class="card-flat read-done"><div><b>' + (s.lu ? "Chapitre lu" : "Tu as fini de lire ?") + '</b><div class="small muted">' + (s.lu ? "Passe aux fiches pour mémoriser." : "Marque-le comme lu pour suivre ta progression.") + "</div></div>" +
       (s.lu ? '<a class="btn" href="' + base + 'fiches">Passer aux fiches</a>' : '<button class="btn" id="mark-read" type="button">' + ic("check", 16) + "Marquer comme lu</button>") + "</div></article>" +
       (r.toc.length ? '<nav class="toc" aria-label="Sommaire"><div class="eyebrow">Sommaire</div>' + r.toc.map((t) => '<a href="#' + t.id + '" data-anchor="' + t.id + '">' + inline(t.t) + "</a>").join("") + "</nav>" : "") + "</div>";
@@ -40,6 +45,18 @@ export function chapterView(m, c, tab) {
       ((c.definitions || []).length ? '<div class="card" id="essentiel-defs"><h2 class="h-card" style="margin-bottom:16px">Définitions</h2><dl class="defs">' + c.definitions.map((d) => '<div class="def"><dt>' + esc(d.terme) + "</dt><dd>" + inline(d.def) + "</dd></div>").join("") + "</dl></div>" : "") + "</div>";
   } else if (tab === "fiches") {
     body = '<div id="fc-slot"></div>';
+  } else if (tab === "examen") {
+    const qs = c.questionsExamen || [];
+    body = qs.length ? '<div class="grid" style="gap:16px"><div class="card-flat qe-intro"><b>Questions de type examen.</b> <span class="muted">Réponds par écrit (ou à voix haute) sans regarder le cours, puis compare avec la réponse modèle, tirée du cours. Ce que tu écris n\'est pas enregistré.</span></div>' +
+      qs.map((q, i) => {
+        const ok = !!app.state.plan[qeKey(m, c, q, i)];
+        return '<div class="card qe" data-qe="' + i + '"><div class="qe-head"><span class="qe-num">' + (i + 1) + '</span><h2 class="h-card qe-q">' + inline(q.q) + "</h2>" + (ok ? '<span class="pill pill-good" data-qe-ok>Maîtrisée</span>' : "") + "</div>" +
+          '<label class="sr-only" for="qe-text-' + i + '">Ta réponse</label><textarea class="recall-text" id="qe-text-' + i + '" rows="4" placeholder="Ta réponse…"></textarea>' +
+          '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px"><button class="btn btn-sm" type="button" data-qe-show="' + i + '">' + ic("eye", 14) + "Voir la réponse modèle</button></div>" +
+          '<div class="qe-answer" id="qe-answer-' + i + '" hidden><div class="eyebrow">Réponse modèle (cours)</div><div class="qe-model">' + inline(q.r) + "</div>" +
+          '<div class="qe-rate" role="group" aria-label="Auto-évaluation"><span class="small muted">Tu l\'avais ?</span><button class="btn btn-sm" type="button" data-qe-rate="2" data-i="' + i + '">Oui</button><button class="btn btn-plain btn-sm" type="button" data-qe-rate="1" data-i="' + i + '">En partie</button><button class="btn btn-plain btn-sm" type="button" data-qe-rate="0" data-i="' + i + '">Non</button></div></div></div>';
+      }).join("") + "</div>"
+      : '<div class="card empty"><p>Pas de questions d\'examen pour ce chapitre.</p></div>';
   } else {
     body = '<div id="quiz-slot"></div>';
   }
@@ -71,6 +88,8 @@ function bindChapter(m, c, tab) {
   const mr = $("#mark-read");
   if (mr) mr.onclick = () => { app.state.lu[k] = true; app.log(2); app.save(); toast("Chapitre marqué comme lu"); app.render(); };
   if (tab === "essentiel" && $("#recall")) bindRecall(m, c);
+  if (tab === "resume" && $("#tts")) bindSpeech();
+  if (tab === "examen") bindExamQuestions(m, c);
   if (tab === "fiches") {
     const cards = (c.fiches || []).map((f, i) => ({ m, c, f, k: cardKey(m, c, i, f) }));
     if (!cards.length) $("#fc-slot").innerHTML = '<div class="card empty"><p>Pas encore de fiches pour ce chapitre.</p></div>';
@@ -83,6 +102,78 @@ function bindChapter(m, c, tab) {
       app.save();
     }, { after: '<a class="btn btn-ghost" href="#m-' + m.id + '">Retour à la matière</a>' });
   }
+}
+
+// Lecture à voix haute du résumé (synthèse vocale du navigateur, hors ligne, en français).
+// Le texte est découpé en phrases : certains navigateurs coupent les énoncés trop longs.
+export function speechChunks(text, max = 220) {
+  const parts = String(text || "").replace(/\s+/g, " ").trim().split(/(?<=[.!?…:;])\s+/);
+  const out = [];
+  for (const p of parts) {
+    if (!p) continue;
+    if (p.length <= max) { out.push(p); continue; }
+    let cur = "";
+    for (const w of p.split(" ")) { if ((cur + " " + w).length > max && cur) { out.push(cur); cur = w; } else cur = cur ? cur + " " + w : w; }
+    if (cur) out.push(cur);
+  }
+  return out;
+}
+
+function bindSpeech() {
+  const synth = window.speechSynthesis, play = $("#tts-play"), stop = $("#tts-stop");
+  let queue = [], state = "idle"; // idle | playing | paused
+  const label = (t, icon) => { play.innerHTML = ic(icon, 14) + "<span>" + t + "</span>"; };
+  const setState = (st) => {
+    state = st;
+    play.setAttribute("aria-pressed", String(st === "playing"));
+    stop.hidden = st === "idle";
+    if (st === "playing") label("Pause", "pause"); else if (st === "paused") label("Reprendre", "play"); else label("Écouter le résumé", "play");
+  };
+  const voice = () => (synth.getVoices() || []).find((v) => /^fr(-|_|$)/i.test(v.lang)) || null;
+  const next = () => {
+    if (state !== "playing") return;
+    const t = queue.shift();
+    if (!t) { setState("idle"); return; }
+    const u = new SpeechSynthesisUtterance(t);
+    u.lang = "fr-FR"; u.rate = 1;
+    const v = voice(); if (v) u.voice = v;
+    u.onend = next;
+    u.onerror = (e) => { if (e && (e.error === "interrupted" || e.error === "canceled")) return; setState("idle"); toast("Lecture impossible sur cet appareil."); };
+    synth.speak(u);
+  };
+  const cancel = () => { queue = []; state = "idle"; try { synth.cancel(); } catch (e) { /* rien */ } };
+  play.onclick = () => {
+    if (state === "playing") { synth.pause(); setState("paused"); return; }
+    if (state === "paused") { setState("playing"); synth.resume(); return; }
+    cancel();
+    queue = speechChunks($("#prose").innerText);
+    setState("playing");
+    next();
+  };
+  stop.onclick = () => { cancel(); setState("idle"); };
+  window.addEventListener("hashchange", cancel, { once: true });
+}
+
+// Questions ouvertes de type examen : écrire, révéler la réponse modèle, s'auto-évaluer.
+// Seul le résultat « maîtrisée » est enregistré (plan["qe|<id>"]) ; le texte écrit ne l'est pas.
+const qeKey = (m, c, q, i) => "qe|" + (q.id || m.id + "|" + c.id + "|" + i);
+
+function bindExamQuestions(m, c) {
+  const qs = c.questionsExamen || [];
+  $$("[data-qe-show]").forEach((b) => (b.onclick = () => { const i = b.dataset.qeShow; $("#qe-answer-" + i).hidden = false; b.hidden = true; }));
+  $$("[data-qe-rate]").forEach((b) => (b.onclick = () => {
+    const i = +b.dataset.i, q = qs[i], r = +b.dataset.qeRate;
+    if (!q) return;
+    const key = qeKey(m, c, q, i);
+    if (r === 2) app.state.plan[key] = true; else delete app.state.plan[key];
+    app.log(1);
+    app.save();
+    $$('[data-qe-rate][data-i="' + i + '"]').forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    const card = $('[data-qe="' + i + '"]'), pill = card.querySelector("[data-qe-ok]");
+    if (r === 2 && !pill) card.querySelector(".qe-head").insertAdjacentHTML("beforeend", '<span class="pill pill-good" data-qe-ok>Maîtrisée</span>');
+    if (r !== 2 && pill) pill.remove();
+    toast(r === 2 ? "Question maîtrisée" : r === 1 ? "À retravailler : relis le passage du résumé" : "Relis le résumé, puis réessaie demain");
+  }));
 }
 
 // Rappel de mémoire (« blurting ») : on cache l'essentiel, on écrit de mémoire,

@@ -2,7 +2,7 @@
 // Routes : #accueil #matieres #revision #examens #planning #methode #parametres #importer
 //          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #blanc-<matiere>
 
-export const CHAPTER_TABS = ["resume", "essentiel", "fiches", "quiz"];
+export const CHAPTER_TABS = ["resume", "essentiel", "fiches", "quiz", "examen"];
 const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", parametres: "settings", matieres: "subjects", importer: "import" };
 
 export function parseRoute(hash, content) {
@@ -10,7 +10,7 @@ export function parseRoute(hash, content) {
   const h = String(hash || "").replace(/^#/, "") || "accueil";
   let mm;
   if ((mm = h.match(/^m-([a-z0-9]+)$/i))) return { name: "subject", m: M.find((x) => x.id === mm[1]), nav: "#m-" + mm[1], tab: "#matieres" };
-  if ((mm = h.match(/^c-([a-z0-9]+)-([a-z0-9]+)-(resume|essentiel|fiches|quiz)$/i))) {
+  if ((mm = h.match(/^c-([a-z0-9]+)-([a-z0-9]+)-(resume|essentiel|fiches|quiz|examen)$/i))) {
     const m = M.find((x) => x.id === mm[1]);
     return { name: "chapter", m, c: m && (m.chapitres || []).find((x) => x.id === mm[2]), t: mm[3], nav: "#m-" + mm[1], tab: "#matieres" };
   }

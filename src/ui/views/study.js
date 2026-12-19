@@ -3,12 +3,13 @@
 import { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } from "../../core/dates.js";
 import { esc } from "../../core/html.js";
 import { ic } from "../../core/icons.js";
+import { buildIcs, icsFileName } from "../../domain/ics.js";
 import { buildPlan } from "../../domain/planner.js";
 import { subjectProgress } from "../../domain/progress.js";
 import { allCards, dueCards, orderDue, weakCards } from "../../domain/srs.js";
 import { app } from "../app.js";
 import { mountFlashcards } from "../components/flashcards.js";
-import { $, $$, shuffle } from "../dom.js";
+import { $, $$, shuffle, toast } from "../dom.js";
 import { banner, bar, dot, ring, taskRow } from "../widgets.js";
 
 let revFilter = "";
@@ -82,10 +83,27 @@ export function planningView() {
   const done = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam && app.state.plan[t.key]).length, 0);
   const html = '<header class="page-head"><div><div class="eyebrow">Généré automatiquement</div><h1 class="h-large">Planning de révision</h1><p class="lead">Environ 4 h de cours par jour, plusieurs matières mélangées, pour finir chaque matière 3 jours avant son examen. Le lendemain d\'un chapitre : rappel de mémoire. Chaque jour : fiches. J-2 : toutes les fiches ; J-1 : examen blanc. Le planning se recalcule avec ta progression. <a href="#methode">Pourquoi cette méthode ?</a></p></div>' +
     '<div class="card" style="padding:16px 20px;display:flex;align-items:center;gap:14px">' + ring(total ? done / total : 0, 52, 6, "var(--good)", '<span class="small" style="font-weight:600">' + (total ? Math.round((done / total) * 100) : 0) + "%</span>") + '<div><b class="tnum">' + done + " / " + total + '</b><div class="small muted">tâches faites</div></div></div></header>' +
+    (plan.length ? '<div class="card ics-card" id="ics-card"><div class="recall-head"><div><h2 class="h-card">Ajouter le planning à mon agenda</h2><p class="small muted" style="margin:4px 0 0">Un fichier .ics avec une séance de révision par jour (et la liste des tâches) et tes examens, avec rappels. Ouvre-le sur ton téléphone ou importe-le dans Google Agenda, Outlook ou Calendrier. Si ton planning change, télécharge-le à nouveau.</p></div></div>' +
+      '<div class="ics-row"><label class="small" for="ics-hour">Heure de début des révisions</label><select class="input" id="ics-hour" style="width:auto">' + [8, 9, 10, 13, 14, 15, 17, 19].map((h) => '<option value="' + h + '"' + (h === 9 ? " selected" : "") + ">" + h + " h</option>").join("") + '</select><button class="btn" id="ics-dl" type="button">' + ic("calendar", 16) + "Télécharger (.ics)</button></div></div>" : "") +
     '<div class="card">' + (plan.length ? plan.map((d) => {
       const isT = d.k === tk;
       return '<div class="plan-day' + (isT ? " is-today" : "") + '"><div class="pd-date">' + (isT ? "Aujourd'hui" : d.k === tomorrow ? "Demain" : cap(fmt(d.d, { weekday: "long" }))) + "<small>" + fmt(d.d, { day: "numeric", month: "long" }) + "</small>" + (d.min ? '<small class="tnum">≈ ' + fmtDur(d.min) + "</small>" : "") + '</div><div class="task-list" style="min-width:0">' +
         d.tasks.map((t) => t.exam ? '<div class="exam-flag">' + ic("exam", 18) + esc(t.titre) + '<span style="font-weight:400;margin-left:auto">' + esc(t.sub) + "</span></div>" : taskRow(t)).join("") + "</div></div>";
     }).join("") : '<div class="empty"><p>Aucun examen à venir.</p></div>') + "</div>";
-  return { html };
+  const bind = () => {
+    const b = $("#ics-dl");
+    if (!b) return;
+    b.onclick = () => {
+      try {
+        const url = /^https?:/.test(location.protocol) ? location.origin + location.pathname : "";
+        const txt = buildIcs(plan, { hour: parseInt($("#ics-hour").value, 10), now: new Date(), url });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([txt], { type: "text/calendar;charset=utf-8" }));
+        a.download = icsFileName(t0);
+        document.body.appendChild(a); a.click(); a.remove();
+        toast("Fichier d'agenda téléchargé : ouvre-le pour l'ajouter");
+      } catch (e) { toast("Téléchargement impossible ici."); }
+    };
+  };
+  return { html, bind };
 }
