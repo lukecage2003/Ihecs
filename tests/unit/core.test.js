@@ -71,6 +71,12 @@ test("markdown : titres, sommaire, listes, tableaux et encadrés", () => {
   assert.match(html, /<blockquote><p><strong>Note<\/strong> encadré<\/p><\/blockquote>/);
 });
 
+test("markdown : le code en ligne n'est pas reformaté (=== , *, ==)", () => {
+  assert.equal(inline("`a === b` et `!==` puis `x * 2 * y`"), "<code>a === b</code> et <code>!==</code> puis <code>x * 2 * y</code>");
+  assert.equal(inline("==voir `=` et `===`=="), "<mark>voir <code>=</code> et <code>===</code></mark>");
+  assert.equal(inline("`<b>`"), "<code>&lt;b&gt;</code>");
+});
+
 test("markdown : bloc de code échappé et préservé tel quel", () => {
   const { html } = md("Avant :\n```\nif (x < 400) {\n  x = x * 2; // <b>\n}\n```\nAprès.");
   assert.match(html, /<p>Avant :<\/p><pre><code>if \(x &lt; 400\) \{\n  x = x \* 2; \/\/ &lt;b&gt;\n\}<\/code><\/pre><p>Après.<\/p>/);

@@ -11,15 +11,15 @@ import { esc } from "./html.js";
 const SAFE_HREF = /^(https?:|#|cours\/)/;
 
 export function inline(s) {
-  const keep = [];
-  s = String(s).replace(/\\([*_=`\\|])/g, (_, ch) => { keep.push(ch); return "\u0000" + (keep.length - 1) + "\u0000"; });
+  const keep = [], codes = [];
+  s = String(s).replace(/`([^`]+)`/g, (_, c) => { codes.push(c); return "\u0001" + (codes.length - 1) + "\u0001"; });
+  s = s.replace(/\\([*_=`\\|])/g, (_, ch) => { keep.push(ch); return "\u0000" + (keep.length - 1) + "\u0000"; });
   s = esc(s)
-    .replace(/`([^`]+)`/g, "<code>$1</code>")
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
     .replace(/==([^=]+)==/g, "<mark>$1</mark>")
     .replace(/(^|[^*])\*([^*\s][^*]*)\*/g, "$1<em>$2</em>")
     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => '<a href="' + (SAFE_HREF.test(u) ? u : "#") + '" target="_blank" rel="noopener">' + t + "</a>");
-  return s.replace(/\u0000(\d+)\u0000/g, (_, i) => esc(keep[+i]));
+  return s.replace(/\u0000(\d+)\u0000/g, (_, i) => esc(keep[+i])).replace(/\u0001(\d+)\u0001/g, (_, i) => "<code>" + esc(codes[+i]) + "</code>");
 }
 
 export const slug = (s) => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");

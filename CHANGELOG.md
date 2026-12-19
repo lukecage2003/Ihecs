@@ -1,5 +1,14 @@
 # Journal des modifications
 
+## 0.13.1 — Cours complet pour apprendre par cœur
+
+### Ajouté
+- `exports/Cours-complet-code-image-son.pdf` (58 pages) : planning jusqu'au 3 janvier, 14 leçons (à savoir par cœur, cours, vocabulaire, fiches à réciter avec cases à cocher, test), méthode de lecture du code avec les exemples résolus du cours, listes et chiffres du son, méthode de l'analyse d'image et les 7 analyses modèles du syllabus et des slides, fiche de dernière minute, corrigés à la fin.
+
+### Corrigé
+- Le code en ligne (entre accents graves) n'est plus reformaté : `===` et `!==` ne sont plus pris pour du surlignage (test unitaire).
+- Couverture du PDF de révision : phrase périmée retirée.
+
 ## 0.13.0 — Code, image & son : toute la matière de l'écrit de janvier
 
 ### Ajouté

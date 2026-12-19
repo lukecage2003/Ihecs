@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "CODE1101 — Code & langages médiatiques (dont La Fabrique d'images)",
- "createdAt": "2026-12-19T21:00:00.000Z",
+ "createdAt": "2026-12-19T23:00:00.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du descriptif de l'UE, de la présentation du 15/09, des pages Learn, des slides Code #0 à #8 (D. Leynen), du syllabus « Essence et sens de l'image » (M. Bries, 2026-27), du syllabus « Essence et Sens du Son » (S. Schmitz, 2026-27), de la croix d'analyse, des exemples de rhétorique de Noël, de l'exercice 04 d'image et de la simulation d'examen d'image avec leurs correctifs. Les slides d'image très illustrées (02 à 12) n'ont pas été transcrites : leur texte suit le syllabus."
@@ -949,7 +949,7 @@
       {
        "id": "card:code:c6:003",
        "q": "Les 6 opérateurs de comparaison ?",
-       "r": "> plus grand, < plus petit, >= plus grand ou égal, <= plus petit ou égal, === égal, !== différent."
+       "r": "`>` plus grand, `<` plus petit, `>=` plus grand ou égal, `<=` plus petit ou égal, `===` égal, `!==` différent."
       },
       {
        "id": "card:code:c6:004",
@@ -1111,7 +1111,7 @@
         "!=="
        ],
        "bonne": 2,
-       "explication": "== existe mais le cours utilise ===."
+       "explication": "Le double égal existe aussi, mais le cours utilise le triple égal."
       },
       {
        "id": "question:code:c6:008",
