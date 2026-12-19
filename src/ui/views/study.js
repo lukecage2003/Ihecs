@@ -5,7 +5,7 @@ import { esc } from "../../core/html.js";
 import { ic } from "../../core/icons.js";
 import { buildPlan } from "../../domain/planner.js";
 import { subjectProgress } from "../../domain/progress.js";
-import { allCards, dueCards, weakCards } from "../../domain/srs.js";
+import { allCards, dueCards, orderDue, weakCards } from "../../domain/srs.js";
 import { app } from "../app.js";
 import { mountFlashcards } from "../components/flashcards.js";
 import { $, $$, shuffle } from "../dom.js";
@@ -24,14 +24,14 @@ export function revisionView() {
     app.M.filter((m) => (m.chapitres || []).length).map((m) => btn(m.id, esc(m.nom.split(" ")[0]) + " · " + count(m.id))).join("") + "</div>";
   const lead = revMode === "faibles"
     ? "Les fiches que tu as notées « À revoir » ou « Difficile » et pas encore consolidées, les plus fragiles d'abord. Tu peux les revoir maintenant, même si elles ne sont pas encore dues."
-    : "Les fiches reviennent au bon moment : plus tu les connais, plus elles s'espacent (1, 2, 4, 8, 16 puis 32 jours).";
+    : (() => { const o = orderDue(dueCards(app.content, cartes, t0, revFilter), cartes, app.state.lu, t0); return "Les fiches reviennent au bon moment : plus tu les connais, plus elles s'espacent (1, 2, 4, 8, 16 puis 32 jours). Ordre de travail : <b>" + o.revoir + " à revoir</b> d'abord, puis <b>" + o.nouvelles + " nouvelles</b> (celles des chapitres déjà lus, puis celles de l'examen le plus proche). Pas besoin de tout faire en un jour : arrête-toi quand tu sens que tu ne retiens plus."; })();
   const html = '<header class="page-head"><div><div class="eyebrow">Répétition espacée</div><h1 class="h-large">Révision du jour</h1><p class="lead">' + lead + "</p></div></header>" +
     modes + chips + '<div id="fc-slot"></div>';
   const bind = () => {
     $$("[data-filter]").forEach((b) => (b.onclick = () => { revFilter = b.dataset.filter; app.render(); }));
     $$("[data-mode]").forEach((b) => (b.onclick = () => { revMode = b.dataset.mode; app.render(); }));
     if (revMode === "faibles") mountFlashcards($("#fc-slot"), weakCards(app.content, app.state.cartes, revFilter), { emptyText: "Aucun point faible pour l'instant : les fiches notées « À revoir » ou « Difficile » apparaîtront ici." });
-    else mountFlashcards($("#fc-slot"), shuffle(dueCards(app.content, app.state.cartes, app.today(), revFilter)), { allCards: allCards(app.content, revFilter), emptyText: "Aucune fiche à réviser aujourd'hui. Les prochaines reviendront automatiquement." });
+    else mountFlashcards($("#fc-slot"), orderDue(dueCards(app.content, app.state.cartes, app.today(), revFilter), app.state.cartes, app.state.lu, app.today(), shuffle).list, { allCards: allCards(app.content, revFilter), emptyText: "Aucune fiche à réviser aujourd'hui. Les prochaines reviendront automatiquement." });
   };
   return { html, bind };
 }
@@ -72,17 +72,19 @@ function undatedExams() {
   }).join("") + "</div>";
 }
 
+const fmtDur = (n) => (n >= 60 ? Math.floor(n / 60) + " h" + (n % 60 ? " " + String(n % 60).padStart(2, "0") : "") : n + " min");
+
 export function planningView() {
   const t0 = app.today();
   const plan = buildPlan(app.content, app.state, t0);
   const tk = dayKey(t0), tomorrow = dayKey(addDays(t0, 1));
   const total = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam).length, 0);
   const done = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam && app.state.plan[t.key]).length, 0);
-  const html = '<header class="page-head"><div><div class="eyebrow">Généré automatiquement</div><h1 class="h-large">Planning de révision</h1><p class="lead">Les chapitres pas encore maîtrisés sont répartis jusqu\'à 3 jours avant chaque examen. Les deux derniers jours sont réservés aux fiches et à un examen blanc. Le planning se met à jour avec ta progression.</p></div>' +
+  const html = '<header class="page-head"><div><div class="eyebrow">Généré automatiquement</div><h1 class="h-large">Planning de révision</h1><p class="lead">Environ 4 h de cours par jour, plusieurs matières mélangées, pour finir chaque matière 3 jours avant son examen. Le lendemain d\'un chapitre : rappel de mémoire. Chaque jour : fiches. J-2 : toutes les fiches ; J-1 : examen blanc. Le planning se recalcule avec ta progression. <a href="#methode">Pourquoi cette méthode ?</a></p></div>' +
     '<div class="card" style="padding:16px 20px;display:flex;align-items:center;gap:14px">' + ring(total ? done / total : 0, 52, 6, "var(--good)", '<span class="small" style="font-weight:600">' + (total ? Math.round((done / total) * 100) : 0) + "%</span>") + '<div><b class="tnum">' + done + " / " + total + '</b><div class="small muted">tâches faites</div></div></div></header>' +
     '<div class="card">' + (plan.length ? plan.map((d) => {
       const isT = d.k === tk;
-      return '<div class="plan-day' + (isT ? " is-today" : "") + '"><div class="pd-date">' + (isT ? "Aujourd'hui" : d.k === tomorrow ? "Demain" : cap(fmt(d.d, { weekday: "long" }))) + "<small>" + fmt(d.d, { day: "numeric", month: "long" }) + '</small></div><div class="task-list" style="min-width:0">' +
+      return '<div class="plan-day' + (isT ? " is-today" : "") + '"><div class="pd-date">' + (isT ? "Aujourd'hui" : d.k === tomorrow ? "Demain" : cap(fmt(d.d, { weekday: "long" }))) + "<small>" + fmt(d.d, { day: "numeric", month: "long" }) + "</small>" + (d.min ? '<small class="tnum">≈ ' + fmtDur(d.min) + "</small>" : "") + '</div><div class="task-list" style="min-width:0">' +
         d.tasks.map((t) => t.exam ? '<div class="exam-flag">' + ic("exam", 18) + esc(t.titre) + '<span style="font-weight:400;margin-left:auto">' + esc(t.sub) + "</span></div>" : taskRow(t)).join("") + "</div></div>";
     }).join("") : '<div class="empty"><p>Aucun examen à venir.</p></div>') + "</div>";
   return { html };

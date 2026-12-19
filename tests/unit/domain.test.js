@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { dayKey } from "../../src/core/dates.js";
 import { addActivity, lastWeek, streak } from "../../src/domain/activity.js";
 import { buildPlan } from "../../src/domain/planner.js";
+import { orderDue } from "../../src/domain/srs.js";
 import { chapStats, overall, subjectProgress } from "../../src/domain/progress.js";
 import { parseRoute } from "../../src/domain/router.js";
 import { buildIndex, search } from "../../src/domain/search.js";
@@ -130,4 +131,41 @@ test("routeur : toutes les routes connues et la route inconnue", () => {
   assert.equal(parseRoute("#blanc-a", c).name, "blanc");
   assert.equal(parseRoute("#parametres", c).name, "settings");
   assert.deepEqual(parseRoute("#nimporte-quoi", c), { name: "unknown", id: "nimporte-quoi" });
+});
+
+test("planning : charge quotidienne limitée, rappel le lendemain, fiches chaque jour", () => {
+  const ch = Array.from({ length: 12 }, (_, i) => ({ id: "c" + (i + 1), titre: "Ch " + (i + 1), duree: 60, fiches: [{ q: "q", r: "r" }], quiz: [{ q: "?", choix: ["x", "y"], bonne: 0 }] }));
+  const c = { matieres: [
+    { id: "a", nom: "Alpha", couleur: "#000000", examen: { date: "2026-12-01T09:00" }, chapitres: ch },
+    { id: "d", nom: "Delta", couleur: "#333333", examen: { date: "2026-12-05T09:00" }, chapitres: ch.slice(0, 6) }
+  ] };
+  const plan = buildPlan(c, blankState(), TODAY);
+  const at = (key) => plan.find((d) => d.tasks.some((t) => t.key === key));
+  // Tout est placé avant la date limite (J-3).
+  ch.forEach((x) => assert.ok(at("a|etude|" + x.id).k <= "2026-11-28", x.id));
+  // Le rappel de mémoire tombe le lendemain de l'étude.
+  const d1 = at("a|etude|c1").d, r1 = at("a|rappel|c1").d;
+  assert.equal(Math.round((r1 - d1) / 86400000), 1);
+  // Les chapitres d'étude d'un jour restent sous la capacité, sauf rattrapage.
+  plan.forEach((d) => {
+    const study = d.tasks.filter((t) => /\|(etude|quiz)\|/.test(t.key)).reduce((a, t) => a + t.min, 0);
+    assert.ok(study <= 4 * 70 + 1, d.k + " : " + study);
+  });
+  // Les deux matières avancent dès les premiers jours (entrelacement).
+  const first = new Set(plan.slice(0, 3).flatMap((d) => d.tasks.filter((t) => t.key.includes("|etude|")).map((t) => t.m.id)));
+  assert.equal(first.size, 2);
+  // Fiches du jour présentes aujourd'hui, pas un jour de « toutes les fiches ».
+  assert.ok(plan[0].tasks.some((t) => t.key === "srs|2026-11-15"));
+  assert.ok(!at("a|fiches-final").tasks.some((t) => t.key.startsWith("srs|")));
+  assert.ok(plan.every((d) => typeof d.min === "number"));
+});
+
+test("révision : ordre de travail (à revoir, puis nouvelles des chapitres lus, puis examen le plus proche)", () => {
+  const A = { id: "a", examen: { date: "2026-12-01T09:00" } }, Z = { id: "z", examen: { date: "2026-12-20T09:00" } };
+  const it = (m, c, k) => ({ m, c: { id: c }, k });
+  const items = [it(Z, "c1", "z1"), it(A, "c2", "a2"), it(A, "c1", "a1"), it(Z, "c2", "z2")];
+  const o = orderDue(items, { z2: { box: 1, due: "2026-11-14" } }, { "z|c1": true }, TODAY);
+  assert.deepEqual(o.list.map((x) => x.k), ["z2", "z1", "a2", "a1"]);
+  assert.equal(o.revoir, 1);
+  assert.equal(o.nouvelles, 3);
 });

@@ -56,3 +56,32 @@ export const dueCards = (content, cartes, today, filter) => allCards(content, fi
 export const weakCards = (content, cartes, filter) => allCards(content, filter)
   .filter((x) => { const s = cartes && cartes[x.k]; return s && s.due && s.box <= 1; })
   .sort((a, b) => cartes[a.k].box - cartes[b.k].box);
+
+/**
+ * Ordre de travail des fiches dues : d'abord celles déjà vues (à revoir),
+ * puis les nouvelles des chapitres lus, puis les autres nouvelles,
+ * par examen le plus proche. Les fiches à revoir sont mélangées par `mix`
+ * (matières entrelacées) ; les nouvelles gardent l'ordre du cours, pour ne pas
+ * tomber sur une question hors contexte. Fonction pure.
+ * @returns {{list: object[], revoir: number, nouvelles: number}}
+ */
+export function orderDue(items, cartes, lu, today, mix = (a) => a) {
+  const t = +today;
+  const examRank = (m) => {
+    const d = m && m.examen && m.examen.date ? Date.parse(m.examen.date) : NaN;
+    return isNaN(d) || d < t - 86400000 ? Infinity : d;
+  };
+  const seen = [], read = [], rest = [];
+  items.forEach((x) => {
+    const s = cartes && cartes[x.k];
+    if (s && s.due) seen.push(x);
+    else if (lu && lu[x.m.id + "|" + x.c.id]) read.push(x);
+    else rest.push(x);
+  });
+  const byExam = (arr) => {
+    const groups = new Map();
+    arr.forEach((x) => { const r = examRank(x.m); if (!groups.has(r)) groups.set(r, []); groups.get(r).push(x); });
+    return [...groups.keys()].sort((a, b) => a - b).flatMap((r) => groups.get(r));
+  };
+  return { list: [...mix(seen), ...byExam(read), ...byExam(rest)], revoir: seen.length, nouvelles: read.length + rest.length };
+}

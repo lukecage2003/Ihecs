@@ -24,7 +24,7 @@ test.afterEach(async ({}, info) => {
   expect(info.external, "requêtes externes").toEqual([]);
 });
 
-const ROUTES = ["accueil", "matieres", "m-socio", "m-anglais", "c-socio-c1-resume", "c-socio-c1-essentiel", "c-socio-c1-fiches", "c-socio-c1-quiz", "blanc-droit", "revision", "examens", "planning", "parametres"];
+const ROUTES = ["accueil", "matieres", "m-socio", "m-anglais", "c-socio-c1-resume", "c-socio-c1-essentiel", "c-socio-c1-fiches", "c-socio-c1-quiz", "blanc-droit", "revision", "examens", "planning", "methode", "parametres"];
 
 test("toutes les pages s'affichent, sans défilement horizontal", async ({ page }) => {
   for (const r of ROUTES) {
@@ -188,4 +188,26 @@ test("examen blanc chronométré : temps écoulé, questions sans réponse compt
   await page.clock.runFor(60 * 60 * 1000);
   await expect(page.locator("#view")).toContainText("Temps écoulé");
   await expect(page.locator("#view")).toContainText("sans réponse");
+});
+
+test("rappel de mémoire : l'essentiel est caché pendant l'écriture, puis le rappel est enregistré", async ({ page }) => {
+  await page.goto(APP + "#c-socio-c1-essentiel");
+  await expect(page.locator("#essentiel-points")).toBeVisible();
+  await page.getByRole("button", { name: "Commencer" }).click();
+  await expect(page.locator("#essentiel-points")).toBeHidden();
+  await page.locator("#recall-text").fill("Tout ce dont je me souviens");
+  await page.getByRole("button", { name: "Comparer avec le cours" }).click();
+  const boxes = page.locator("[data-rp]");
+  expect(await boxes.count()).toBeGreaterThan(0);
+  await boxes.first().check();
+  await expect(page.locator("#recall-score")).toContainText("1 / ");
+  await page.getByRole("button", { name: "Terminer" }).click();
+  await expect(page.locator("#essentiel-points")).toBeVisible();
+  expect((await state(page)).plan["socio|rappel|c1"]).toBe(true);
+});
+
+test("méthode : la page présente le calendrier et les techniques", async ({ page }) => {
+  await page.goto(APP + "#methode");
+  await expect(page.getByRole("heading", { name: "Tout apprendre en deux semaines" })).toBeVisible();
+  await expect(page.getByText("Pratique de récupération")).toBeVisible();
 });

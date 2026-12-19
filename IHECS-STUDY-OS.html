@@ -9,7 +9,7 @@
 <meta name="description" content="Tableau de bord de révision : résumés, fiches, quiz, examens et planning.">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-m82ecxKitEin9JB91TxWFGU+JfPJnY9TwDgYsXGSEg8='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ybR+muecQ3/atE6mxrIVbUfbNWwU75vlUeO86EaM3zU='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
 /* Révisions — interface inspirée d'Apple
@@ -630,6 +630,22 @@ kbd { font-family: var(--font); font-size: 11px; padding: 1px 6px; border-radius
 .q-clock { display: inline-flex; align-items: center; gap: 4px; }
 .q-clock.low { color: var(--bad); font-weight: 600; }
 
+/* Rappel de mémoire (onglet L'essentiel) */
+.recall-head { display: flex; gap: 16px; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
+.recall-text { display: block; width: 100%; margin-top: 8px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line-strong); background: var(--surface); color: inherit; font: inherit; font-size: 16px; line-height: 1.5; resize: vertical; box-sizing: border-box; }
+.recall-list { display: flex; flex-direction: column; gap: 10px; }
+.recall-item { display: flex; gap: 12px; align-items: flex-start; line-height: 1.5; cursor: pointer; }
+.recall-item input { width: 20px; height: 20px; margin-top: 2px; flex-shrink: 0; accent-color: var(--good); }
+.recall-score { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: var(--accent-soft); }
+.methode-steps { counter-reset: st; display: grid; gap: 12px; padding: 0; margin: 0; list-style: none; }
+.methode-steps li { display: flex; gap: 14px; align-items: flex-start; line-height: 1.55; }
+.methode-steps li::before { counter-increment: st; content: counter(st); width: 28px; height: 28px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-weight: 600; flex-shrink: 0; }
+.methode-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.methode-table th, .methode-table td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.methode-scroll { overflow-x: auto; }
+.methode-list { margin: 0; padding-left: 20px; display: grid; gap: 10px; line-height: 1.55; }
+.recall-written { margin-top: 12px; padding: 12px 14px; border-radius: 12px; border: 1px dashed var(--line-strong); line-height: 1.5; overflow-wrap: anywhere; }
+
 </style>
 </head>
 <body>
@@ -673,11 +689,11 @@ return { esc, safeColor };
 const __m1 = (() => {
 
 // Analyse du hash en route. Pur.
-// Routes : #accueil #matieres #revision #examens #planning #parametres #importer
+// Routes : #accueil #matieres #revision #examens #planning #methode #parametres #importer
 //          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #blanc-<matiere>
 
 const CHAPTER_TABS = ["resume", "essentiel", "fiches", "quiz"];
-const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", parametres: "settings", matieres: "subjects", importer: "import" };
+const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", parametres: "settings", matieres: "subjects", importer: "import" };
 
 function parseRoute(hash, content) {
   const M = (content && content.matieres) || [];
@@ -1148,7 +1164,7 @@ function statTile(icon, color, label, val, unit, foot) {
 
 function taskRow(t) {
   const on = !!app.state.plan[t.key];
-  return '<div class="task' + (on ? " done" : "") + '"><button class="check' + (on ? " on" : "") + '" data-task="' + esc(t.key) + '" type="button" aria-label="Marquer comme fait" aria-pressed="' + on + '">' + ic("check", 13) + '</button><span class="dot" style="background:' + safeColor(t.m.couleur) + '"></span><div class="tx"><div class="tt">' + esc(t.titre) + '</div><div class="ts">' + esc(t.sub || "") + "</div></div>" + (t.href ? '<a class="btn btn-plain btn-sm" href="' + t.href + '">Ouvrir</a>' : "") + "</div>";
+  return '<div class="task' + (on ? " done" : "") + '"><button class="check' + (on ? " on" : "") + '" data-task="' + esc(t.key) + '" type="button" aria-label="Marquer comme fait" aria-pressed="' + on + '">' + ic("check", 13) + '</button><span class="dot" style="background:' + safeColor(t.m.couleur) + '"></span><div class="tx"><div class="tt">' + esc(t.titre) + '</div><div class="ts">' + esc(t.sub || "") + (t.min ? " · " + t.min + " min" : "") + "</div></div>" + (t.href ? '<a class="btn btn-plain btn-sm" href="' + t.href + '">Ouvrir</a>' : "") + "</div>";
 }
 
 return { statusPill, bar, ring, tile, dot, banner, statTile, taskRow };
@@ -1285,7 +1301,36 @@ const weakCards = (content, cartes, filter) => allCards(content, filter)
   .filter((x) => { const s = cartes && cartes[x.k]; return s && s.due && s.box <= 1; })
   .sort((a, b) => cartes[a.k].box - cartes[b.k].box);
 
-return { INTERVALS, MAX_BOX, MASTERED_BOX, cardKey, cardState, isDue, rate, nextDelay, allCards, dueCards, weakCards };
+/**
+ * Ordre de travail des fiches dues : d'abord celles déjà vues (à revoir),
+ * puis les nouvelles des chapitres lus, puis les autres nouvelles,
+ * par examen le plus proche. Les fiches à revoir sont mélangées par `mix`
+ * (matières entrelacées) ; les nouvelles gardent l'ordre du cours, pour ne pas
+ * tomber sur une question hors contexte. Fonction pure.
+ * @returns {{list: object[], revoir: number, nouvelles: number}}
+ */
+function orderDue(items, cartes, lu, today, mix = (a) => a) {
+  const t = +today;
+  const examRank = (m) => {
+    const d = m && m.examen && m.examen.date ? Date.parse(m.examen.date) : NaN;
+    return isNaN(d) || d < t - 86400000 ? Infinity : d;
+  };
+  const seen = [], read = [], rest = [];
+  items.forEach((x) => {
+    const s = cartes && cartes[x.k];
+    if (s && s.due) seen.push(x);
+    else if (lu && lu[x.m.id + "|" + x.c.id]) read.push(x);
+    else rest.push(x);
+  });
+  const byExam = (arr) => {
+    const groups = new Map();
+    arr.forEach((x) => { const r = examRank(x.m); if (!groups.has(r)) groups.set(r, []); groups.get(r).push(x); });
+    return [...groups.keys()].sort((a, b) => a - b).flatMap((r) => groups.get(r));
+  };
+  return { list: [...mix(seen), ...byExam(read), ...byExam(rest)], revoir: seen.length, nouvelles: read.length + rest.length };
+}
+
+return { INTERVALS, MAX_BOX, MASTERED_BOX, cardKey, cardState, isDue, rate, nextDelay, allCards, dueCards, weakCards, orderDue };
 })();
 
 // ---- src/domain/progress.js
@@ -2959,7 +3004,7 @@ function renderShell(route) {
   $("#sidebar").innerHTML =
     '<div class="brand"><div class="brand-mark">' + ic("book", 18) + '</div><div><div class="brand-name">Révisions ' + demo + '</div><div class="brand-sub">' + esc(D.ecole || "") + " · " + esc((D.annee || "").split("—")[0].trim()) + "</div></div></div>" +
     '<button class="search-btn" id="open-search" type="button">' + ic("search", 16) + "Rechercher<kbd>⌘K</kbd></button>" +
-    '<nav class="nav" aria-label="Principal">' + a("#accueil", "Tableau de bord", "home") + a("#revision", "Révision du jour", "cards", due || "") + a("#examens", "Examens", "exam") + a("#planning", "Planning", "plan") + "</nav>" +
+    '<nav class="nav" aria-label="Principal">' + a("#accueil", "Tableau de bord", "home") + a("#revision", "Révision du jour", "cards", due || "") + a("#examens", "Examens", "exam") + a("#planning", "Planning", "plan") + a("#methode", "Méthode", "target") + "</nav>" +
     '<div class="nav-label" id="nav-subjects">Matières</div><nav class="nav" aria-labelledby="nav-subjects">' +
     app.M.map((m) => '<a href="#m-' + m.id + '"' + cur("#m-" + m.id) + ">" + dot(m) + '<span class="t">' + esc(m.nom) + '</span><span class="badge">' + Math.round(subjectProgress(app.state, m) * 100) + "%</span></a>").join("") +
     "</nav>" +
@@ -3315,8 +3360,14 @@ function chapterView(m, c, tab) {
       (s.lu ? '<a class="btn" href="' + base + 'fiches">Passer aux fiches</a>' : '<button class="btn" id="mark-read" type="button">' + ic("check", 16) + "Marquer comme lu</button>") + "</div></article>" +
       (r.toc.length ? '<nav class="toc" aria-label="Sommaire"><div class="eyebrow">Sommaire</div>' + r.toc.map((t) => '<a href="#' + t.id + '" data-anchor="' + t.id + '">' + inline(t.t) + "</a>").join("") + "</nav>" : "") + "</div>";
   } else if (tab === "essentiel") {
-    body = '<div class="grid" style="gap:16px"><div class="card"><h2 class="h-card" style="margin-bottom:16px">Points clés</h2><div class="keypoints">' + (c.pointsCles || []).map((k) => '<div class="keypoint"><span class="kpi">' + ic("check", 14) + "</span><div>" + inline(k) + "</div></div>").join("") + "</div></div>" +
-      ((c.definitions || []).length ? '<div class="card"><h2 class="h-card" style="margin-bottom:16px">Définitions</h2><dl class="defs">' + c.definitions.map((d) => '<div class="def"><dt>' + esc(d.terme) + "</dt><dd>" + inline(d.def) + "</dd></div>").join("") + "</dl></div>" : "") + "</div>";
+    const nk = (c.pointsCles || []).length;
+    const recall = nk ? '<div class="card recall" id="recall"><div class="recall-head"><div><h2 class="h-card">Rappel de mémoire</h2><p class="small muted" style="margin:4px 0 0">Sans regarder le cours, écris tout ce dont tu te souviens. Puis compare avec les ' + nk + ' points clés. Se forcer à retrouver, c\'est ce qui fait retenir.</p></div>' +
+      '<button class="btn" id="recall-start" type="button">' + ic("pen", 16) + "Commencer</button></div>" +
+      '<div id="recall-zone" hidden><label class="small muted" for="recall-text">Tout ce que tu sais (mots-clés, phrases, schémas en texte) :</label><textarea id="recall-text" class="recall-text" rows="8" placeholder="Écris de mémoire…"></textarea>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px"><button class="btn" id="recall-check" type="button">' + ic("check", 16) + 'Comparer avec le cours</button><button class="btn btn-plain" id="recall-cancel" type="button">Annuler</button></div></div>' +
+      '<div id="recall-result" hidden></div></div>' : "";
+    body = '<div class="grid" style="gap:16px">' + recall + '<div class="card" id="essentiel-points"><h2 class="h-card" style="margin-bottom:16px">Points clés</h2><div class="keypoints">' + (c.pointsCles || []).map((k) => '<div class="keypoint"><span class="kpi">' + ic("check", 14) + "</span><div>" + inline(k) + "</div></div>").join("") + "</div></div>" +
+      ((c.definitions || []).length ? '<div class="card" id="essentiel-defs"><h2 class="h-card" style="margin-bottom:16px">Définitions</h2><dl class="defs">' + c.definitions.map((d) => '<div class="def"><dt>' + esc(d.terme) + "</dt><dd>" + inline(d.def) + "</dd></div>").join("") + "</dl></div>" : "") + "</div>";
   } else if (tab === "fiches") {
     body = '<div id="fc-slot"></div>';
   } else {
@@ -3349,6 +3400,7 @@ function bindChapter(m, c, tab) {
   }));
   const mr = $("#mark-read");
   if (mr) mr.onclick = () => { app.state.lu[k] = true; app.log(2); app.save(); toast("Chapitre marqué comme lu"); app.render(); };
+  if (tab === "essentiel" && $("#recall")) bindRecall(m, c);
   if (tab === "fiches") {
     const cards = (c.fiches || []).map((f, i) => ({ m, c, f, k: cardKey(m, c, i, f) }));
     if (!cards.length) $("#fc-slot").innerHTML = '<div class="card empty"><p>Pas encore de fiches pour ce chapitre.</p></div>';
@@ -3361,6 +3413,44 @@ function bindChapter(m, c, tab) {
       app.save();
     }, { after: '<a class="btn btn-ghost" href="#m-' + m.id + '">Retour à la matière</a>' });
   }
+}
+
+// Rappel de mémoire (« blurting ») : on cache l'essentiel, on écrit de mémoire,
+// puis on coche les points clés retrouvés. Le texte écrit n'est pas enregistré.
+function bindRecall(m, c) {
+  const hide = (on) => ["#essentiel-points", "#essentiel-defs"].forEach((sel) => { const el = $(sel); if (el) el.hidden = on; });
+  const zone = $("#recall-zone"), res = $("#recall-result"), start = $("#recall-start");
+  start.onclick = () => { hide(true); zone.hidden = false; res.hidden = true; start.hidden = true; $("#recall-text").focus(); };
+  $("#recall-cancel").onclick = () => { hide(false); zone.hidden = true; start.hidden = false; };
+  $("#recall-check").onclick = () => {
+    const pts = c.pointsCles || [];
+    zone.hidden = true;
+    res.hidden = false;
+    const written = $("#recall-text").value.trim();
+    res.innerHTML = (written ? '<div class="recall-written"><div class="eyebrow">Ce que tu as écrit</div><div>' + esc(written).replace(/\n/g, "<br>") + "</div></div>" : "") +
+      '<p class="small muted" style="margin:12px 0 8px">Coche honnêtement chaque point que tu avais retrouvé (même avec d\'autres mots) :</p><div class="recall-list">' +
+      pts.map((p, i) => '<label class="recall-item"><input type="checkbox" data-rp="' + i + '"><span>' + inline(p) + "</span></label>").join("") + "</div>" +
+      '<div class="recall-score" id="recall-score" role="status"></div><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px"><button class="btn" id="recall-done" type="button">' + ic("check", 16) + 'Terminer</button><button class="btn btn-plain" id="recall-again" type="button">Recommencer</button></div>';
+    const score = () => {
+      const n = $$("[data-rp]", res).filter((x) => x.checked).length, r = pts.length ? n / pts.length : 0;
+      $("#recall-score").innerHTML = "<b>" + n + " / " + pts.length + "</b> point" + (pts.length > 1 ? "s" : "") + " retrouvé" + (n > 1 ? "s" : "") + " · " +
+        (r >= 0.8 ? "Très bien : passe aux fiches et au quiz." : r >= 0.5 ? "Pas mal : relis les points non cochés, puis réessaie demain." : "Normal au début : relis le résumé, puis refais ce rappel demain.");
+      return r;
+    };
+    $$("[data-rp]", res).forEach((x) => (x.onchange = score));
+    score();
+    $("#recall-again").onclick = () => { $("#recall-text").value = ""; res.hidden = true; zone.hidden = false; $("#recall-text").focus(); };
+    $("#recall-done").onclick = () => {
+      const r = score();
+      hide(false);
+      res.hidden = true;
+      start.hidden = false;
+      app.state.plan[m.id + "|rappel|" + c.id] = true;
+      app.log(1);
+      app.save();
+      toast("Rappel enregistré : " + Math.round(r * 100) + " % des points retrouvés");
+    };
+  };
 }
 
 function mockExamView(m) {
@@ -3395,52 +3485,108 @@ return { chapterView, mockExamView };
 const __m30 = (() => {
 const { addDays, dayKey, daysBetween, examDate, fmtTime, parseDay, startOfDay } = __m3;
 const { chapStats, MASTERED_THRESHOLD } = __m13;
-// Planning automatique (comportement actuel, inchangé).
-// Défaut connu M4 : recalculé chaque jour, sans capacité quotidienne ni
-// modification manuelle ; prévu pour la phase « planificateur ».
+// Planning automatique, « plan d'attaque ».
+// Méthodes appliquées (voir la page Méthode) :
+// - charge quotidienne limitée (DAILY_MIN minutes de cours, hors fiches) ;
+// - chaque matière avance à son rythme pour finir 3 jours avant son examen,
+//   et la capacité restante va à l'examen le plus proche : la première lecture
+//   est terminée tôt, il reste du temps pour réviser ;
+// - plusieurs matières le même jour (pratique entrelacée) ;
+// - le lendemain d'un chapitre : rappel de mémoire (pratique de récupération) ;
+// - chaque jour : fiches en répétition espacée ;
+// - J-2 : toutes les fiches ; J-1 : examen blanc.
+// Fonction pure : la date du jour est fournie par l'appelant.
 
 
 
+
+const DAILY_MIN = 240;
+const QUIZ_MIN = 10;
+const RECALL_MIN = 10;
+const CARDS_MIN = 30;
+const DEFAULT_CHAPTER_MIN = 45;
+/** Pseudo-matière des tâches communes à toutes les matières. */
+const ALL = { id: "toutes", nom: "Toutes matières", couleur: "#0a84ff" };
 
 /**
- * @returns {{k: string, d: Date, tasks: object[]}[]} jours triés, chacun avec ses tâches.
+ * @returns {{k: string, d: Date, tasks: object[], min: number}[]} jours triés,
+ *   chacun avec ses tâches et sa charge estimée en minutes.
  */
 function buildPlan(content, state, today) {
   const t0 = startOfDay(today);
   const days = {};
   const push = (d, task) => { const k = dayKey(d); (days[k] = days[k] || []).push(task); };
+  const queues = [];
+  let lastExam = null;
+
   (content.matieres || []).forEach((m) => {
     const ex = examDate(m);
     if (!ex) return;
     const exDay = startOfDay(ex);
     if (exDay < t0) return;
-    push(exDay, { exam: true, m, key: m.id + "|exam", titre: "Examen : " + m.nom, sub: fmtTime(ex) + " · " + (m.examen.type || "") });
+    if (!lastExam || exDay > lastExam) lastExam = exDay;
+    push(exDay, { exam: true, m, key: m.id + "|exam", titre: "Examen : " + m.nom, sub: fmtTime(ex) + " · " + ((m.examen && m.examen.type) || "") });
     const ch = m.chapitres || [];
     if (!ch.length) {
       push(t0, { m, key: m.id + "|ajout", titre: "Ajouter les cours de " + m.nom, sub: "Aucun chapitre enregistré pour cette matière", href: "#m-" + m.id });
       return;
     }
-    const tasks = [];
-    ch.forEach((c) => {
-      const s = chapStats(state, m, c);
-      if (s.p >= MASTERED_THRESHOLD) return;
-      tasks.push({ m, key: m.id + "|etude|" + c.id, titre: "Étudier : " + c.titre, sub: m.nom + " · résumé et fiches", href: "#c-" + m.id + "-" + c.id + "-resume" });
-      if ((c.quiz || []).length) tasks.push({ m, key: m.id + "|quiz|" + c.id, titre: "Quiz : " + c.titre, sub: m.nom + " · vise 80 % ou plus", href: "#c-" + m.id + "-" + c.id + "-quiz" });
-    });
-    const lastStudy = addDays(exDay, -3);
-    const span = Math.max(1, daysBetween(t0, lastStudy) + 1);
-    tasks.forEach((tk, idx) => {
-      const off = daysBetween(t0, lastStudy) < 0 ? 0 : Math.floor((idx * span) / Math.max(1, tasks.length));
-      push(addDays(t0, off), tk);
-    });
+    const items = ch.filter((c) => chapStats(state, m, c).p < MASTERED_THRESHOLD).map((c) => ({ c, min: (c.duree || DEFAULT_CHAPTER_MIN) + ((c.quiz || []).length ? QUIZ_MIN : 0) }));
+    let deadline = addDays(exDay, -3);
+    if (deadline < t0) deadline = t0;
+    queues.push({ m, exDay, deadline, items });
     const d2 = addDays(exDay, -2), d1 = addDays(exDay, -1);
-    if (d2 >= t0) push(d2, { m, key: m.id + "|fiches-final", titre: "Révision de toutes les fiches", sub: m.nom, href: "#revision" });
-    if (d1 >= t0) push(d1, { m, key: m.id + "|blanc", titre: "Examen blanc", sub: m.nom + " · toutes les questions", href: "#blanc-" + m.id });
+    if (d2 >= t0) push(d2, { m, key: m.id + "|fiches-final", titre: "Révision de toutes les fiches", sub: m.nom + " · fiches de toute la matière, mélangées", href: "#revision", min: 60 });
+    if (d1 >= t0) push(d1, { m, key: m.id + "|blanc", titre: "Examen blanc", sub: m.nom + " · toutes les questions, sans regarder le cours", href: "#blanc-" + m.id, min: 45 });
   });
-  return Object.keys(days).sort().map((k) => ({ k, d: parseDay(k), tasks: days[k] }));
+
+  queues.sort((a, b) => a.deadline - b.deadline || a.exDay - b.exDay);
+  const remaining = (q) => q.items.reduce((a, x) => a + x.min, 0);
+
+  const place = (d, q, it) => {
+    const m = q.m, c = it.c, base = "#c-" + m.id + "-" + c.id + "-";
+    push(d, { m, key: m.id + "|etude|" + c.id, titre: "Étudier : " + c.titre, sub: m.nom + " · lis le résumé en te posant des questions, puis les fiches", href: base + "resume", min: c.duree || DEFAULT_CHAPTER_MIN });
+    if ((c.quiz || []).length) push(d, { m, key: m.id + "|quiz|" + c.id, titre: "Quiz : " + c.titre, sub: m.nom + " · vise 80 % ou plus", href: base + "quiz", min: QUIZ_MIN });
+    const next = addDays(d, 1);
+    if (next <= addDays(q.exDay, -2)) push(next, { m, key: m.id + "|rappel|" + c.id, titre: "Rappel de mémoire : " + c.titre, sub: m.nom + " · écris tout ce dont tu te souviens, puis vérifie", href: base + "essentiel", min: RECALL_MIN });
+  };
+
+  queues.forEach((q) => { q.total = remaining(q); q.done = 0; q.span = daysBetween(t0, q.deadline) + 1; q.last = null; });
+  const take = (d, q) => { const it = q.items.shift(); place(d, q, it); q.done += it.min; q.last = d; return it.min; };
+  for (let d = t0; queues.some((q) => q.items.length); d = addDays(d, 1)) {
+    let used = (days[dayKey(d)] || []).reduce((a, t) => a + (t.min || 0), 0);
+    const idx = daysBetween(t0, d) + 1;
+    // 1. Rythme régulier : chaque matière suit sa part pour finir 3 jours avant l'examen.
+    queues.forEach((q) => {
+      const target = q.total * Math.min(1, idx / q.span);
+      while (q.items.length && (d >= q.deadline || q.done + q.items[0].min / 2 <= target)) used += take(d, q);
+    });
+    // 2. La capacité restante va aux examens les plus proches (on prend de l'avance).
+    for (const q of queues) while (q.items.length && used + q.items[0].min <= DAILY_MIN) used += take(d, q);
+  }
+
+  // Deuxième passage : entre la fin de la première lecture et J-2.
+  queues.forEach((q) => {
+    const from = q.last ? addDays(q.last, 1) : t0;
+    for (let d = from; d <= addDays(q.exDay, -3); d = addDays(d, 1)) {
+      push(d, { m: q.m, key: q.m.id + "|passage2|" + dayKey(d), titre: "Deuxième passage : " + q.m.nom, sub: "Récite un chapitre de mémoire, refais un quiz raté, revois les points faibles", href: "#m-" + q.m.id, min: 45 });
+    }
+  });
+
+  // Fiches du jour, chaque jour jusqu'au dernier examen.
+  if (lastExam) {
+    for (let d = t0; d < lastExam; d = addDays(d, 1)) {
+      const k = dayKey(d);
+      const tasks = days[k] || [];
+      if (tasks.some((t) => t.key.endsWith("|fiches-final"))) continue;
+      (days[k] = tasks).unshift({ m: ALL, key: "srs|" + k, titre: "Fiches du jour (répétition espacée)", sub: "Toutes matières · d'abord les fiches à revoir, puis les nouvelles", href: "#revision", min: CARDS_MIN, daily: true });
+    }
+  }
+
+  return Object.keys(days).sort().map((k) => ({ k, d: parseDay(k), tasks: days[k], min: days[k].reduce((a, t) => a + (t.min || 0), 0) }));
 }
 
-return { buildPlan };
+return { DAILY_MIN, QUIZ_MIN, RECALL_MIN, CARDS_MIN, buildPlan };
 })();
 
 // ---- src/ui/components/timer.js
@@ -3592,7 +3738,7 @@ function homeView() {
     "</section>" +
     '<section class="section"><div class="section-head"><h2 class="h-sec">Mes matières</h2><a href="#examens">Voir les examens</a></div><div class="grid g-auto">' + subjects + "</div></section>" +
     '<section class="section grid g-3">' +
-    '<div class="card" style="grid-column:span 2;min-width:0"><div class="section-head" style="margin-bottom:4px"><h2 class="h-card">Aujourd\'hui</h2><a href="#planning">Planning complet</a></div>' + tasksHtml + "</div>" +
+    '<div class="card" style="grid-column:span 2;min-width:0"><div class="section-head" style="margin-bottom:4px"><h2 class="h-card">Aujourd\'hui</h2><span><a href="#methode">La méthode</a> · <a href="#planning">Planning complet</a></span></div>' + tasksHtml + "</div>" +
     '<div class="card"><h2 class="h-card">Focus</h2><p class="small muted" style="margin:4px 0 14px">Sessions de travail de 25 minutes.</p><div id="focus-slot"></div></div>' +
     "</section>" +
     '<section class="section"><div class="card"><div class="section-head" style="margin-bottom:0"><h2 class="h-card">Activité des 7 derniers jours</h2><span class="small muted">Fiches et questions travaillées</span></div>' + weekHtml + "</div></section>";
@@ -3602,8 +3748,87 @@ function homeView() {
 return { homeView };
 })();
 
-// ---- src/ui/views/settings.js
+// ---- src/ui/views/methode.js
 const __m33 = (() => {
+const { cap, daysBetween, examDate, fmt, fmtTime, startOfDay, addDays } = __m3;
+const { esc } = __m0;
+const { ic } = __m7;
+const { subjectProgress } = __m13;
+const { app } = __m6;
+const { dot } = __m10;
+// Page Méthode : comment tout apprendre en deux semaines, avec des techniques
+// dont l'efficacité est bien établie par la recherche en psychologie cognitive.
+
+
+
+
+
+
+
+
+const TECHNIQUES = [
+  ["Pratique de récupération", "Se forcer à retrouver l'info de mémoire (fiches, quiz, rappel écrit) au lieu de relire. C'est la technique la plus efficace connue.", "Fiches (réponds avant de retourner), Quiz, Rappel de mémoire dans « L'essentiel », Examen blanc."],
+  ["Répétition espacée", "Revoir juste avant d'oublier, à intervalles de plus en plus longs. Bien plus efficace que tout réviser en une fois.", "Révision du jour : les fiches reviennent après 1, 2, 4, 8, 16 puis 32 jours."],
+  ["Pratique entrelacée", "Mélanger plusieurs matières ou chapitres dans une même journée. Plus dur sur le moment, mais on retient mieux et on apprend à reconnaître les questions.", "Le planning mélange les matières chaque jour ; les fiches du jour sont mélangées."],
+  ["Interrogation élaborative", "En lisant, se demander « pourquoi ? » et « comment ça se relie à ce que je sais ? ».", "Lecture du résumé : pose-toi une question à chaque titre."],
+  ["Technique Feynman", "Expliquer le chapitre à voix haute, avec des mots simples, comme à un ami. Là où tu bloques, c'est ce que tu ne sais pas encore.", "Après le rappel de mémoire, explique à voix haute les points non cochés."],
+  ["Blocs de concentration (Pomodoro)", "25 à 50 minutes de travail sans téléphone, puis 5 à 10 minutes de pause.", "Minuteur Focus du tableau de bord."],
+  ["Sommeil", "La mémoire se consolide pendant le sommeil. Une nuit blanche fait perdre plus qu'elle ne fait gagner.", "Le planning garde les deux derniers jours avant chaque examen pour réviser, pas pour découvrir."]
+];
+
+const PIEGES = [
+  "Relire et surligner : ça donne l'impression de savoir (le texte paraît familier), mais on retient peu. Ferme le cours et teste-toi.",
+  "Tout faire la veille : on oublie très vite ce qu'on bourre en une fois. Le planning étale le travail.",
+  "Noter « Bien » une fiche à moitié sue : sois honnête, sinon elle ne reviendra pas assez souvent.",
+  "Le téléphone à côté : même retourné, il coupe la concentration. Mets-le dans une autre pièce pendant un bloc.",
+  "Travailler une seule matière toute la journée : mélange 2 à 4 matières, comme le planning."
+];
+
+function methodeView() {
+  const t0 = app.today();
+  const upcoming = app.M.filter((m) => examDate(m) && startOfDay(examDate(m)) >= t0).sort((a, b) => examDate(a) - examDate(b));
+  const cal = upcoming.length ? '<div class="methode-scroll"><table class="methode-table"><thead><tr><th>Matière</th><th>Examen</th><th>Jours restants</th><th>Première lecture finie le</th><th>Préparé</th></tr></thead><tbody>' +
+    upcoming.map((m) => {
+      const ex = examDate(m), n = daysBetween(t0, ex), fin = addDays(startOfDay(ex), -3);
+      return "<tr><td>" + dot(m) + ' <a href="#m-' + m.id + '">' + esc(m.nom) + "</a></td><td>" + cap(fmt(ex, { weekday: "short", day: "numeric", month: "short" })) + " · " + fmtTime(ex) + '</td><td class="tnum">' + n + "</td><td>" + (fin >= t0 ? cap(fmt(fin, { weekday: "short", day: "numeric", month: "short" })) : "dès que possible") + '</td><td class="tnum">' + Math.round(subjectProgress(app.state, m) * 100) + " %</td></tr>";
+    }).join("") + "</tbody></table></div>" : '<p class="muted">Aucun examen daté à venir.</p>';
+
+  const html = '<header class="page-head"><div><div class="eyebrow">Méthode</div><h1 class="h-large">Tout apprendre en deux semaines</h1><p class="lead">Partir de zéro et tout connaître, c\'est possible si tu travailles <b>tous les jours</b> avec les bonnes techniques. Le site fait le planning ; toi, tu suis la journée type et tu te testes au lieu de relire.</p></div></header>' +
+    '<section class="section card"><div class="section-head"><h2 class="h-sec">' + ic("calendar", 20) + " Ton calendrier</h2><a href=\"#planning\">Planning jour par jour</a></div>" + cal + "</section>" +
+    '<section class="section grid g-2">' +
+    '<div class="card"><h2 class="h-card" style="margin-bottom:14px">La journée type (≈ 5 h)</h2><ol class="methode-steps">' +
+    "<li><div><b>30 min · Fiches du jour.</b> Commence par <a href=\"#revision\">Révision du jour</a> : d'abord les fiches à revoir, puis les nouvelles. Réponds dans ta tête ou à voix haute <i>avant</i> de retourner.</div></li>" +
+    "<li><div><b>10 min par chapitre d'hier · Rappel de mémoire.</b> Onglet « L'essentiel » &gt; Rappel de mémoire : écris tout ce que tu sais, puis coche ce que tu avais.</div></li>" +
+    "<li><div><b>≈ 4 h · Nouveaux chapitres du planning</b>, en blocs de 25 à 50 min avec pauses. Pour chacun, suis les 6 étapes ci-contre.</div></li>" +
+    "<li><div><b>Le soir · 10 min.</b> Coche tes tâches du planning. Pas d'écran juste avant de dormir, et 8 h de sommeil.</div></li>" +
+    "</ol></div>" +
+    '<div class="card"><h2 class="h-card" style="margin-bottom:14px">Un chapitre en 6 étapes</h2><ol class="methode-steps">' +
+    "<li><div><b>Survol (5 min).</b> Lis le sommaire et les points clés pour savoir où tu vas.</div></li>" +
+    "<li><div><b>Lecture active du résumé.</b> À chaque titre, pose-toi une question (« pourquoi ? », « quel exemple ? ») et réponds-y.</div></li>" +
+    "<li><div><b>Marque le chapitre comme lu</b>, ferme le résumé.</div></li>" +
+    "<li><div><b>Fiches du chapitre.</b> Réponds avant de retourner, note honnêtement : « À revoir » si tu hésitais.</div></li>" +
+    "<li><div><b>Quiz.</b> Vise 80 % ; lis l'explication de chaque erreur. Sous 80 %, relis la partie concernée.</div></li>" +
+    "<li><div><b>Le lendemain : rappel de mémoire</b> (10 min), puis les fiches reviennent seules dans la Révision du jour.</div></li>" +
+    "</ol></div></section>" +
+    '<section class="section card"><h2 class="h-sec" style="margin-bottom:12px">Les techniques qui marchent</h2><div class="methode-scroll"><table class="methode-table"><thead><tr><th>Technique</th><th>Ce que c\'est</th><th>Dans le site</th></tr></thead><tbody>' +
+    TECHNIQUES.map((t) => "<tr><td><b>" + esc(t[0]) + "</b></td><td>" + esc(t[1]) + "</td><td>" + esc(t[2]) + "</td></tr>").join("") +
+    '</tbody></table></div><p class="small muted" style="margin-top:12px">Ces techniques sont parmi les mieux établies par la recherche sur l\'apprentissage (par exemple la synthèse de Dunlosky et collègues, 2013, qui classe le test de soi et la pratique espacée comme les plus utiles, et la relecture et le surlignage comme peu utiles).</p></section>' +
+    '<section class="section grid g-2">' +
+    '<div class="card"><h2 class="h-card" style="margin-bottom:12px">Les pièges à éviter</h2><ul class="methode-list">' + PIEGES.map((p) => "<li>" + esc(p) + "</li>").join("") + "</ul></div>" +
+    '<div class="card"><h2 class="h-card" style="margin-bottom:12px">Les 2 derniers jours avant un examen</h2><ul class="methode-list">' +
+    "<li><b>J-2 :</b> toutes les fiches de la matière, mélangées ; puis les <a href=\"#revision\">points faibles</a>.</li>" +
+    "<li><b>J-1 :</b> examen blanc en conditions réelles (sans le cours, chronométré), puis relis seulement ce que tu as raté. Pas de nouveau chapitre.</li>" +
+    "<li><b>La veille au soir :</b> couche-toi tôt. Prépare carte d'étudiant, stylos, salle et heure (page <a href=\"#examens\">Examens</a>).</li>" +
+    "<li><b>Le jour J :</b> lis toutes les questions d'abord, commence par ce que tu sais, garde 5 minutes pour te relire.</li>" +
+    "</ul></div></section>";
+  return { html };
+}
+
+return { methodeView };
+})();
+
+// ---- src/ui/views/settings.js
+const __m34 = (() => {
 const { dayKey, fmtTime } = __m3;
 const { esc } = __m0;
 const { blankState, decodeBackup, encodeBackup, validateBackup } = __m5;
@@ -3797,7 +4022,7 @@ return { settingsView };
 })();
 
 // ---- src/ui/views/import.js
-const __m34 = (() => {
+const __m35 = (() => {
 const { esc } = __m0;
 const { ic, ICON_NAMES } = __m7;
 const { LIMITS, mergePacks, planImport, validatePack } = __m19;
@@ -3914,13 +4139,13 @@ return { importView };
 })();
 
 // ---- src/ui/views/study.js
-const __m35 = (() => {
+const __m36 = (() => {
 const { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
 const { buildPlan } = __m30;
 const { subjectProgress } = __m13;
-const { allCards, dueCards, weakCards } = __m12;
+const { allCards, dueCards, orderDue, weakCards } = __m12;
 const { app } = __m6;
 const { mountFlashcards } = __m26;
 const { $, $$, shuffle } = __m9;
@@ -3951,14 +4176,14 @@ function revisionView() {
     app.M.filter((m) => (m.chapitres || []).length).map((m) => btn(m.id, esc(m.nom.split(" ")[0]) + " · " + count(m.id))).join("") + "</div>";
   const lead = revMode === "faibles"
     ? "Les fiches que tu as notées « À revoir » ou « Difficile » et pas encore consolidées, les plus fragiles d'abord. Tu peux les revoir maintenant, même si elles ne sont pas encore dues."
-    : "Les fiches reviennent au bon moment : plus tu les connais, plus elles s'espacent (1, 2, 4, 8, 16 puis 32 jours).";
+    : (() => { const o = orderDue(dueCards(app.content, cartes, t0, revFilter), cartes, app.state.lu, t0); return "Les fiches reviennent au bon moment : plus tu les connais, plus elles s'espacent (1, 2, 4, 8, 16 puis 32 jours). Ordre de travail : <b>" + o.revoir + " à revoir</b> d'abord, puis <b>" + o.nouvelles + " nouvelles</b> (celles des chapitres déjà lus, puis celles de l'examen le plus proche). Pas besoin de tout faire en un jour : arrête-toi quand tu sens que tu ne retiens plus."; })();
   const html = '<header class="page-head"><div><div class="eyebrow">Répétition espacée</div><h1 class="h-large">Révision du jour</h1><p class="lead">' + lead + "</p></div></header>" +
     modes + chips + '<div id="fc-slot"></div>';
   const bind = () => {
     $$("[data-filter]").forEach((b) => (b.onclick = () => { revFilter = b.dataset.filter; app.render(); }));
     $$("[data-mode]").forEach((b) => (b.onclick = () => { revMode = b.dataset.mode; app.render(); }));
     if (revMode === "faibles") mountFlashcards($("#fc-slot"), weakCards(app.content, app.state.cartes, revFilter), { emptyText: "Aucun point faible pour l'instant : les fiches notées « À revoir » ou « Difficile » apparaîtront ici." });
-    else mountFlashcards($("#fc-slot"), shuffle(dueCards(app.content, app.state.cartes, app.today(), revFilter)), { allCards: allCards(app.content, revFilter), emptyText: "Aucune fiche à réviser aujourd'hui. Les prochaines reviendront automatiquement." });
+    else mountFlashcards($("#fc-slot"), orderDue(dueCards(app.content, app.state.cartes, app.today(), revFilter), app.state.cartes, app.state.lu, app.today(), shuffle).list, { allCards: allCards(app.content, revFilter), emptyText: "Aucune fiche à réviser aujourd'hui. Les prochaines reviendront automatiquement." });
   };
   return { html, bind };
 }
@@ -3999,17 +4224,19 @@ function undatedExams() {
   }).join("") + "</div>";
 }
 
+const fmtDur = (n) => (n >= 60 ? Math.floor(n / 60) + " h" + (n % 60 ? " " + String(n % 60).padStart(2, "0") : "") : n + " min");
+
 function planningView() {
   const t0 = app.today();
   const plan = buildPlan(app.content, app.state, t0);
   const tk = dayKey(t0), tomorrow = dayKey(addDays(t0, 1));
   const total = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam).length, 0);
   const done = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam && app.state.plan[t.key]).length, 0);
-  const html = '<header class="page-head"><div><div class="eyebrow">Généré automatiquement</div><h1 class="h-large">Planning de révision</h1><p class="lead">Les chapitres pas encore maîtrisés sont répartis jusqu\'à 3 jours avant chaque examen. Les deux derniers jours sont réservés aux fiches et à un examen blanc. Le planning se met à jour avec ta progression.</p></div>' +
+  const html = '<header class="page-head"><div><div class="eyebrow">Généré automatiquement</div><h1 class="h-large">Planning de révision</h1><p class="lead">Environ 4 h de cours par jour, plusieurs matières mélangées, pour finir chaque matière 3 jours avant son examen. Le lendemain d\'un chapitre : rappel de mémoire. Chaque jour : fiches. J-2 : toutes les fiches ; J-1 : examen blanc. Le planning se recalcule avec ta progression. <a href="#methode">Pourquoi cette méthode ?</a></p></div>' +
     '<div class="card" style="padding:16px 20px;display:flex;align-items:center;gap:14px">' + ring(total ? done / total : 0, 52, 6, "var(--good)", '<span class="small" style="font-weight:600">' + (total ? Math.round((done / total) * 100) : 0) + "%</span>") + '<div><b class="tnum">' + done + " / " + total + '</b><div class="small muted">tâches faites</div></div></div></header>' +
     '<div class="card">' + (plan.length ? plan.map((d) => {
       const isT = d.k === tk;
-      return '<div class="plan-day' + (isT ? " is-today" : "") + '"><div class="pd-date">' + (isT ? "Aujourd'hui" : d.k === tomorrow ? "Demain" : cap(fmt(d.d, { weekday: "long" }))) + "<small>" + fmt(d.d, { day: "numeric", month: "long" }) + '</small></div><div class="task-list" style="min-width:0">' +
+      return '<div class="plan-day' + (isT ? " is-today" : "") + '"><div class="pd-date">' + (isT ? "Aujourd'hui" : d.k === tomorrow ? "Demain" : cap(fmt(d.d, { weekday: "long" }))) + "<small>" + fmt(d.d, { day: "numeric", month: "long" }) + "</small>" + (d.min ? '<small class="tnum">≈ ' + fmtDur(d.min) + "</small>" : "") + '</div><div class="task-list" style="min-width:0">' +
         d.tasks.map((t) => t.exam ? '<div class="exam-flag">' + ic("exam", 18) + esc(t.titre) + '<span style="font-weight:400;margin-left:auto">' + esc(t.sub) + "</span></div>" : taskRow(t)).join("") + "</div></div>";
     }).join("") : '<div class="empty"><p>Aucun examen à venir.</p></div>') + "</div>";
   return { html };
@@ -4019,7 +4246,7 @@ return { revisionView, examsView, planningView };
 })();
 
 // ---- src/ui/views/subjects.js
-const __m36 = (() => {
+const __m37 = (() => {
 const { cap, daysBetween, examDate, fmtLong, fmtTime } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -4152,7 +4379,7 @@ return { subjectsView, subjectView };
 })();
 
 // ---- src/main.js
-const __m37 = (() => {
+const __m38 = (() => {
 const { esc } = __m0;
 const { parseRoute } = __m1;
 const { permission } = __m2;
@@ -4164,11 +4391,13 @@ const { ic } = __m7;
 const { activateCopy, activateDemo, activateReal, hasBuiltin, openLocal, activeWorkspacePref, storedRoot, switchToDemo } = __m23;
 const { chapterView, mockExamView } = __m29;
 const { homeView } = __m32;
-const { settingsView } = __m33;
-const { importView } = __m34;
-const { examsView, planningView, revisionView } = __m35;
-const { subjectsView, subjectView } = __m36;
+const { methodeView } = __m33;
+const { settingsView } = __m34;
+const { importView } = __m35;
+const { examsView, planningView, revisionView } = __m36;
+const { subjectsView, subjectView } = __m37;
 // Point d'entrée : charge l'espace de travail, l'état, puis gère la navigation.
+
 
 
 
@@ -4233,6 +4462,7 @@ function viewFor(r) {
     case "revision": return revisionView();
     case "exams": return examsView();
     case "planning": return planningView();
+    case "methode": return methodeView();
     case "settings": return settingsView();
     case "import": return importView();
     default: return notFoundView(r.id);

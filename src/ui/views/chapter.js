@@ -30,8 +30,14 @@ export function chapterView(m, c, tab) {
       (s.lu ? '<a class="btn" href="' + base + 'fiches">Passer aux fiches</a>' : '<button class="btn" id="mark-read" type="button">' + ic("check", 16) + "Marquer comme lu</button>") + "</div></article>" +
       (r.toc.length ? '<nav class="toc" aria-label="Sommaire"><div class="eyebrow">Sommaire</div>' + r.toc.map((t) => '<a href="#' + t.id + '" data-anchor="' + t.id + '">' + inline(t.t) + "</a>").join("") + "</nav>" : "") + "</div>";
   } else if (tab === "essentiel") {
-    body = '<div class="grid" style="gap:16px"><div class="card"><h2 class="h-card" style="margin-bottom:16px">Points clés</h2><div class="keypoints">' + (c.pointsCles || []).map((k) => '<div class="keypoint"><span class="kpi">' + ic("check", 14) + "</span><div>" + inline(k) + "</div></div>").join("") + "</div></div>" +
-      ((c.definitions || []).length ? '<div class="card"><h2 class="h-card" style="margin-bottom:16px">Définitions</h2><dl class="defs">' + c.definitions.map((d) => '<div class="def"><dt>' + esc(d.terme) + "</dt><dd>" + inline(d.def) + "</dd></div>").join("") + "</dl></div>" : "") + "</div>";
+    const nk = (c.pointsCles || []).length;
+    const recall = nk ? '<div class="card recall" id="recall"><div class="recall-head"><div><h2 class="h-card">Rappel de mémoire</h2><p class="small muted" style="margin:4px 0 0">Sans regarder le cours, écris tout ce dont tu te souviens. Puis compare avec les ' + nk + ' points clés. Se forcer à retrouver, c\'est ce qui fait retenir.</p></div>' +
+      '<button class="btn" id="recall-start" type="button">' + ic("pen", 16) + "Commencer</button></div>" +
+      '<div id="recall-zone" hidden><label class="small muted" for="recall-text">Tout ce que tu sais (mots-clés, phrases, schémas en texte) :</label><textarea id="recall-text" class="recall-text" rows="8" placeholder="Écris de mémoire…"></textarea>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px"><button class="btn" id="recall-check" type="button">' + ic("check", 16) + 'Comparer avec le cours</button><button class="btn btn-plain" id="recall-cancel" type="button">Annuler</button></div></div>' +
+      '<div id="recall-result" hidden></div></div>' : "";
+    body = '<div class="grid" style="gap:16px">' + recall + '<div class="card" id="essentiel-points"><h2 class="h-card" style="margin-bottom:16px">Points clés</h2><div class="keypoints">' + (c.pointsCles || []).map((k) => '<div class="keypoint"><span class="kpi">' + ic("check", 14) + "</span><div>" + inline(k) + "</div></div>").join("") + "</div></div>" +
+      ((c.definitions || []).length ? '<div class="card" id="essentiel-defs"><h2 class="h-card" style="margin-bottom:16px">Définitions</h2><dl class="defs">' + c.definitions.map((d) => '<div class="def"><dt>' + esc(d.terme) + "</dt><dd>" + inline(d.def) + "</dd></div>").join("") + "</dl></div>" : "") + "</div>";
   } else if (tab === "fiches") {
     body = '<div id="fc-slot"></div>';
   } else {
@@ -64,6 +70,7 @@ function bindChapter(m, c, tab) {
   }));
   const mr = $("#mark-read");
   if (mr) mr.onclick = () => { app.state.lu[k] = true; app.log(2); app.save(); toast("Chapitre marqué comme lu"); app.render(); };
+  if (tab === "essentiel" && $("#recall")) bindRecall(m, c);
   if (tab === "fiches") {
     const cards = (c.fiches || []).map((f, i) => ({ m, c, f, k: cardKey(m, c, i, f) }));
     if (!cards.length) $("#fc-slot").innerHTML = '<div class="card empty"><p>Pas encore de fiches pour ce chapitre.</p></div>';
@@ -76,6 +83,44 @@ function bindChapter(m, c, tab) {
       app.save();
     }, { after: '<a class="btn btn-ghost" href="#m-' + m.id + '">Retour à la matière</a>' });
   }
+}
+
+// Rappel de mémoire (« blurting ») : on cache l'essentiel, on écrit de mémoire,
+// puis on coche les points clés retrouvés. Le texte écrit n'est pas enregistré.
+function bindRecall(m, c) {
+  const hide = (on) => ["#essentiel-points", "#essentiel-defs"].forEach((sel) => { const el = $(sel); if (el) el.hidden = on; });
+  const zone = $("#recall-zone"), res = $("#recall-result"), start = $("#recall-start");
+  start.onclick = () => { hide(true); zone.hidden = false; res.hidden = true; start.hidden = true; $("#recall-text").focus(); };
+  $("#recall-cancel").onclick = () => { hide(false); zone.hidden = true; start.hidden = false; };
+  $("#recall-check").onclick = () => {
+    const pts = c.pointsCles || [];
+    zone.hidden = true;
+    res.hidden = false;
+    const written = $("#recall-text").value.trim();
+    res.innerHTML = (written ? '<div class="recall-written"><div class="eyebrow">Ce que tu as écrit</div><div>' + esc(written).replace(/\n/g, "<br>") + "</div></div>" : "") +
+      '<p class="small muted" style="margin:12px 0 8px">Coche honnêtement chaque point que tu avais retrouvé (même avec d\'autres mots) :</p><div class="recall-list">' +
+      pts.map((p, i) => '<label class="recall-item"><input type="checkbox" data-rp="' + i + '"><span>' + inline(p) + "</span></label>").join("") + "</div>" +
+      '<div class="recall-score" id="recall-score" role="status"></div><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px"><button class="btn" id="recall-done" type="button">' + ic("check", 16) + 'Terminer</button><button class="btn btn-plain" id="recall-again" type="button">Recommencer</button></div>';
+    const score = () => {
+      const n = $$("[data-rp]", res).filter((x) => x.checked).length, r = pts.length ? n / pts.length : 0;
+      $("#recall-score").innerHTML = "<b>" + n + " / " + pts.length + "</b> point" + (pts.length > 1 ? "s" : "") + " retrouvé" + (n > 1 ? "s" : "") + " · " +
+        (r >= 0.8 ? "Très bien : passe aux fiches et au quiz." : r >= 0.5 ? "Pas mal : relis les points non cochés, puis réessaie demain." : "Normal au début : relis le résumé, puis refais ce rappel demain.");
+      return r;
+    };
+    $$("[data-rp]", res).forEach((x) => (x.onchange = score));
+    score();
+    $("#recall-again").onclick = () => { $("#recall-text").value = ""; res.hidden = true; zone.hidden = false; $("#recall-text").focus(); };
+    $("#recall-done").onclick = () => {
+      const r = score();
+      hide(false);
+      res.hidden = true;
+      start.hidden = false;
+      app.state.plan[m.id + "|rappel|" + c.id] = true;
+      app.log(1);
+      app.save();
+      toast("Rappel enregistré : " + Math.round(r * 100) + " % des points retrouvés");
+    };
+  };
 }
 
 export function mockExamView(m) {

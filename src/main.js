@@ -11,6 +11,7 @@ import { ic } from "./core/icons.js";
 import { activateCopy, activateDemo, activateReal, hasBuiltin, openLocal, activeWorkspacePref, storedRoot, switchToDemo } from "./ui/workspace.js";
 import { chapterView, mockExamView } from "./ui/views/chapter.js";
 import { homeView } from "./ui/views/home.js";
+import { methodeView } from "./ui/views/methode.js";
 import { settingsView } from "./ui/views/settings.js";
 import { importView } from "./ui/views/import.js";
 import { examsView, planningView, revisionView } from "./ui/views/study.js";
@@ -63,6 +64,7 @@ function viewFor(r) {
     case "revision": return revisionView();
     case "exams": return examsView();
     case "planning": return planningView();
+    case "methode": return methodeView();
     case "settings": return settingsView();
     case "import": return importView();
     default: return notFoundView(r.id);

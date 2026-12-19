@@ -1,5 +1,15 @@
 # Journal des modifications
 
+## 0.15.0 — Plan d'attaque : tout apprendre en deux semaines
+
+### Ajouté
+- Page **Méthode** : ton calendrier d'examens (date de fin de la première lecture pour chaque matière), la journée type, un chapitre en 6 étapes, les techniques les plus efficaces (récupération, répétition espacée, entrelacement, Feynman, Pomodoro, sommeil), les pièges à éviter et les 2 derniers jours avant un examen.
+- **Rappel de mémoire** dans l'onglet « L'essentiel » : on cache les points clés, on écrit de mémoire, puis on coche ce qu'on avait retrouvé (score et conseil). Le texte écrit n'est pas enregistré.
+
+### Modifié
+- **Planning** : environ 4 h de cours par jour, chaque matière avance à son rythme pour finir 3 jours avant son examen, plusieurs matières par jour ; rappel de mémoire le lendemain de chaque chapitre ; « Fiches du jour » chaque jour ; « Deuxième passage » entre la fin de la lecture et J-2 ; durée estimée de chaque tâche et de chaque journée.
+- **Révision du jour** : d'abord les fiches à revoir (mélangées), puis les nouvelles des chapitres lus, puis celles de l'examen le plus proche, dans l'ordre du cours.
+
 ## 0.14.0 — Critique des sources
 
 ### Ajouté

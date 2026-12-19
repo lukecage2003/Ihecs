@@ -69,7 +69,7 @@ export function homeView() {
     "</section>" +
     '<section class="section"><div class="section-head"><h2 class="h-sec">Mes matières</h2><a href="#examens">Voir les examens</a></div><div class="grid g-auto">' + subjects + "</div></section>" +
     '<section class="section grid g-3">' +
-    '<div class="card" style="grid-column:span 2;min-width:0"><div class="section-head" style="margin-bottom:4px"><h2 class="h-card">Aujourd\'hui</h2><a href="#planning">Planning complet</a></div>' + tasksHtml + "</div>" +
+    '<div class="card" style="grid-column:span 2;min-width:0"><div class="section-head" style="margin-bottom:4px"><h2 class="h-card">Aujourd\'hui</h2><span><a href="#methode">La méthode</a> · <a href="#planning">Planning complet</a></span></div>' + tasksHtml + "</div>" +
     '<div class="card"><h2 class="h-card">Focus</h2><p class="small muted" style="margin:4px 0 14px">Sessions de travail de 25 minutes.</p><div id="focus-slot"></div></div>' +
     "</section>" +
     '<section class="section"><div class="card"><div class="section-head" style="margin-bottom:0"><h2 class="h-card">Activité des 7 derniers jours</h2><span class="small muted">Fiches et questions travaillées</span></div>' + weekHtml + "</div></section>";
