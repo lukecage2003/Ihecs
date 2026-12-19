@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## 0.14.0 — Critique des sources
+
+### Ajouté
+- Nouvelle matière **Critique des sources** (ECRI1108, Gilles Dal), oubliée jusqu'ici : 7 chapitres, 92 fiches, 34 questions de quiz, tirés du support CRIT-S001 (pages 1 à 338 : le PDF de 48 Mo n'a pas pu être lu au-delà). Examen du 13 janvier 2027 (9 h - 10 h, B155) relié à la matière.
+
 ## 0.13.1 — Cours complet pour apprendre par cœur
 
 ### Ajouté

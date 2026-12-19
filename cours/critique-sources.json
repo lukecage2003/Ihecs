@@ -1,0 +1,1286 @@
+{
+ "format": "ihecs-study-os",
+ "kind": "course-pack",
+ "schemaVersion": 2,
+ "title": "ECRI1108 — Critique des sources (Gilles Dal)",
+ "createdAt": "2026-12-19T23:30:00.000Z",
+ "source": {
+  "kind": "claude",
+  "note": "Généré à partir du support de cours CRIT-S001 2026-2027 (Gilles Dal) déposé dans le dossier Drive IHECS STUDY OS. Le PDF fait 48 Mo : seules ses 338 premières pages ont pu être lues. Les annexes sont des vidéos et ne sont pas résumées."
+ },
+ "subjects": [
+  {
+   "id": "crit",
+   "nom": "Critique des sources",
+   "prof": "Gilles Dal",
+   "couleur": "#64d2ff",
+   "icone": "eye",
+   "examen": {
+    "consignes": [
+     "Examen : mercredi 13 janvier 2027, de 9 h à 10 h, salle B155 (horaire d'examens).",
+     "Le support de cours lu ne précise pas la forme de l'examen : vérifie les consignes du professeur sur Learn.",
+     "Le cours est construit en deux parties : la théorie (concepts, propagande, langue de bois, totalitarisme) et la pratique (dissocier le vrai du faux, l'information de la manipulation).",
+     "Méthode répétée dans tout le cours : savoir qui parle, repérer les procédés (musique, montage, choix des mots), ne pas confondre persuasion et propagande, et appliquer la critique aussi aux décryptages."
+    ],
+    "date": "2027-01-13T08:00:00.000Z"
+   },
+   "documents": [
+    {
+     "nom": "CRIT-S001 — Critique des sources 2026-2027",
+     "chemin": "Critique des sources - CRIT-S001.pdf"
+    }
+   ],
+   "chapitres": [
+    {
+     "id": "c1",
+     "titre": "Introduction : critiquer, à qui se fier, la labellisation des médias",
+     "duree": 35,
+     "resume": "## Qu'est-ce que la critique ? Qu'est-ce qu'une source ?\n\n- ==**Critiquer n'est pas rejeter.**== La critique, c'est la **vigilance** (attitude **ouverte**), à l'opposé du **dogmatisme** (attitude **fermée**).\n- Une **source**, c'est à la fois **le média** et **ce sur quoi le média se base**.\n- ==**Critique des sources = évaluation de la fiabilité d'une information.**==\n- Le cours souligne le *paradoxe apparent* d'un cours sur la critique des sources (un cours est lui-même une source).\n\n## À qui se fier ?\n\n- ==L'actualité, c'est **la manière dont l'actualité est racontée** : le contenu est **indissociable de son support**.==\n- Distinguer **information** et **propagande** : il faut **bien définir le mot « propagande »** (voir le chapitre 4).\n\n## Exemple 1 : le traitement médiatique de l'assassinat du jeune Thomas (18 novembre 2023)\n\n- Question posée par les médias : **parfum de guerre civile, ou simple fait divers ?**\n- D'un côté : **pas d'interprétations hâtives** ; de l'autre : l'illustration d'un **conflit de civilisation opposant « deux France »** (référence à **Gramsci**). Une **réalité parallèle ?**\n- **Reproche mutuel de propagande** : *un récit contre un autre*, **débat verrouillé**, **culture du « pur slogan »** (panneaux publicitaires de décembre 2023).\n- D'où les questions du cours : **sélectionner ses sources**, savoir **si une source est fiable**, **dissocier les faits des opinions**, et la **labellisation des médias**.\n\n## Exemple 2 : la question de la labellisation des médias\n\n- Point de départ : une publication sur le **site de l'Élysée** ; une séquence de **« C dans l'air » (France 5)** ; le **Grand débat de 2019** ; thèmes : **désinformation, labellisation des médias, déontologie, conflit d'intérêts**.\n- Vidées en classe (annexes 1 à 6), les reportages du service public sur la controverse posent des questions à se poser soi-même :\n  1. Pourquoi cette **musique** ?\n  2. L'extrait est-il **exagérément bienveillant** envers le président Macron, ou **factuel** ?\n  3. Le reportage penche-t-il en faveur du président ? (expressions « **sphère Bolloré** », **JDD**, **CNews**, « **Pravda** » suivie d'une **note de musique basse**, **illibéralisme**, « **1984** » d'Orwell et son **ministère de la Vérité**). *Quid de LFI* : le reportage serait-il **marqué à gauche** ? (« peste brune », « peste rouge »).\n  4. Ridiculise-t-il le point de vue de **CNews** et prend-il la défense de l'Élysée, ou est-il **objectif** ? (l'affaire du **mouchoir**, l'affaire de la **gifle**, le **référé**).\n  5. La présentation du point de vue du président est-elle **fidèle**, ou va-t-elle trop dans son sens ?\n  6. Au nom de l'objectivité, aurait-il fallu **donner la parole** à quelqu'un qui considère que Brigitte Macron est en fait un homme ? C'est la question du ***free speech***.\n- Le cours compare aussi la présentation sur le site du **Monde** et celle du **Huffington Post** (**infotainment** : critique explicite du président… mais **critique encore plus forte de CNews**).\n- Débat final : ***free speech* à l'américaine** ou **réglementation étouffante** pour la liberté d'expression ?\n\n> Les annexes (extraits vidéo) sont dans le dossier Drive sous forme de vidéos ; seul le texte des diapositives est résumé ici.",
+     "pointsCles": [
+      "Critiquer n'est pas rejeter : vigilance (ouverte) contre dogmatisme (fermé).",
+      "Critique des sources = évaluation de la fiabilité d'une information.",
+      "Une source = le média et ce sur quoi il se base.",
+      "L'actualité est la manière dont elle est racontée : contenu indissociable du support.",
+      "Face à un reportage : musique, choix des mots, qui parle, à qui on donne la parole, équilibre des points de vue."
+     ],
+     "definitions": [
+      {
+       "terme": "Critique",
+       "def": "Évaluation vigilante et ouverte ; critiquer n'est pas rejeter."
+      },
+      {
+       "terme": "Dogmatisme",
+       "def": "Attitude fermée, opposée à la vigilance critique."
+      },
+      {
+       "terme": "Source",
+       "def": "Le média, et ce sur quoi le média se base."
+      },
+      {
+       "terme": "Critique des sources",
+       "def": "Évaluation de la fiabilité d'une information."
+      },
+      {
+       "terme": "Labellisation des médias",
+       "def": "Idée d'attribuer un label (de fiabilité) aux médias ; elle soulève la question de qui labellise (l'État ?) et du conflit d'intérêts."
+      },
+      {
+       "terme": "Infotainment",
+       "def": "Mélange d'information et de divertissement (cité à propos du Huffington Post)."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:crit:c1:001",
+       "q": "Critiquer, est-ce rejeter ?",
+       "r": "Non. Critiquer, c'est faire preuve de vigilance (attitude ouverte), par opposition au dogmatisme (attitude fermée)."
+      },
+      {
+       "id": "card:crit:c1:002",
+       "q": "Qu'est-ce qu'une source ?",
+       "r": "Le média, et ce sur quoi le média se base."
+      },
+      {
+       "id": "card:crit:c1:003",
+       "q": "Définition de la critique des sources ?",
+       "r": "L'évaluation de la fiabilité d'une information."
+      },
+      {
+       "id": "card:crit:c1:004",
+       "q": "Que veut dire « l'actualité = la manière dont l'actualité est racontée » ?",
+       "r": "Le contenu est indissociable de son support : on n'a jamais accès aux faits sans la mise en récit du média."
+      },
+      {
+       "id": "card:crit:c1:005",
+       "q": "Quelle question pose le traitement médiatique de l'assassinat de Thomas (18 novembre 2023) ?",
+       "r": "Parfum de guerre civile ou simple fait divers ? Deux récits s'opposent, chacun accuse l'autre de propagande : débat verrouillé, culture du « pur slogan »."
+      },
+      {
+       "id": "card:crit:c1:006",
+       "q": "Quelles questions se poser face au reportage sur la controverse Élysée / CNews ?",
+       "r": "Pourquoi cette musique ? Est-ce factuel ou trop bienveillant ? Penche-t-il pour un camp ? Ridiculise-t-il l'autre ? Faut-il donner la parole à tout le monde (free speech) ?"
+      },
+      {
+       "id": "card:crit:c1:007",
+       "q": "Quels mots et procédés du reportage du service public le cours relève-t-il ?",
+       "r": "« Sphère Bolloré », « Pravda » suivi d'une note de musique basse, illibéralisme, référence à « 1984 » d'Orwell et au ministère de la Vérité."
+      },
+      {
+       "id": "card:crit:c1:008",
+       "q": "Quel est le dilemme final de l'introduction ?",
+       "r": "Le free speech à l'américaine, ou une réglementation jugée étouffante pour la liberté d'expression ?"
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:crit:c1:001",
+       "q": "Selon le cours, critiquer c'est :",
+       "choix": [
+        "rejeter ce qu'on lit",
+        "faire preuve de vigilance, attitude ouverte",
+        "adopter une position fermée",
+        "croire les médias officiels"
+       ],
+       "bonne": 1,
+       "explication": "Critiquer n'est pas rejeter ; c'est l'inverse du dogmatisme."
+      },
+      {
+       "id": "question:crit:c1:002",
+       "q": "La critique des sources est :",
+       "choix": [
+        "la vérification de l'orthographe",
+        "l'évaluation de la fiabilité d'une information",
+        "le rejet des médias mainstream",
+        "l'étude des archives seulement"
+       ],
+       "bonne": 1,
+       "explication": "Définition du cours (p. 3)."
+      },
+      {
+       "id": "question:crit:c1:003",
+       "q": "« Le contenu est indissociable de son support » signifie :",
+       "choix": [
+        "seul le support compte",
+        "l'actualité est toujours racontée d'une certaine manière",
+        "les faits n'existent pas",
+        "il faut lire le papier plutôt que le web"
+       ],
+       "bonne": 1,
+       "explication": "L'actualité = la manière dont elle est racontée."
+      },
+      {
+       "id": "question:crit:c1:004",
+       "q": "Dans le reportage analysé, quel détail sonore est relevé après le mot « Pravda » ?",
+       "choix": [
+        "un applaudissement",
+        "une note de musique basse",
+        "un silence",
+        "un rire"
+       ],
+       "bonne": 1,
+       "explication": "Un procédé qui oriente le spectateur."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Critique des sources - CRIT-S001.pdf",
+       "pages": "pp. 1-31"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "titre": "Toute lecture critique n'est pas inspirée ; le perpétuel chantage à la propagande",
+     "duree": 40,
+     "resume": "## Le critique n'a pas raison par principe\n\n==**Le critique n'a pas raison par principe ; le média dit « mainstream » n'a pas tort par principe.**==\n\nAnalyse d'un document critique (annexe 7) : le cours relève ses **paradoxes** :\n\n1. Se plaindre de l'**impossibilité de critiquer** l'action gouvernementale… alors qu'on vient de le faire.\n2. Se plaindre d'**atteintes à la liberté d'expression**… alors qu'on vient d'en user.\n3. Dénoncer la **mise en scène du pouvoir**… en pratiquant soi-même des mises en scène (montages, effets visuels).\n4. S'insurger contre la **communication du pouvoir**… alors que le pouvoir communique forcément (et qu'on communique soi-même).\n5. Citer toute source qui va dans son sens comme une **« vérité révélée »**, et toute source opposée comme **« à la botte du pouvoir »**.\n6. Oublier la **multiplicité des oppositions** au pouvoir (par définition plus nombreuses que le pouvoir lui-même).\n7. Parler comme s'il n'y avait eu **qu'une seule bonne manière d'agir** ; or ce n'est jamais qu'**un autre point de vue**.\n8. **Imposer sa vérité comme une évidence.**\n9. **Simplifier à outrance** la complexité du problème.\n10. Les **formules théâtrales** (« du jamais-vu » : forcément, la crise elle-même était du jamais-vu).\n11. À propos de **Désinfox** (rubrique du gouvernement français) : « ce n'est pas au gouvernement d'être l'organe certificateur des médias » ; vrai, mais le gouvernement reste en droit d'**exposer son point de vue**, quitte à être remis en question.\n\n**Vertus** du document cependant : le **témoignage du boulanger** rappelle qu'**il faut savoir qui parle** (ne pas le préciser est fâcheux et tendancieux) ; il montre des **mises en scène** (applaudissements). Nuance : « en vérité, il a été hué » est à prendre avec des pincettes, car **la vérité est multiple** (applaudi par certains, hué par d'autres).\n\n==Une explication de ces paradoxes : l'**effet Dunning-Kruger**, ou **effet de surconfiance**.==\n\n## Le perpétuel chantage à la propagande\n\n- Il faut faire **œuvre d'esprit critique vis-à-vis des instruments qui font eux-mêmes œuvre d'esprit critique**. C'est un **savant dosage**, plus difficile que décrypter des **documents anciens** (qu'il est facile de qualifier de propagande avec le recul de l'Histoire). Exemple : deux documents décryptant la **propagande soviétique** (annexes 8 à 11), redoutablement efficace en son temps car **adaptée à l'air de son temps**.\n- ==**Chaque propagande se présente comme une lutte contre la propagande de l'adversaire ; le propagandiste se dit toujours en minorité.**==\n- Trois intellectuels qui se sont imposés comme **pourfendeurs de propagandes majoritaires et dominantes** :\n  - **Raymond Aron**, *L'Opium des intellectuels* (**1955**) : condamne la **crédulité** et le **dogmatisme (communiste)** de l'intelligentsia française, impitoyable envers les démocraties « bourgeoises » et complaisante envers les crimes des démocraties « populaires » ; des « intellectuels en quête de religion, idolâtrant l'Histoire comme on idolâtre un dieu ». Aron répond surtout à **Sartre**, qu'il accuse d'avoir cédé au communisme **par conformisme social**.\n  - **Jean-Paul Sartre** prétend au contraire s'en prendre au **conformisme social** en dénonçant la **classe bourgeoise** (comment être un « bon intellectuel », c'est-à-dire « non bourgeois »).\n  - **Roland Barthes**, *Mythologies* (**1957**) : la société tient grâce à ses **mythes**, fabriqués par **les médias et la publicité**. ==Le mythe **change un signe en vérité**== (dans le péplum, on reconnaît le Romain à **sa petite frange**). Le mythe **remplace l'explication** et remplace le langage par des formules ; dépolitisé, il véhicule les **valeurs bourgeoises** comme des évidences. Barthes n'échappe pas lui-même au mythe (celui du **pur esprit pourfendant le matérialisme**). Exemple étudié : **le catch** comme mythologie.",
+     "pointsCles": [
+      "Le critique n'a pas raison par principe ; le média mainstream n'a pas tort par principe.",
+      "Repérer les paradoxes d'un discours critique : se plaindre de ne pas pouvoir critiquer en critiquant, etc.",
+      "Toujours savoir qui parle.",
+      "Effet Dunning-Kruger = effet de surconfiance.",
+      "Chaque propagande se présente comme une lutte contre la propagande adverse ; le propagandiste se dit en minorité.",
+      "Aron (L'Opium des intellectuels, 1955), Sartre, Barthes (Mythologies, 1957)."
+     ],
+     "definitions": [
+      {
+       "terme": "Effet Dunning-Kruger",
+       "def": "Effet de surconfiance ; une des explications des paradoxes des discours critiques."
+      },
+      {
+       "terme": "Désinfox",
+       "def": "Rubrique du site du gouvernement français censée « informer sur la désinformation », très critiquée par les journalistes."
+      },
+      {
+       "terme": "Mythe (Barthes)",
+       "def": "Ce qui change un signe en vérité ; fabriqué par les médias et la publicité, il véhicule des valeurs comme des évidences."
+      },
+      {
+       "terme": "Mythologies",
+       "def": "Ouvrage de Roland Barthes (1957)."
+      },
+      {
+       "terme": "L'Opium des intellectuels",
+       "def": "Ouvrage de Raymond Aron (1955) contre la crédulité et le dogmatisme communiste des intellectuels français."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:crit:c2:001",
+       "q": "Quel principe ouvre la partie 1 ?",
+       "r": "Toute lecture critique de l'actualité n'est pas nécessairement inspirée : le critique n'a pas raison par principe, le média « mainstream » n'a pas tort par principe."
+      },
+      {
+       "id": "card:crit:c2:002",
+       "q": "Cite trois paradoxes du document critique analysé.",
+       "r": "Se plaindre de ne pas pouvoir critiquer alors qu'on critique ; se plaindre d'atteintes à la liberté d'expression en l'utilisant ; dénoncer la mise en scène du pouvoir en faisant soi-même des mises en scène."
+      },
+      {
+       "id": "card:crit:c2:003",
+       "q": "Quelle vertu du document le cours reconnaît-il avec le témoignage du boulanger ?",
+       "r": "Il faut savoir qui parle ; ne pas le préciser est fâcheux et tendancieux."
+      },
+      {
+       "id": "card:crit:c2:004",
+       "q": "Pourquoi « en vérité, il a été hué » est-il à prendre avec des pincettes ?",
+       "r": "Parce que la vérité est multiple : il a pu être applaudi par certains et hué par d'autres."
+      },
+      {
+       "id": "card:crit:c2:005",
+       "q": "Quelle explication le cours donne-t-il à ces paradoxes ?",
+       "r": "L'effet Dunning-Kruger, ou effet de surconfiance."
+      },
+      {
+       "id": "card:crit:c2:006",
+       "q": "Comment chaque propagande se présente-t-elle ?",
+       "r": "Comme une lutte contre la propagande de l'adversaire ; le propagandiste se dit toujours en minorité."
+      },
+      {
+       "id": "card:crit:c2:007",
+       "q": "Que reproche Raymond Aron aux intellectuels dans L'Opium des intellectuels (1955) ?",
+       "r": "Leur crédulité et leur dogmatisme communiste : impitoyables envers les démocraties bourgeoises, complaisants envers les crimes des démocraties populaires ; ils idolâtrent l'Histoire comme un dieu."
+      },
+      {
+       "id": "card:crit:c2:008",
+       "q": "Que reproche Aron à Sartre, et que prétend Sartre ?",
+       "r": "Aron l'accuse d'avoir cédé au communisme par conformisme social ; Sartre prétend s'en prendre au conformisme social en dénonçant la bourgeoisie."
+      },
+      {
+       "id": "card:crit:c2:009",
+       "q": "Selon Barthes, qu'est-ce qu'un mythe ?",
+       "r": "Un signe changé en vérité, fabriqué par les médias et la publicité ; il remplace l'explication et véhicule les valeurs bourgeoises comme des évidences (ex. la frange du Romain dans le péplum)."
+      },
+      {
+       "id": "card:crit:c2:010",
+       "q": "À quel mythe Barthes lui-même n'échappe-t-il pas ?",
+       "r": "Celui du pur esprit pourfendant le matérialisme."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:crit:c2:001",
+       "q": "Selon le cours, le média dit « mainstream » :",
+       "choix": [
+        "a toujours tort",
+        "n'a pas tort par principe",
+        "ment toujours",
+        "est de la propagande"
+       ],
+       "bonne": 1,
+       "explication": "Le critique n'a pas raison par principe non plus."
+      },
+      {
+       "id": "question:crit:c2:002",
+       "q": "L'effet Dunning-Kruger désigne :",
+       "choix": [
+        "l'effet de répétition",
+        "l'effet de surconfiance",
+        "l'effet de halo",
+        "l'effet de groupe"
+       ],
+       "bonne": 1,
+       "explication": "Il explique les paradoxes de certains discours critiques."
+      },
+      {
+       "id": "question:crit:c2:003",
+       "q": "« L'Opium des intellectuels » est de :",
+       "choix": [
+        "Sartre",
+        "Barthes",
+        "Raymond Aron",
+        "Foucault"
+       ],
+       "bonne": 2,
+       "explication": "1955."
+      },
+      {
+       "id": "question:crit:c2:004",
+       "q": "Chez Barthes, le Romain du péplum est reconnu à :",
+       "choix": [
+        "sa toge",
+        "sa petite frange",
+        "son glaive",
+        "son accent"
+       ],
+       "bonne": 1,
+       "explication": "Exemple du mythe qui change un signe en vérité."
+      },
+      {
+       "id": "question:crit:c2:005",
+       "q": "Le propagandiste se présente toujours comme :",
+       "choix": [
+        "majoritaire",
+        "en minorité",
+        "neutre",
+        "scientifique"
+       ],
+       "bonne": 1,
+       "explication": "Chaque propagande se dit lutte contre la propagande adverse."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Critique des sources - CRIT-S001.pdf",
+       "pages": "pp. 32-54"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "titre": "Les limites du décryptage ; un narratif contre un autre (langue de bois)",
+     "duree": 45,
+     "resume": "## Décrypter le décryptage\n\n- Nous sommes habitués aux **décryptages** de toutes sortes. Mais ==faut-il les prendre pour argent comptant ? N'usent-ils pas des méthodes qu'ils dénoncent ? Il faut **« décrypter les décryptages »**.==\n- Exemple 1 (annexes 15-16) : le gros problème de la **simplification**, qui procède de la **pensée magique** : une question complexe exposée en quelques minutes, comme si on faisait le tour du problème. C'est la **culture du raccourci**, **dichotomique**, avec les très gentils et les très méchants.\n- Exemple 2 : **mauvaise foi** (bouts de phrases **sortis de leur contexte**, **montage efficace mais tendancieux**).\n- ==On a raison de tout décortiquer, **mais** il ne faut pas croire qu'une vérité se cache derrière tous les artifices décryptés : dénoncer des méthodes discutables fait de quelqu'un **un analyste efficace**, pas **le détenteur d'une vérité implacable**.==\n- **Albert Hirschman**, *Deux siècles de rhétorique réactionnaire* (**1992**) : la rhétorique réactionnaire repose sur trois travers : **inanité, mise en péril, effet pervers**. Mais la rhétorique **progressiste** a aussi ses mécanismes : **sens de l'Histoire**, **corrélation entre intentions et résultats**, **gentils contre méchants**.\n\n## Les limites de la déconstruction\n\n- En déconstruisant, on devient vite **incompréhensible** : l'œuvre de déconstruction devient **hermétique**.\n- **Jacques Derrida** (1930-2004) : se méfie des définitions (hantise des cloisonnements). Dans sa *Lettre à un ami japonais* (**1985**) : « toute phrase du type \"la déconstruction est x\" ou \"n'est pas x\" manque *a priori* de pertinence ». La déconstruction = **méfiance vis-à-vis des mots, des concepts et des certitudes**, « une certaine attention aux structures » (concept lui-même suspect). Le cours juge qu'il **enfonce des portes ouvertes** (annexe 17).\n- **Michel Foucault**, *Les Mots et les Choses* (**1966**) : « l'homme » n'est apparu que **récemment** dans notre savoir, né d'une **mutation de notre culture**. Le cours note qu'en expliquant sa démarche, il **se contredit et devient très confus** (annexe 18).\n- ==Intérêt de la déconstruction : souligner le côté **normé** du langage et des choses. Mais il n'y a pas forcément de **vérité derrière**.==\n- **Flaubert**, *Dictionnaire des idées reçues* (posthume) : « Budget. Jamais en équilibre. » « Docteur. Toujours précéder de \"bon\". » ⇒ des **mécanismes d'observation**, des **réflexes pour ne pas tout gober**, des **instruments de mise en perspective**, pas des « **accoucheurs de vérité** ».\n\n## Un narratif contre un autre : l'accusation mutuelle de langue de bois\n\n- Exemple : **Frédéric Lordon** à propos d'Emmanuel Macron (**17 mars 2019**) : « Vous **détruisez le langage** » (supprimer des lits pour améliorer les soins, etc.) ; « ce ne sont pas ces mots, ce sont ces choses qui sont inacceptables ».\n- Le cours ne tranche pas sur le fond, mais note : ==**au prétexte de « décrypter » un langage, on le remplace souvent par un autre, tout aussi subjectif, et non par « la réalité »**== (« libéralisme moderne » → « capitalisme sauvage », « réformes nécessaires » → « recul social », « décisions courageuses » → « décisions réactionnaires »).\n- ==Il n'y a pas la langue de bois contre la vérité, mais **une opinion contre une autre**.== Dénoncer le « politiquement correct », appeler à « résister au conformisme ambiant » ou attaquer « la nouvelle **doxa** », c'est souvent dénoncer ce avec quoi on n'est pas d'accord.\n- On peut débusquer des **arnaques de langage** (« objectif de régularisation », « **réussite différée** » pour l'échec scolaire, « **procédures d'éloignement** » pour les expulsions)… mais on n'a fait qu'envisager **un autre aspect** de la même réalité. ==**Déconstruire un discours ne le disqualifie pas nécessairement.**== Et en prétendant décrypter, souvent on **influence** aussi.\n\n## Qu'est-ce que la langue de bois ?\n\n- « J'ai faim » dit quelque chose ; « il faut mettre tous les problèmes sur la table sans tabous, dans un souci de rassemblement citoyen »… **ne dit rien**. Le génie de la langue de bois : des « trucs » et tics de langage pour **dissimuler le vide**.\n- ==**Dans une dictature, la propagande dit que tout va bien ; dans une démocratie, la langue de bois dit que tout va mal.**== Le dictateur « sait ce qui est bon pour vous » ; l'élu se veut votre **humble porte-parole** et doit **noircir le tableau** pour montrer son empathie (sinon : « déconnecté des réalités »).\n- Les **opposants** parlent davantage que ceux qui détiennent le pouvoir (ils sont plus nombreux). **Alain Peyrefitte (1965)** : faire parler l'opposition chaque fois qu'elle le veut, ce serait « une campagne électorale permanente », « la foire d'empoigne ».\n- Le politicien doit dire du mal de tout le personnel politique **sauf de lui-même**, tout en répétant qu'il faut faire confiance à la politique.\n- La langue de bois agit comme une **propagande inversée** : elle répète chaque jour que **rien ne va** (annexe 21).",
+     "pointsCles": [
+      "Il faut décrypter les décryptages : ils usent parfois des méthodes qu'ils dénoncent.",
+      "Simplification = pensée magique, culture du raccourci (gentils contre méchants).",
+      "Hirschman : inanité, mise en péril, effet pervers (et la rhétorique progressiste a aussi ses mécanismes).",
+      "Déconstruire ne révèle pas forcément une vérité ; déconstruire un discours ne le disqualifie pas.",
+      "Une opinion contre une autre, pas la langue de bois contre la vérité.",
+      "Dictature : la propagande dit que tout va bien ; démocratie : la langue de bois dit que tout va mal."
+     ],
+     "definitions": [
+      {
+       "terme": "Pensée magique",
+       "def": "Croire qu'une question complexe peut être résolue en quelques minutes par une explication simple."
+      },
+      {
+       "terme": "Culture du raccourci",
+       "def": "Présentation dichotomique et basique, avec les très gentils et les très méchants."
+      },
+      {
+       "terme": "Déconstruction (Derrida)",
+       "def": "Méfiance vis-à-vis des mots, des concepts et des certitudes ; « une certaine attention aux structures »."
+      },
+      {
+       "terme": "Doxa",
+       "def": "Ensemble des opinions, croyances et préjugés communs partagés et admis comme évidents dans une société."
+      },
+      {
+       "terme": "Langue de bois",
+       "def": "Discours fait de tics et de formules qui ont l'apparence d'un sens mais dissimulent le vide."
+      },
+      {
+       "terme": "Propagande inversée",
+       "def": "La langue de bois démocratique, qui répète chaque jour que rien ne va."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:crit:c3:001",
+       "q": "Pourquoi faut-il « décrypter les décryptages » ?",
+       "r": "Parce que les décryptages ne sont pas exempts de reproches : ils peuvent simplifier, sortir des phrases de leur contexte, user de montages tendancieux."
+      },
+      {
+       "id": "card:crit:c3:002",
+       "q": "Que reproche le cours à la simplification ?",
+       "r": "Elle procède de la pensée magique : prétendre faire le tour d'une question complexe en quelques minutes ; culture du raccourci, gentils contre méchants."
+      },
+      {
+       "id": "card:crit:c3:003",
+       "q": "Dénoncer des méthodes discutables fait-il de soi le détenteur de la vérité ?",
+       "r": "Non : cela fait juste de soi un analyste efficace, qui n'est pas exempt de reproches."
+      },
+      {
+       "id": "card:crit:c3:004",
+       "q": "Quels sont les trois travers de la rhétorique réactionnaire selon Hirschman (1992) ?",
+       "r": "L'inanité, la mise en péril, l'effet pervers."
+      },
+      {
+       "id": "card:crit:c3:005",
+       "q": "Quels mécanismes de la rhétorique progressiste le cours cite-t-il ?",
+       "r": "Le sens de l'Histoire, la corrélation entre intentions et résultats, les gentils contre les méchants."
+      },
+      {
+       "id": "card:crit:c3:006",
+       "q": "Quelle est la limite de la déconstruction ?",
+       "r": "On devient vite incompréhensible et hermétique ; et il n'y a pas forcément de vérité derrière."
+      },
+      {
+       "id": "card:crit:c3:007",
+       "q": "Que dit Derrida de la définition de la déconstruction (Lettre à un ami japonais, 1985) ?",
+       "r": "Toute phrase « la déconstruction est x / n'est pas x » manque a priori de pertinence."
+      },
+      {
+       "id": "card:crit:c3:008",
+       "q": "Que soutient Foucault dans Les Mots et les Choses (1966) ?",
+       "r": "Que « l'homme » est apparu récemment dans notre savoir, né d'une mutation de notre culture."
+      },
+      {
+       "id": "card:crit:c3:009",
+       "q": "À quoi sert l'exemple du Dictionnaire des idées reçues de Flaubert ?",
+       "r": "À montrer des mécanismes d'observation et des réflexes pour ne pas tout gober, mais pas des « accoucheurs de vérité »."
+      },
+      {
+       "id": "card:crit:c3:010",
+       "q": "Que fait-on souvent en « décryptant » un langage, selon le cours ?",
+       "r": "On le remplace par un autre, tout aussi subjectif, et non par la réalité (ex. « réformes nécessaires » → « recul social »)."
+      },
+      {
+       "id": "card:crit:c3:011",
+       "q": "Déconstruire un discours le disqualifie-t-il ?",
+       "r": "Pas nécessairement : on n'a fait qu'envisager un autre aspect d'une même réalité."
+      },
+      {
+       "id": "card:crit:c3:012",
+       "q": "Quelle différence le cours fait-il entre propagande en dictature et langue de bois en démocratie ?",
+       "r": "En dictature, la propagande dit que tout va bien ; en démocratie, la langue de bois dit que tout va mal (l'élu doit montrer son empathie)."
+      },
+      {
+       "id": "card:crit:c3:013",
+       "q": "Que craignait Alain Peyrefitte en 1965 ?",
+       "r": "Que faire parler l'opposition chaque fois qu'elle le veut mène à une campagne électorale permanente, « la foire d'empoigne »."
+      },
+      {
+       "id": "card:crit:c3:014",
+       "q": "Donne un exemple de phrase de langue de bois du cours.",
+       "r": "« Il faut mettre tous les problèmes sur la table sans tabous, dans un souci de rassemblement citoyen. »"
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:crit:c3:001",
+       "q": "Hirschman analyse la rhétorique réactionnaire par :",
+       "choix": [
+        "thèse, antithèse, synthèse",
+        "inanité, mise en péril, effet pervers",
+        "ethos, pathos, logos",
+        "peur, colère, espoir"
+       ],
+       "bonne": 1,
+       "explication": "Deux siècles de rhétorique réactionnaire, 1992."
+      },
+      {
+       "id": "question:crit:c3:002",
+       "q": "« Les Mots et les Choses » (1966) est de :",
+       "choix": [
+        "Derrida",
+        "Foucault",
+        "Barthes",
+        "Arendt"
+       ],
+       "bonne": 1,
+       "explication": "L'homme, apparition récente dans notre savoir."
+      },
+      {
+       "id": "question:crit:c3:003",
+       "q": "Selon le cours, dans une démocratie la langue de bois dit que :",
+       "choix": [
+        "tout va bien",
+        "tout va mal",
+        "rien ne change",
+        "le chef sait tout"
+       ],
+       "bonne": 1,
+       "explication": "L'élu noircit le tableau pour montrer son empathie."
+      },
+      {
+       "id": "question:crit:c3:004",
+       "q": "« Réussite différée » est cité comme :",
+       "choix": [
+        "un néologisme nazi",
+        "une arnaque de langage pour l'échec scolaire",
+        "un mythe de Barthes",
+        "un label de média"
+       ],
+       "bonne": 1,
+       "explication": "Exemple d'euphémisme."
+      },
+      {
+       "id": "question:crit:c3:005",
+       "q": "Déconstruire un discours :",
+       "choix": [
+        "le disqualifie toujours",
+        "ne le disqualifie pas nécessairement",
+        "révèle la vérité",
+        "est interdit"
+       ],
+       "bonne": 1,
+       "explication": "On remplace souvent un point de vue par un autre."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Critique des sources - CRIT-S001.pdf",
+       "pages": "pp. 55-90"
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "titre": "Qu'est-ce que la propagande ? Propagande et apparat ; Le Bon et la psychologie des foules",
+     "duree": 50,
+     "resume": "## Définition précise de la propagande\n\n==**La propagande, c'est la diffusion en masse d'une idéologie** (système prédéfini d'idées à partir duquel la réalité est analysée) **par tous les moyens disponibles, dans le but d'influencer l'opinion publique sur un sujet politique, social ou religieux.** C'est le **contrôle des esprits exercé de façon méthodique et réfléchie**.==\n\nAttention :\n\n- **toute tentative de persuasion politique n'est pas de la propagande** (une campagne électorale « à la loyale ») ;\n- **tout message diffusé en masse n'est pas de la propagande** (une dépêche d'agence annonçant un décès ou un tremblement de terre).\n\nAu 20e siècle, les dictatures **assumaient** le mot : la **Pravda** (« la Vérité du Komsomol », organisation de la jeunesse communiste) se voulait organe de propagande, car pour elle la propagande **était la vérité** (le marxisme se présentant comme scientifique). Le **ministère de l'Éducation du peuple et de la Propagande** du Reich (Goebbels, **mars 1933**) voulait contrôler tout le secteur culturel et médiatique. Propagandes « **à l'ancienne** », décomplexées ; la propagande actuelle passe pour **sournoise, diffuse**.\n\n## Les bases de la propagande « à l'ancienne »\n\n- **Culte du chef** meneur d'hommes, infaillible, seul recours, paternaliste ; union, unification, homogénéité ; « notre cause est **sacrée** ».\n- **Monde simplifié** en « **eux** » et « **nous** » (« c'est l'ennemi le seul responsable », « nos pertes sont peu nombreuses »).\n- **Diabolisation de l'ennemi** (barbare, Mal absolu, animal) ; seul l'ennemi commet des atrocités ; la **peur** mobilise.\n- **Références à des autorités** : experts, scientifiques (la « science soviétique » contre la « science bourgeoise » ; le **lyssenkisme**, de Trofim Lyssenko, science corrompue par l'idéologie).\n- **Appel à l'histoire nationale** et aux **mythes fondateurs** (Rome, chevalier teuton, Vercingétorix, Clovis, Jeanne d'Arc, Napoléon).\n- **Glissements sémantiques** et **euphémismes** : « frappes aériennes » (bombardements), « **dommages collatéraux** » (victimes civiles), « intervention humanitaire préventive » (expédition militaire) ; à l'inverse, **étiquettes péjoratives**.\n- **Symboles nationaux**, fibre patriotique, supériorité de la nation.\n- **Argument du bon sens** et de la « banalité » (« l'homme du commun pense ainsi ») : **unanimisme**, **effet moutonnier**.\n\n==Bref : mots d'ordre clairs, solutions évidentes, **émotion plutôt que raison**. Leitmotiv : **une idée fausse mais claire et précise aura toujours plus de puissance qu'une idée vraie mais complexe.** Message **répété en boucle**, enjeux **dramatisés**.==\n\n## Propagande et apparat (Paul Veyne, *Revue historique*, 2002)\n\n- On qualifie souvent de « propagande » les monuments, palais, décors d'églises, **colonnes Trajane et de Marc Aurèle**, colonne Vendôme. Or leurs détails sont **peu visibles** et **difficilement compréhensibles** pour l'homme de la rue.\n- Cela révèle au moins **les idées de ceux qui les ont conçues** (doctrine officielle). Les « **spectateurs idéaux** » sont le **commanditaire, l'artiste et le conseiller** (iconographie). Médiévistes : **Otto Pächt** (*ad majorem Dei gloriam*), **Roland Recht** (statuettes invisibles de Reims, vitraux de Chartres incompréhensibles sans formation théologique). Exemple du **portrait de Caracalla** en *statio* (sentinelle), référence comprise des seuls initiés.\n- ==**Versailles n'était pas de la propagande, mais de l'apparat** (faste monarchique).== La propagande, comme la publicité, vise à **convaincre** des gens pas encore convaincus ; l'apparat **manifeste la splendeur** d'un souverain à laquelle les sujets sont **présumés croire d'avance**.\n- ==On fait de la propagande **afin de** devenir dictateur ou de le rester ; l'apparat est déployé **parce qu'**on est le roi.== La propagande peut être **mensongère** ; l'apparat ne peut pas mentir, **il ne dit rien, il se fait voir**.\n- Jadis, mieux valait laisser les populations dans l'**incurie** (dénuement, abandon) que les politiser.\n- **Force pragmatique des images** : même non regardés (frontons du Panthéon et de la Sorbonne), les décors **agissent** ; les portraits du dictateur partout, les haut-parleurs des régimes socialistes prouvent qu'il **occupe l'espace public**. Il y a une **socialisation involontaire par imprégnation silencieuse**, reçue avec **moins de méfiance** que la prédication.\n\n## Gustave Le Bon, *Psychologie des foules* (1895)\n\n- Le comportement d'une masse **diffère** de celui des individus isolés ; la fin de l'Ancien Régime fait entrer dans l'« **ère des foules** ».\n- ==**Unité mentale** : la foule est une « **âme collective** » transitoire, distincte de la somme des individus ; la personnalité consciente s'évanouit.== Un éminent philosophe y vaut un illettré.\n- Les foules sont **influençables, impulsives, irritables**, « incapables de volonté durable comme de pensée » ; **contagion** de l'idée dominante ; **crédulité** jusqu'à l'**hallucination collective** ; l'idée tend à se transformer en **acte**.\n- ==Seule une idée **simple, vague, absolue**, présentée sous forme d'**image impressionnante**, contamine une foule.==\n- Les foules dépendent d'un **meneur** : homme d'action éloquent, foi inébranlable ; exemple de **Napoléon Ier**. Il agit par **affirmation et répétition** jusqu'à la contagion ; sa force repose sur son **prestige**, qui vacille au moindre signe de faiblesse.",
+     "pointsCles": [
+      "Propagande = diffusion en masse d'une idéologie par tous les moyens pour influencer l'opinion ; contrôle méthodique des esprits.",
+      "Toute persuasion n'est pas propagande ; tout message de masse n'est pas propagande.",
+      "Bases : culte du chef, eux/nous, diabolisation, autorités, mythes fondateurs, euphémismes, symboles, bon sens.",
+      "Une idée fausse mais claire a plus de puissance qu'une idée vraie mais complexe.",
+      "Propagande (convaincre, pour devenir/rester dictateur) ≠ apparat (manifester la splendeur, parce qu'on est roi).",
+      "Le Bon : unité mentale, âme collective, contagion, meneur, prestige."
+     ],
+     "definitions": [
+      {
+       "terme": "Propagande",
+       "def": "Diffusion en masse d'une idéologie par tous les moyens disponibles pour influencer l'opinion publique sur un sujet politique, social ou religieux."
+      },
+      {
+       "terme": "Idéologie",
+       "def": "Système prédéfini d'idées à partir duquel la réalité est analysée."
+      },
+      {
+       "terme": "Lyssenkisme",
+       "def": "Science corrompue par l'idéologie (de Trofim Lyssenko, technicien agricole soviétique)."
+      },
+      {
+       "terme": "Euphémisme",
+       "def": "Formule atténuée (ex. « dommages collatéraux » pour victimes civiles)."
+      },
+      {
+       "terme": "Apparat",
+       "def": "Faste monarchique qui manifeste la splendeur d'un souverain auquel les sujets sont présumés croire d'avance ; il ne dit rien, il se fait voir."
+      },
+      {
+       "terme": "Incurie",
+       "def": "État de dénuement et d'abandon."
+      },
+      {
+       "terme": "Ésotérique",
+       "def": "Réservé à un petit nombre d'initiés."
+      },
+      {
+       "terme": "Unité mentale (Le Bon)",
+       "def": "La foule forme une âme collective transitoire, distincte de la somme des individus."
+      },
+      {
+       "terme": "Suggestionné",
+       "def": "À qui on a inspiré une croyance sans qu'il en ait conscience."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:crit:c4:001",
+       "q": "Donne la définition de la propagande selon le cours.",
+       "r": "La diffusion en masse d'une idéologie par tous les moyens disponibles dans le but d'influencer l'opinion publique sur un sujet politique, social ou religieux : un contrôle des esprits méthodique et réfléchi."
+      },
+      {
+       "id": "card:crit:c4:002",
+       "q": "Toute persuasion politique est-elle de la propagande ?",
+       "r": "Non : une campagne électorale « à la loyale » cherche à convaincre sans bourrer le crâne."
+      },
+      {
+       "id": "card:crit:c4:003",
+       "q": "Tout message de masse est-il de la propagande ?",
+       "r": "Non : une dépêche d'agence annonçant un tremblement de terre n'en est pas."
+      },
+      {
+       "id": "card:crit:c4:004",
+       "q": "Pourquoi la Pravda assumait-elle d'être un organe de propagande ?",
+       "r": "Pour elle, la propagande était la vérité, le marxisme se présentant comme une discipline scientifique."
+      },
+      {
+       "id": "card:crit:c4:005",
+       "q": "Cite quatre bases de la propagande « à l'ancienne ».",
+       "r": "Culte du chef ; monde simplifié en eux/nous ; diabolisation de l'ennemi ; références à des autorités ; appel aux mythes fondateurs ; euphémismes ; symboles nationaux ; argument du bon sens."
+      },
+      {
+       "id": "card:crit:c4:006",
+       "q": "Donne trois euphémismes de propagande du cours.",
+       "r": "Frappes aériennes (bombardements), dommages collatéraux (victimes civiles), intervention humanitaire préventive (expédition militaire)."
+      },
+      {
+       "id": "card:crit:c4:007",
+       "q": "Quel est le leitmotiv de la propagande ?",
+       "r": "Une idée fausse mais claire et précise aura toujours plus de puissance qu'une idée vraie mais complexe."
+      },
+      {
+       "id": "card:crit:c4:008",
+       "q": "Pourquoi Versailles n'est-il pas de la propagande selon Paul Veyne ?",
+       "r": "C'est de l'apparat : il manifeste la splendeur d'un roi auquel les sujets croient d'avance ; il ne cherche pas à convaincre."
+      },
+      {
+       "id": "card:crit:c4:009",
+       "q": "Résume la différence propagande / apparat en une phrase.",
+       "r": "On fait de la propagande afin de devenir ou rester dictateur ; l'apparat est déployé parce qu'on est le roi."
+      },
+      {
+       "id": "card:crit:c4:010",
+       "q": "Qui sont les « spectateurs idéaux » des décors anciens ?",
+       "r": "Le commanditaire, l'artiste et le conseiller en iconographie."
+      },
+      {
+       "id": "card:crit:c4:011",
+       "q": "Qu'est-ce que la force « pragmatique » des images ?",
+       "r": "Même non regardées, elles agissent : elles prouvent que le pouvoir occupe l'espace public et socialisent par imprégnation silencieuse."
+      },
+      {
+       "id": "card:crit:c4:012",
+       "q": "Qu'est-ce que l'unité mentale des foules chez Le Bon ?",
+       "r": "La foule forme une âme collective transitoire où la personnalité consciente s'évanouit et l'esprit critique disparaît."
+      },
+      {
+       "id": "card:crit:c4:013",
+       "q": "Quelle idée peut contaminer une foule selon Le Bon ?",
+       "r": "Seulement une idée simple, vague, absolue, présentée sous forme d'image impressionnante."
+      },
+      {
+       "id": "card:crit:c4:014",
+       "q": "Sur quoi repose le pouvoir du meneur selon Le Bon ?",
+       "r": "Sur l'affirmation et la répétition, et surtout sur son prestige (exemple : Napoléon Ier)."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:crit:c4:001",
+       "q": "Une dépêche annonçant un tremblement de terre est :",
+       "choix": [
+        "de la propagande",
+        "un message de masse qui n'est pas de la propagande",
+        "de l'apparat",
+        "de la langue de bois"
+       ],
+       "bonne": 1,
+       "explication": "Tout message de masse n'est pas propagande."
+      },
+      {
+       "id": "question:crit:c4:002",
+       "q": "« Dommages collatéraux » désigne :",
+       "choix": [
+        "des bombardements",
+        "des victimes civiles",
+        "une expédition militaire",
+        "des dégâts matériels"
+       ],
+       "bonne": 1,
+       "explication": "Euphémisme de propagande."
+      },
+      {
+       "id": "question:crit:c4:003",
+       "q": "Selon Veyne, l'apparat royal :",
+       "choix": [
+        "cherche à convaincre",
+        "peut être mensonger",
+        "manifeste une splendeur et ne dit rien",
+        "vise une cible"
+       ],
+       "bonne": 2,
+       "explication": "Il se fait voir et n'affirme pas."
+      },
+      {
+       "id": "question:crit:c4:004",
+       "q": "« Psychologie des foules » de Gustave Le Bon date de :",
+       "choix": [
+        "1789",
+        "1895",
+        "1933",
+        "1955"
+       ],
+       "bonne": 1,
+       "explication": "1895."
+      },
+      {
+       "id": "question:crit:c4:005",
+       "q": "Le ministère de la Propagande du Reich est créé par :",
+       "choix": [
+        "Klemperer",
+        "Goebbels",
+        "Lyssenko",
+        "Bernays"
+       ],
+       "bonne": 1,
+       "explication": "Mars 1933."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Critique des sources - CRIT-S001.pdf",
+       "pages": "pp. 91-135"
+      }
+     ]
+    },
+    {
+     "id": "c5",
+     "titre": "Arendt et le totalitarisme ; Klemperer et la LTI ; Ionesco ; tous des « petits Klemperer » ?",
+     "duree": 50,
+     "resume": "## Hannah Arendt : qu'est-ce que le totalitarisme ?\n\n- Plus qu'un régime politique. ==Les **similitudes entre fascisme et communisme** sont plus importantes que leurs différences : une catégorie unique, le **totalitarisme**== (Allemagne nazie, URSS stalinienne).\n- Phénomène de **masses** : groupes **déstructurés, amorphes**, prêts à toutes les aventures. Le **capitalisme** aurait transformé le peuple en masse en détruisant les **solidarités traditionnelles**. Les masses : des gens qui ne peuvent s'intégrer dans **aucune organisation fondée sur l'intérêt commun** (partis, conseils municipaux, syndicats…).\n- **Dilution de l'individu** ; prédominance d'**un parti** à l'**idéologie** et à la **structure sectaire**, au discours **fataliste** ; adhésion populaire (jusqu'à **90 %**) par **folie collective** et grands rites ; le parti est tout. Partis = « **sociétés secrètes établies au grand jour** ».\n- ==Essence du totalitarisme : la **« désolation »** = conjonction de la **terreur**, de l'**idéologie** et des **masses**.== La terreur supprime la **liberté extérieure** ; l'idéologie supprime la **liberté intérieure** (prétentions omniexplicatives, **cohérence du message en dépit des faits**, **sens de l'Histoire**). Elle désigne des « **ennemis objectifs** ». Résultat : **déshumanisation**, « la mort de l'humain ».\n\n## Victor Klemperer et la LTI\n\n- Philologue qui, dans son **Journal**, note les distorsions infligées à l'allemand par le nazisme ⇒ ***LTI* (*Lingua Tertii Imperii*)**, la langue du IIIe Reich. Source du cours : **Frédéric Joly**, *La langue confisquée. Lire Victor Klemperer aujourd'hui* (2019). « La langue est un révélateur. Elle ne ment jamais. »\n- ==La LTI : **inversion sémantique**, langue **déclamatoire** (cherche à impressionner, pas à argumenter), qui supprime les différences oral/écrit, public/privé pour **dissoudre l'individu dans la masse**.== « Le hurlement remplace la parole. »\n- Peu de mots nouveaux, mais une **valeur et une fréquence modifiées** : **abréviations**, style déclamatoire, **revalorisation de mots péjoratifs** (« **fanatique** »), **néologismes** (« sous-humanité », « déjudaïser », « aryaniser »), **superlatif**. **Sensations et sentiments** au détriment de la **rationalité** ; répétition de « **le Juif** » et du préfixe « judéo ».\n- ==« Les mots peuvent être comme de **minuscules doses d'arsenic** » : avalés sans y prendre garde, ils agissent après quelque temps.== La LTI contamine **même ses adversaires** (17 juin 1934) ; dès juin 1933, Klemperer note l'invasion du vocabulaire de la **mécanisation** ; l'adjectif « **caractériel** » repris jusque dans des lettres d'exilés (27 janvier 1943).\n- Lien avec la **langue de la Première Guerre** (*Fronterlebnis*, expérience du front, « communauté du sang »). Discours du Führer à « **éprouver dans sa chair** » (*Staatsakten*). Style **ésotérique**, solennel, **pseudo-profond**. **Eichmann** : selon Arendt, « incapable de prononcer une seule phrase qui ne fût pas un **cliché** ».\n- ==Question du cours : quand on décortique un langage aujourd'hui, **dissocie-t-on le vrai du faux, ou cherche-t-on des poux à des idées qu'on ne partage pas ?**==\n\n## Ionesco et le conformisme langagier\n\n- *Rhinocéros* : « les rhinocéros ont pris le pouvoir… **les mêmes mots, mais ce n'est pas la même langue** ». En **1940** en Roumanie (dictature fasciste), Ionesco voit ses amis devenir « rhinocéros ».\n- La « nouvelle langue » impose une manière de nommer la réalité ; **la langue se rétrécit et s'appauvrit** ; certains mots deviennent **obligatoires**. Phénomène analogue avec les **tics de mode** (« il n'y a pas de soucis », « une belle personne », « un excellent appétit à vous »).\n- ==Différence entre **stéréotypes** normaux et **langue de bois** : chez les paysans qui parlent par **proverbes**, restent un **arrière-plan de réalité**, une **relation à autrui** et l'**implication du sujet**. La langue de bois est un discours **tenu par personne**.== Orwell : le ***duckspeak*** (« canelangue ») : « ce n'était pas le cerveau qui s'exprimait, c'était son larynx ».\n\n## Tous des « petits Klemperer » ?\n\n- Quatre livres sur la propagande insistent tous sur la **propagande d'aujourd'hui** : **Fabrice d'Almeida** (*Une histoire mondiale de la propagande*, 2013), **David Colon** (*Propagande*, 2019), **Frédéric Joly** (2019), **Jean-Paul Fitoussi** (*Comme on nous parle*, 2020). Ils s'inscrivent dans une logique du **« vrai contre le faux »** plus que de la critique d'un point de vue adverse, au risque de **caricaturer le point de vue adverse**.\n- Critique de **Fitoussi** : ses « on » (« pourquoi nous répète-t-on… ») sont **trop vagues** : ce ne sont pas forcément les mêmes qui disent et qui font. Son livre est un regard critique stimulant, **pas un décryptage de propagande**, car les discours critiqués **ne se sont pas imposés par l'autorité d'une minorité concertée** ; ce sont des valeurs diffuses, **pas un bloc homogène**. Schématiser le monde **prête le flanc aux fake news**.\n- **Johann Chapoutot**, *Libres d'obéir. Le management, du nazisme à aujourd'hui* (2020) : **Reinhard Höhn**, juriste SS devenu formateur de **600 000 cadres** à **Bad Harzburg** ; management par **objectifs**, le producteur « libre » des moyens ; « le nazisme, grand moment managérial ».\n- Trois critiques du livre : **Guillaume Erner** (France Culture) : ***reductio ad hitlerum*** ; « à force de voir du nazisme partout, on risque de ne plus le distinguer là où il est vraiment » ; une entreprise a **une porte de sortie** ; l'économie nazie, c'est **le vol et la spoliation**, une alternative au **libéralisme**. **Éric Pezet** : ce qui est propre au nazisme, c'est le **couplage du management avec sa propagande raciale** (aux États-Unis, couplé à la démocratie). **Olivier Sibony** (contrepoints.org) : « Non, les managers ne sont pas des nazis ! ».\n- ==Conclusion : **critiquer une critique du management ne signifie pas défendre le management**== (cf. **François Dupuy**, *La Faillite de la pensée managériale*, 2016).",
+     "pointsCles": [
+      "Arendt : fascisme et communisme = totalitarisme ; masses ; désolation = terreur + idéologie + masses.",
+      "Klemperer : LTI, langue du IIIe Reich ; les mots comme de minuscules doses d'arsenic.",
+      "LTI : abréviations, déclamatoire, mots péjoratifs revalorisés (fanatique), néologismes, superlatif.",
+      "Ionesco : mêmes mots, autre langue ; la langue se rétrécit, des mots deviennent obligatoires.",
+      "Langue de bois = discours tenu par personne (pas d'arrière-plan de réalité, de relation, de sujet).",
+      "Reductio ad hitlerum ; critiquer une critique ne revient pas à défendre ce qu'elle critique."
+     ],
+     "definitions": [
+      {
+       "terme": "Totalitarisme (Arendt)",
+       "def": "Catégorie unique regroupant nazisme et stalinisme, fondée sur les masses, un parti, la terreur et l'idéologie."
+      },
+      {
+       "terme": "Désolation (Arendt)",
+       "def": "Conjonction de la terreur, de l'idéologie et des masses ; essence du totalitarisme."
+      },
+      {
+       "terme": "Ennemis objectifs",
+       "def": "Catégories d'hommes condamnées par l'idéologie totalitaire."
+      },
+      {
+       "terme": "LTI",
+       "def": "Lingua Tertii Imperii : la langue du IIIe Reich étudiée par Victor Klemperer."
+      },
+      {
+       "terme": "Inversion sémantique",
+       "def": "Inversion du sens des mots."
+      },
+      {
+       "terme": "Déclamatoire",
+       "def": "Qui cherche à impressionner, à émouvoir, pas à argumenter."
+      },
+      {
+       "terme": "Stéréotype",
+       "def": "Formule toute faite, conventionnelle, nécessaire au langage."
+      },
+      {
+       "terme": "Duckspeak",
+       "def": "« Canelangue » chez Orwell : parole qui sort du larynx et non du cerveau."
+      },
+      {
+       "terme": "Reductio ad hitlerum",
+       "def": "Disqualifier un phénomène en raison de l'affinité qu'on lui prête avec le nazisme."
+      },
+      {
+       "terme": "Management",
+       "def": "Mise en œuvre des moyens humains et matériels d'une entreprise pour atteindre ses objectifs."
+      },
+      {
+       "terme": "Nudge",
+       "def": "Méthode douce de persuasion par suggestion indirecte."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:crit:c5:001",
+       "q": "Pourquoi Arendt range-t-elle nazisme et stalinisme dans une même catégorie ?",
+       "r": "Parce que leurs similitudes sont plus importantes que leurs différences : c'est le totalitarisme."
+      },
+      {
+       "id": "card:crit:c5:002",
+       "q": "Qu'appelle Arendt les « masses » ?",
+       "r": "Des gens qui, par leur nombre ou leur indifférence, ne peuvent s'intégrer dans aucune organisation fondée sur l'intérêt commun (partis, syndicats, conseils municipaux)."
+      },
+      {
+       "id": "card:crit:c5:003",
+       "q": "Qu'est-ce que la « désolation » chez Arendt ?",
+       "r": "L'essence du totalitarisme : la conjonction de la terreur, de l'idéologie et des masses."
+      },
+      {
+       "id": "card:crit:c5:004",
+       "q": "Que suppriment la terreur et l'idéologie ?",
+       "r": "La terreur supprime la liberté extérieure ; l'idéologie supprime la liberté intérieure."
+      },
+      {
+       "id": "card:crit:c5:005",
+       "q": "Comment Arendt décrit-elle les partis totalitaires ?",
+       "r": "Des « sociétés secrètes établies au grand jour », à structure sectaire et idéologie fataliste."
+      },
+      {
+       "id": "card:crit:c5:006",
+       "q": "Qu'est-ce que la LTI ?",
+       "r": "La Lingua Tertii Imperii, langue du IIIe Reich, analysée par le philologue Victor Klemperer dans son Journal."
+      },
+      {
+       "id": "card:crit:c5:007",
+       "q": "Cite trois caractéristiques de la LTI.",
+       "r": "Abréviations, style déclamatoire, revalorisation de mots péjoratifs (« fanatique »), néologismes (« aryaniser »), superlatif."
+      },
+      {
+       "id": "card:crit:c5:008",
+       "q": "Quelle image Klemperer utilise-t-il pour l'effet des mots ?",
+       "r": "De minuscules doses d'arsenic : on les avale sans y prendre garde, l'effet toxique vient plus tard."
+      },
+      {
+       "id": "card:crit:c5:009",
+       "q": "Qu'est-ce qui inquiète le plus Klemperer ?",
+       "r": "Que la terminologie nazie contamine même les adversaires du régime."
+      },
+      {
+       "id": "card:crit:c5:010",
+       "q": "Que dit Arendt du langage d'Eichmann ?",
+       "r": "Il était incapable de prononcer une phrase qui ne fût pas un cliché ; le langage administratif était devenu son seul langage."
+      },
+      {
+       "id": "card:crit:c5:011",
+       "q": "Que montre Rhinocéros d'Ionesco ?",
+       "r": "Une langue familière peut se métamorphoser : les mêmes mots, mais plus la même langue ; la langue se rétrécit et des mots deviennent obligatoires."
+      },
+      {
+       "id": "card:crit:c5:012",
+       "q": "Quelle différence entre les proverbes des paysans et la langue de bois ?",
+       "r": "Chez les paysans restent un arrière-plan de réalité, une relation à autrui et l'implication du sujet ; la langue de bois n'est tenue par personne."
+      },
+      {
+       "id": "card:crit:c5:013",
+       "q": "Que reproche le cours à Fitoussi ?",
+       "r": "L'usage d'un « on » trop vague ; et de présenter comme propagande des valeurs diffuses qui ne forment pas un bloc homogène imposé par une minorité."
+      },
+      {
+       "id": "card:crit:c5:014",
+       "q": "Qui est Reinhard Höhn ?",
+       "r": "Juriste SS devenu après-guerre formateur au management à Bad Harzburg (600 000 cadres), étudié par Chapoutot dans Libres d'obéir."
+      },
+      {
+       "id": "card:crit:c5:015",
+       "q": "Qu'est-ce que la reductio ad hitlerum (critique d'Erner) ?",
+       "r": "Disqualifier un phénomène par l'affinité qu'on lui prête avec le nazisme ; à force de voir du nazisme partout, on ne le distingue plus là où il est vraiment."
+      },
+      {
+       "id": "card:crit:c5:016",
+       "q": "Quelle est la conclusion du cours sur le débat Chapoutot ?",
+       "r": "Critiquer une critique du management ne signifie pas défendre le management."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:crit:c5:001",
+       "q": "Pour Arendt, l'essence du totalitarisme est :",
+       "choix": [
+        "la désolation",
+        "l'apparat",
+        "la langue de bois",
+        "le management"
+       ],
+       "bonne": 0,
+       "explication": "Terreur + idéologie + masses."
+      },
+      {
+       "id": "question:crit:c5:002",
+       "q": "« LTI » signifie :",
+       "choix": [
+        "Langue Totalitaire Internationale",
+        "Lingua Tertii Imperii",
+        "Libre Théorie de l'Information",
+        "Ligue des Travailleurs Italiens"
+       ],
+       "bonne": 1,
+       "explication": "La langue du IIIe Reich."
+      },
+      {
+       "id": "question:crit:c5:003",
+       "q": "Quel adjectif péjoratif la LTI a-t-elle revalorisé ?",
+       "choix": [
+        "fanatique",
+        "rebelle",
+        "naïf",
+        "modeste"
+       ],
+       "bonne": 0,
+       "explication": "Exemple de Klemperer."
+      },
+      {
+       "id": "question:crit:c5:004",
+       "q": "« Les mots peuvent être comme de minuscules doses d'arsenic » est de :",
+       "choix": [
+        "Arendt",
+        "Ionesco",
+        "Klemperer",
+        "Orwell"
+       ],
+       "bonne": 2,
+       "explication": "Les mots agissent à retardement."
+      },
+      {
+       "id": "question:crit:c5:005",
+       "q": "Guillaume Erner reproche à Chapoutot :",
+       "choix": [
+        "un anachronisme",
+        "une reductio ad hitlerum",
+        "un plagiat",
+        "une erreur de date"
+       ],
+       "bonne": 1,
+       "explication": "Critique sur France Culture."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Critique des sources - CRIT-S001.pdf",
+       "pages": "pp. 136-202"
+      }
+     ]
+    },
+    {
+     "id": "c6",
+     "titre": "Propagande américaine (Disney, Capra), d'Eisenstein à Eastwood, Bernays et la fabrique du consentement",
+     "duree": 50,
+     "resume": "*Source principale du cours : David Colon, Les maîtres de la manipulation (Tallandier, 2021).*\n\n## Walt Disney et les dessins animés de propagande\n\n- Décembre 1941 : les États-Unis entrent en guerre ; Disney met ses studios au service de la propagande ; de **1941 à 1945**, **77 courts métrages** de propagande ; dès **1942**, plus de **90 %** de l'activité du studio.\n- ***The New Spirit*** (**1942**) : Donald impatient de **payer ses impôts** (« des impôts pour vaincre l'Axe »). Étude **Gallup** : **32,7 millions** de spectateurs, **37 %** veulent payer plus vite (**12 millions** de personnes) ; paiement des impôts le plus rapide jamais enregistré.\n- ***The Spirit of '43*** : le « mauvais canard » qui pousse à tout dépenser est un **agent de Hitler** : gaspiller, c'est travailler pour Hitler.\n- ***Reason and Emotion*** (1943) : film de **contre-propagande** (« ne crois pas tout ce que tu entends »). ***Chicken Little*** (1943) : le renard **Foxy Loxy** manipule la basse-cour avec un manuel inspiré de *Mein Kampf*. ***Education for Death*** : l'embrigadement de la jeunesse allemande.\n- ***Der Fuehrer's Face*** (janvier 1943), le plus grand succès : Donald à **Nutziland** ; opposition radicale **totalitarisme / valeurs américaines idéalisées**.\n- Face sombre : **isolationniste** (*America First*), soupçons d'**antisémitisme**, Goebbels offre à Hitler 12 films de Mickey (1937), accueil de **Leni Riefenstahl** (1938) ; anticommuniste (grève de 1941, **MPA** en 1944, guide d'**Ayn Rand** en 1947 : « ne critiquez pas la libre entreprise… ») ; ***Song of the South*** (1946) jugé raciste ; héroïnes **confinées à la sphère domestique**.\n- ==Nuance du cours : se garder des **anachronismes moralisateurs** : « il est commode de juger une époque quand on en vit une autre ».==\n\n## Frank Capra et les documentaires de propagande\n\n- Engagé dans l'US Army, affecté au « **Service du moral** » (général **George Marshall**) : « pour gagner cette guerre, il nous faut remporter d'abord une **guerre psychologique** chez nous ».\n- Il s'inspire du ***Triomphe de la volonté*** de Leni Riefenstahl et **retourne les films de l'ennemi contre lui** ; « Votre arme, c'est le film ! ».\n- ***Why We Fight*** : **7 films** de 60 minutes (animations commandées à Disney) ; ***Prelude to War*** (1942) oppose le « monde de l'esclavage » au « monde de la liberté ».\n- Guerre froide : inquiété par la **HUAC** (pour *La Bataille de Russie*) ; projet secret **Vista** ; habilitation retirée. Mémoires : *The Name Above the Title* (1971).\n\n## De Sergueï Eisenstein à Clint Eastwood : une propagande contre une autre ?\n\n- **Eisenstein** (1898-1948) : « je fais du **cinéma poing** » ; montage pour **impressionner** (plongées, contre-plongées, rythme) ; ***Octobre*** = **commande officielle** pour les 10 ans de la révolution, acteurs non professionnels, héroïsation des révolutionnaires. Théorie du « **montage des attractions** ».\n- **Leni Riefenstahl** (1902-2003) : *La Lumière bleue* (1932, décors naturels) ; ***Le Triomphe de la volonté*** (1935) : musique, innovations de **tournage** grâce aux moyens colossaux du régime nazi.\n- Hollywood aujourd'hui ? ***American Sniper*** (Clint Eastwood) et ***Tu ne tueras point*** (Mel Gibson, 2016) sont accusés de propagande.\n- ==Réponse du cours : confusion entre **tentative de persuasion** et **propagande**. Tout récit charrie une vision du monde, mais **les films de propagande sont des commandes de l'État**.== Nuance : il existe des **commandes détournées** : **Matthew Alford** (*Hollywood Propaganda*, 2018) et **Jean-Michel Valantin** (2010) montrent le soutien du **Pentagone** (matériel, conseillers) en échange d'un **droit de regard sur le scénario**, et la « **production de menace** ».\n\n## La fabrique du consentement et la « propagande capitaliste »\n\n- Les techniques de manipulation ne prospèrent pas que dans les régimes autoritaires ; beaucoup sont nées **aux États-Unis**, avec la **réclame** (publicité).\n- ==**Edward Bernays** (1891-1995), **neveu de Sigmund Freud** : père des **relations publiques**, de la propagande politique institutionnelle et du **consumérisme**.== Postulat : la masse a besoin d'une **élite** qui la dirige **à son insu** (« gouvernance de l'ombre ») ; « créer du besoin, du désir, et du dégoût pour ce qui est démodé ».\n- **1917** : la **commission Creel**, première commission gouvernementale destinée à **changer une opinion publique** (faire accepter l'entrée en guerre) : les bases de la propagande moderne.\n- Créer des besoins : le petit déjeuner « ***eggs and bacon*** » (comité de médecins), les **pianos** (salle de musique via les architectes), les **bibliothèques murales**, le petit déjeuner du président avec des vedettes.\n- **American Tobacco** : faire fumer les femmes ; la cigarette symbole du pouvoir masculin ⇒ défilé de Pâques : des jeunes femmes allument des cigarettes, « **flambeaux pour la liberté** » ; puis minceur = cigarette.\n- Analyse d'un documentaire sur Bernays (annexe 41) : ==**témoin unique à charge** (Noam Chomsky) ; **identité d'un autre témoin non précisée** au premier passage (son biographe) ; **lettres de couleur et musique « relax »** ; Bernays qui se **« fait mousser »**.==",
+     "pointsCles": [
+      "Disney : 77 courts métrages de propagande 1941-1945 ; The New Spirit et ses effets mesurés par Gallup.",
+      "Éviter les anachronismes moralisateurs.",
+      "Capra : Why We Fight, retourner les films de l'ennemi contre lui.",
+      "Eisenstein (cinéma poing, Octobre, montage des attractions) et Riefenstahl (Le Triomphe de la volonté).",
+      "Un film de propagande est une commande de l'État ; mais attention aux commandes détournées (Pentagone).",
+      "Bernays, neveu de Freud : relations publiques, commission Creel (1917), « flambeaux de la liberté »."
+     ],
+     "definitions": [
+      {
+       "terme": "Contre-propagande",
+       "def": "Propagande qui dénonce les méthodes de l'adversaire (ex. Reason and Emotion)."
+      },
+      {
+       "terme": "Montage des attractions",
+       "def": "Chez Eisenstein, assemblage de scènes à fort impact visuel pour provoquer l'émotion."
+      },
+      {
+       "terme": "Soft power",
+       "def": "Influence par la culture et l'attraction (Hollywood au service de l'hégémonie américaine selon Alford)."
+      },
+      {
+       "terme": "Relations publiques",
+       "def": "Industrie de la gestion de l'opinion dont Edward Bernays est considéré comme le père."
+      },
+      {
+       "terme": "Consumérisme",
+       "def": "Idée selon laquelle le bonheur passe par l'accumulation de biens matériels."
+      },
+      {
+       "terme": "Commission Creel",
+       "def": "Commission créée en 1917 par le gouvernement américain pour faire basculer l'opinion en faveur de la guerre."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:crit:c6:001",
+       "q": "Combien de courts métrages de propagande Disney produit-il de 1941 à 1945 ?",
+       "r": "77."
+      },
+      {
+       "id": "card:crit:c6:002",
+       "q": "Quel est l'effet mesuré de The New Spirit (1942) ?",
+       "r": "32,7 millions de spectateurs ; 37 % veulent payer leurs impôts plus vite (12 millions de personnes) ; paiement le plus rapide jamais enregistré."
+      },
+      {
+       "id": "card:crit:c6:003",
+       "q": "Quel est le message de The Spirit of '43 ?",
+       "r": "Gaspiller son argent, c'est travailler pour Hitler (le mauvais canard est un agent de Hitler)."
+      },
+      {
+       "id": "card:crit:c6:004",
+       "q": "Quel est le dessin animé de propagande Disney au plus grand succès ?",
+       "r": "Der Fuehrer's Face (1943), Donald à Nutziland."
+      },
+      {
+       "id": "card:crit:c6:005",
+       "q": "Quelle nuance le cours apporte-t-il aux critiques de Disney par David Colon ?",
+       "r": "Se garder des anachronismes moralisateurs : il est commode de juger une époque quand on en vit une autre."
+      },
+      {
+       "id": "card:crit:c6:006",
+       "q": "Quelle était la mission de Capra au Service du moral ?",
+       "r": "Expliquer aux soldats pourquoi ils se battent : gagner d'abord une guerre psychologique chez soi (série Why We Fight, 7 films)."
+      },
+      {
+       "id": "card:crit:c6:007",
+       "q": "Quelle idée Capra tire-t-il du Triomphe de la volonté ?",
+       "r": "Retourner les films de l'ennemi contre lui."
+      },
+      {
+       "id": "card:crit:c6:008",
+       "q": "Que signifie « je fais du cinéma poing » (Eisenstein) ?",
+       "r": "Ses films sont un montage d'images destiné à impressionner le spectateur, pas à observer."
+      },
+      {
+       "id": "card:crit:c6:009",
+       "q": "Pourquoi Octobre est-il une propagande assumée ?",
+       "r": "C'est une commande officielle pour les 10 ans de la révolution ; il héroïse les révolutionnaires et déforme la réalité."
+      },
+      {
+       "id": "card:crit:c6:010",
+       "q": "American Sniper est-il de la propagande selon le cours ?",
+       "r": "Il reflète des valeurs, mais cela ne suffit pas : les films de propagande sont des commandes de l'État (avec la nuance des commandes détournées)."
+      },
+      {
+       "id": "card:crit:c6:011",
+       "q": "Que demande le Pentagone en échange de son aide aux films ?",
+       "r": "Un droit de regard sur le scénario, avec des modifications si l'image de l'armée n'est pas assez positive."
+      },
+      {
+       "id": "card:crit:c6:012",
+       "q": "Qui est Edward Bernays ?",
+       "r": "Le neveu de Freud (1891-1995), père des relations publiques, de la propagande politique institutionnelle et du consumérisme américain."
+      },
+      {
+       "id": "card:crit:c6:013",
+       "q": "Qu'est-ce que la commission Creel ?",
+       "r": "La première commission créée par un gouvernement (1917, États-Unis) pour changer l'opinion publique en faveur de la guerre."
+      },
+      {
+       "id": "card:crit:c6:014",
+       "q": "Comment Bernays a-t-il fait fumer les femmes ?",
+       "r": "Il a présenté la cigarette comme symbole d'émancipation : des jeunes femmes allument des cigarettes au défilé de Pâques, les « flambeaux de la liberté »."
+      },
+      {
+       "id": "card:crit:c6:015",
+       "q": "Quelles « ficelles » le cours repère-t-il dans le documentaire sur Bernays ?",
+       "r": "Un témoin unique à charge (Chomsky), l'identité d'un témoin non précisée d'emblée, lettres de couleur et musique relax, Bernays qui se fait mousser."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:crit:c6:001",
+       "q": "The New Spirit (1942) incite à :",
+       "choix": [
+        "acheter des obligations",
+        "payer ses impôts",
+        "s'engager dans l'armée",
+        "économiser l'essence"
+       ],
+       "bonne": 1,
+       "explication": "Commande du secrétaire au Trésor Morgenthau."
+      },
+      {
+       "id": "question:crit:c6:002",
+       "q": "Why We Fight est une série de :",
+       "choix": [
+        "Disney",
+        "Frank Capra",
+        "Eisenstein",
+        "Riefenstahl"
+       ],
+       "bonne": 1,
+       "explication": "7 films pour les soldats."
+      },
+      {
+       "id": "question:crit:c6:003",
+       "q": "Selon le cours, un film de propagande est avant tout :",
+       "choix": [
+        "un film de guerre",
+        "une commande de l'État",
+        "un film violent",
+        "un documentaire"
+       ],
+       "bonne": 1,
+       "explication": "D'où la confusion avec la simple persuasion."
+      },
+      {
+       "id": "question:crit:c6:004",
+       "q": "Edward Bernays était le neveu de :",
+       "choix": [
+        "Freud",
+        "Chomsky",
+        "Lippmann",
+        "Roosevelt"
+       ],
+       "bonne": 0,
+       "explication": "Il a exploité les découvertes de son oncle."
+      },
+      {
+       "id": "question:crit:c6:005",
+       "q": "La commission Creel date de :",
+       "choix": [
+        "1898",
+        "1917",
+        "1933",
+        "1947"
+       ],
+       "bonne": 1,
+       "explication": "Entrée en guerre des États-Unis."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Critique des sources - CRIT-S001.pdf",
+       "pages": "pp. 203-268"
+      }
+     ]
+    },
+    {
+     "id": "c7",
+     "titre": "La pratique : psychologie des fake news, debunkage médiatique et politique",
+     "duree": 45,
+     "resume": "## Qu'est-ce qui fait qu'on croit ce qu'on croit ? (Fondation Descartes)\n\nLa **Fondation Descartes** (initiative citoyenne, apartisane, indépendante, européenne) synthétise trois articles de psychologues.\n\n1. ==**L'exposition préalable augmente la perception d'exactitude des fake news** (Pennycook, Cannon, Rand) : c'est l'**effet d'illusion de vérité** : la répétition facilite l'accès à la mémoire, et on prend cette facilité pour un indice de crédibilité.==\n   - Étude 1 : les infos **fantaisistes** (« la Terre est un carré parfait ») restent jugées peu plausibles ; mais la répétition rend plus crédibles les infos **qu'on a peu de chance de connaître**.\n   - Étude 2 : l'effet persiste **même quand la fake news est labellisée « douteuse »**. ==La labellisation a un effet immédiat (méfiance) mais **ne suffit pas** : l'illusion de vérité fonctionne malgré la mise en garde.==\n2. ==**La sensibilité aux fake news partisanes s'explique mieux par un défaut de raisonnement que par un raisonnement motivé** (Pennycook, Rand).== Deux théories : **raisonnement classique** (manque d'attention et d'effort : l'intuition nous trompe) contre **raisonnement motivé** (l'effort intellectuel sert à justifier nos croyances). Résultat : les plus **analytiques** sont les plus **sceptiques**, quelles que soient leurs préférences politiques ; les plus **intuitifs** sont les plus **crédules**.\n3. **La croyance aux fake news est associée au délire, au dogmatisme, au fondamentalisme et à une pensée analytique réduite** (Bronstein, Pennycook, Bear, Rand, Cannon).\n   - **Délire** (propension au) : adhérer à des croyances bizarres ou infondées et s'y accrocher.\n   - **Dogmatisme** : certitude rigide de détenir la vérité, refus de réviser ses opinions.\n   - **Fondamentalisme** : conviction qu'il existe une seule vérité absolue, à suivre à la lettre.\n\n## Le debunkage médiatique (« démystification »)\n\n- **Canal Détox** de l'**INSERM** (Institut national de la santé et de la recherche médicale) : vidéos courtes et textes pour **vérifier les informations** en santé.\n  - Aliments « magiques » contre l'**infertilité** (un couple sur quatre touché en France) : causes **multiples** (âge de la maternité, facteurs sociétaux, environnementaux, médicaux) ⇒ pas de régime miracle.\n  - Défis « **sans sucre** » (#NoSugar : 1,5 milliard de vues ; No sugar January) : arrêter le sucre ne garantit pas de maigrir (l'**obésité est une pathologie complexe** selon l'OMS) ; méfiance envers les **compléments alimentaires** vendus comme « detox » (inutiles sauf carences, sous contrôle médical selon l'**INCa**).\n- **Désintox** sur **Arte** : « passe au radar l'actu et démêle le vrai du faux » (exemples : la première image de Bachar Al-Assad en Russie ; les « bons résultats » de Bruno Retailleau sur l'immigration).\n\n## Trois films critiques de la transmission d'informations\n\n- ***Les Nouveaux Chiens de garde*** (Gilles Balbastre et Yannick Kergoat, 2012) : les médias se disent contre-pouvoir mais appartiennent à des **groupes industriels liés au pouvoir** (référence à **Paul Nizan**, *Les Chiens de garde*, 1932). Critiques : **Jacques Mandelbaum** (*Le Monde*) : ==**le raccourci et la facilité**, la **charge**, l'**extrait d'archive choisi**, des personnes stigmatisées **sans droit de réponse**==. **Quentin Reinhardt** (Mediapart) : trop de controverses survolées ; **le film dénonce une presse politisée mais est lui-même politisé** (intervenants de gauche ; Acrimed).\n- ***La Fabrique de l'ignorance*** (Pascal Vasselin et Franck Cuvelier, 2021) : du **tabac** au **climat** et aux **pesticides**, l'industrie finance des **études concurrentes** pour créer un **nuage de doute**. Naomi Oreskes (*Les Marchands de doute*), Mathias Girel : l'**agnotologie** = science de la production d'ignorance. Reproche : des **idéologies et militants** usent aussi de ces procédés ; l'occulter n'est pas rigoureux.\n- ***Vincent Bolloré, un ami qui vous veut du bien ?*** (*Complément d'enquête*, France 2, 2016 ; prix Albert-Londres 2017) : conditions de travail chez des sous-traitants de la **Socapalm** (Cameroun). Le groupe Bolloré réclame **50 millions d'euros** ; France Télévisions parle de « **procédure-bâillon** » ; en **juin 2018**, Bolloré est **débouté** (rien de diffamatoire) et doit verser **21 000 €** de frais. Après le reportage : plus de mineurs, vérification des papiers, équipements de protection.\n\n## Le debunkage politique : les politiques européennes de lutte contre la propagande\n\n*(Source : Marie Robin, Center for War Studies.)*\n\n- « **Sans communication, il ne peut pas y avoir de terrorisme** » : Al-Qaïda, Daech utilisent les technologies de l'information pour diffuser, recruter, intimider.\n- Diagnostic (Conseil de l'Europe) : **deux tiers** des citoyens disent rencontrer des fausses nouvelles au moins une fois par semaine ; **80 %** y voient un problème pour la démocratie.\n- Émetteurs identifiés : **A. le Kremlin** (risque de « rideau de fer informationnel » ; Ursula von der Leyen) ; **B. la Chine** (surtout comme relais du Kremlin, active pendant le Covid-19) ; **C. le terrorisme jihadiste** ; **D. l'extrême droite** (suprémacistes, néonazis, conspirationnistes inspirés de **QAnon**).\n- ==Politiques de lutte en trois volets : **identifier, supprimer, contrer (sans faire de contre-propagande)**, tout en garantissant **liberté des médias, accès à l'information, liberté d'expression, pluralisme**.==\n  - **Identifier** : l'UE comme forum de coordination ; **Europol** crée en **2015** une unité contre la propagande terroriste en ligne.\n  - **Supprimer** : suppression rapide des contenus ; **règlement du 29 avril 2021** : les plateformes ont **une heure** après injonction pour supprimer un contenu terroriste.\n\n> Le PDF du cours fait 48 Mo : seules ses 338 premières pages ont pu être lues ici. La suite de cette dernière partie (volet « contrer » et pages suivantes) est à relire dans le PDF.",
+     "pointsCles": [
+      "Effet d'illusion de vérité : la répétition rend une info plus crédible, même labellisée « douteuse ».",
+      "Les plus analytiques sont les plus sceptiques, quelles que soient leurs opinions (défaut de raisonnement > raisonnement motivé).",
+      "Fake news associées au délire, au dogmatisme, au fondamentalisme.",
+      "Canal Détox (INSERM), Désintox (Arte).",
+      "Les films critiques des médias ont eux aussi leurs biais (raccourci, charge, militantisme).",
+      "UE : identifier, supprimer, contrer sans contre-propagande ; une heure pour retirer un contenu terroriste (règlement 2021)."
+     ],
+     "definitions": [
+      {
+       "terme": "Effet d'illusion de vérité",
+       "def": "La répétition d'une information la rend plus crédible, car elle facilite son accès à la mémoire."
+      },
+      {
+       "terme": "Raisonnement motivé",
+       "def": "Théorie selon laquelle l'effort intellectuel sert à justifier nos croyances plutôt qu'à les questionner."
+      },
+      {
+       "terme": "Debunkage",
+       "def": "Démystification : démonter une fausse information."
+      },
+      {
+       "terme": "Agnotologie",
+       "def": "Science de la production d'ignorance."
+      },
+      {
+       "terme": "Procédure-bâillon",
+       "def": "Procès intenté pour intimider des journalistes qui enquêtent."
+      },
+      {
+       "terme": "Fondamentalisme",
+       "def": "Conviction qu'il existe une seule vérité absolue et intangible, à suivre à la lettre."
+      },
+      {
+       "terme": "Perturbateurs endocriniens",
+       "def": "Substances chimiques néfastes pour la santé."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:crit:c7:001",
+       "q": "Qu'est-ce que l'effet d'illusion de vérité ?",
+       "r": "La répétition d'une information la rend plus crédible, parce qu'elle facilite son accès à la mémoire, qu'on prend pour un indice de crédibilité."
+      },
+      {
+       "id": "card:crit:c7:002",
+       "q": "La répétition rend-elle crédibles les infos fantaisistes ?",
+       "r": "Non : elles restent jugées peu plausibles ; l'effet joue sur les infos qu'on a peu de chances de connaître."
+      },
+      {
+       "id": "card:crit:c7:003",
+       "q": "Le label « douteux » empêche-t-il l'illusion de vérité ?",
+       "r": "Non : il crée une méfiance immédiate, mais l'exposition répétée augmente quand même la crédulité."
+      },
+      {
+       "id": "card:crit:c7:004",
+       "q": "Quelles sont les deux théories testées par Pennycook et Rand ?",
+       "r": "La théorie classique du raisonnement (manque d'attention, intuition trompeuse) et la théorie du raisonnement motivé (l'effort sert à justifier ses croyances)."
+      },
+      {
+       "id": "card:crit:c7:005",
+       "q": "Quel est le résultat de l'article 2 ?",
+       "r": "Les plus analytiques sont les plus sceptiques face aux fake news, quelles que soient leurs préférences politiques : c'est la théorie classique qui l'emporte."
+      },
+      {
+       "id": "card:crit:c7:006",
+       "q": "À quelles dimensions psychologiques la croyance aux fake news est-elle liée (article 3) ?",
+       "r": "Au délire, au dogmatisme, au fondamentalisme et à une pensée analytique réduite."
+      },
+      {
+       "id": "card:crit:c7:007",
+       "q": "Qu'est-ce que Canal Détox ?",
+       "r": "La série de l'INSERM (vidéos courtes et textes) qui vérifie les informations en santé et sciences de la vie."
+      },
+      {
+       "id": "card:crit:c7:008",
+       "q": "Que dit Canal Détox des défis « sans sucre » ?",
+       "r": "Ils peuvent avoir des effets bénéfiques, mais promettent trop (maigrir n'est pas garanti, l'obésité est complexe) et servent à vendre des compléments inutiles."
+      },
+      {
+       "id": "card:crit:c7:009",
+       "q": "Quelles critiques Mandelbaum adresse-t-il aux Nouveaux Chiens de garde ?",
+       "r": "Le raccourci et la facilité : la charge, les extraits d'archives choisis, des personnes stigmatisées sans droit de réponse."
+      },
+      {
+       "id": "card:crit:c7:010",
+       "q": "Quel paradoxe Reinhardt relève-t-il dans Les Nouveaux Chiens de garde ?",
+       "r": "Le film dénonce une presse politisée, mais il est lui-même politisé."
+      },
+      {
+       "id": "card:crit:c7:011",
+       "q": "Que montre La Fabrique de l'ignorance ?",
+       "r": "Comment des industries (tabac, climat, pesticides) financent des études concurrentes pour créer un nuage de doute : l'agnotologie."
+      },
+      {
+       "id": "card:crit:c7:012",
+       "q": "Quelle est l'issue du procès Bolloré contre France Télévisions ?",
+       "r": "Juin 2018 : Bolloré est débouté (rien de diffamatoire) et condamné à verser 21 000 € de frais ; France Télévisions parlait de procédure-bâillon."
+      },
+      {
+       "id": "card:crit:c7:013",
+       "q": "Quels émetteurs de propagande l'UE identifie-t-elle ?",
+       "r": "Le Kremlin, la Chine (relais du Kremlin), le terrorisme jihadiste, l'extrême droite."
+      },
+      {
+       "id": "card:crit:c7:014",
+       "q": "Quels sont les trois volets de la lutte européenne contre la propagande ?",
+       "r": "Identifier, supprimer, contrer (sans faire de contre-propagande)."
+      },
+      {
+       "id": "card:crit:c7:015",
+       "q": "Que prévoit le règlement européen du 29 avril 2021 ?",
+       "r": "Les plateformes ont une heure, après injonction, pour supprimer un contenu terroriste."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:crit:c7:001",
+       "q": "L'effet d'illusion de vérité est causé par :",
+       "choix": [
+        "la répétition",
+        "le label",
+        "l'image",
+        "la source"
+       ],
+       "bonne": 0,
+       "explication": "La répétition facilite l'accès à la mémoire."
+      },
+      {
+       "id": "question:crit:c7:002",
+       "q": "Selon l'article 2, les plus sceptiques face aux fake news sont :",
+       "choix": [
+        "les plus intuitifs",
+        "les plus analytiques",
+        "les plus à gauche",
+        "les plus à droite"
+       ],
+       "bonne": 1,
+       "explication": "Indépendamment de leurs préférences politiques."
+      },
+      {
+       "id": "question:crit:c7:003",
+       "q": "L'agnotologie est :",
+       "choix": [
+        "l'étude des agences de presse",
+        "la science de la production d'ignorance",
+        "l'étude des mythes",
+        "une technique de montage"
+       ],
+       "bonne": 1,
+       "explication": "Mathias Girel, Naomi Oreskes."
+      },
+      {
+       "id": "question:crit:c7:004",
+       "q": "Canal Détox est une série de :",
+       "choix": [
+        "Arte",
+        "l'INSERM",
+        "France 5",
+        "Europol"
+       ],
+       "bonne": 1,
+       "explication": "Institut national de la santé et de la recherche médicale."
+      },
+      {
+       "id": "question:crit:c7:005",
+       "q": "Combien de temps les plateformes ont-elles pour supprimer un contenu terroriste (règlement 2021) ?",
+       "choix": [
+        "24 heures",
+        "une heure",
+        "une semaine",
+        "dix minutes"
+       ],
+       "bonne": 1,
+       "explication": "Après injonction des autorités."
+      }
+     ],
+     "sources": [
+      {
+       "document": "Critique des sources - CRIT-S001.pdf",
+       "pages": "pp. 269-338"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
