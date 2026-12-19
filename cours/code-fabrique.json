@@ -3,10 +3,10 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "CODE1101 — Code & langages médiatiques (dont La Fabrique d'images)",
- "createdAt": "2026-12-16T22:00:00.000Z",
+ "createdAt": "2026-12-19T21:00:00.000Z",
  "source": {
   "kind": "claude",
-  "note": "Généré à partir du descriptif de l'UE, de la présentation de l'UE du 15/09 et du texte des pages Learn (La Fabrique, Code image et son, ILM). Les consignes des exercices 1 et 3 de La Fabrique et les syllabus de contenu ne sont pas encore transcrits."
+  "note": "Généré à partir du descriptif de l'UE, de la présentation du 15/09, des pages Learn, des slides Code #0 à #8 (D. Leynen), du syllabus « Essence et sens de l'image » (M. Bries, 2026-27), du syllabus « Essence et Sens du Son » (S. Schmitz, 2026-27), de la croix d'analyse, des exemples de rhétorique de Noël, de l'exercice 04 d'image et de la simulation d'examen d'image avec leurs correctifs. Les slides d'image très illustrées (02 à 12) n'ont pas été transcrites : leur texte suit le syllabus."
  },
  "subjects": [
   {
@@ -19,6 +19,7 @@
     "type": "Remise La Fabrique (ex. 2a, 2b, 2c) — puis écrit Code, image & son en janvier",
     "consignes": [
      "Examen Code, images & son : lundi 4 janvier 2027, de 9 h à 11 h, salle B155 (horaire d'examens).",
+     "Matière de l'écrit Code, image & son : syllabus, slides des cours et notes (image : M. Bries ; son : S. Schmitz, avec les 3 podcasts et les exemples en lien ; code : D. Leynen).",
      "La Fabrique : exercices 2a, 2b et 2c à déposer sur Learn avant le mercredi 16 décembre 2026 à 12 h. Aucun envoi par mail n'est pris en compte. Non remédiable : aucun rendu = PP = UE perdue.",
      "Code, image & son (7/15) : examen écrit en janvier (session du 4 au 22 janvier 2027).",
      "Introduction aux langages médiatiques (6/15) : examen écrit en juin.",
@@ -41,6 +42,34 @@
     {
      "nom": "CODE1101-3_Fabrique - LA FABRIQUE 2026-27 3 exercices",
      "chemin": "CODE1101-3_Fabrique - LA FABRIQUE 2026-27 3 exercices.pdf"
+    },
+    {
+     "nom": "Code #0 à #8 (slides, D. Leynen)",
+     "chemin": "CIS - Code - code2627_0_21septembre2026_updated011026-v2.pdf"
+    },
+    {
+     "nom": "Essence et sens de l'image (syllabus, M. Bries)",
+     "chemin": "CIS - Image - SENS et ESSSENCE DE LIMAGE LOW Syllabus 2026-27 .pdf"
+    },
+    {
+     "nom": "Image — la croix d'analyse",
+     "chemin": "CIS - Image - ESSENCE et SENS IMAGE 12 la croix danalyse dimages 26-27.pdf"
+    },
+    {
+     "nom": "Image — correctif de la simulation d'examen",
+     "chemin": "CIS - Image - Exemple test CORRECTIF.pdf"
+    },
+    {
+     "nom": "Essence et Sens du Son (syllabus, S. Schmitz)",
+     "chemin": "CIS - Son - Essence et Sens du Son_S.SCHMITZ_2026-27.pdf"
+    },
+    {
+     "nom": "Image — simulation d'examen",
+     "chemin": "CIS - Image - Exemple test.pdf"
+    },
+    {
+     "nom": "Image — exercice 04 et correctif",
+     "chemin": "CIS - Image - Essence et sens exercice 04 CORRECTIF.pdf"
     }
    ],
    "chapitres": [
@@ -328,7 +357,7 @@
      "id": "c3",
      "titre": "Code, image et son (Q1) et Introduction aux langages médiatiques (Q2) : plan et matière",
      "duree": 15,
-     "resume": "## Code, image & son — examen écrit en janvier (7/15)\n\n### Essence & sens de l'image — Michel Bries (11 séances)\n\nComment **parler** des images et comment **faire parler** les images, fixes ou animées : sémiologie visuelle et **variables visuelles**, codes et **figures de représentation**, **figures de rhétorique**, **théorie de la Gestalt**, outils d'analyse.\n\n| Séance | Thème (support sur Learn) |\n|---|---|\n| 15/09 | Introduction (COP30, conférencière invitée Nina Silva) |\n| 22/09 | Essence et sens de l'image |\n| 29/09 | #03 La disparition du référent ; exercice « Image culte » |\n| Exercice 04 | Analyse sémiologique d'un support de communication (espaces fumeurs / non-fumeurs) : les signes de l'image et leurs fonctions dans le « discours visuel » — avec correctif |\n| 06 + 13/10 | #05 Iconicité et schématisation |\n| 13/10 (fin le 20/10) | #06 Bauhaus |\n| 03/11 | #07 Gestalt |\n| 10/11 | #08 Composition |\n\nSupport principal : syllabus « Essence et sens de l'image », 7e édition 2026-27 (volume 1, 1/2).\n\n### Essence & sens du son — Sébastien Schmitz (4 séances)\n\n**Phénoménologie de l'écoute** et du son (aspects physiologiques et cognitifs), outils d'analyse du son. Matière : le syllabus (volume 1, 2/2) **et ses liens vers les illustrations vues au cours**, ainsi que les **3 épisodes de podcast** (l'épisode 2 pour le cours du 04/11). Émission conseillée : France Culture avec la chercheuse **Juliette Volcler** sur le design sonore.\n\n### Code — Dorian Leynen (11 séances)\n\nBases et logique de la programmation avec un langage orienté **image, animation et interactivité** ; « pensée algorithmique ». Slides Code #0 à #6 (versions corrigées de #0, #1 et #4) et solutions des pistes d'expérimentation (balayage, métronome, enclos ; respiration, écran de veille, jauge).\n\n## Introduction aux langages médiatiques — Q2, examen écrit en juin (6/15)\n\nCinq volumes de syllabus, 6 séances chacun : **photographie** (T. Maroit), **design graphique** (N. Brixy), **son/radio** (S. Schmitz), **vidéo** (E. Doniol-Valcroze), **IA générative** (D. Leynen). Grammaire, genres et langages de chaque champ médiatique, et mise en forme du message selon le média.\n\n> Les syllabus et slides de ces cours ne sont pas encore dans ton dossier Drive : dépose-les pour obtenir des fiches de contenu.",
+     "resume": "## Code, image & son — examen écrit en janvier (7/15)\n\n### Essence & sens de l'image — Michel Bries (11 séances)\n\nComment **parler** des images et comment **faire parler** les images, fixes ou animées : sémiologie visuelle et **variables visuelles**, codes et **figures de représentation**, **figures de rhétorique**, **théorie de la Gestalt**, outils d'analyse.\n\n| Séance | Thème (support sur Learn) |\n|---|---|\n| 15/09 | Introduction (COP30, conférencière invitée Nina Silva) |\n| 22/09 | Essence et sens de l'image |\n| 29/09 | #03 La disparition du référent ; exercice « Image culte » |\n| Exercice 04 | Analyse sémiologique d'un support de communication (espaces fumeurs / non-fumeurs) : les signes de l'image et leurs fonctions dans le « discours visuel » — avec correctif |\n| 06 + 13/10 | #05 Iconicité et schématisation |\n| 13/10 (fin le 20/10) | #06 Bauhaus |\n| 03/11 | #07 Gestalt |\n| 10/11 | #08 Composition |\n\nSupport principal : syllabus « Essence et sens de l'image », 7e édition 2026-27 (volume 1, 1/2).\n\n### Essence & sens du son — Sébastien Schmitz (4 séances)\n\n**Phénoménologie de l'écoute** et du son (aspects physiologiques et cognitifs), outils d'analyse du son. Matière : le syllabus (volume 1, 2/2) **et ses liens vers les illustrations vues au cours**, ainsi que les **3 épisodes de podcast** (l'épisode 2 pour le cours du 04/11). Émission conseillée : France Culture avec la chercheuse **Juliette Volcler** sur le design sonore.\n\n### Code — Dorian Leynen (11 séances)\n\nBases et logique de la programmation avec un langage orienté **image, animation et interactivité** ; « pensée algorithmique ». Slides Code #0 à #6 (versions corrigées de #0, #1 et #4), #7 (16/11 : événements, plein écran, hasard) et #8 (30/11 : QCM de révision) et solutions des pistes d'expérimentation (balayage, métronome, enclos ; respiration, écran de veille, jauge).\n\n## Introduction aux langages médiatiques — Q2, examen écrit en juin (6/15)\n\nCinq volumes de syllabus, 6 séances chacun : **photographie** (T. Maroit), **design graphique** (N. Brixy), **son/radio** (S. Schmitz), **vidéo** (E. Doniol-Valcroze), **IA générative** (D. Leynen). Grammaire, genres et langages de chaque champ médiatique, et mise en forme du message selon le média.\n\n> La matière de l'écrit de janvier est dans les chapitres suivants : Code #0 à #8, son (syllabus de S. Schmitz) et image (syllabus de M. Bries, croix d'analyse, simulation d'examen corrigée). L'introduction aux langages médiatiques (Q2) n'est pas encore transcrite.",
      "pointsCles": [
       "Code, image & son : examen écrit intégré en janvier sur l'image, le son et le code.",
       "Image (Bries) : sémiologie, variables visuelles, rhétorique, iconicité, Bauhaus, Gestalt, composition.",
@@ -416,6 +445,3358 @@
       {
        "document": "CODE1101-3_Fabrique - Médias - codes INTRO.pdf",
        "pages": "structure de l'UE"
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "titre": "Code #0-#1 — Algorithmes, p5.js, formes et couleurs",
+     "duree": 45,
+     "resume": "## Pourquoi apprendre à coder (#0)\n- Pour **juger** le code qu'une IA génère, comprendre les objets médiatiques faits de code, dépasser la logique imposée des outils (Photoshop), et pratiquer la **pensée algorithmique** (décomposer un problème complexe en tâches simples).\n\n## Algorithme\n- Une **suite d'étapes** qui produit un **résultat** à partir de **données en entrée** ; un ensemble **fini** d'opérations structurées et hiérarchisées.\n- Nom venu du mathématicien persan **Al-Khwârizmî** (IXe siècle).\n- **Aurélie Jean** : algorithmes **explicites** (logique programmée par l'humain, ceux du cours) vs **implicites** (règles déduites des données par apprentissage automatique).\n- Exemples : la **recette du quatre-quarts** (données = ingrédients, **condition** = manque-t-il un ingrédient ?, **boucle** = casser un œuf plusieurs fois, résultat = le gâteau), l'**addition écrite**, deviner un nombre (1 à 100 : un par un = 100 essais, **par moitié = 7 essais max** : **recherche dichotomique**), le **voyageur de commerce** (pas de méthode connue pour trouver à coup sûr le meilleur trajet en temps raisonnable : on accepte une bonne solution).\n- Un algorithme doit être **explicite** : p5 exécute les instructions **une par une, dans l'ordre**, sans deviner l'intention. Une majuscule oubliée ou une parenthèse en trop = erreur.\n\n## p5.js\n- **Bibliothèque JavaScript** pour créer dessins, animations et contenu interactif (créée par **Lauren Lee McCarthy**). Un programme p5 s'appelle un **sketch**.\n- **Coordonnées** en pixels, origine **(0, 0) en haut à gauche** ; **x** augmente vers la droite, **y vers le bas**. Sketch par défaut : 400 × 400.\n- **Fonction** : `nomFonction(param1, param2);` — les **paramètres** entre parenthèses, séparés par des virgules ; le **point-virgule** termine l'instruction. La **casse** compte (`createCanvas` ≠ `Createcanvas`).\n- `createCanvas(400, 400)` crée la zone de dessin ; `background(220)` la colore (gris de **0 = noir** à **255 = blanc**).\n\n## Les primitives (#1)\n| Fonction | Dessine | Point d'ancrage |\n|---|---|---|\n| `circle(x, y, d)` | cercle de diamètre d | **centre** |\n| `ellipse(x, y, w, h)` | ellipse | **centre** |\n| `square(x, y, s)` | carré de côté s | **coin supérieur gauche** |\n| `rect(x, y, w, h)` | rectangle | **coin supérieur gauche** |\n| `line(x1, y1, x2, y2)` | segment | — |\n| `point(x, y)` | point | — |\n| `triangle(...)` / `quad(...)` | 3 / 4 sommets (quad : faire le tour de la figure) | — |\n| `arc(x, y, w, h, start, stop)` | portion d'ellipse ; angle 0 = 3 h, sens horaire ; `angleMode(DEGREES)` ; 7e paramètre `PIE` | centre |\n\n- `rectMode()` et `ellipseMode()` modifient le point d'ancrage.\n- **Ordre de dessin = calques** : la dernière forme dessinée passe devant. `background()` s'écrit **en premier** dans `draw()`.\n- **Commentaires** : `//` (une ligne) ou `/* ... */` ; servent à expliquer et à désactiver une instruction.\n\n## Anatomie d'un sketch\n- `setup()` s'exécute **une seule fois** ; `draw()` **en boucle**, **60 fois par seconde** par défaut (si l'ordinateur suit).\n- Un bloc : `function nom() { ... }` ; ==ce qui est ouvert doit être fermé== : `( )` et `{ }`.\n\n## Contour et remplissage\n- Par défaut : contour **noir de 1 px**, remplissage **blanc**. `fill()`, `stroke()`, `noFill()`, `noStroke()`, `strokeWeight(w)`.\n- Ces réglages s'appliquent aux formes **dessinées après** eux et sont **conservés d'un passage de draw() au suivant**.\n\n## La couleur à l'écran\n- **Pixel** (*picture element*) ; écran Full HD = 1920 × 1080.\n- **RVB** : 3 composantes de **0 à 255** → **16 777 216** couleurs. **Synthèse additive** (R + V = jaune ; tout à 255 = blanc). L'impression est **soustractive** (CMJN).\n- 0-255 parce qu'une composante tient sur **un octet = 8 bits = 256 combinaisons**.\n- Gris : 3 composantes égales (`fill(127)` = `fill(127, 127, 127)`).\n- **Alpha** (opacité) : dernier paramètre, 0 invisible → 255 opaque. ==`fill(255, 0)` n'est pas rouge== : 2 paramètres = un gris + une opacité.\n\n## Variables système\n- `mouseX`, `mouseY` (position de la souris, 0 avant le premier mouvement), `width`, `height` (taille du sketch).\n- `background()` **dans draw()** : le sketch est repeint à chaque passage (pas de trace) ; **dans setup()** : une traînée de formes.\n- `print()` affiche dans la console (ex. `print(mouseX + \" / \" + mouseY)`).\n",
+     "pointsCles": [
+      "Algorithme : suite finie d'étapes, des données en entrée vers un résultat (Al-Khwârizmî ; explicites vs implicites selon Aurélie Jean).",
+      "Recherche dichotomique : deviner un nombre de 1 à 100 en 7 essais maximum.",
+      "Origine (0,0) en haut à gauche ; y augmente vers le bas.",
+      "circle/ellipse : ancrage au centre ; rect/square : coin supérieur gauche.",
+      "setup() une fois, draw() 60 fois par seconde ; la dernière forme dessinée passe devant.",
+      "RVB 0-255 (un octet), synthèse additive ; alpha 0-255 ; fill(255, 0) = blanc invisible."
+     ],
+     "definitions": [
+      {
+       "terme": "Algorithme",
+       "def": "Ensemble fini d'opérations structurées et hiérarchisées, exécutées pour résoudre un problème à partir de données en entrée."
+      },
+      {
+       "terme": "Sketch",
+       "def": "Un programme p5.js."
+      },
+      {
+       "terme": "Fonction",
+       "def": "Commande qui demande à l'ordinateur d'accomplir une action précise ; elle reçoit des paramètres entre parenthèses."
+      },
+      {
+       "terme": "Primitive",
+       "def": "Forme géométrique de base dessinée par une fonction prête à l'emploi (circle, rect, line…)."
+      },
+      {
+       "terme": "Variable système",
+       "def": "Valeur fournie par p5 sous un nom (mouseX, mouseY, width, height)."
+      },
+      {
+       "terme": "Synthèse additive",
+       "def": "À l'écran, les lumières R, V et B s'additionnent ; les trois à 255 donnent du blanc."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:code:c4:001",
+       "q": "Qu'est-ce qu'un algorithme ?",
+       "r": "Une suite finie d'étapes, dans un ordre déterminé, qui produit un résultat à partir de données fournies en entrée."
+      },
+      {
+       "id": "card:code:c4:002",
+       "q": "D'où vient le mot « algorithme » ?",
+       "r": "Du mathématicien persan Al-Khwârizmî (IXe siècle), considéré comme le fondateur de l'algèbre."
+      },
+      {
+       "id": "card:code:c4:003",
+       "q": "Algorithmes explicites vs implicites (Aurélie Jean) ?",
+       "r": "Explicites : logique entièrement programmée par l'humain (ceux du cours). Implicites : règles déduites des données par apprentissage automatique."
+      },
+      {
+       "id": "card:code:c4:004",
+       "q": "Les 4 principes de la recette du quatre-quarts ?",
+       "r": "Des données (ingrédients), une condition (manque-t-il des ingrédients ?), une boucle (casser un œuf plusieurs fois), un résultat (le gâteau)."
+      },
+      {
+       "id": "card:code:c4:005",
+       "q": "Qu'est-ce que la recherche dichotomique ?",
+       "r": "Proposer chaque fois le milieu des possibilités restantes : chaque essai élimine la moitié. De 1 à 100 : 7 essais max (1 000 : 10 ; 1 000 000 : 20)."
+      },
+      {
+       "id": "card:code:c4:006",
+       "q": "Le problème du voyageur de commerce montre quoi ?",
+       "r": "Qu'on ne connaît aucune méthode qui trouve à coup sûr le meilleur itinéraire en un temps raisonnable : on accepte une bonne solution (ex. aller à la ville la plus proche)."
+      },
+      {
+       "id": "card:code:c4:007",
+       "q": "Pourquoi encore apprendre à coder (4 raisons) ?",
+       "r": "Juger ce que la machine génère ; comprendre les objets médiatiques faits de code ; être autonome face à la logique des outils (Photoshop) ; pratiquer la pensée algorithmique."
+      },
+      {
+       "id": "card:code:c4:008",
+       "q": "Qu'est-ce que p5.js ?",
+       "r": "Une bibliothèque JavaScript, libre et gratuite, pour créer des dessins, animations et contenus interactifs ; créée par Lauren Lee McCarthy."
+      },
+      {
+       "id": "card:code:c4:009",
+       "q": "Où est l'origine du système de coordonnées de p5 ?",
+       "r": "En haut à gauche (x = 0, y = 0) ; x augmente vers la droite, y vers le bas."
+      },
+      {
+       "id": "card:code:c4:010",
+       "q": "Que font createCanvas(400, 400) et background(220) ?",
+       "r": "Créer une zone de dessin de 400 × 400 px ; la peindre en gris clair (0 = noir, 255 = blanc)."
+      },
+      {
+       "id": "card:code:c4:011",
+       "q": "Comment s'écrit une fonction ?",
+       "r": "nomFonction(param1, param2); : nom exact (casse respectée), paramètres entre parenthèses séparés par des virgules, point-virgule final."
+      },
+      {
+       "id": "card:code:c4:012",
+       "q": "circle(x, y, d) : que sont x, y et d ?",
+       "r": "La position du centre et le diamètre, en pixels."
+      },
+      {
+       "id": "card:code:c4:013",
+       "q": "rect(x, y, w, h) : où est le point (x, y) ?",
+       "r": "Au coin supérieur gauche (comme square) ; pour circle et ellipse, c'est le centre. rectMode() et ellipseMode() changent ce comportement."
+      },
+      {
+       "id": "card:code:c4:014",
+       "q": "Comment fonctionne arc() ?",
+       "r": "arc(x, y, w, h, start, stop) : l'angle 0 pointe à 3 h, sens horaire ; en radians par défaut, angleMode(DEGREES) pour les degrés ; 7e paramètre PIE = part de tarte."
+      },
+      {
+       "id": "card:code:c4:015",
+       "q": "Que se passe-t-il quand deux formes se recouvrent ?",
+       "r": "La dernière dessinée passe devant (logique de calques). Pour mettre une forme au premier plan, on la dessine en dernier."
+      },
+      {
+       "id": "card:code:c4:016",
+       "q": "setup() vs draw() ?",
+       "r": "setup() s'exécute une seule fois (createCanvas, angleMode…) ; draw() en boucle, 60 fois par seconde par défaut."
+      },
+      {
+       "id": "card:code:c4:017",
+       "q": "Comment écrire un commentaire ?",
+       "r": "// au début d'une ligne, ou /* ... */ pour plusieurs lignes ; p5 l'ignore. Sert à expliquer ou à désactiver une instruction."
+      },
+      {
+       "id": "card:code:c4:018",
+       "q": "Contour et remplissage par défaut ?",
+       "r": "Contour noir de 1 px, remplissage blanc. point() et line() n'ont qu'un contour."
+      },
+      {
+       "id": "card:code:c4:019",
+       "q": "fill() modifie-t-il une forme déjà dessinée ?",
+       "r": "Non : il change un réglage qui s'applique aux formes dessinées après lui, conservé d'un passage de draw() au suivant."
+      },
+      {
+       "id": "card:code:c4:020",
+       "q": "Pourquoi les composantes vont-elles de 0 à 255 ?",
+       "r": "Chaque composante est stockée sur un octet (8 bits), soit 256 combinaisons ; 256 × 256 × 256 = 16 777 216 couleurs."
+      },
+      {
+       "id": "card:code:c4:021",
+       "q": "Synthèse additive vs soustractive ?",
+       "r": "Additive (écran) : les lumières RVB s'additionnent, tout à 255 = blanc. Soustractive (impression CMJN) : les encres absorbent la lumière, leur superposition tend vers le noir."
+      },
+      {
+       "id": "card:code:c4:022",
+       "q": "Que donne fill(255, 0) ?",
+       "r": "Pas du rouge : avec 2 paramètres, p5 lit un gris (255 = blanc) et une opacité (0 = invisible). Le remplissage disparaît."
+      },
+      {
+       "id": "card:code:c4:023",
+       "q": "Que donnent mouseX et mouseY ?",
+       "r": "La position de la souris depuis le bord gauche et depuis le bord supérieur ; elles valent 0 avant le premier mouvement."
+      },
+      {
+       "id": "card:code:c4:024",
+       "q": "background() dans draw() vs dans setup() ?",
+       "r": "Dans draw() : repeint à chaque passage, le cercle suit la souris sans trace. Dans setup() : une seule fois, les formes s'accumulent (traînée)."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:code:c4:001",
+       "q": "Avec la recherche dichotomique, combien d'essais au maximum pour un nombre de 1 à 100 ?",
+       "choix": [
+        "7",
+        "10",
+        "50",
+        "100"
+       ],
+       "bonne": 0,
+       "explication": "Chaque essai élimine la moitié des possibilités (100 essais un par un)."
+      },
+      {
+       "id": "question:code:c4:002",
+       "q": "Où se trouve le point (0, 0) dans un sketch p5 ?",
+       "choix": [
+        "Au centre",
+        "En haut à gauche",
+        "En bas à gauche",
+        "En haut à droite"
+       ],
+       "bonne": 1,
+       "explication": "y augmente de haut en bas."
+      },
+      {
+       "id": "question:code:c4:003",
+       "q": "Pour rect(60, 200, 100, 40), le point (60, 200) est…",
+       "choix": [
+        "le centre",
+        "le coin supérieur gauche",
+        "le coin inférieur droit",
+        "le milieu du bord gauche"
+       ],
+       "bonne": 1,
+       "explication": "rect et square : coin supérieur gauche ; circle et ellipse : centre."
+      },
+      {
+       "id": "question:code:c4:004",
+       "q": "Combien de fois par seconde draw() s'exécute-t-il par défaut ?",
+       "choix": [
+        "1",
+        "24",
+        "60",
+        "255"
+       ],
+       "bonne": 2,
+       "explication": "Si l'ordinateur arrive à calculer le dessin."
+      },
+      {
+       "id": "question:code:c4:005",
+       "q": "Que donne fill(255, 0) ?",
+       "choix": [
+        "Du rouge",
+        "Du blanc opaque",
+        "Un remplissage invisible",
+        "Une erreur"
+       ],
+       "bonne": 2,
+       "explication": "Deux paramètres : gris 255 et opacité 0."
+      },
+      {
+       "id": "question:code:c4:006",
+       "q": "Combien de couleurs en RVB dans p5 ?",
+       "choix": [
+        "256",
+        "65 536",
+        "16 777 216",
+        "1 million"
+       ],
+       "bonne": 2,
+       "explication": "256 × 256 × 256."
+      },
+      {
+       "id": "question:code:c4:007",
+       "q": "Où écrire background() pour que la souris laisse une traînée de cercles ?",
+       "choix": [
+        "Au début de draw()",
+        "Dans setup()",
+        "À la fin de draw()",
+        "Nulle part, c'est impossible"
+       ],
+       "bonne": 1,
+       "explication": "Le sketch n'est plus repeint entre deux passages."
+      },
+      {
+       "id": "question:code:c4:008",
+       "q": "Un algorithme « implicite » selon Aurélie Jean…",
+       "choix": [
+        "est écrit à la main ligne par ligne",
+        "déduit ses règles des données par apprentissage",
+        "n'a pas de résultat",
+        "est une recette de cuisine"
+       ],
+       "bonne": 1,
+       "explication": "Les algorithmes explicites ont une logique programmée par l'humain."
+      }
+     ],
+     "sources": [
+      {
+       "document": "CIS - Code - code2627_0_21septembre2026_updated011026-v2.pdf",
+       "pages": "slides Code #0"
+      },
+      {
+       "document": "CIS - Code - code2627_1_28septembre2026_updated011026-V2.pdf",
+       "pages": "slides Code #1"
+      }
+     ]
+    },
+    {
+     "id": "c5",
+     "titre": "Code #2 — HSB et variables",
+     "duree": 40,
+     "resume": "## Le mode HSB\n- **Hue** (teinte, **0-360** sur un cercle), **Saturation** (**0-100**), **Brightness** (luminosité, **0-100**). Activer avec `colorMode(HSB);` dans `setup()`.\n- Teintes : rouge **0**, jaune **60**, vert **120**, cyan **180**, bleu **240**, magenta **300**.\n- Saturation 0 = plus de teinte (blanc, gris ou noir) ; luminosité 0 = noir. Opacité en HSB : de **0 à 1** (ex. `0.5`).\n\n## Les variables\n- Une **variable** est un **nom associé à une valeur** qui peut changer ; le nom ne change pas (image de la **boîte avec étiquette**).\n- **Déclarer** : `let diametre;` — **affecter** : `diametre = 80;` — ou les deux : `let diametre = 80;`\n- ==Le signe `=` veut dire « range cette valeur dans la variable », pas « est égal à ».== `let` n'apparaît qu'une fois.\n- **Nommer** : commence par une lettre, `_` ou `$`, jamais par un chiffre ; pas de mot réservé, pas de tiret, pas d'accent (convention) ; la **casse** compte ; **camelCase** (`vitesseMax`). Décimales avec un **point** (`0.5`).\n- Une variable peut aussi contenir du **texte** entre guillemets (`let prenom = \"Alice\";`).\n\n## Calculer\n- `+ - * /` ; multiplication et division **avant** addition et soustraction : `2 + 3 * 4` = **14**, `(2 + 3) * 4` = **20**.\n- `x = x + 5;` : p5 calcule d'abord à droite avec la valeur actuelle, puis range le résultat dans x.\n- `x++` (**incrémenter**, +1) et `x--` (**décrémenter**, -1).\n\n```\nlet x = 4;\nx = 6;        // x vaut 6\nx = x + 1;    // 7\nx = x * 2;    // 14\n```\n\n## Variables et animation\n- Dans `draw()`, `x = x + 2;` est répété à chaque image : le cercle avance de 2 px par image (et sort du sketch, rien ne l'arrête).\n\n## Portée\n- **Globale** : déclarée hors de tout bloc, utilisable partout, créée **une fois** ; garde sa valeur d'un passage à l'autre → ==c'est là qu'on range ce qui doit évoluer (position animée)==.\n- **Locale** : déclarée dans un bloc, utilisable seulement dans ce bloc ; dans `draw()`, elle est **recréée à chaque passage** (un cercle avec `let x = 0;` dans draw() reste immobile). Une variable de `setup()` n'existe pas dans `draw()` → erreur.\n",
+     "pointsCles": [
+      "HSB : teinte 0-360, saturation 0-100, luminosité 0-100, opacité 0-1.",
+      "let déclare ; = affecte (range à gauche la valeur calculée à droite).",
+      "Priorité : * et / avant + et - ; x++ incrémente.",
+      "Variable globale = persiste entre les passages ; locale = recréée à chaque passage."
+     ],
+     "definitions": [
+      {
+       "terme": "Variable",
+       "def": "Nom associé à une valeur qui peut changer pendant l'exécution."
+      },
+      {
+       "terme": "Déclarer / affecter",
+       "def": "Créer la variable avec let / y ranger une valeur avec =."
+      },
+      {
+       "terme": "camelCase",
+       "def": "Convention : mots collés avec une capitale au début de chaque mot sauf le premier (positionX)."
+      },
+      {
+       "terme": "Portée",
+       "def": "Zone du code où une variable peut être utilisée : globale (partout) ou locale (dans son bloc)."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:code:c5:001",
+       "q": "Que signifient H, S et B ?",
+       "r": "Hue (teinte, 0-360), Saturation (0-100), Brightness (luminosité, 0-100)."
+      },
+      {
+       "id": "card:code:c5:002",
+       "q": "Comment passer en mode HSB ?",
+       "r": "colorMode(HSB); dans setup()."
+      },
+      {
+       "id": "card:code:c5:003",
+       "q": "Teintes HSB de rouge, jaune, vert, cyan, bleu, magenta ?",
+       "r": "0, 60, 120, 180, 240, 300."
+      },
+      {
+       "id": "card:code:c5:004",
+       "q": "Opacité en HSB ?",
+       "r": "Quatrième paramètre, de 0 (invisible) à 1 (opaque), avec un point décimal (0.5)."
+      },
+      {
+       "id": "card:code:c5:005",
+       "q": "Saturation 0 ? Luminosité 0 ?",
+       "r": "Saturation 0 : la teinte disparaît (blanc, gris ou noir selon la luminosité). Luminosité 0 : noir."
+      },
+      {
+       "id": "card:code:c5:006",
+       "q": "Qu'est-ce qu'une variable ?",
+       "r": "Un nom associé à une valeur qui peut changer pendant l'exécution ; le nom, lui, ne change pas."
+      },
+      {
+       "id": "card:code:c5:007",
+       "q": "Déclarer vs affecter ?",
+       "r": "Déclarer = créer la variable avec let. Affecter = y ranger une valeur avec =."
+      },
+      {
+       "id": "card:code:c5:008",
+       "q": "Que veut dire = en code ?",
+       "r": "« Range cette valeur dans cette variable » : ce n'est pas « est égal à »."
+      },
+      {
+       "id": "card:code:c5:009",
+       "q": "Règles de nommage d'une variable ?",
+       "r": "Commence par une lettre, _ ou $ (jamais un chiffre) ; pas de mot réservé ni de tiret ; sans accent (convention) ; casse respectée ; camelCase."
+      },
+      {
+       "id": "card:code:c5:010",
+       "q": "Combien valent 2 + 3 * 4 et (2 + 3) * 4 ?",
+       "r": "14 et 20."
+      },
+      {
+       "id": "card:code:c5:011",
+       "q": "let x = 4; x = 6; x = x + 1; x = x * 2; → x ?",
+       "r": "14."
+      },
+      {
+       "id": "card:code:c5:012",
+       "q": "Que font x++ et x-- ?",
+       "r": "Ajouter 1 (incrémenter) et retirer 1 (décrémenter)."
+      },
+      {
+       "id": "card:code:c5:013",
+       "q": "Pourquoi x = x + 2 dans draw() fait-il bouger un cercle ?",
+       "r": "draw() est exécuté environ 60 fois par seconde : x augmente de 2 à chaque image."
+      },
+      {
+       "id": "card:code:c5:014",
+       "q": "Variable globale vs locale ?",
+       "r": "Globale : hors de tout bloc, utilisable partout, créée une fois. Locale : dans un bloc, utilisable seulement là, recréée à chaque passage si elle est dans draw()."
+      },
+      {
+       "id": "card:code:c5:015",
+       "q": "Pourquoi un cercle avec let x = 0; dans draw() reste-t-il immobile ?",
+       "r": "x est recréée à 0 à chaque passage : ce qu'un passage a modifié est perdu."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:code:c5:001",
+       "q": "En HSB, quelle teinte correspond au bleu ?",
+       "choix": [
+        "0",
+        "120",
+        "240",
+        "300"
+       ],
+       "bonne": 2,
+       "explication": "Rouge 0, vert 120, bleu 240."
+      },
+      {
+       "id": "question:code:c5:002",
+       "q": "let x = 4; x = 6; x = x + 1; x = x * 2; Combien vaut x ?",
+       "choix": [
+        "10",
+        "14",
+        "13",
+        "16"
+       ],
+       "bonne": 1,
+       "explication": "6 → 7 → 14."
+      },
+      {
+       "id": "question:code:c5:003",
+       "q": "Combien vaut 2 + 3 * 4 ?",
+       "choix": [
+        "20",
+        "14",
+        "24",
+        "9"
+       ],
+       "bonne": 1,
+       "explication": "La multiplication passe avant."
+      },
+      {
+       "id": "question:code:c5:004",
+       "q": "Quel nom de variable est valide ?",
+       "choix": [
+        "2vitesse",
+        "vitesse-max",
+        "vitesseMax",
+        "draw"
+       ],
+       "bonne": 2,
+       "explication": "Pas de chiffre au début, pas de tiret, pas de mot réservé."
+      },
+      {
+       "id": "question:code:c5:005",
+       "q": "Une valeur qui doit évoluer d'une image à l'autre se range dans…",
+       "choix": [
+        "une variable locale de draw()",
+        "une variable globale",
+        "un commentaire",
+        "setup() uniquement"
+       ],
+       "bonne": 1,
+       "explication": "La locale est recréée à chaque passage."
+      },
+      {
+       "id": "question:code:c5:006",
+       "q": "En HSB, l'opacité va de…",
+       "choix": [
+        "0 à 255",
+        "0 à 100",
+        "0 à 1",
+        "0 à 360"
+       ],
+       "bonne": 2,
+       "explication": "Ex. 0.5 pour 50 %."
+      }
+     ],
+     "sources": [
+      {
+       "document": "CIS - Code - code2627_2_05octobre2026.pdf",
+       "pages": "slides Code #2"
+      }
+     ]
+    },
+    {
+     "id": "c6",
+     "titre": "Code #3-#4 — Les conditions",
+     "duree": 45,
+     "resume": "## La condition if\nUne **condition** associe un **test** à un bloc : le bloc n'est exécuté que si le test est **vrai**. Pas de point-virgule après le test ni après les accolades.\n\n```\nif (x < 400) {\n  x = x + 2;\n}\n```\n\nLe test est refait **à chaque passage** de `draw()`.\n\n## Opérateurs de comparaison\n| Opérateur | Se lit |\n|---|---|\n| `>` / `<` | plus grand / plus petit que (**stricts** : `5 < 5` est faux) |\n| `>=` / `<=` | plus grand / plus petit que **ou égal** |\n| `===` | est égal à |\n| `!==` | est différent de |\n\n==Ne pas confondre `=` (affectation) et `===` (comparaison)==. `if (x = 3)` ne compare rien : x reçoit 3 et le bloc s'exécute.\n\n## Les booléens\n- `true` / `false` (minuscules, sans guillemets) ; principe du **tiers exclu**. Nom venu de **George Boole** (1815-1864) ; **Claude Shannon** (1937) : ce calcul peut être fait par des circuits électriques (bit 0/1).\n- Une variable booléenne peut servir de test : `if (visible) {...}`. `mouseIsPressed` vaut `true` pendant qu'un bouton est enfoncé.\n\n## Condition et animation (#3-#4)\n- **Retour au bord** : `if (x > 400) { x = 0; }`.\n- **Rebond** : une variable `vitesse` ; `x = x + vitesse;` et `vitesse = -vitesse;` quand le cercle atteint un bord. Ajouter un nombre négatif revient à retirer (100 + -2 = 98).\n- Rebond sur 4 bords : tester `width - rayon` et `rayon` (le **bord** du cercle touche le bord du sketch).\n\n## if / else, else if\n- `else` : bloc exécuté quand le test est **faux** ; ==un des deux blocs est toujours exécuté, jamais les deux==. `else` n'a ni parenthèses ni test.\n- `else if` : plusieurs tests **dans l'ordre**, le premier vrai gagne, le reste est ignoré ; l'**ordre des tests compte** (exemple des mentions : 90, 80, 70, 60).\n\n## Conditions imbriquées\nUne condition dans le bloc d'une autre : le test intérieur n'est fait que si le test extérieur est vrai. L'**indentation** aide à lire (p5 l'ignore).\n\n## Opérateurs logiques\n- `||` (**ou**) : vrai si **au moins un** test est vrai (faux seulement si les deux sont faux).\n- `&&` (**et**) : vrai seulement si **les deux** sont vrais. Sert aussi à tester « entre deux limites » : `mouseX > 100 && mouseX < 300`.\n",
+     "pointsCles": [
+      "if (test) { ... } : bloc exécuté si le test vaut true, test refait à chaque passage.",
+      "= affecte, === compare ; < et > sont stricts.",
+      "Rebond : vitesse = -vitesse quand x > width ou x < 0.",
+      "if/else : un seul des deux blocs ; else if : premier test vrai, l'ordre compte.",
+      "|| vrai si au moins un ; && vrai si les deux."
+     ],
+     "definitions": [
+      {
+       "terme": "Condition",
+       "def": "Structure qui associe un test à un bloc d'instructions exécuté seulement si le test est vrai."
+      },
+      {
+       "terme": "Booléen",
+       "def": "Valeur qui ne peut être que true ou false (de George Boole)."
+      },
+      {
+       "terme": "Opérateur logique",
+       "def": "Signe qui combine deux tests en un seul : || (ou), && (et)."
+      },
+      {
+       "terme": "Condition imbriquée",
+       "def": "Condition écrite dans le bloc d'une autre condition."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:code:c6:001",
+       "q": "Comment s'écrit une condition if ?",
+       "r": "if (test) { instructions } — sans point-virgule après le test ni après les accolades."
+      },
+      {
+       "id": "card:code:c6:002",
+       "q": "Quand le test d'un if est-il fait ?",
+       "r": "À chaque passage de draw(), avec la valeur que la variable contient à ce moment."
+      },
+      {
+       "id": "card:code:c6:003",
+       "q": "Les 6 opérateurs de comparaison ?",
+       "r": "> plus grand, < plus petit, >= plus grand ou égal, <= plus petit ou égal, === égal, !== différent."
+      },
+      {
+       "id": "card:code:c6:004",
+       "q": "5 < 5 est-il vrai ?",
+       "r": "Non : < et > sont stricts. 5 <= 5 est vrai."
+      },
+      {
+       "id": "card:code:c6:005",
+       "q": "= vs === ?",
+       "r": "= range une valeur dans une variable ; === demande si deux valeurs sont égales et ne modifie rien."
+      },
+      {
+       "id": "card:code:c6:006",
+       "q": "Que se passe-t-il avec if (x = 3) ?",
+       "r": "x reçoit 3 (affectation), le test ne compare rien et le bloc est exécuté (3 est considéré comme true)."
+      },
+      {
+       "id": "card:code:c6:007",
+       "q": "Qu'est-ce qu'un booléen ?",
+       "r": "Une valeur true ou false (minuscules, sans guillemets) ; nom de George Boole (1815-1864)."
+      },
+      {
+       "id": "card:code:c6:008",
+       "q": "Qu'a montré Claude Shannon en 1937 ?",
+       "r": "Que le calcul logique de Boole peut être effectué par des circuits électriques (interrupteur ouvert ou fermé) : base du bit 0/1."
+      },
+      {
+       "id": "card:code:c6:009",
+       "q": "Qu'est-ce que mouseIsPressed ?",
+       "r": "Une variable système booléenne : true pendant qu'un bouton de la souris est enfoncé."
+      },
+      {
+       "id": "card:code:c6:010",
+       "q": "Comment faire rebondir un cercle ?",
+       "r": "x = x + vitesse; puis vitesse = -vitesse; quand x > width ou x < 0."
+      },
+      {
+       "id": "card:code:c6:011",
+       "q": "Que fait vitesse = -vitesse ?",
+       "r": "Change le signe : 2 devient -2 et -2 devient 2 ; le cercle change de sens."
+      },
+      {
+       "id": "card:code:c6:012",
+       "q": "Pourquoi tester width - rayon au lieu de width ?",
+       "r": "Pour que ce soit le bord du cercle (et non son centre) qui touche le bord du sketch."
+      },
+      {
+       "id": "card:code:c6:013",
+       "q": "Règle de if / else ?",
+       "r": "Un des deux blocs est exécuté à chaque fois, jamais les deux ; else n'a ni parenthèses ni test."
+      },
+      {
+       "id": "card:code:c6:014",
+       "q": "Comment fonctionne else if ?",
+       "r": "Les tests sont faits dans l'ordre ; au premier vrai, son bloc est exécuté et le reste ignoré ; sinon le else final."
+      },
+      {
+       "id": "card:code:c6:015",
+       "q": "Pourquoi l'ordre des else if compte-t-il ?",
+       "r": "Si resultats >= 60 était testé en premier, il serait vrai pour 85 et la console afficherait « satisfaction » au lieu de « grande distinction »."
+      },
+      {
+       "id": "card:code:c6:016",
+       "q": "Condition imbriquée : quand le test intérieur est-il fait ?",
+       "r": "Seulement si le test extérieur est vrai."
+      },
+      {
+       "id": "card:code:c6:017",
+       "q": "Table de vérité de || (ou) ?",
+       "r": "Vrai dès qu'au moins un test est vrai ; faux seulement si les deux sont faux."
+      },
+      {
+       "id": "card:code:c6:018",
+       "q": "Table de vérité de && (et) ?",
+       "r": "Vrai seulement si les deux tests sont vrais."
+      },
+      {
+       "id": "card:code:c6:019",
+       "q": "Tester si mouseX est entre 100 et 300 ?",
+       "r": "if (mouseX > 100 && mouseX < 300) { ... }"
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:code:c6:001",
+       "q": "let a = 10; let b = a * 2; a = a + b; b++; Valeurs finales ?",
+       "choix": [
+        "a = 30, b = 21",
+        "a = 30, b = 31",
+        "a = 20, b = 21",
+        "a = 10, b = 20"
+       ],
+       "bonne": 0,
+       "explication": "b reçoit 20 (aucun lien avec a), a = 10 + 20 = 30, b++ → 21."
+      },
+      {
+       "id": "question:code:c6:002",
+       "q": "x = 2, a = 3, b = 5. if (a >= b) { x = a + b; if (x > 6) { x = x * 2; } } if (x === 4) { x = x + 1; } → x ?",
+       "choix": [
+        "2",
+        "8",
+        "16",
+        "3"
+       ],
+       "bonne": 0,
+       "explication": "3 >= 5 est faux : tout le bloc est ignoré ; x === 4 est faux."
+      },
+      {
+       "id": "question:code:c6:003",
+       "q": "Même code avec a = 7 et b = 5 → x ?",
+       "choix": [
+        "12",
+        "24",
+        "25",
+        "2"
+       ],
+       "bonne": 1,
+       "explication": "x = 12, 12 > 6 donc x = 24 ; 24 !== 4."
+      },
+      {
+       "id": "question:code:c6:004",
+       "q": "Avec resultats = 85 et des tests de 90, 80, 70, 60, la console affiche…",
+       "choix": [
+        "la plus grande distinction",
+        "grande distinction",
+        "distinction",
+        "satisfaction"
+       ],
+       "bonne": 1,
+       "explication": "85 >= 90 faux, 85 >= 80 vrai."
+      },
+      {
+       "id": "question:code:c6:005",
+       "q": "test1 = true, test2 = false : test1 && test2 vaut…",
+       "choix": [
+        "true",
+        "false"
+       ],
+       "bonne": 1,
+       "explication": "&& exige les deux vrais."
+      },
+      {
+       "id": "question:code:c6:006",
+       "q": "test1 = true, test2 = false : test1 || test2 vaut…",
+       "choix": [
+        "true",
+        "false"
+       ],
+       "bonne": 0,
+       "explication": "|| : au moins un vrai."
+      },
+      {
+       "id": "question:code:c6:007",
+       "q": "Quel opérateur compare l'égalité ?",
+       "choix": [
+        "=",
+        "==",
+        "===",
+        "!=="
+       ],
+       "bonne": 2,
+       "explication": "== existe mais le cours utilise ===."
+      },
+      {
+       "id": "question:code:c6:008",
+       "q": "Le cercle reste blanc après avoir relâché la souris (if sans else) car…",
+       "choix": [
+        "fill() est conservé d'un passage au suivant",
+        "mouseIsPressed reste true",
+        "background() manque",
+        "le test est faux"
+       ],
+       "bonne": 0,
+       "explication": "Rien ne remet la couleur d'origine : il faut un else."
+      }
+     ],
+     "sources": [
+      {
+       "document": "CIS - Code - code2627_3_12octobre2026.pdf",
+       "pages": "slides Code #3"
+      },
+      {
+       "document": "CIS - Code - code2627_4_19octobre2026_V2.pdf",
+       "pages": "slides Code #4"
+      }
+     ]
+    },
+    {
+     "id": "c7",
+     "titre": "Code #5-#6 — Pong, boucles et tableaux",
+     "duree": 45,
+     "resume": "## Pong (#5)\n*Pong* (Atari, **1972**), version solo : raquette à gauche qui suit la souris. Découpé en **5 sous-tâches** faites de notions déjà vues : déplacer la balle ; rebond haut/bas/droit (`||`) ; dessiner la raquette à `mouseY` ; détecter la raquette (balle au bord gauche, qui va vers la gauche, **et** hauteur entre le haut et le bas de la raquette : `&&`, conditions imbriquées) ; remettre la balle au centre si elle sort à gauche.\n- `x` et `y` déclarées sans valeur puis affectées dans `setup()` **après** `createCanvas()` (width et height n'existent qu'à partir de là).\n\n## La boucle for\nUne **boucle** répète un bloc. `for` le répète **tant qu'un test vaut true** et modifie une variable entre deux tours.\n\n```\nfor (let x = 20; x < 400; x = x + 40) {\n  circle(x, 200, 30);   // 10 cercles\n}\n```\n\n- **Initialisation** (une fois) → **test** (avant chaque tour) → **instructions** → **mise à jour** → test…\n- Compteur : `for (let i = 0; i < 10; i++)` fait **10 tours**, i de **0 à 9**. Avec `<=`, la limite compte (`i <= 10` = **11 tours**).\n- ==Tous les tours ont lieu dans **un seul passage** de draw()== : l'image montre le résultat d'un coup. `draw()` répète dans le temps, `for` à l'intérieur d'un passage.\n- La variable de la boucle est **locale** à la boucle.\n- On varie le **départ**, le **pas** (négatif : `d = d - 36`) et la **limite** (`width`).\n\n## Erreurs dans les boucles (#6)\n- **Boucle infinie** : la mise à jour éloigne de la limite (`i--` avec `i < 10`) → draw() ne se termine jamais.\n- **Zéro tour** : test faux dès le départ (`i = 10; i < 5`) → rien, sans erreur.\n\n## Boucles imbriquées\nUne boucle dans une autre : à chaque tour de l'extérieure, l'intérieure refait **tous** ses tours → instructions exécutées tours A × tours B fois (10 × 10 = **100 cercles**). Compteurs souvent nommés `i` et `j`.\n\n## Les tableaux (arrays)\n- Liste de valeurs dans un ordre fixe, **numérotées à partir de 0** (**indice**) : `let diametres = [60, 20, 90, 40, 70];`\n- `diametres[2]` = **90** (3e élément) ; ==l'indice et la valeur sont deux nombres différents==. Un tableau de 5 éléments a les indices **0 à 4**.\n- `.length` = nombre d'éléments ; parcourir : `for (let i = 0; i < tab.length; i++)` — avec `<=` on lit un élément qui n'existe pas.\n- Modifier : `diametres[2] = 103;` ; ajouter à la fin : `pointsX.push(100);`\n",
+     "pointsCles": [
+      "Pong = 5 sous-tâches faites de notions connues (décomposition).",
+      "for (init; test; mise à jour) : tous les tours dans un seul passage de draw().",
+      "i de 0 à 9 pour i < 10 ; <= ajoute un tour.",
+      "Boucle infinie si la mise à jour éloigne de la limite ; zéro tour si le test est faux au départ.",
+      "Tableau : indices de 0 à length - 1 ; push() ajoute à la fin."
+     ],
+     "definitions": [
+      {
+       "terme": "Boucle",
+       "def": "Structure qui répète un bloc d'instructions."
+      },
+      {
+       "terme": "Compteur",
+       "def": "Variable de boucle qui compte les tours, par convention i, partant de 0."
+      },
+      {
+       "terme": "Tableau (array)",
+       "def": "Liste de valeurs rangées dans un ordre fixe et numérotées à partir de 0."
+      },
+      {
+       "terme": "Indice",
+       "def": "Numéro de la place d'un élément dans un tableau."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:code:c7:001",
+       "q": "Pong : en combien de sous-tâches le cours découpe-t-il le jeu ?",
+       "r": "Cinq : déplacer la balle, rebondir sur 3 bords, dessiner la raquette, détecter la raquette, remettre la balle au centre."
+      },
+      {
+       "id": "card:code:c7:002",
+       "q": "Pong : quand la balle touche-t-elle la raquette ?",
+       "r": "Quand elle est au bord gauche (x < 30 + rayon), qu'elle va vers la gauche (vitesseX < 0) et que sa hauteur est entre hautRaq et basRaq."
+      },
+      {
+       "id": "card:code:c7:003",
+       "q": "Pourquoi affecter x = width / 2 dans setup() et pas en haut du code ?",
+       "r": "width et height n'existent qu'après createCanvas()."
+      },
+      {
+       "id": "card:code:c7:004",
+       "q": "Les 3 éléments entre les parenthèses d'un for ?",
+       "r": "Initialisation (une fois), test (avant chaque tour), mise à jour (après chaque tour), séparés par des points-virgules."
+      },
+      {
+       "id": "card:code:c7:005",
+       "q": "Ordre d'exécution d'une boucle for ?",
+       "r": "Initialisation, puis test ; s'il est vrai : instructions, mise à jour, de nouveau le test ; la boucle s'arrête quand le test est faux."
+      },
+      {
+       "id": "card:code:c7:006",
+       "q": "for (let i = 0; i < 10; i++) : combien de tours, quelles valeurs ?",
+       "r": "10 tours, i de 0 à 9."
+      },
+      {
+       "id": "card:code:c7:007",
+       "q": "Et avec i <= 10 ?",
+       "r": "11 tours : la limite fait partie des tours."
+      },
+      {
+       "id": "card:code:c7:008",
+       "q": "Voit-on les cercles d'une boucle apparaître un par un ?",
+       "r": "Non : tous les tours ont lieu dans un seul passage de draw(), l'image montre le résultat d'un coup."
+      },
+      {
+       "id": "card:code:c7:009",
+       "q": "draw() vs for : deux types de répétition ?",
+       "r": "draw() répète dans le temps (une fois par image) ; for répète à l'intérieur d'un passage, sans rien afficher entre les tours."
+      },
+      {
+       "id": "card:code:c7:010",
+       "q": "Qu'est-ce qu'une boucle infinie ?",
+       "r": "Une boucle dont la mise à jour éloigne la variable de la limite (ex. i-- avec i < 10) : le test reste vrai, draw() ne se termine jamais."
+      },
+      {
+       "id": "card:code:c7:011",
+       "q": "Qu'est-ce qu'une boucle avec zéro tour ?",
+       "r": "Le test est faux dès le départ (ex. i = 10; i < 5) : rien n'est dessiné, sans message d'erreur."
+      },
+      {
+       "id": "card:code:c7:012",
+       "q": "let total = 0; for (let i = 1; i <= 4; i++) { total = total + i; } → total ?",
+       "r": "10 (1 + 2 + 3 + 4)."
+      },
+      {
+       "id": "card:code:c7:013",
+       "q": "Boucles imbriquées : combien de fois les instructions sont-elles exécutées ?",
+       "r": "Nombre de tours de la boucle extérieure × nombre de tours de l'intérieure (10 × 10 = 100)."
+      },
+      {
+       "id": "card:code:c7:014",
+       "q": "Qu'est-ce qu'un tableau ?",
+       "r": "Une liste de valeurs dans un ordre fixe, numérotées à partir de 0 : let diametres = [60, 20, 90, 40, 70];"
+      },
+      {
+       "id": "card:code:c7:015",
+       "q": "diametres = [60, 20, 90, 40, 70] : que vaut diametres[2] ?",
+       "r": "90 (le troisième élément, indice 2)."
+      },
+      {
+       "id": "card:code:c7:016",
+       "q": "Quels indices pour un tableau de 5 éléments ?",
+       "r": "0, 1, 2, 3 et 4 (pas d'indice 5)."
+      },
+      {
+       "id": "card:code:c7:017",
+       "q": "Comment parcourir un tableau ?",
+       "r": "for (let i = 0; i < tab.length; i++) { ... tab[i] ... } — avec <, pas <=."
+      },
+      {
+       "id": "card:code:c7:018",
+       "q": "À quoi sert push() ?",
+       "r": "À ajouter un élément à la fin d'un tableau (pointsX.push(100)) ; la longueur augmente de 1."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:code:c7:001",
+       "q": "let total = 0; for (let i = 1; i <= 4; i++) { total = total + i; } → total ?",
+       "choix": [
+        "6",
+        "10",
+        "15",
+        "4"
+       ],
+       "bonne": 1,
+       "explication": "0+1, 1+2, 3+3, 4+6."
+      },
+      {
+       "id": "question:code:c7:002",
+       "q": "for (let d = 36; d <= 360; d = d + 36) { fill(d, 80, 100); circle(200, 200, d); } (HSB) : que voit-on ?",
+       "choix": [
+        "Dix anneaux de teintes différentes",
+        "Un seul disque rouge de 360 px",
+        "Dix petits cercles alignés",
+        "Rien"
+       ],
+       "bonne": 1,
+       "explication": "Le plus grand cercle (teinte 360 = rouge) est dessiné en dernier et cache les autres."
+      },
+      {
+       "id": "question:code:c7:003",
+       "q": "for (let i = 0; i < 10; i--) provoque…",
+       "choix": [
+        "10 tours",
+        "zéro tour",
+        "une boucle infinie",
+        "une erreur de syntaxe"
+       ],
+       "bonne": 2,
+       "explication": "i diminue et reste toujours < 10."
+      },
+      {
+       "id": "question:code:c7:004",
+       "q": "diametres = [60, 20, 90, 40, 70] : diametres.length vaut…",
+       "choix": [
+        "4",
+        "5",
+        "70",
+        "6"
+       ],
+       "bonne": 1,
+       "explication": "Le nombre d'éléments."
+      },
+      {
+       "id": "question:code:c7:005",
+       "q": "Deux boucles imbriquées de 10 tours chacune : combien de cercles ?",
+       "choix": [
+        "10",
+        "20",
+        "100",
+        "1000"
+       ],
+       "bonne": 2,
+       "explication": "10 × 10."
+      },
+      {
+       "id": "question:code:c7:006",
+       "q": "Pourquoi i <= diametres.length est-il une erreur ?",
+       "choix": [
+        "La boucle fait un tour de trop et lit un élément inexistant",
+        "Elle fait un tour de moins",
+        "length n'existe pas",
+        "Ce n'est pas une erreur"
+       ],
+       "bonne": 0,
+       "explication": "diametres[5] n'existe pas."
+      }
+     ],
+     "sources": [
+      {
+       "document": "CIS - Code - code2627_5_09novembre2026.pdf",
+       "pages": "slides Code #5"
+      },
+      {
+       "document": "CIS - Code - code2627_6_12novembre2026.pdf",
+       "pages": "slides Code #6"
+      }
+     ]
+    },
+    {
+     "id": "c8",
+     "titre": "Code #7-#8 — Événements, plein écran, hasard et QCM de révision",
+     "duree": 45,
+     "resume": "## Les événements (#7)\nEn plus de `setup()` et `draw()`, p5 exécute d'autres blocs **quand quelque chose se produit** : ce sont des **événements**.\n| Bloc | Exécuté… |\n|---|---|\n| `mousePressed()` | au moment où le bouton de la souris est **enfoncé** (une fois par clic) |\n| `mouseReleased()` | au moment où le bouton est **relâché** |\n| `keyPressed()` | quand une touche est enfoncée |\n| `keyReleased()` | quand elle est relâchée |\n- ==`mouseIsPressed` vaut `true` **pendant tout le temps** où le bouton reste enfoncé ; `mousePressed()` n'a lieu **qu'une fois**.==\n- Dans les blocs clavier, la variable système `key` contient la touche sous forme de texte : `if (key === \"f\") { ... }`.\n\n## Le plein écran\n- `fullscreen(true)` : accepté par le navigateur **seulement depuis une action de l'utilisateur** → on l'écrit dans `mousePressed()` ou `keyPressed()`. Échap pour sortir ; `fullscreen(false)` depuis le code.\n- Le plein écran agrandit la page, **pas le sketch** : il faut `resizeCanvas(largeur, hauteur)` dans l'événement `windowResized()` avec `windowWidth` et `windowHeight`.\n- Une forme ne suit la taille du sketch que si ses paramètres utilisent `width` et `height` (ex. `circle(width/2, height/2, height/2)`).\n```\nfunction keyPressed() {\n  if (key === \"f\") {\n    fullscreen(true);\n  }\n}\nfunction windowResized() {\n  resizeCanvas(windowWidth, windowHeight);\n}\n```\n\n## random() : le hasard\n- `random()` → entre 0 et 1 ; `random(max)` → entre 0 et max ; `random(min, max)` → entre min et max. Chaque appel est un **nouveau tirage**.\n- Le nombre a **toujours des décimales** ; ==la limite haute n'est **jamais atteinte**== (`random(100)` : de 0 inclus à 100 exclu).\n- `int()` supprime les décimales : `int(random(10))` donne 0 à 9. Un dé : `int(random(1, 7))`.\n- Appelé dans `draw()`, `random()` change à **chaque passage** (la grille de cercles « bouge »). Pour garder les valeurs : écrire dans `setup()`, utiliser `noLoop()` (+ `redraw()` au clic), ou tirer dans `setup()` et **ranger dans une variable ou un tableau global**.\n- **Pile ou face** : `if (random() < 0.5) {...} else {...}` ; `random() < 0.1` est vrai environ une fois sur dix. Exemple : le **pavage de Truchet** (une diagonale ou l'autre dans chaque case).\n\n## noise() : un aléatoire plus « naturel »\n- Valeurs qui changent **progressivement** : chaque valeur reste proche de la précédente (transitions fluides, organiques).\n- `noise(t)` donne la hauteur d'une courbe à la position t ; avec t fixe, la valeur ne change pas → faire évoluer t (`t = t + 0.01;` dans draw()).\n- Résultat **entre 0 et 1**, le plus souvent entre 0,2 et 0,8 ; on multiplie (`noise(t) * width`). Deux variables `tx` et `ty` qui partent d'endroits différents pour bouger en x et en y.\n\n## Le QCM de révision (#8)\n20 questions, **une seule bonne réponse** par question. ==Les questions de l'examen seront différentes et peuvent porter sur d'autres points ; toute la matière est dans les slides de Learn.== Les questions du QCM sont reprises dans l'auto-test de ce chapitre.\n",
+     "pointsCles": [
+      "mousePressed() une fois par clic ; mouseIsPressed vrai tant que le bouton est enfoncé.",
+      "key contient la touche ; fullscreen(true) seulement depuis une action de l'utilisateur.",
+      "windowResized() + resizeCanvas(windowWidth, windowHeight) ; formes écrites avec width et height.",
+      "random(min, max) : décimales, limite haute exclue ; int() supprime les décimales.",
+      "noLoop() / redraw() ; random() < 0.5 = pile ou face.",
+      "noise(t) : valeurs proches les unes des autres, entre 0 et 1 ; faire évoluer t."
+     ],
+     "definitions": [
+      {
+       "terme": "Événement",
+       "def": "Bloc que p5 exécute quand quelque chose se produit (clic, touche, redimensionnement)."
+      },
+      {
+       "terme": "random()",
+       "def": "Fonction qui tire un nombre au hasard ; chaque appel est un nouveau tirage."
+      },
+      {
+       "terme": "noise()",
+       "def": "Fonction qui donne des valeurs changeant progressivement, entre 0 et 1."
+      },
+      {
+       "terme": "Pavage de Truchet",
+       "def": "Motif obtenu en tirant à pile ou face une des deux diagonales dans chaque case d'une grille."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:code:c8:001",
+       "q": "mousePressed() vs mouseIsPressed ?",
+       "r": "mousePressed() est un bloc exécuté une seule fois au moment du clic ; mouseIsPressed est une variable qui vaut true pendant tout le temps où le bouton reste enfoncé."
+      },
+      {
+       "id": "card:code:c8:002",
+       "q": "Les 4 blocs d'événements souris et clavier ?",
+       "r": "mousePressed(), mouseReleased(), keyPressed(), keyReleased()."
+      },
+      {
+       "id": "card:code:c8:003",
+       "q": "Comment tester l'appui sur la touche f ?",
+       "r": "Dans keyPressed() : if (key === \"f\") { ... } — key contient la touche sous forme de texte."
+      },
+      {
+       "id": "card:code:c8:004",
+       "q": "Pourquoi écrire fullscreen(true) dans mousePressed() ou keyPressed() ?",
+       "r": "Le navigateur n'accepte cet appel que depuis une action de l'utilisateur."
+      },
+      {
+       "id": "card:code:c8:005",
+       "q": "Le plein écran agrandit-il le sketch ?",
+       "r": "Non, seulement la page : il faut resizeCanvas(windowWidth, windowHeight) dans windowResized()."
+      },
+      {
+       "id": "card:code:c8:006",
+       "q": "Pourquoi circle(200, 200, 200) reste-t-il dans le coin en plein écran ?",
+       "r": "Ses paramètres sont écrits en dur ; il faut les écrire avec width et height."
+      },
+      {
+       "id": "card:code:c8:007",
+       "q": "Les 3 façons d'appeler random() ?",
+       "r": "random() : 0 à 1 ; random(max) : 0 à max ; random(min, max) : min à max."
+      },
+      {
+       "id": "card:code:c8:008",
+       "q": "random(100) peut-il donner 100 ?",
+       "r": "Non : la limite haute n'est jamais atteinte (0 inclus, 100 exclu), et le nombre a des décimales."
+      },
+      {
+       "id": "card:code:c8:009",
+       "q": "À quoi sert int() ?",
+       "r": "À supprimer les décimales : int(random(10)) donne 0, 1, … 9 mais jamais 10."
+      },
+      {
+       "id": "card:code:c8:010",
+       "q": "Comment simuler un dé à six faces ?",
+       "r": "int(random(1, 7)) : un nombre entre 1 et 6,999… dont on supprime les décimales."
+      },
+      {
+       "id": "card:code:c8:011",
+       "q": "3 façons de garder des valeurs aléatoires fixes ?",
+       "r": "Tirer dans setup() ; utiliser noLoop() (et redraw() pour relancer draw() une fois) ; tirer dans setup() et ranger dans une variable ou un tableau global."
+      },
+      {
+       "id": "card:code:c8:012",
+       "q": "Que font noLoop() et redraw() ?",
+       "r": "noLoop() arrête la répétition de draw() ; redraw() relance draw() une seule fois (souvent dans mousePressed())."
+      },
+      {
+       "id": "card:code:c8:013",
+       "q": "Comment faire un pile ou face ?",
+       "r": "if (random() < 0.5) { ... } else { ... } ; random() < 0.1 est vrai environ une fois sur dix."
+      },
+      {
+       "id": "card:code:c8:014",
+       "q": "random() vs noise() ?",
+       "r": "random() : valeurs sans lien entre elles. noise() : chaque valeur reste proche de la précédente, transitions fluides."
+      },
+      {
+       "id": "card:code:c8:015",
+       "q": "Pourquoi noise(3) donne-t-il toujours la même valeur ?",
+       "r": "noise(t) donne la hauteur d'une courbe fixe à la position t : il faut faire évoluer t (t = t + 0.01)."
+      },
+      {
+       "id": "card:code:c8:016",
+       "q": "Entre quelles valeurs noise() varie-t-il ?",
+       "r": "Entre 0 et 1, le plus souvent entre 0,2 et 0,8 : on multiplie par width pour occuper la largeur."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:code:c8:001",
+       "q": "Sketch 400 × 400 : quel cercle de 100 px a son centre au milieu du bord bas ?",
+       "choix": [
+        "circle(200, 0, 100);",
+        "circle(200, 400, 50);",
+        "circle(200, 400, 100);",
+        "circle(400, 200, 100);"
+       ],
+       "bonne": 2,
+       "explication": "x = 200 (moitié de la largeur), y = 400 (bord bas), diamètre 100."
+      },
+      {
+       "id": "question:code:c8:002",
+       "q": "En RVB, quelle instruction donne un gris à moitié transparent ?",
+       "choix": [
+        "fill(127, 127);",
+        "fill(127);",
+        "fill(127, 127, 127);",
+        "fill(255, 0, 0, 127);"
+       ],
+       "bonne": 0,
+       "explication": "fill(g, a) : gris 127 et opacité 127 (environ la moitié de 255)."
+      },
+      {
+       "id": "question:code:c8:003",
+       "q": "draw() contient circle(mouseX, mouseY, 50); puis background(220);. Que voit-on ?",
+       "choix": [
+        "Un cercle qui suit la souris",
+        "Une traînée de cercles",
+        "Une erreur dans la console",
+        "Uniquement le fond gris"
+       ],
+       "bonne": 3,
+       "explication": "background() repeint tout après le cercle ; p5 n'affiche l'image qu'à la fin du passage."
+      },
+      {
+       "id": "question:code:c8:004",
+       "q": "let a = 4; let b = a + 2; a = a * 2; b++; → ?",
+       "choix": [
+        "a = 4, b = 7",
+        "a = 8, b = 11",
+        "a = 8, b = 6",
+        "a = 8, b = 7"
+       ],
+       "bonne": 3,
+       "explication": "b reçoit 6 puis 7 ; a passe à 8 sans changer b."
+      },
+      {
+       "id": "question:code:c8:005",
+       "q": "draw() : background(220); let x = 0; circle(x, 200, 50); x = x + 2; → ?",
+       "choix": [
+        "Un cercle qui avance vers la droite",
+        "Un cercle immobile à cheval sur le bord gauche",
+        "Une traînée de cercles",
+        "Une erreur"
+       ],
+       "bonne": 1,
+       "explication": "x est locale et recréée à 0 à chaque passage."
+      },
+      {
+       "id": "question:code:c8:006",
+       "q": "Variable globale x = 0 ; draw() : x = x + 150; if (x > 400) { x = 0; } print(x); Quatre premières valeurs ?",
+       "choix": [
+        "0, 150, 300, 450",
+        "150, 300, 450, 0",
+        "150, 300, 0, 150",
+        "150, 300, 450, 600"
+       ],
+       "bonne": 2,
+       "explication": "Au 3e passage x vaut 450, le test est vrai et x reçoit 0 avant print."
+      },
+      {
+       "id": "question:code:c8:007",
+       "q": "temperature = 18 ; tests > 25 « chaud », else if > 15 « doux », else if > 5 « frais », else « froid ». Console ?",
+       "choix": [
+        "chaud",
+        "doux",
+        "doux, puis frais",
+        "froid"
+       ],
+       "bonne": 1,
+       "explication": "Au premier test vrai, le reste est ignoré."
+      },
+      {
+       "id": "question:code:c8:008",
+       "q": "x = 5 ; if (x > 5) x = x + 10 ; if (x >= 5) x = x * 2 ; if (x === 10) x = x + 5. x final ?",
+       "choix": [
+        "5",
+        "10",
+        "15",
+        "30"
+       ],
+       "bonne": 2,
+       "explication": "5 > 5 faux ; 5 >= 5 vrai → 10 ; 10 === 10 vrai → 15."
+      },
+      {
+       "id": "question:code:c8:009",
+       "q": "La bande rect(100, 0, 200, 400) doit être noire quand la souris la survole. Quel test ?",
+       "choix": [
+        "mouseX > 100 || mouseX < 300",
+        "mouseX < 100 || mouseX > 300",
+        "mouseX < 100 && mouseX > 300",
+        "mouseX > 100 && mouseX < 300"
+       ],
+       "bonne": 3,
+       "explication": "La bande va de 100 à 300 ; les deux tests doivent être vrais : &&."
+      },
+      {
+       "id": "question:code:c8:010",
+       "q": "fill(255) dans setup(), if (mouseIsPressed) { fill(0); } dans draw(). Après avoir cliqué puis relâché, le cercle est…",
+       "choix": [
+        "noir",
+        "blanc",
+        "gris",
+        "clignotant"
+       ],
+       "bonne": 0,
+       "explication": "Rien ne remet le remplissage blanc d'origine."
+      },
+      {
+       "id": "question:code:c8:011",
+       "q": "for (let i = 0; i <= 10; i = i + 2) : combien de tours ?",
+       "choix": [
+        "5",
+        "6",
+        "10",
+        "11"
+       ],
+       "bonne": 1,
+       "explication": "i vaut 0, 2, 4, 6, 8, 10."
+      },
+      {
+       "id": "question:code:c8:012",
+       "q": "Quatre carrés de 100 px en diagonale depuis le coin supérieur gauche : quelle instruction dans for (i de 0 à 3) ?",
+       "choix": [
+        "square(i * 100, 0, 100);",
+        "square(0, i * 100, 100);",
+        "square(100, 100, i * 100);",
+        "square(i * 100, i * 100, 100);"
+       ],
+       "bonne": 3,
+       "explication": "Carrés en (0,0), (100,100), (200,200), (300,300)."
+      },
+      {
+       "id": "question:code:c8:013",
+       "q": "Boucle y < 3 contenant boucle x < 5 avec circle(40 + x * 80, 40 + y * 80, 30) : résultat ?",
+       "choix": [
+        "15 cercles : 3 rangées de 5",
+        "15 cercles : 5 rangées de 3",
+        "8 cercles",
+        "5 cercles"
+       ],
+       "bonne": 0,
+       "explication": "3 × 5 = 15 ; pour un même y, 5 cercles à la même hauteur."
+      },
+      {
+       "id": "question:code:c8:014",
+       "q": "Laquelle de ces boucles ne s'arrête jamais ?",
+       "choix": [
+        "for (let i=10; i>0; i--)",
+        "for (let i=10; i<5; i++)",
+        "for (let i=0; i<=100; i=i+10)",
+        "for (let i=0; i<10; i--)"
+       ],
+       "bonne": 3,
+       "explication": "i diminue et reste toujours < 10."
+      },
+      {
+       "id": "question:code:c8:015",
+       "q": "let prix = [5, 20, 10, 40]; print(prix[1] + prix[2]); → ?",
+       "choix": [
+        "3",
+        "25",
+        "30",
+        "75"
+       ],
+       "bonne": 2,
+       "explication": "prix[1] = 20, prix[2] = 10."
+      },
+      {
+       "id": "question:code:c8:016",
+       "q": "valeurs = [3, 6, 9] ; for i < length : valeurs[i] = valeurs[i] + i. Résultat ?",
+       "choix": [
+        "[3, 6, 9]",
+        "[3, 7, 11]",
+        "[4, 7, 10]",
+        "[4, 8, 12]"
+       ],
+       "bonne": 1,
+       "explication": "3 + 0, 6 + 1, 9 + 2."
+      },
+      {
+       "id": "question:code:c8:017",
+       "q": "Quelle expression simule un dé à six faces (1 à 6) ?",
+       "choix": [
+        "random(1, 6)",
+        "int(random(6))",
+        "int(random(1, 6))",
+        "int(random(1, 7))"
+       ],
+       "bonne": 3,
+       "explication": "random(1, 7) donne 1 à 6,999… ; int() garde 1 à 6."
+      },
+      {
+       "id": "question:code:c8:018",
+       "q": "Grille de 100 carrés avec if (random() < 0.2) fill(0) : combien de noirs ?",
+       "choix": [
+        "Exactement 20 à chaque fois",
+        "Environ 20, le nombre exact change",
+        "Environ 50",
+        "Environ 80"
+       ],
+       "bonne": 1,
+       "explication": "Chaque tirage est indépendant : environ deux sur dix."
+      },
+      {
+       "id": "question:code:c8:019",
+       "q": "square(200, 200, 100); puis circle(200, 200, 100); : où est le cercle ?",
+       "choix": [
+        "Centré sur le coin supérieur gauche du carré, devant lui",
+        "Centré dans le carré, derrière lui",
+        "Dans le coin supérieur gauche du sketch",
+        "Centré sur le coin supérieur gauche du carré, derrière lui"
+       ],
+       "bonne": 0,
+       "explication": "square part de son coin supérieur gauche, circle de son centre ; le cercle est dessiné après."
+      }
+     ],
+     "sources": [
+      {
+       "document": "CIS - Code - code2627_7_16novembre2026.pdf",
+       "pages": "slides Code #7"
+      },
+      {
+       "document": "CIS - Code - code2627_8_30novembre2026-pourLearn.pdf",
+       "pages": "slides Code #8"
+      }
+     ]
+    },
+    {
+     "id": "c9",
+     "titre": "Son 1 — Aux origines : essence et sens du son",
+     "duree": 60,
+     "resume": "*Syllabus de S. Schmitz, chapitre 1 (podcasts ESS EP.1 et EP.2). Les exemples sonores et vidéo en lien font partie de la matière.*\n\n## A. Règne animal : les 3 familles de sons (Bernie Krause)\n| Famille | Sons | Exemples du syllabus |\n|---|---|---|\n| **Géophonie** | naturels **non biologiques** (air, eau, terre, feu) | vent, pluie, tonnerre, mythe du Déluge |\n| **Biophonie** | êtres vivants **non humains** | crevette pistolet (arme), cigales (tempo = température), papillon de nuit qui tombe à l'approche d'une chauve-souris, babouin qui fait résonner ses cris 6-7 s, tigre (**infrasons** 20 Hz, perçus à 8 km), éléphants (ondes sismiques sur 2,2 km), sauterelles (ultrasons jusqu'à 120 000 Hz) |\n| **Anthropophonie** | produits par l'**homme** | la voix, les instruments, l'**Homo Fabulator** (Nancy Huston) qui donne du sens par le récit |\n\n- Krause range les animaux comme un **orchestre** (posture anthropocentrée et romantique, mais au service d'un projet écologique).\n- Mythe d'**Orphée** : la musique anime la nature. Pub **Duvel** (2018) : la géophonie et *Les Quatre Saisons* de Vivaldi.\n- **Effet de créneau** : un son émis au moment où le contexte lui laisse la place (Augoyard). **Effet de masque** : un son en recouvre un autre ; les **basses** recouvrent les aiguës (Volcler).\n\n## B. Préhistoire et empreinte sonore\n- Le fœtus entend dès le **6e mois** (sons filtrés, sans aigus). ==L'audition précède la vision.== Quignard : les **fredons**, le « tarabustant sonore ».\n- Archéologie sonore (**Rupert Till**) : grottes d'Espagne (40 000 ans), **Stonehenge** (4 000 ans, acoustique proche d'un cinéma moderne), théâtre de Paphos (2 000 ans).\n\n## C. Essence du son\n- **Le son comme événement** : ce n'est pas la chose qui sonne mais l'**événement** (une porte est muette, elle grince si elle bouge). Le son renseigne sur un événement, pas sur un objet (d'Allones, **Francis Wolff**). Le langage le montre : « la voiture **vrombit** » (construction verbale).\n- **Casati et Dokic** : l'**effet tunnel** (objet dans l'obscurité, cercle derrière un écran, « effet réfrigérateur ») ; distinction « **d'où vient** le son » / « **où est** le son ». Limite : la **reprojection** du son sur sa source (le **ventriloque**) : domination de l'œil sur l'oreille.\n- **Acousmatique** : les disciples de **Pythagore** écoutaient derrière un **voile**, sans voir le maître → base de la **radio** et de la **musique concrète** (**Pierre Schaeffer**, années 1940).\n- **Image-de-son (i-son, Bayle)** : un son venu d'un haut-parleur est coupé de sa cause. Orson Welles : « **À la radio l'écran est plus grand qu'au cinéma** » (images mentales sans cadre).\n- **Caverne sonore** (Wolff, d'après Platon) : une perception purement sonore empêche d'**identifier/individualiser** les sons et de trouver un **ordre** aux événements. Deux sorties : **cognitive** (remonter à la cause) et **esthétique** (écouter les sons pour eux-mêmes : la **musique**).\n- **Musique** : art de sons organisés qui **réduit l'imprévisibilité** du monde sonore ; la frontière bruit/musique est subjective. Tableau *L'Ouïe* (Brueghel et Rubens) : instruments en désordre et horloges (le temps organisé) ; le **cerf** qui écoute.\n- **Prosodie et paraverbal** : ton, intonation, rythme, pauses, **latence** ; Artaud (*Pour en finir avec le jugement de Dieu*, 1946), le **grommelot** (Dario Fo), Louis de Funès joué à la trompette.\n\n## D. Invisibilité et absence de son\n- ==**L'oreille n'a pas de paupières**== : on entend en permanence, même en dormant. Quignard : « Ouïr, c'est obéir » (*obaudire*). Ulysse et les Sirènes.\n- Mythe d'**Écho** (voix sans corps) face à **Narcisse** (enfermé dans son reflet). **Écho flottant** : fréquence qui stationne entre deux murs parallèles.\n- **Le silence absolu n'existe pas** : c'est une question d'amplitude (Chion : « Le silence qui suit une interruption du son nous écoute »).\n\n## E. Représenter le son\n- Spectrogrammes de Krause (chauves-souris 10-17 kHz, hyènes 250-400 Hz) ; pub Mercedes (sonogramme détourné).\n- **Effet Doppler** : une sirène paraît plus aiguë quand elle s'approche que quand elle s'éloigne.\n- Neil Harbisson : traduire les couleurs en sons.\n",
+     "pointsCles": [
+      "Géophonie (non biologique), biophonie (vivants non humains), anthropophonie (humains) : Bernie Krause.",
+      "Effet de masque : les basses recouvrent les aiguës ; effet de créneau : émettre quand le contexte laisse la place.",
+      "Le son est un événement, pas une qualité de la chose (Wolff).",
+      "Acousmatique : entendre sans voir (voile de Pythagore) → radio, musique concrète (Schaeffer).",
+      "Caverne sonore : sortie cognitive (cause) ou esthétique (musique).",
+      "L'oreille n'a pas de paupières ; le silence absolu n'existe pas."
+     ],
+     "definitions": [
+      {
+       "terme": "Géophonie",
+       "def": "Sons naturels non biologiques (vent, eau, terre, feu)."
+      },
+      {
+       "terme": "Biophonie",
+       "def": "Sons de sources biologiques non humaines."
+      },
+      {
+       "terme": "Anthropophonie",
+       "def": "Sons produits par l'homme."
+      },
+      {
+       "terme": "Effet de masque",
+       "def": "Un son qui, par son niveau ou ses fréquences, recouvre totalement ou partiellement un autre son."
+      },
+      {
+       "terme": "Effet de créneau",
+       "def": "Émission sonore au moment où le contexte lui ménage une place adaptée (intensité, hauteur, timbre, rythme)."
+      },
+      {
+       "terme": "Acousmatique",
+       "def": "Situation d'écoute où l'on entend sans voir la source (disciples de Pythagore derrière un voile)."
+      },
+      {
+       "terme": "Image-de-son (i-son)",
+       "def": "Son capté et retransmis, coupé de sa cause (Bayle) : une représentation."
+      },
+      {
+       "terme": "Paraverbal",
+       "def": "Ce qui est relatif à la voix hors sémantique : ton, intonation, rythme, pauses, latence."
+      },
+      {
+       "terme": "Effet Doppler",
+       "def": "La fréquence perçue dépend de la vitesse de la source : une sirène est plus aiguë en approchant."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:code:c9:001",
+       "q": "Les 3 familles de sons selon Bernie Krause ?",
+       "r": "Géophonie (sons naturels non biologiques), biophonie (êtres vivants non humains), anthropophonie (humains)."
+      },
+      {
+       "id": "card:code:c9:002",
+       "q": "Que nous apprennent les cigales sur la température ?",
+       "r": "Le tempo de leurs stridulations : plus lent dans les zones fraîches ou ombragées qu'en plein soleil."
+      },
+      {
+       "id": "card:code:c9:003",
+       "q": "Comment la crevette pistolet utilise-t-elle le son ?",
+       "r": "Comme une arme : sa mâchoire se ferme si vite qu'une bulle de cavitation éclate et paralyse le poisson."
+      },
+      {
+       "id": "card:code:c9:004",
+       "q": "Tigres et éléphants : quel type de sons ?",
+       "r": "Des infrasons (basse fréquence, ex. 20 Hz) : le tigre est perçu jusqu'à 8 km, les éléphants émettent des ondes sismiques sur 2,2 km."
+      },
+      {
+       "id": "card:code:c9:005",
+       "q": "Pourquoi l'orchestre des animaux de Krause est-il critiquable ?",
+       "r": "C'est une posture anthropocentrée et romantique, même si elle sert un projet écologique scientifique."
+      },
+      {
+       "id": "card:code:c9:006",
+       "q": "Effet de masque ?",
+       "r": "Un son en recouvre un autre par son niveau ou ses fréquences ; les basses tendent à recouvrir les aiguës."
+      },
+      {
+       "id": "card:code:c9:007",
+       "q": "Effet de créneau ?",
+       "r": "Émettre un son au moment où le contexte lui laisse la place la plus adaptée (Augoyard)."
+      },
+      {
+       "id": "card:code:c9:008",
+       "q": "Quand le fœtus commence-t-il à entendre ?",
+       "r": "Vers le 6e mois, des sons filtrés sans aigus : l'audition précède la vision."
+      },
+      {
+       "id": "card:code:c9:009",
+       "q": "Que montre l'archéologie sonore de Rupert Till ?",
+       "r": "Nos ancêtres choisissaient ou aménageaient des lieux pour leur acoustique : grottes (40 000 ans), Stonehenge (4 000 ans), théâtre de Paphos (2 000 ans)."
+      },
+      {
+       "id": "card:code:c9:010",
+       "q": "Pourquoi le son est-il un événement (Wolff) ?",
+       "r": "Ce n'est pas la chose qui sonne mais un événement (mouvement, action) : une porte est muette, elle grince si elle bouge."
+      },
+      {
+       "id": "card:code:c9:011",
+       "q": "« D'où vient le son » vs « où est le son » (Casati et Dokic) ?",
+       "r": "L'objet source (réalité physique) vs l'espace où on perçoit le son ; ils veulent ancrer le son dans sa cause."
+      },
+      {
+       "id": "card:code:c9:012",
+       "q": "Limite de cette conception : le ventriloque ?",
+       "r": "La reprojection du son sur sa source : on croit que la marionnette parle ; domination de l'œil sur l'oreille."
+      },
+      {
+       "id": "card:code:c9:013",
+       "q": "Qu'est-ce que l'acousmatique ?",
+       "r": "Entendre sans voir la source : les disciples de Pythagore écoutaient ses leçons derrière un voile."
+      },
+      {
+       "id": "card:code:c9:014",
+       "q": "Héritiers de l'acousmatique ?",
+       "r": "La radio et la musique concrète de Pierre Schaeffer (années 1940)."
+      },
+      {
+       "id": "card:code:c9:015",
+       "q": "Qu'est-ce que l'image-de-son (Bayle) ?",
+       "r": "Un son retransmis par haut-parleur, coupé de sa cause : une représentation, un objet manipulable."
+      },
+      {
+       "id": "card:code:c9:016",
+       "q": "« À la radio l'écran est plus grand qu'au cinéma » : de qui, pourquoi ?",
+       "r": "Orson Welles : le son seul génère des images mentales sans limite de cadre."
+      },
+      {
+       "id": "card:code:c9:017",
+       "q": "Caverne sonore de Wolff : les 2 manques ?",
+       "r": "Impossible d'identifier et d'individualiser les sons, et de trouver un ordre aux événements sonores."
+      },
+      {
+       "id": "card:code:c9:018",
+       "q": "Les 2 façons de sortir de la caverne sonore ?",
+       "r": "Cognitive : remonter du son à sa cause. Esthétique : écouter les sons pour eux-mêmes (la musique)."
+      },
+      {
+       "id": "card:code:c9:019",
+       "q": "Qu'est-ce qui distingue la musique du bruit ?",
+       "r": "Son caractère ordonné : elle réduit l'imprévisibilité du monde sonore ; la frontière reste subjective."
+      },
+      {
+       "id": "card:code:c9:020",
+       "q": "Que représente le tableau L'Ouïe (Brueghel et Rubens) ?",
+       "r": "L'opposition entre instruments en désordre et horloges (organisation du temps), le cerf qui écoute, Orphée."
+      },
+      {
+       "id": "card:code:c9:021",
+       "q": "Qu'étudie le paraverbal ?",
+       "r": "Ton, intonation, rythme, pauses (pleines ou silencieuses), latence : la voix hors sémantique."
+      },
+      {
+       "id": "card:code:c9:022",
+       "q": "Qu'est-ce que le grommelot ?",
+       "r": "Reproduire la sonorité d'une langue sans contenu reconnaissable (art développé à partir du livre de Dario Fo)."
+      },
+      {
+       "id": "card:code:c9:023",
+       "q": "« L'oreille n'a pas de paupières » : sens ?",
+       "r": "On ne peut pas arrêter l'audition, même en dormant ; nous subissons le sonore en permanence."
+      },
+      {
+       "id": "card:code:c9:024",
+       "q": "« Ouïr, c'est obéir » (Quignard) ?",
+       "r": "Écouter se dit obaudire en latin, qui a donné obéir : l'audition est une obéissance."
+      },
+      {
+       "id": "card:code:c9:025",
+       "q": "Écho et Narcisse ?",
+       "r": "Écho est une voix sans corps, condamnée à répéter ; Narcisse est enfermé dans son reflet : figures complémentaires."
+      },
+      {
+       "id": "card:code:c9:026",
+       "q": "Le silence absolu existe-t-il ?",
+       "r": "Non : c'est une question d'amplitude ; on ressent un silence relatif par contraste."
+      },
+      {
+       "id": "card:code:c9:027",
+       "q": "Qu'est-ce que l'effet Doppler ?",
+       "r": "La fréquence perçue dépend de la vitesse de la source : la sirène est plus aiguë quand elle approche que quand elle s'éloigne."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:code:c9:001",
+       "q": "Le vent et le tonnerre relèvent de…",
+       "choix": [
+        "la biophonie",
+        "la géophonie",
+        "l'anthropophonie",
+        "l'acousmatique"
+       ],
+       "bonne": 1,
+       "explication": "Sons naturels non biologiques."
+      },
+      {
+       "id": "question:code:c9:002",
+       "q": "Le chant des oiseaux relève de…",
+       "choix": [
+        "la géophonie",
+        "la biophonie",
+        "l'anthropophonie",
+        "l'ergo-audition"
+       ],
+       "bonne": 1,
+       "explication": "Êtres vivants non humains."
+      },
+      {
+       "id": "question:code:c9:003",
+       "q": "Qui a forgé la classification géophonie/biophonie/anthropophonie ?",
+       "choix": [
+        "Murray Schafer",
+        "Bernie Krause",
+        "Pierre Schaeffer",
+        "Michel Chion"
+       ],
+       "bonne": 1,
+       "explication": "Le Grand Orchestre des Animaux."
+      },
+      {
+       "id": "question:code:c9:004",
+       "q": "L'acousmatique vient de…",
+       "choix": [
+        "Platon",
+        "Pythagore",
+        "Orphée",
+        "Aristote"
+       ],
+       "bonne": 1,
+       "explication": "Ses disciples l'écoutaient derrière un voile."
+      },
+      {
+       "id": "question:code:c9:005",
+       "q": "Selon Wolff, le son est une qualité…",
+       "choix": [
+        "des choses",
+        "des événements",
+        "des couleurs",
+        "de l'espace"
+       ],
+       "bonne": 1,
+       "explication": "Une porte ne sonne que si elle bouge."
+      },
+      {
+       "id": "question:code:c9:006",
+       "q": "Quelle sortie de la caverne sonore correspond à la musique ?",
+       "choix": [
+        "Cognitive",
+        "Esthétique",
+        "Physique",
+        "Spatiale"
+       ],
+       "bonne": 1,
+       "explication": "Écouter les sons pour eux-mêmes."
+      },
+      {
+       "id": "question:code:c9:007",
+       "q": "Quel effet fait paraître une sirène plus aiguë quand elle approche ?",
+       "choix": [
+        "Effet de masque",
+        "Effet Doppler",
+        "Effet McGurk",
+        "Effet de créneau"
+       ],
+       "bonne": 1,
+       "explication": "Compression et dilatation de l'onde."
+      },
+      {
+       "id": "question:code:c9:008",
+       "q": "Qui a dit « À la radio l'écran est plus grand qu'au cinéma » ?",
+       "choix": [
+        "Robert Bresson",
+        "Orson Welles",
+        "Pierre Schaeffer",
+        "Antonin Artaud"
+       ],
+       "bonne": 1,
+       "explication": "Le son crée des images mentales sans cadre."
+      }
+     ],
+     "sources": [
+      {
+       "document": "CIS - Son - Essence et Sens du Son_S.SCHMITZ_2026-27.pdf",
+       "pages": "chapitre 1, pp. 1-24"
+      }
+     ]
+    },
+    {
+     "id": "c10",
+     "titre": "Son 2 — Physique, physiologie et psychoacoustique",
+     "duree": 60,
+     "resume": "## A. Physique du son\n- « Son » : au sens restreint, la **sensation** dans le cerveau ; au sens large, toute **vibration** détectable par l'oreille. Une **source sonore** est un système qui vibre (cordes vocales, corde, colonne d'air, peau tendue).\n- **Propagation** : de proche en proche, comme des **dominos** ; le son porte deux messages, celui de la **source** et celui de l'**espace** (c'est la pièce qui résonne). L'**acoustique** est la branche de la physique du son ; **Helmholtz** (1821-1894) en est le père moderne (rôle des harmoniques).\n\n| Propriété | Mesure | À retenir |\n|---|---|---|\n| **Hauteur** | fréquence en **Hz** (périodes par seconde) | grave = basse fréquence ; corde **plus longue = plus grave** ; oreille humaine **20 Hz - 20 kHz**, plus sensible entre **1 000 et 4 000 Hz** |\n| **Intensité** | **dB**, selon l'**amplitude** | seuil d'audition 1 dB, chambre la nuit 30, aspirateur 70, tronçonneuse 110, **seuil de la douleur 130 dB** |\n| **Durée** | secondes, ms | base du **rythme** |\n| **Timbre** | **harmoniques** | « couleur » du son : un son fondamental + sons partiels ; le Do d'une clarinette est plus nasillard que celui d'une flûte |\n\n- L'oreille distingue ~1 400 hauteurs et ~280 niveaux de volume (300 000 à 400 000 tons perceptibles).\n- **Mosquito** : signal de 17,5-18,5 kHz pour éloigner les moins de 25 ans ; **interdit en Belgique**.\n\n## B. Physiologie de l'audition\n- Oreille **externe, moyenne, interne** : tympan → 3 **osselets** (marteau, enclume, étrier) → **cochlée** où ~**3 500 cellules ciliées** (reliées à ~30 000 neurones) transforment le signal en électricité → **nerf cochléaire**.\n- L'oreille sert aussi à l'**équilibre** (appareil **vestibulaire**).\n- **Bruit** : conversation téléphonique difficile dès **80 dB**, il faut crier au-delà de **90 dB**. À Bruxelles (depuis 2018), son amplifié max **85 dB(A)**, exceptions à 95 et 100 dB(A).\n- Lésions : **hypoacousie** (baisse d'acuité, commence vers 4 000 Hz), **hyperacousie**, **surdité**, **acouphènes** (« douleurs d'un son fantôme »).\n- **Localisation** : différence d'**intensité** et de **temps d'arrivée** entre les deux oreilles ; on écoute mieux de face (« **cône de vigilance** »).\n\n## C. Psychoacoustique\n- Le cerveau projette des **préperceptions** (Berthoz) et **filtre** les stimuli. **Anamnèse** : un son fait revenir un souvenir.\n- **Entendre vs écouter (Barthes)** : entendre = phénomène **physiologique** ; écouter = acte **psychologique et intentionnel**, avec 3 fonctions : écoute des **indices**, des **signes**, de l'**autre**.\n- **Schaeffer** (*Traité des objets musicaux*, 1966), 4 fonctions : **écouter** (identifier la source), **ouïr** (percevoir sans attention), **entendre** (qualités du son), **comprendre** (interpréter le sens). ==L'« entendre » de Barthes correspond à l'« ouïr » de Schaeffer.==\n- **Attention auditive** (Deshays) : écoute de **protection** (involontaire, **exogène** : une alarme) vs écoute de **désir** (volontaire, **endogène** : une conversation). Exemple du **café** et du smartphone qui sonne. Un silence soudain attire aussi l'attention.\n- Images mentales : un « **nous** » culturel et un « **je** » personnel (Bailblé) ; Bresson : « l'ouïe est beaucoup plus créatrice que l'œil ».\n\n## Effets et illusions\n| Effet | Principe |\n|---|---|\n| **Mélodie à trous** | le cerveau comble les manques (continuité, comme la Gestalt) |\n| **Ventriloque** | « Mexico » devient « Hexico » : le cerveau recompose les consonnes |\n| **McGurk** | la vue trompe l'oreille (on voit « Far », on entend « Bar ») |\n| **Cocktail party** | se concentrer sur une voix dans le bruit (*Lost Highway*, David Lynch) |\n| **Gamme de Shepard** | gamme qui semble monter à l'infini (*Dunkerque*, Hans Zimmer) |\n| **Speech-to-song** | une phrase répétée devient chanson (Diana Deutsch, 1995) |\n| **Paradoxe du triton** | on ne sait pas si deux notes montent ou descendent |\n\n## Nos propres sons\n- **Ergo-audition** : écoute de celui qui produit le son (instrument, voiture, pas) ; on sous-estime son propre bruit ; le son confirme et **régule** l'action (coup de marteau, bip du scanner).\n- **Boucle audio-phonatoire** : on ajuste sa voix en l'entendant ; on déteste souvent sa voix enregistrée (Derrida, Deshays). Les timbres sont aussi des **marqueurs sociaux**.\n",
+     "pointsCles": [
+      "4 propriétés : hauteur (Hz), intensité (dB), durée, timbre (harmoniques).",
+      "Oreille humaine : 20 Hz - 20 kHz ; douleur à 130 dB.",
+      "Tympan → osselets → cochlée (cellules ciliées) → nerf ; l'oreille gère aussi l'équilibre.",
+      "Barthes : entendre (physiologique) vs écouter (intentionnel : indices, signes, autre).",
+      "Schaeffer : écouter, ouïr, entendre, comprendre.",
+      "Écoute de protection (exogène) vs de désir (endogène).",
+      "Illusions : McGurk, cocktail party, Shepard, speech-to-song, triton."
+     ],
+     "definitions": [
+      {
+       "terme": "Fréquence",
+       "def": "Nombre de périodes par seconde, en hertz ; détermine la hauteur."
+      },
+      {
+       "terme": "Timbre",
+       "def": "Couleur du son, due à la configuration des harmoniques propres à chaque source."
+      },
+      {
+       "terme": "Anamnèse",
+       "def": "Effet de réminiscence : un son fait revenir une situation passée (Augoyard)."
+      },
+      {
+       "terme": "Ergo-audition",
+       "def": "Écoute de celui qui est à la fois émetteur et auditeur du son."
+      },
+      {
+       "terme": "Boucle audio-phonatoire",
+       "def": "Rétroaction qui permet d'ajuster sa voix en l'entendant."
+      },
+      {
+       "terme": "Effet cocktail party",
+       "def": "Capacité à se concentrer sur un interlocuteur dans un environnement bruyant."
+      },
+      {
+       "terme": "Effet McGurk",
+       "def": "Ce que l'on voit des lèvres modifie le son que l'on croit entendre."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:code:c10:001",
+       "q": "Les 4 propriétés du son musical ?",
+       "r": "Hauteur (fréquence, Hz), intensité (volume, dB), durée, timbre."
+      },
+      {
+       "id": "card:code:c10:002",
+       "q": "Bande passante de l'oreille humaine ?",
+       "r": "De 20 Hz à 20 000 Hz ; sensibilité maximale entre 1 000 et 4 000 Hz (parole)."
+      },
+      {
+       "id": "card:code:c10:003",
+       "q": "Corde longue ou courte : quel son ?",
+       "r": "Plus la corde est longue, plus la note est grave (fréquence inversement proportionnelle à la longueur)."
+      },
+      {
+       "id": "card:code:c10:004",
+       "q": "De quoi dépend l'intensité ?",
+       "r": "De l'amplitude de la vibration ; elle se mesure en décibels."
+      },
+      {
+       "id": "card:code:c10:005",
+       "q": "Repères en dB du syllabus ?",
+       "r": "Seuil d'audition 1, chambre la nuit 30, aspirateur 70, tronçonneuse 110, seuil de la douleur 130."
+      },
+      {
+       "id": "card:code:c10:006",
+       "q": "Qu'est-ce qui fait le timbre ?",
+       "r": "Les harmoniques : un son fondamental et des sons partiels superposés, propres à chaque instrument."
+      },
+      {
+       "id": "card:code:c10:007",
+       "q": "Qui est le père de l'acoustique moderne ?",
+       "r": "Hermann von Helmholtz (1821-1894), qui a découvert le rôle des harmoniques dans le timbre."
+      },
+      {
+       "id": "card:code:c10:008",
+       "q": "Qu'est-ce que le Mosquito ?",
+       "r": "Un signal de 17,5-18,5 kHz qui éloigne les jeunes de moins de 25 ans ; interdit en Belgique."
+      },
+      {
+       "id": "card:code:c10:009",
+       "q": "Le trajet du son dans l'oreille ?",
+       "r": "Tympan → 3 osselets (marteau, enclume, étrier) → cochlée (≈ 3 500 cellules ciliées) → nerf cochléaire → cerveau."
+      },
+      {
+       "id": "card:code:c10:010",
+       "q": "Autre fonction de l'oreille ?",
+       "r": "L'équilibre, grâce à l'appareil vestibulaire."
+      },
+      {
+       "id": "card:code:c10:011",
+       "q": "Niveau max du son amplifié à Bruxelles ?",
+       "r": "85 dB(A) depuis 2018, avec exceptions jusqu'à 95 et 100 dB(A) sous conditions."
+      },
+      {
+       "id": "card:code:c10:012",
+       "q": "Hypoacousie, hyperacousie, acouphènes ?",
+       "r": "Baisse de l'acuité (commence vers 4 000 Hz) ; sons moyens perçus comme trop forts ; sifflements sans source extérieure."
+      },
+      {
+       "id": "card:code:c10:013",
+       "q": "Comment localise-t-on un son ?",
+       "r": "Par la différence d'intensité et de temps d'arrivée entre les deux oreilles ; on écoute mieux de face (cône de vigilance)."
+      },
+      {
+       "id": "card:code:c10:014",
+       "q": "Entendre vs écouter selon Barthes ?",
+       "r": "Entendre : phénomène physiologique, réflexe. Écouter : acte psychologique et intentionnel."
+      },
+      {
+       "id": "card:code:c10:015",
+       "q": "Les 3 écoutes de Barthes ?",
+       "r": "Écoute des indices (se situer, danger), des signes (déchiffrer un message), de l'autre (émotions, intentions)."
+      },
+      {
+       "id": "card:code:c10:016",
+       "q": "Les 4 fonctions de l'oreille selon Schaeffer ?",
+       "r": "Écouter (identifier la source), ouïr (percevoir sans attention), entendre (qualités du son), comprendre (interpréter le sens)."
+      },
+      {
+       "id": "card:code:c10:017",
+       "q": "Piège Barthes / Schaeffer ?",
+       "r": "L'« entendre » de Barthes (réception physiologique) correspond à l'« ouïr » de Schaeffer."
+      },
+      {
+       "id": "card:code:c10:018",
+       "q": "Écoute de protection vs écoute de désir (Deshays) ?",
+       "r": "Protection : involontaire, exogène (alarme, cri). Désir : volontaire, endogène (conversation, musique)."
+      },
+      {
+       "id": "card:code:c10:019",
+       "q": "L'exemple du café ?",
+       "r": "L'écoute de désir se concentre sur la discussion ; le smartphone qui sonne réactive l'écoute de protection."
+      },
+      {
+       "id": "card:code:c10:020",
+       "q": "Qu'est-ce que l'anamnèse ?",
+       "r": "Un son ou un contexte sonore fait revenir un souvenir, souvent involontairement."
+      },
+      {
+       "id": "card:code:c10:021",
+       "q": "Effet McGurk ?",
+       "r": "La vue trompe l'audition : on voit « Far, far », on croit entendre « Far » alors que le son dit « Bar »."
+      },
+      {
+       "id": "card:code:c10:022",
+       "q": "Effet cocktail party ?",
+       "r": "Se concentrer sur un interlocuteur dans le bruit ; au cinéma, la bande son le simule (Lost Highway de David Lynch)."
+      },
+      {
+       "id": "card:code:c10:023",
+       "q": "Gamme de Shepard ?",
+       "r": "Illusion d'une gamme qui monte (ou descend) à l'infini ; utilisée dans Dunkerque (Hans Zimmer)."
+      },
+      {
+       "id": "card:code:c10:024",
+       "q": "Speech-to-song ?",
+       "r": "Une phrase parlée répétée telle quelle finit par être perçue comme une chanson (Diana Deutsch, 1995)."
+      },
+      {
+       "id": "card:code:c10:025",
+       "q": "Paradoxe du triton ?",
+       "r": "Deux notes à un triton d'écart, réparties sur plusieurs octaves : impossible de dire si elles montent ou descendent."
+      },
+      {
+       "id": "card:code:c10:026",
+       "q": "Qu'est-ce que l'ergo-audition ?",
+       "r": "L'écoute de celui qui produit le son ; on sous-estime son propre bruit ; le son confirme et régule l'action."
+      },
+      {
+       "id": "card:code:c10:027",
+       "q": "Pourquoi détestons-nous notre voix enregistrée ?",
+       "r": "Nous l'entendons d'habitude de l'intérieur (covibration) ; enregistrée, le timbre nous paraît étranger (boucle audio-phonatoire)."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:code:c10:001",
+       "q": "Quelle est la bande passante de l'oreille humaine ?",
+       "choix": [
+        "2 Hz - 2 kHz",
+        "20 Hz - 20 kHz",
+        "200 Hz - 200 kHz",
+        "1 kHz - 4 kHz"
+       ],
+       "bonne": 1,
+       "explication": "Plus sensible entre 1 000 et 4 000 Hz."
+      },
+      {
+       "id": "question:code:c10:002",
+       "q": "Le seuil de la douleur se situe vers…",
+       "choix": [
+        "70 dB",
+        "90 dB",
+        "110 dB",
+        "130 dB"
+       ],
+       "bonne": 3,
+       "explication": "Tronçonneuse à 1 m : 110 dB."
+      },
+      {
+       "id": "question:code:c10:003",
+       "q": "Ce qui permet de reconnaître une clarinette d'une flûte jouant la même note :",
+       "choix": [
+        "la hauteur",
+        "l'intensité",
+        "le timbre",
+        "la durée"
+       ],
+       "bonne": 2,
+       "explication": "Les harmoniques diffèrent."
+      },
+      {
+       "id": "question:code:c10:004",
+       "q": "Chez Schaeffer, percevoir les sons sans attention particulière, c'est…",
+       "choix": [
+        "écouter",
+        "ouïr",
+        "entendre",
+        "comprendre"
+       ],
+       "bonne": 1,
+       "explication": "Ex. le bruit de fond de la circulation."
+      },
+      {
+       "id": "question:code:c10:005",
+       "q": "Chez Barthes, entendre est…",
+       "choix": [
+        "un acte intentionnel",
+        "un phénomène physiologique",
+        "une écoute de l'autre",
+        "une illusion"
+       ],
+       "bonne": 1,
+       "explication": "Écouter est intentionnel."
+      },
+      {
+       "id": "question:code:c10:006",
+       "q": "Une alarme incendie active l'écoute…",
+       "choix": [
+        "de désir (endogène)",
+        "de protection (exogène)",
+        "esthétique",
+        "cognitive"
+       ],
+       "bonne": 1,
+       "explication": "Involontaire, déclenchée par un stimulus présent."
+      },
+      {
+       "id": "question:code:c10:007",
+       "q": "Quelle illusion repose sur un conflit entre la vue et l'ouïe ?",
+       "choix": [
+        "Gamme de Shepard",
+        "Effet McGurk",
+        "Paradoxe du triton",
+        "Speech-to-song"
+       ],
+       "bonne": 1,
+       "explication": "Les lèvres vues modifient le son perçu."
+      },
+      {
+       "id": "question:code:c10:008",
+       "q": "Les cellules ciliées se trouvent dans…",
+       "choix": [
+        "le tympan",
+        "les osselets",
+        "la cochlée",
+        "le pavillon"
+       ],
+       "bonne": 2,
+       "explication": "Elles transforment le signal en électricité."
+      }
+     ],
+     "sources": [
+      {
+       "document": "CIS - Son - Essence et Sens du Son_S.SCHMITZ_2026-27.pdf",
+       "pages": "chapitre 2, pp. 25-44"
+      }
+     ]
+    },
+    {
+     "id": "c11",
+     "titre": "Son 3-4 — Manipulation sonore, design sonore et sound studies",
+     "duree": 50,
+     "resume": "## III. Manipulation sonore : capter l'attention, contrôler les émotions\n- **Harold Burris-Meyer** (1902-1984) : au théâtre dès les années 1930 (*Control*, 1930 : orchestre diffusé par haut-parleurs sans orchestre visible), il mesure les réactions aux **crescendos** et veut **contrôler les émotions** ; ses observations ne prouvent pas un tel contrôle.\n- Du théâtre à l'industrie et à la guerre (fil suivi par **Juliette Volcler**) : il dirige chez **Muzak**, musique fonctionnelle pour **stimuler la productivité**, influencer les comportements (**Stimulus Progression**) et orienter la consommation. Efficacité non démontrée partout, mais ancêtre des playlists de magasins.\n- Mémoriser en chantant (alphabet, ménestrels) ; une mélodie trop complexe gêne l'apprentissage.\n- **Son comme arme** : Mosquito, infrasons, « bombe sifflante » (peu efficace), sound systems « Battle noise », **Beach Jumpers**, leurres sonores (100 soldats qui sonnent comme 10 000), grenades **flash-bang** (170 dB), heavy metal à **Guantanamo**.\n\n## Le secteur marchand\n- **Marketing sensoriel** : une ambiance ne garantit ni durée de visite ni achat.\n- **Bobrie** (*Sonifier le marché*, 2017) : ==**sonorisation** = **ajouter** une bande-son (à une image, à un lieu) ; **sonification** = **concevoir les propriétés sonores** d'un objet pour lui donner du sens== (portière qui évoque la solidité, bouchon de champagne, **Cris de Paris**).\n- **Publicité**, 4 fonctions du son : **narrative**, **émotionnelle**, **attentionnelle**, **identitaire**. Exemples : OÜI FM (bips de censure, 2014), Midas (bruits de panne en musique, 2026), Cadbury « Gorilla » (2007), GAIA (le silence comme signe de souffrance, spot interdit, 2024).\n- **Identité sonore** (branding sonore) = l'ensemble des caractéristiques sonores d'une marque ; **sonal** = **logo sonore**, signature brève. Renault : sons du tableau de bord composés comme un instrument (Patrick Susini).\n\n## Design sonore\n- Prendre en compte la dimension sonore d'un objet pendant sa **conception** : produits, interfaces, environnements, cinéma (Walter Murch, Hans Zimmer). Louis Dandrel : La Villette, SNCF, Renault.\n- **Nicolas Misdariis** (2018) : création appliquée, interdisciplinaire (acoustique, ingénierie, psychologie), guidée par un **cahier des charges** → question politique : **qui fixe les objectifs** ?\n\n## IV. Sound studies\n- **Jonathan Sterne** (*Sonic Imaginations*, 2012) : étudier **le monde à travers les sons** ; les technologies ne sont pas neutres (le **disque** a fixé la durée des morceaux, le **mp3** supprime des informations).\n- **Tournant sonore** (Viktoria Tkaczyk) : prendre l'écoute au sérieux comme objet historique.\n- **R. Murray Schafer** : **soundscape** (paysage sonore) ; paysages **hi-fi** (sons discernables sur un faible bruit de fond) vs **lo-fi** (densité et masquages). Écologie sonore, mais qui décide qu'un paysage est dégradé ?\n- **Bernie Krause** : spectrogrammes de **Lincoln Meadow** avant (1988) et après (1989) une coupe « sélective » : écosystème appauvri. **Field recording**.\n- **Mémoire collective** : sons qui disparaissent (moulin à café, train à vapeur) ou restent (loups, cloches). Le bruit, d'abord symbole de **puissance** industrielle, devient signe d'**archaïsme** ; les voitures électriques doivent **ajouter** un son d'avertissement.\n- **Alain Corbin**, *Histoire du silence* ; **oreille morale** (Alexandre Vincent) : la bourgeoisie industrielle tolère le bruit des usines qui l'enrichissent mais se plaint des chanteurs de rue. Archives : **Alan Lomax** (question du point d'écoute).\n- **Brandon LaBelle**, *Acoustic Justice* : qui impose une ambiance ? qui peut être entendu ?\n",
+     "pointsCles": [
+      "Burris-Meyer : du théâtre à Muzak et au militaire, l'ambition de contrôler les émotions par le son.",
+      "Sonorisation (ajouter une bande-son) vs sonification (concevoir le son d'un objet pour lui donner du sens) : Bobrie.",
+      "Publicité : fonctions narrative, émotionnelle, attentionnelle, identitaire.",
+      "Sonal = logo sonore ; identité sonore = ensemble des sons d'une marque.",
+      "Schafer : soundscape, hi-fi vs lo-fi ; Krause : Lincoln Meadow.",
+      "Sterne : les technologies sonores ne sont pas neutres (disque, mp3)."
+     ],
+     "definitions": [
+      {
+       "terme": "Sonorisation",
+       "def": "Ajouter une bande-son à une image ou à un lieu (Bobrie)."
+      },
+      {
+       "terme": "Sonification",
+       "def": "Exploiter ou concevoir les propriétés sonores d'un objet pour lui donner une signification (Bobrie)."
+      },
+      {
+       "terme": "Sonal",
+       "def": "Logo sonore : signature acoustique brève et reconnaissable d'une marque."
+      },
+      {
+       "terme": "Identité sonore",
+       "def": "Ensemble des caractéristiques sonores récurrentes associées à une marque."
+      },
+      {
+       "terme": "Design sonore",
+       "def": "Prise en compte de la dimension sonore d'un objet, d'une interface ou d'un lieu pendant sa conception."
+      },
+      {
+       "terme": "Soundscape",
+       "def": "Paysage sonore : environnement considéré à partir de ses manifestations acoustiques (Schafer)."
+      },
+      {
+       "terme": "Muzak",
+       "def": "Entreprise de musique fonctionnelle (années 1930) pour les lieux de travail puis de commerce."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:code:c11:001",
+       "q": "Qui est Harold Burris-Meyer ?",
+       "r": "Ingénieur et homme de théâtre américain (1902-1984) qui, dès les années 1930, cherche à provoquer et mesurer les réactions du public par le son ; il passe ensuite par Muzak et le militaire."
+      },
+      {
+       "id": "card:code:c11:002",
+       "q": "Que montre la pièce Control (1930) ?",
+       "r": "Une musique orchestrale diffusée par haut-parleurs sans orchestre visible : le son fait exister un événement invisible."
+      },
+      {
+       "id": "card:code:c11:003",
+       "q": "Les objectifs de Muzak ?",
+       "r": "Stimuler la productivité, influencer les comportements (Stimulus Progression), orienter l'expérience des consommateurs."
+      },
+      {
+       "id": "card:code:c11:004",
+       "q": "Usages militaires du son cités ?",
+       "r": "Bombe sifflante, sound systems « Battle noise », Beach Jumpers, leurres sonores, grenades flash-bang (170 dB), heavy metal à Guantanamo."
+      },
+      {
+       "id": "card:code:c11:005",
+       "q": "Sonorisation vs sonification (Bobrie) ?",
+       "r": "Sonorisation : ajouter une bande-son à une image ou un lieu. Sonification : concevoir le son d'un objet pour lui donner du sens (portière solide)."
+      },
+      {
+       "id": "card:code:c11:006",
+       "q": "Les 4 fonctions du son dans une publicité ?",
+       "r": "Narrative, émotionnelle, attentionnelle, identitaire."
+      },
+      {
+       "id": "card:code:c11:007",
+       "q": "Le spot GAIA (2024) : quel procédé ?",
+       "r": "Le silence devient le signe de la souffrance d'un animal dont les cordes vocales sont sectionnées ; 7 secondes sur 30 de réduction du son."
+      },
+      {
+       "id": "card:code:c11:008",
+       "q": "Le spot OÜI FM (2014) ?",
+       "r": "Images floutées et bips de censure : le bip devient comique et transgressif ; le rock s'écoute à la radio."
+      },
+      {
+       "id": "card:code:c11:009",
+       "q": "Sonal vs identité sonore ?",
+       "r": "Sonal : logo sonore bref. Identité sonore : ensemble plus vaste des sons d'une marque."
+      },
+      {
+       "id": "card:code:c11:010",
+       "q": "Le design sonore selon Misdariis ?",
+       "r": "Création appliquée et interdisciplinaire (acoustique, ingénierie, psychologie), guidée par un cahier des charges : qui fixe les objectifs ?"
+      },
+      {
+       "id": "card:code:c11:011",
+       "q": "Que dit Jonathan Sterne ?",
+       "r": "Les sound studies étudient le monde à travers les sons ; les technologies sonores ne sont pas neutres (disque, mp3)."
+      },
+      {
+       "id": "card:code:c11:012",
+       "q": "Paysage hi-fi vs lo-fi (Schafer) ?",
+       "r": "Hi-fi : sons aisément discernables sur un faible bruit de fond. Lo-fi : densité et masquages compliquent l'identification."
+      },
+      {
+       "id": "card:code:c11:013",
+       "q": "Que montrent les enregistrements de Lincoln Meadow ?",
+       "r": "Avant (1988) et après (1989) une coupe « sélective », le spectrogramme révèle un écosystème très appauvri (Krause)."
+      },
+      {
+       "id": "card:code:c11:014",
+       "q": "Pourquoi les voitures électriques ajoutent-elles un son ?",
+       "r": "Trop silencieuses, elles doivent avertir les piétons à vitesse réduite."
+      },
+      {
+       "id": "card:code:c11:015",
+       "q": "L'oreille morale (Alexandre Vincent) ?",
+       "r": "Nos jugements sur les sons sont socialement construits : la bourgeoisie tolérait le bruit des usines mais se plaignait des chanteurs de rue."
+      },
+      {
+       "id": "card:code:c11:016",
+       "q": "Les questions de Brandon LaBelle (Acoustic Justice) ?",
+       "r": "Qui impose une ambiance ? Qui peut se soustraire à un signal ? Qui a la possibilité d'être entendu ?"
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:code:c11:001",
+       "q": "Concevoir le bruit de fermeture d'une portière pour évoquer la solidité, c'est…",
+       "choix": [
+        "de la sonorisation",
+        "de la sonification",
+        "un sonal",
+        "de l'acousmatique"
+       ],
+       "bonne": 1,
+       "explication": "Le son participe à la signification de l'objet (Bobrie)."
+      },
+      {
+       "id": "question:code:c11:002",
+       "q": "Diffuser une musique d'ambiance dans un magasin, c'est…",
+       "choix": [
+        "de la sonorisation",
+        "de la sonification",
+        "du field recording",
+        "de l'ergo-audition"
+       ],
+       "bonne": 0,
+       "explication": "Ajouter une bande-son à un lieu."
+      },
+      {
+       "id": "question:code:c11:003",
+       "q": "Un logo sonore s'appelle…",
+       "choix": [
+        "un sonal",
+        "un soundscape",
+        "un spectrogramme",
+        "un i-son"
+       ],
+       "bonne": 0,
+       "explication": "Élément ponctuel de l'identité sonore."
+      },
+      {
+       "id": "question:code:c11:004",
+       "q": "Qui a popularisé la notion de soundscape ?",
+       "choix": [
+        "Bernie Krause",
+        "R. Murray Schafer",
+        "Jonathan Sterne",
+        "Juliette Volcler"
+       ],
+       "bonne": 1,
+       "explication": "Paysages hi-fi et lo-fi."
+      },
+      {
+       "id": "question:code:c11:005",
+       "q": "L'entreprise de musique fonctionnelle liée à Burris-Meyer :",
+       "choix": [
+        "Muzak",
+        "Spotify",
+        "Duvel",
+        "Midas"
+       ],
+       "bonne": 0,
+       "explication": "Années 1930."
+      },
+      {
+       "id": "question:code:c11:006",
+       "q": "Selon Sterne, le format mp3…",
+       "choix": [
+        "est parfaitement neutre",
+        "supprime des informations sonores pour alléger les fichiers",
+        "a fixé la durée des morceaux",
+        "date du XIXe siècle"
+       ],
+       "bonne": 1,
+       "explication": "C'est le disque qui a fixé la durée des morceaux."
+      }
+     ],
+     "sources": [
+      {
+       "document": "CIS - Son - Essence et Sens du Son_S.SCHMITZ_2026-27.pdf",
+       "pages": "chapitres 3 et 4, pp. 45-58"
+      }
+     ]
+    },
+    {
+     "id": "c12",
+     "titre": "Image 1 — Le signe, le référent, l'iconicité et la schématisation",
+     "duree": 60,
+     "resume": "*Syllabus « Essence et sens de l'image » (M. Bries, 2026-27). Le cours propose les bases de l'analyse d'images et de la **sémiologie visuelle**. Le syllabus est « très condensé et partiel » : la prise de notes est indispensable.*\n\n## Le signe\n- « Un message est constitué par l'organisation complexe de plusieurs signes » (**Umberto Eco**). Une image peut se réduire à un seul signe (un **pictogramme**).\n- Les signes ne sont pas naturels : ils nous parlent parce que nous sommes **habitués à les décoder**. Un signe **intentionnel** suppose un **code commun** à l'émetteur et au destinataire (« le code est la condition nécessaire et suffisante du signe »). Signes **non intentionnels** : le ciel annonce la pluie.\n- **Sémiose** : le processus de communication par signes ; la **sémiotique** est la discipline qui l'étudie.\n\n## Le triangle du signe\n| Pôle | Définition |\n|---|---|\n| **Signifiant** | l'expression **perçue**, matérielle (un son, une lettre, une couleur, une forme…) |\n| **Signifié** | ce qui est exprimé, le **contenu** : une entité **psychique** |\n| **Référent** | l'**objet réel** (ou l'événement, le concept) auquel le signe renvoie |\n- **De Saussure (1916)** : le signe est une entité **à deux faces**, signifiant + signifié. Dans le cours, « signe » désigne la **trace visible (signifiant) chargée de sens**.\n\n## Le rapport au référent\n- Magritte, *La tentation de l'impossible* ; la photographie n'est pas toujours la trace la plus proche du réel (Lucien Hervé, photogrammes de Man Ray et Moholy-Nagy).\n- La photographie a **libéré la peinture** des codes naturalistes. Au début du XXe : *Les demoiselles d'Avignon* (Picasso, 1907), puis l'**art abstrait**, **absence totale de référent** : **Malévitch**, *Carré blanc sur fond blanc* (1915), le **suprématisme** ; le **constructivisme** au service de la révolution russe (obliques, montages). L'**expressionnisme** (Die Brücke 1905, Der Blaue Reiter 1909) prend ses distances avec le référent.\n\n## L'échelle d'iconicité (Abraham Moles)\n- L'**iconicité** = le **degré de ressemblance** d'une image avec son référent. Photo : iconicité **élevée** ; pictogramme : **faible** ; signe sans référent : **nulle**.\n- ==Le niveau d'iconicité est **inversement proportionnel** au taux de **schématisation**.== Une image peut mêler des figures d'iconicités différentes.\n- **Signe iconique** : ressemble à son référent. **Signe plastique** : lien avec le réel rompu, libre et **polysémique** (Kandinsky, Arp). **Symbole** : signification **codée, partagée, contextualisée**.\n- Attention à la confusion : **icone** (signe qui ressemble à ce qu'il désigne), **icône** religieuse, icône d'interface, icône d'une époque.\n- Sans code, la compréhension chute quand l'iconicité est nulle. La **prégnance** et la **lisibilité** augmentent avec la schématisation.\n\n## Le pictogramme\nSigne **très schématisé**, au sens **largement partagé** et **univoque**, pour une **lecture instantanée** (signalétique). Il s'appuie sur une ressemblance formelle (parfois une figure de rhétorique : la tente = **métonymie** du camping) ou sur un **symbole**.\n\n## Pourquoi schématiser ?\nLa schématisation (simplification des formes) **diminue l'iconicité** mais augmente l'efficacité. Elle rend le signe :\n| Avantage | Exemple / idée |\n|---|---|\n| + **prégnant** | structure simple, stable, bien distincte du fond |\n| + **lisible** | sans détails ni perspective, meilleure rétention |\n| + **générique** | l'idée « chien », toutes races confondues |\n| + **conceptuel** | lecture au second degré (avec une métaphore) |\n| **gomme les rapports d'échelle** | jeux visuels sans vraisemblance |\n| **lisse la nature des signes** | homogénéise les figures |\n| + **polysémique** | éperon, pignon, astérisque dans un même signe |\n| **rapproche l'image de la lettre** | logotypes, lettres « bâtons » |\n| facilite l'**animation vectorielle** | motion design |\n| rend le signe **codable** | information design, variables de Bertin |\n",
+     "pointsCles": [
+      "Triangle du signe : signifiant (perçu), signifié (contenu psychique), référent (objet réel).",
+      "De Saussure : le signe a deux faces (signifiant + signifié).",
+      "Un signe intentionnel exige un code commun.",
+      "Échelle d'iconicité (Moles) : degré de ressemblance au référent ; inversement proportionnel à la schématisation.",
+      "Signe iconique / signe plastique (polysémique) / symbole (codé, partagé).",
+      "La schématisation rend le signe plus prégnant, lisible, générique, codable… mais ne l'augmente PAS en iconicité."
+     ],
+     "definitions": [
+      {
+       "terme": "Sémiotique",
+       "def": "Discipline qui étudie la sémiose, le fonctionnement de la communication par signes."
+      },
+      {
+       "terme": "Signifiant",
+       "def": "Expression perçue comme entité physique (son, lettre, couleur, forme)."
+      },
+      {
+       "terme": "Signifié",
+       "def": "Ce qui est exprimé, le contenu : une entité psychique."
+      },
+      {
+       "terme": "Référent",
+       "def": "Objet réel (ou événement, concept) auquel le signe se réfère."
+      },
+      {
+       "terme": "Iconicité",
+       "def": "Degré de ressemblance d'une image avec son référent (échelle de Moles)."
+      },
+      {
+       "terme": "Schématisation",
+       "def": "Simplification des formes qui composent une figure."
+      },
+      {
+       "terme": "Signe plastique",
+       "def": "Signe dont le lien avec le référent est rompu : libre et polysémique."
+      },
+      {
+       "terme": "Pictogramme",
+       "def": "Signe très schématisé au sens partagé et univoque, pour une lecture instantanée."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:code:c12:001",
+       "q": "« Un message est constitué par l'organisation complexe de plusieurs signes » : de qui ?",
+       "r": "Umberto Eco."
+      },
+      {
+       "id": "card:code:c12:002",
+       "q": "Que faut-il pour qu'un signe intentionnel fonctionne ?",
+       "r": "Un code commun à l'émetteur et au destinataire : une série de règles qui attribue un sens au signe."
+      },
+      {
+       "id": "card:code:c12:003",
+       "q": "Signe intentionnel vs non intentionnel ?",
+       "r": "Intentionnel : créé par l'humain pour communiquer par convention. Non intentionnel : le ciel qui annonce la pluie, la nervosité perçue."
+      },
+      {
+       "id": "card:code:c12:004",
+       "q": "Qu'est-ce que la sémiose ? la sémiotique ?",
+       "r": "La sémiose est le processus de communication par signes ; la sémiotique est la discipline qui l'étudie."
+      },
+      {
+       "id": "card:code:c12:005",
+       "q": "Les 3 pôles du triangle du signe ?",
+       "r": "Le signifiant (ce qui est perçu), le signifié (le contenu, psychique), le référent (l'objet réel auquel il renvoie)."
+      },
+      {
+       "id": "card:code:c12:006",
+       "q": "Le signe selon de Saussure (1916) ?",
+       "r": "Une entité à deux faces composée d'un signifiant et d'un signifié."
+      },
+      {
+       "id": "card:code:c12:007",
+       "q": "Qu'appelle-t-on « signe » dans le cours ?",
+       "r": "La trace visible (le signifiant) chargée de sens, unique ou multiple."
+      },
+      {
+       "id": "card:code:c12:008",
+       "q": "Qu'a apporté la photographie à la peinture ?",
+       "r": "Elle a installé un doute image/réalité et libéré la peinture des codes naturalistes de la représentation."
+      },
+      {
+       "id": "card:code:c12:009",
+       "q": "Qu'est-ce qui caractérise l'art abstrait ?",
+       "r": "L'absence totale de référent : ne subsistent que composition, couleurs et formes (Malévitch, Carré blanc sur fond blanc, 1915)."
+      },
+      {
+       "id": "card:code:c12:010",
+       "q": "Qu'est-ce que le suprématisme ?",
+       "r": "Le mouvement de Malévitch : abstraction radicale, « création non figurative » (exposition 0.10, 1915)."
+      },
+      {
+       "id": "card:code:c12:011",
+       "q": "Qu'est-ce que l'échelle d'iconicité ?",
+       "r": "L'échelle d'Abraham Moles qui classe les figures selon leur degré de ressemblance au référent, du réaliste (photo) à l'abstrait."
+      },
+      {
+       "id": "card:code:c12:012",
+       "q": "Relation entre iconicité et schématisation ?",
+       "r": "Inversement proportionnelle : plus une figure est schématisée, plus son iconicité est faible."
+      },
+      {
+       "id": "card:code:c12:013",
+       "q": "Photo, pictogramme, signe abstrait : quelle iconicité ?",
+       "r": "Élevée, faible, nulle."
+      },
+      {
+       "id": "card:code:c12:014",
+       "q": "Signe iconique, signe plastique, symbole ?",
+       "r": "Iconique : ressemble au référent. Plastique : lien rompu, libre et polysémique. Symbole : signification codée, partagée et contextualisée."
+      },
+      {
+       "id": "card:code:c12:015",
+       "q": "Qu'est-ce qu'un pictogramme ?",
+       "r": "Un signe très schématisé, au sens largement partagé et univoque, permettant une lecture instantanée (signalétique)."
+      },
+      {
+       "id": "card:code:c12:016",
+       "q": "Pourquoi la tente évoque-t-elle le camping ?",
+       "r": "C'est une métonymie : une tente exprime toutes les tentes et évoque le concept « camping »."
+      },
+      {
+       "id": "card:code:c12:017",
+       "q": "Pourquoi schématiser ? (au moins 5 avantages)",
+       "r": "Le signe devient plus prégnant, plus lisible, plus générique, plus conceptuel, plus polysémique ; la schématisation gomme les rapports d'échelle, lisse la nature des signes, rapproche l'image de la lettre, facilite l'animation vectorielle, rend le signe codable."
+      },
+      {
+       "id": "card:code:c12:018",
+       "q": "La schématisation augmente-t-elle l'iconicité ?",
+       "r": "Non : elle la diminue (piège de la simulation d'examen)."
+      },
+      {
+       "id": "card:code:c12:019",
+       "q": "Que signifie « gommer les rapports d'échelle » ?",
+       "r": "Une fois schématisées, les figures ne répondent plus à la logique de taille, ce qui permet des jeux visuels sans vraisemblance."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:code:c12:001",
+       "q": "Parmi ces avantages de la schématisation, lequel est incorrect ?",
+       "choix": [
+        "Elle rend le signe plus prégnant",
+        "Elle augmente l'iconicité",
+        "Elle rapproche l'image de la lettre",
+        "Elle rend le signe plus générique"
+       ],
+       "bonne": 1,
+       "explication": "Correctif de la simulation : la schématisation diminue l'iconicité."
+      },
+      {
+       "id": "question:code:c12:002",
+       "q": "Le triangle du signe (de Saussure) relie le signifiant, le signifié et…",
+       "choix": [
+        "le symbole",
+        "le référent",
+        "le code",
+        "l'icône"
+       ],
+       "bonne": 1,
+       "explication": "Le référent est l'objet réel auquel le signe se réfère."
+      },
+      {
+       "id": "question:code:c12:003",
+       "q": "Le signifié est…",
+       "choix": [
+        "une entité physique perçue",
+        "le contenu, une entité psychique",
+        "l'objet réel",
+        "un code partagé"
+       ],
+       "bonne": 1,
+       "explication": "Le signifiant est l'entité physique perçue."
+      },
+      {
+       "id": "question:code:c12:004",
+       "q": "Une photographie réaliste a une iconicité…",
+       "choix": [
+        "nulle",
+        "faible",
+        "élevée",
+        "variable selon le format"
+       ],
+       "bonne": 2,
+       "explication": "Le pictogramme a une iconicité faible."
+      },
+      {
+       "id": "question:code:c12:005",
+       "q": "Qui a proposé l'échelle d'iconicité ?",
+       "choix": [
+        "Umberto Eco",
+        "Abraham Moles",
+        "Jacques Bertin",
+        "Roland Barthes"
+       ],
+       "bonne": 1,
+       "explication": "Sémiologue et linguiste, 1972."
+      },
+      {
+       "id": "question:code:c12:006",
+       "q": "Un signe libre et polysémique, sans lien avec un référent, est un signe…",
+       "choix": [
+        "iconique",
+        "plastique",
+        "symbolique",
+        "pictographique"
+       ],
+       "bonne": 1,
+       "explication": "Le signe libre des peintres (Kandinsky, Arp)."
+      }
+     ],
+     "sources": [
+      {
+       "document": "CIS - Image - SENS et ESSSENCE DE LIMAGE LOW Syllabus 2026-27 .pdf",
+       "pages": "chapitres « Le signe et son référent » et « Iconicité et schématisation », pp. 5-43"
+      },
+      {
+       "document": "CIS - Image - Essence et sens 02 le signe.pdf",
+       "pages": "slides (non transcrites)"
+      },
+      {
+       "document": "CIS - Image - ESSENCE et SENS IMAGE 05 iconicité et schématisation .pdf",
+       "pages": "slides (non transcrites)"
+      }
+     ]
+    },
+    {
+     "id": "c13",
+     "titre": "Image 2 — Le Bauhaus et les lois de la Gestalt",
+     "duree": 50,
+     "resume": "## Le Bauhaus (1919-1933)\n- Né en **1919 à Weimar** (fusion de l'école des arts appliqués, dirigée par le Belge **Henri Van de Velde**, et des Beaux-Arts), fondé par l'architecte **Walter Gropius** : « L'artiste n'est qu'un artisan inspiré ». ==Le **design** et le **graphic design** sont sans doute nés de cette expérience==, qui prend fin avec l'arrivée des **nazis** (« art dégénéré ») en **1933** ; les enseignants essaiment en Europe et aux USA.\n- **Dessau** (1925-26) : rapprochement avec l'**industrie**, « l'unité du beau et de l'utile » ; l'**architecture** est la discipline centrale ; dernier directeur **Mies van der Rohe** (Berlin, jusqu'en 1933). À Weimar, le **constructivisme** et **De Stijl** « secouent les esprits ».\n| Figure | À retenir |\n|---|---|\n| **Mies van der Rohe** | « Less is more », pavillon de Barcelone (1929) |\n| **Marcel Breuer** | de l'étudiant au designer : chaise Wassily B3 (1925-26) |\n| **Johannes Itten** | cours d'initiation, théorie des couleurs, départ en 1923 |\n| **Josef Albers** | *Interaction of colours* |\n| **Paul Klee** | « L'art ne décrit pas le visible, il rend visible » |\n| **Vassily Kandinsky** | *Du spirituel dans l'art* (1910-11), *Point et ligne sur un plan* (1926) |\n| **Oskar Schlemmer** | Ballet triadique, réduit l'iconicité des silhouettes |\n| **László Moholy-Nagy** | photogrammes, photomontages |\n| **Herbert Bayer** | graphisme publicitaire et typographie ; alphabet **universal** sans majuscule, lettre **bâton** |\n- C'est en lien avec l'Allemagne du Bauhaus que les recherches sur la perception aboutissent à la **théorie de la Gestalt**.\n\n## La théorie de la Gestalt (psychologie de la forme)\n==Elle ne cherche pas le **sens** des signes ni à juger l'esthétique : elle définit les lois qui organisent la **perception physique et objective** d'une image.== « Le tout est différent de la somme de ses parties » (Paul Guillaume).\n| Loi | Principe |\n|---|---|\n| **Distinction fond-forme** | isoler un sujet sur un fond (vase de Rubin) ; la communication privilégie un contraste fond-forme marqué |\n| **Familiarité** | des éléments se groupent s'ils forment une figure familière ; le **visage** domine |\n| **Le contour appartient à la figure** | le trait n'est pas perçu comme un signe quand il trace une forme |\n| **Prégnance** (loi dominante) | ==une figure est facilement identifiée si sa structure est **simple et stable**== ; formes élémentaires perçues en priorité |\n| **Similarité** | formes ou couleurs similaires forment un ensemble |\n| **Invariance** | une forme déformée, en perspective ou de taille variable reste perçue comme identique |\n| **Proximité** | des formes proches sont perçues comme un seul composant |\n| **Continuité et fermeture** | formes reliées par une logique ; une figure incomplète est fermée virtuellement (emblème du WWF) |\n| **Orientation** | même inclinaison = association |\n| **Trajectoire** | même trajectoire ou même axe = groupement |\n| **Symétrie** | les formes symétriques sont perçues comme une figure globale |\n| **Délimitation** | les formes dans une surface délimitée s'associent (les cadres) |\n- Les lois **se superposent** en permanence ; toutes les images ne s'y prêtent pas (l'*action painting* de Pollock). L'analyse demande une grille plus complète.\n",
+     "pointsCles": [
+      "Bauhaus : Weimar 1919 (Gropius), Dessau, fermé en 1933 ; naissance du design et du graphic design.",
+      "Herbert Bayer : typographie forte, alphabet universal, lettre bâton ; influences De Stijl et constructivisme au Bauhaus.",
+      "La Gestalt organise la perception, pas le sens.",
+      "Prégnance = loi dominante : structure simple et stable.",
+      "Lois : fond-forme, familiarité, contour, prégnance, similarité, invariance, proximité, continuité/fermeture, orientation, trajectoire, symétrie, délimitation."
+     ],
+     "definitions": [
+      {
+       "terme": "Gestalt",
+       "def": "Théorie de la forme : lois qui organisent la perception physique et objective d'une image."
+      },
+      {
+       "terme": "Prégnance",
+       "def": "Clarté et force avec lesquelles une structure visuelle s'impose ; une figure simple et stable est identifiée facilement."
+      },
+      {
+       "terme": "Invariance",
+       "def": "Une même forme déformée ou de taille variable est perçue comme identique."
+      },
+      {
+       "terme": "Continuité / fermeture",
+       "def": "Capacité à relier des formes par une logique et à fermer virtuellement une figure incomplète."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:code:c13:001",
+       "q": "Où et quand naît le Bauhaus ? Qui le fonde ?",
+       "r": "À Weimar en 1919, fondé par l'architecte Walter Gropius (fusion des arts appliqués et des Beaux-Arts)."
+      },
+      {
+       "id": "card:code:c13:002",
+       "q": "Pourquoi le Bauhaus ferme-t-il en 1933 ?",
+       "r": "Avec l'arrivée au pouvoir des nazis, qui chassent « l'art dégénéré »."
+      },
+      {
+       "id": "card:code:c13:003",
+       "q": "Qu'est-ce qui naît au Bauhaus selon le syllabus ?",
+       "r": "Sans doute le design et le graphic design (rencontre du concepteur et de l'outil de production)."
+      },
+      {
+       "id": "card:code:c13:004",
+       "q": "Quelle discipline est centrale au Bauhaus ?",
+       "r": "L'architecture (les directeurs sont tous architectes)."
+      },
+      {
+       "id": "card:code:c13:005",
+       "q": "Herbert Bayer : apport ?",
+       "r": "Enseignant en graphisme publicitaire et typographie ; typographie forte et ultra lisible, alphabet universal sans majuscule, lettre bâton."
+      },
+      {
+       "id": "card:code:c13:006",
+       "q": "Quels mouvements secouent le Bauhaus de Weimar ?",
+       "r": "Le constructivisme et De Stijl (Mondrian, Van Doesburg, Rietveld)."
+      },
+      {
+       "id": "card:code:c13:007",
+       "q": "Kandinsky : deux livres ?",
+       "r": "Du spirituel dans l'art (1910-11) et Point et ligne sur un plan (1926)."
+      },
+      {
+       "id": "card:code:c13:008",
+       "q": "« L'art ne décrit pas le visible, il rend visible » : de qui ?",
+       "r": "Paul Klee."
+      },
+      {
+       "id": "card:code:c13:009",
+       "q": "Que cherche la théorie de la Gestalt ?",
+       "r": "Les lois qui organisent la perception physique et objective d'une image, sans définir le sens ni juger l'esthétique."
+      },
+      {
+       "id": "card:code:c13:010",
+       "q": "Loi fond-forme ?",
+       "r": "Capacité d'isoler un sujet sur un fond (vase de Rubin) ; l'image de communication privilégie un contraste fond-forme marqué."
+      },
+      {
+       "id": "card:code:c13:011",
+       "q": "Loi de familiarité ?",
+       "r": "Des éléments se groupent plus facilement s'ils forment une figure familière ; le visage est souvent la figure dominante."
+      },
+      {
+       "id": "card:code:c13:012",
+       "q": "Loi de prégnance ?",
+       "r": "La loi dominante : une figure est facilement identifiée si sa structure est simple et stable ; les formes élémentaires sont perçues en priorité."
+      },
+      {
+       "id": "card:code:c13:013",
+       "q": "Similarité vs invariance ?",
+       "r": "Similarité : formes ou couleurs semblables forment un ensemble. Invariance : une forme déformée ou de taille variable est perçue comme identique."
+      },
+      {
+       "id": "card:code:c13:014",
+       "q": "Loi de proximité ?",
+       "r": "Des formes proches tendent à être perçues comme un seul composant."
+      },
+      {
+       "id": "card:code:c13:015",
+       "q": "Continuité et fermeture ?",
+       "r": "Des formes voisines liées par une logique se groupent ; une figure incomplète est fermée virtuellement (emblème du WWF)."
+      },
+      {
+       "id": "card:code:c13:016",
+       "q": "Orientation, trajectoire, symétrie, délimitation ?",
+       "r": "Même inclinaison, même trajectoire ou axe, symétrie, surface délimitée : autant de raisons de percevoir des formes groupées."
+      },
+      {
+       "id": "card:code:c13:017",
+       "q": "Les lois de la Gestalt suffisent-elles à analyser une image ?",
+       "r": "Non : elles se superposent et l'analyse demande une grille plus complète (composition, iconicité, texte, rhétorique, contexte)."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:code:c13:001",
+       "q": "« Une figure est facilement identifiée si sa structure est simple et stable » : quelle loi ?",
+       "choix": [
+        "Familiarité",
+        "Invariance",
+        "Simplification",
+        "Prégnance"
+       ],
+       "bonne": 3,
+       "explication": "Correctif de la simulation : loi de la prégnance."
+      },
+      {
+       "id": "question:code:c13:002",
+       "q": "Le projet d'Herbert Bayer au Bauhaus (simulation d'examen) est marqué par l'influence…",
+       "choix": [
+        "de De Stijl",
+        "de l'expressionnisme",
+        "du cubisme",
+        "du futurisme"
+       ],
+       "bonne": 0,
+       "explication": "Réponse du correctif de la simulation."
+      },
+      {
+       "id": "question:code:c13:003",
+       "q": "L'emblème du WWF, lu comme un tout malgré ses parties manquantes, illustre la loi de…",
+       "choix": [
+        "proximité",
+        "continuité et fermeture",
+        "orientation",
+        "délimitation"
+       ],
+       "bonne": 1,
+       "explication": "La figure est fermée virtuellement."
+      },
+      {
+       "id": "question:code:c13:004",
+       "q": "Une forme en perspective reste perçue comme identique : loi…",
+       "choix": [
+        "d'invariance",
+        "de symétrie",
+        "de trajectoire",
+        "de familiarité"
+       ],
+       "bonne": 0,
+       "explication": "L'œil gomme les différences."
+      },
+      {
+       "id": "question:code:c13:005",
+       "q": "La Gestalt cherche à…",
+       "choix": [
+        "définir le sens des signes",
+        "juger l'esthétique",
+        "organiser la perception objective",
+        "classer les figures de rhétorique"
+       ],
+       "bonne": 2,
+       "explication": "Elle ne s'occupe pas du sens."
+      },
+      {
+       "id": "question:code:c13:006",
+       "q": "Le Bauhaus a été fondé à…",
+       "choix": [
+        "Dessau en 1925",
+        "Weimar en 1919",
+        "Berlin en 1933",
+        "Vienne en 1903"
+       ],
+       "bonne": 1,
+       "explication": "Puis Dessau, puis Berlin."
+      }
+     ],
+     "sources": [
+      {
+       "document": "CIS - Image - SENS et ESSSENCE DE LIMAGE LOW Syllabus 2026-27 .pdf",
+       "pages": "chapitres « Le Bauhaus » et « Les lois de la Gestalt », pp. 44-76"
+      },
+      {
+       "document": "CIS - Image - Essence et sens 06 Bauhaus.pdf",
+       "pages": "slides (non transcrites)"
+      },
+      {
+       "document": "CIS - Image - Sens et Essence 07 Gestalt .pdf",
+       "pages": "slides (non transcrites)"
+      }
+     ]
+    },
+    {
+     "id": "c14",
+     "titre": "Image 3 — Composition, dénotation/connotation, mots et images, marque",
+     "duree": 60,
+     "resume": "## La composition\n- **Formats** : carré, **paysage**, **portrait** (plus rares : circulaire, oblong). Le choix du format induit des **lignes de force** et un **sens de lecture**. Le format Abribus se rapproche du **nombre d'or**.\n- **Cadrages** : gros plan, plan en buste, plan moyen (italien), plan en pied, plan large. « Le cadre c'est le champ » (Depardon). La photo et le cinéma ont bouleversé les cadrages.\n- **Cadre dans le cadre** : ==la **mise en abyme** du cadre (l'image dans l'image)==, une lecture en deux temps (Magritte, *La condition humaine*).\n| Composition | Effet |\n|---|---|\n| **Centrée** | sujet au milieu ; convient aux icônes et pictogrammes |\n| **En miroir** | symétrie, stabilité, lecture posée |\n| **Décentrée** | déséquilibre ; proportion **1/3-2/3** souvent utilisée |\n| **Lignes de force** droites | vue frontale, plan orthonormé |\n| **Diagonales** | perspective, points de fuite, dynamisme |\n| **En croix** | capte le regard (points de force) |\n| **Cercles et spirales** | baroque, vitesse (futurisme), nombre d'or |\n- Le **regard** et le **visage** structurent fortement la composition ; les regards guident la lecture.\n\n## Dénotation et connotation\n- **Dénotation** : le **sens littéral**, la description de la chose vue (premier degré).\n- **Connotation** : les sens **ajoutés** (second degré) : « évoque, suggère, symbolise… ». ==La communication visuelle ne fonctionne qu'avec des images **hautement connotées**== ; la connotation n'est jamais fixée (contexte, médium, lecteur). Les mots aussi : voiture, caisse, tacot, bolide.\n- Le **texte connote l'image** et l'image connote le texte (couvertures d'un même roman selon les pays).\n\n## Les mots et les images\n- Deux signes de natures différentes pour un même référent ; Magritte (*La trahison des images*, 1929 : « Ceci n'est pas une pipe ») : la représentation n'est pas la chose. « Les mots sont de la même substance que les images. »\n| Interaction texte-image | Principe |\n|---|---|\n| **Redondance** | texte et image ont la **même signification** (risque de **pléonasme**, parfois nécessaire) |\n| **Complémentarité** | ils se **complètent et se connotent** : le cas le plus courant |\n| **Discordance** | sens **opposés** ; délicat, mais créatif (surréalisme, « rencontre fortuite ») |\n- **Glissement de sens** : le titre agit comme un **doigt pointé** sur une partie de l'image (« le rapport entre ce que nous voyons et ce que nous savons n'est jamais fixé », John Berger). La lettre est aussi une image.\n\n## Le logotype et la marque\n| Terme | Définition |\n|---|---|\n| **Logotype** | le **nom typographié** d'une marque (pas l'ensemble de l'identité) |\n| **Image de marque** | logotype + **signe** + **slogan** (tagline), dans une charte graphique |\n| **Sigle** | suite d'initiales |\n| **Monogramme** | première lettre d'une marque |\n| **Branding** | ensemble des éléments de communication d'une marque |\n| **Signe** (branding) | figure associée à la marque ou qui la remplace |\n| **Emblème** | figure ou couleur **représentant, incarnant** une marque, un pays, une équipe |\n| **Symbole** | signe qui évoque **par convention** un concept difficile à représenter |\n| **Pictogramme**, **icône**, **émoticône**, **idéogramme** | signes schématisés de communication |\n- L'**image d'une marque** (valeurs, impressions, expérience vécue) dépasse largement l'image de marque : exemple de l'**ONU** (bleu des casques, véhicules blancs).\n",
+     "pointsCles": [
+      "Formats, cadrages, compositions centrée / miroir / décentrée (1/3-2/3) / diagonales / croix / spirale.",
+      "Cadre dans le cadre = mise en abyme.",
+      "Dénotation = sens littéral ; connotation = sens ajouté, jamais fixé.",
+      "Texte-image : redondance, complémentarité (le plus courant), discordance.",
+      "Logotype = nom typographié ; emblème = figure qui incarne une marque (le crocodile Lacoste)."
+     ],
+     "definitions": [
+      {
+       "terme": "Dénotation",
+       "def": "Sens littéral d'une image : la représentation descriptive de la chose vue."
+      },
+      {
+       "terme": "Connotation",
+       "def": "Ensemble des sens qui s'ajoutent au sens littéral ; dépend du contexte et du lecteur."
+      },
+      {
+       "terme": "Mise en abyme",
+       "def": "Image dans l'image ; l'effet de cadre dans le cadre."
+      },
+      {
+       "terme": "Redondance",
+       "def": "Texte et image dispensent le même message."
+      },
+      {
+       "terme": "Complémentarité",
+       "def": "Texte et image se complètent et se connotent mutuellement."
+      },
+      {
+       "terme": "Discordance",
+       "def": "Texte et image ont des sens discordants, voire opposés."
+      },
+      {
+       "terme": "Logotype",
+       "def": "Nom typographié d'une marque, d'une société ou d'un produit."
+      },
+      {
+       "terme": "Emblème",
+       "def": "Figure ou couleur représentant, incarnant une marque, un pays, une ville, une équipe."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:code:c14:001",
+       "q": "Les 3 grandes familles de formats ?",
+       "r": "Carré, paysage, portrait (plus rarement circulaire, oblong…)."
+      },
+      {
+       "id": "card:code:c14:002",
+       "q": "Pourquoi le choix du format est-il essentiel ?",
+       "r": "Il induit des lignes de force dans la composition et un sens de lecture."
+      },
+      {
+       "id": "card:code:c14:003",
+       "q": "Les cadrages du syllabus ?",
+       "r": "Gros plan, plan en buste, plan moyen (italien), plan en pied, plan large."
+      },
+      {
+       "id": "card:code:c14:004",
+       "q": "Comment nomme-t-on l'effet de cadre dans le cadre ?",
+       "r": "Une mise en abyme (l'image dans l'image)."
+      },
+      {
+       "id": "card:code:c14:005",
+       "q": "Composition centrée, en miroir, décentrée ?",
+       "r": "Centrée : sujet au milieu (icônes, pictos). Miroir : symétrie reposante. Décentrée : déséquilibre, souvent en 1/3-2/3."
+      },
+      {
+       "id": "card:code:c14:006",
+       "q": "Que provoquent les diagonales ? la croix ?",
+       "r": "Diagonales : perspective et points de fuite, dynamisme. Croix : capte le regard (points de force)."
+      },
+      {
+       "id": "card:code:c14:007",
+       "q": "Pourquoi le visage et le regard comptent-ils dans une composition ?",
+       "r": "Le visage supplante toutes les formes familières ; les regards structurent la lecture de l'image."
+      },
+      {
+       "id": "card:code:c14:008",
+       "q": "Dénotation vs connotation ?",
+       "r": "Dénotation : sens littéral, premier degré. Connotation : sens ajouté, second degré, jamais fixé."
+      },
+      {
+       "id": "card:code:c14:009",
+       "q": "De quoi dépend la connotation ?",
+       "r": "Du contexte, du médium, du lecteur (références, âge, sensibilité, expériences)."
+      },
+      {
+       "id": "card:code:c14:010",
+       "q": "Que montre « Ceci n'est pas une pipe » ?",
+       "r": "Magritte (La trahison des images, 1929) : l'image n'est pas la chose mais l'évocation de la chose."
+      },
+      {
+       "id": "card:code:c14:011",
+       "q": "Les 3 interactions texte-image ?",
+       "r": "La redondance (même message), la complémentarité (le cas le plus courant), la discordance (sens opposés)."
+      },
+      {
+       "id": "card:code:c14:012",
+       "q": "Risque de la redondance ?",
+       "r": "Le pléonasme (dire deux fois la même chose) ; elle est parfois nécessaire pour appuyer l'information."
+      },
+      {
+       "id": "card:code:c14:013",
+       "q": "Qu'est-ce qu'un glissement de sens ?",
+       "r": "Le texte modifie le sens de l'image : le titre agit comme un doigt pointé sur une partie de l'image."
+      },
+      {
+       "id": "card:code:c14:014",
+       "q": "Logotype vs image de marque ?",
+       "r": "Logotype : seulement le nom typographié. Image de marque : logotype + signe + slogan, dans une charte graphique."
+      },
+      {
+       "id": "card:code:c14:015",
+       "q": "Sigle, monogramme, branding ?",
+       "r": "Sigle : suite d'initiales. Monogramme : première lettre d'une marque. Branding : ensemble des éléments de communication d'une marque."
+      },
+      {
+       "id": "card:code:c14:016",
+       "q": "Emblème vs symbole ?",
+       "r": "Emblème : figure ou couleur qui incarne une marque, un pays, une équipe. Symbole : signe qui évoque par convention un concept difficile à représenter."
+      },
+      {
+       "id": "card:code:c14:017",
+       "q": "Le crocodile Lacoste est précisément…",
+       "r": "Un emblème (correctif de la simulation)."
+      },
+      {
+       "id": "card:code:c14:018",
+       "q": "Image de marque vs image d'une marque ?",
+       "r": "L'image d'une marque est l'ensemble des images, valeurs et impressions évoquées par la marque (ex. l'ONU) ; le branding y joue un rôle mineur."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:code:c14:001",
+       "q": "L'effet de cadre dans le cadre d'une pochette de 33 tours s'appelle…",
+       "choix": [
+        "une mise en évidence",
+        "une mise en abyme",
+        "une mise en perspective",
+        "une mise en scène"
+       ],
+       "bonne": 1,
+       "explication": "Correctif de la simulation d'examen."
+      },
+      {
+       "id": "question:code:c14:002",
+       "q": "La figure du crocodile Lacoste se nomme précisément…",
+       "choix": [
+        "un logo",
+        "un picto",
+        "un symbole",
+        "un emblème"
+       ],
+       "bonne": 3,
+       "explication": "Correctif de la simulation d'examen."
+      },
+      {
+       "id": "question:code:c14:003",
+       "q": "Le cas d'interaction texte-image le plus courant en communication :",
+       "choix": [
+        "la redondance",
+        "la complémentarité",
+        "la discordance",
+        "le pléonasme"
+       ],
+       "bonne": 1,
+       "explication": "Les informations se complètent et se connotent."
+      },
+      {
+       "id": "question:code:c14:004",
+       "q": "Le sens littéral d'une image est…",
+       "choix": [
+        "la connotation",
+        "la dénotation",
+        "la polysémie",
+        "le glissement de sens"
+       ],
+       "bonne": 1,
+       "explication": "Premier degré."
+      },
+      {
+       "id": "question:code:c14:005",
+       "q": "Le logotype désigne…",
+       "choix": [
+        "toute l'identité visuelle",
+        "le nom typographié de la marque",
+        "le signe graphique seul",
+        "le slogan"
+       ],
+       "bonne": 1,
+       "explication": "On l'emploie trop souvent pour l'ensemble de l'image de marque."
+      },
+      {
+       "id": "question:code:c14:006",
+       "q": "Une proportion souvent utilisée pour décentrer un sujet :",
+       "choix": [
+        "1/2-1/2",
+        "1/3-2/3",
+        "1/10-9/10",
+        "aucune"
+       ],
+       "bonne": 1,
+       "explication": "Aussi 1/4, 1/5, 1/6…"
+      }
+     ],
+     "sources": [
+      {
+       "document": "CIS - Image - SENS et ESSSENCE DE LIMAGE LOW Syllabus 2026-27 .pdf",
+       "pages": "chapitres « Composition », « Dénotation et connotation », « Les mots et les images », pp. 77-119"
+      },
+      {
+       "document": "CIS - Image - Sens et Essence 08 composition NEW.pdf",
+       "pages": "slides (non transcrites)"
+      },
+      {
+       "document": "CIS - Image - Sens et Essence 09 mots et images NEW.pdf",
+       "pages": "slides (non transcrites)"
+      }
+     ]
+    },
+    {
+     "id": "c15",
+     "titre": "Image 4 — Les figures de rhétorique",
+     "duree": 60,
+     "resume": "*« Les publicitaires ont réinventé la rhétorique au XXe siècle » (Jacques Durand). La **rhétorique** (du grec rhêtôr, orateur) est l'**art de persuader**, de convaincre par le discours ; ses figures s'appliquent aux mots et aux images. La liste n'est pas exhaustive.*\n\n| Figure | Définition | Exemples du syllabus |\n|---|---|---|\n| **Allégorie** | représentation **indirecte** : une image (personne, objet, action) comme signe d'une idée abstraite ; souvent une **personnification**, fondée sur une **convention** et des **symboles** | Allégorie de la justice (Solimena) ; les quatre saisons (Manfredi) ; la **vanité** (simulation d'examen) |\n| **Symbole** | représentation **indirecte et partagée** d'une idée difficile à représenter | le lys (pureté de Marie), la balance (justice), le serpent (péché) ; le cheval cabré Ferrari devient **emblème** |\n| **Personnification** | évoquer un objet ou une idée sous les traits d'un **être humain** (anthropomorphisme) | violoncelle sous la pluie (Doisneau), écouteur Sony |\n| **Métaphore** | associer deux univers de **champs sémantiques différents** (analogie, substitution) | « déclarer sa flamme » ; code-barres = troncs d'arbre |\n| **Analogie (formelle)** | **ressemblance de forme** entre deux choses ; ==la figure favorite de l'art director== | ailes et nageoire (Bleasdale) ; CUBA = instrument |\n| **Métonymie** | remplacer un terme par un autre **proche** : cause, **possession**, **effet**, **fonction**, partie… | les seules chaussures suggèrent la femme ; l'homme rouge comme le vin (métonymie d'**effet**) |\n| **Synecdoque** | métonymie : **la partie pour le tout** (ou l'inverse) | 4 roues Dunlop = la voiture ; une feuille géante = l'arbre (Magritte) |\n| **Hyperbole** | **exagérer** : amplification, échelle, théâtralisation | campagnes de pub, valorisation d'un produit |\n| **Litote** | **dire moins pour suggérer davantage** (l'opposé de l'hyperbole) | campagne VW Coccinelle d'Ogilvy, minimalisme |\n| **Paradoxe** | image ou formule qui paraît **illogique, contradictoire** ; intrigue | tire-bouchon sur une bouteille Evian |\n| **Oxymore** | variété de paradoxe : **deux réalités contradictoires** liées | « c'est grand d'être petit » (VW Up) ; plume et lame (Right to Write) |\n| **Répétition** | répéter structures ou slogan : identification et rétention | Absolut Vodka, Dubonnet (Cassandre) |\n| **Comparaison** | « c'est comme » : deux réalités associées mais distinctes | 4x4 = rhinocéros |\n| **Métamorphose** | transformation d'un état à un autre (proche de l'**hybridation**) | Magritte, *Le modèle rouge* |\n| **Mystification** | **trompe-l'œil** par analogie formelle : crée une **confusion** | affiches Dubonnet confondues avec des passants (Kertész) |\n\n## Conclusion du chapitre\n==Les images de communication utilisent **plusieurs figures à la fois** : elles **se superposent** en permanence et renforcent le discours de la marque.== Ex. IKEA : une **hyperbole** (fraise géante), une **analogie formelle** (la langue comme le fruit) et une **métonymie d'effet** (un goût si fort).\n\n## Exemples de Noël (slides « 11 exemples »)\nNoël superpose des symboles d'origines différentes (solstice d'hiver, saint Nicolas, sapin nordique, Père Noël rouge par Coca-Cola). ==Surexploitées, ces images deviennent des **clichés** à éviter ; **détournées**, elles font sourire grâce surtout aux **analogies formelles**.== Exemples corrigés : sapin + analogie formelle + métaphore (le goût de Noël comparé au café) ; Père Noël = **symbole et personnification** ; la seule barbe = **métonymie de possession** ; KitKat fait disparaître le Père Noël = **métonymie d'effet** ; croix de cimetière et support de sapin = **mystification**, sapin couché comme un cadavre (anthropomorphisme, métonymie de conséquence).\n",
+     "pointsCles": [
+      "Rhétorique = art de persuader ; ses figures valent pour les mots et les images.",
+      "Analogie formelle = la figure préférée de l'art director.",
+      "Métonymies : possession, effet/conséquence, fonction, partie pour le tout (synecdoque).",
+      "Hyperbole (exagérer) vs litote (dire moins pour suggérer plus).",
+      "Paradoxe / oxymore ; mystification = trompe-l'œil par analogie formelle.",
+      "Les figures se superposent toujours dans une image de communication."
+     ],
+     "definitions": [
+      {
+       "terme": "Allégorie",
+       "def": "Représentation indirecte d'une idée abstraite par une image, souvent personnifiée et symbolique."
+      },
+      {
+       "terme": "Vanité",
+       "def": "Type précis de représentation allégorique (réponse du correctif de la simulation d'examen)."
+      },
+      {
+       "terme": "Métaphore",
+       "def": "Association de deux univers de champs sémantiques différents."
+      },
+      {
+       "terme": "Analogie formelle",
+       "def": "Ressemblance de forme entre deux choses associées."
+      },
+      {
+       "terme": "Métonymie",
+       "def": "Remplacement d'un terme par un autre qui lui est logiquement proche (cause, possession, effet, partie…)."
+      },
+      {
+       "terme": "Synecdoque",
+       "def": "Métonymie qui prend la partie pour le tout (ou l'inverse)."
+      },
+      {
+       "terme": "Litote",
+       "def": "Figure d'atténuation : dire moins pour suggérer davantage."
+      },
+      {
+       "terme": "Oxymore",
+       "def": "Alliance de deux réalités contradictoires dans un seul énoncé ou une seule image."
+      },
+      {
+       "terme": "Mystification",
+       "def": "Trompe-l'œil fondé sur une analogie formelle, qui crée une confusion."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:code:c15:001",
+       "q": "Qu'est-ce que la rhétorique ?",
+       "r": "L'art de persuader, de convaincre par le discours (rhêtôr = orateur) ; ses figures s'appliquent aux mots et aux images."
+      },
+      {
+       "id": "card:code:c15:002",
+       "q": "« Les publicitaires ont réinventé la rhétorique » : de qui ?",
+       "r": "Jacques Durand, sémiologue."
+      },
+      {
+       "id": "card:code:c15:003",
+       "q": "Qu'est-ce qu'une allégorie ?",
+       "r": "Une représentation indirecte qui emploie une image comme signe d'une idée abstraite, souvent sous forme de personnification et avec des symboles (la balance pour la justice)."
+      },
+      {
+       "id": "card:code:c15:004",
+       "q": "Simulation d'examen : comment se nomme très précisément le type de représentation allégorique demandé ?",
+       "r": "Une vanité (correctif)."
+      },
+      {
+       "id": "card:code:c15:005",
+       "q": "Symbole vs pictogramme ?",
+       "r": "Le symbole est une représentation indirecte et partagée d'une idée ; le pictogramme est une représentation schématique d'une réalité tangible, ce n'est pas un symbole."
+      },
+      {
+       "id": "card:code:c15:006",
+       "q": "Personnification ?",
+       "r": "Évoquer un objet ou une idée sous les traits d'un être humain (les produits qui parlent)."
+      },
+      {
+       "id": "card:code:c15:007",
+       "q": "Métaphore vs comparaison ?",
+       "r": "Métaphore : association de deux univers par analogie ou substitution. Comparaison : « c'est comme », deux réalités associées mais distinctes."
+      },
+      {
+       "id": "card:code:c15:008",
+       "q": "Analogie formelle ?",
+       "r": "Une ressemblance de forme entre deux choses ; la figure favorite de l'art director et du graphiste."
+      },
+      {
+       "id": "card:code:c15:009",
+       "q": "Les types de métonymie du syllabus ?",
+       "r": "Une partie pour le tout, la possession, l'effet ou la causalité, la fonction."
+      },
+      {
+       "id": "card:code:c15:010",
+       "q": "L'homme devient rouge comme le vin qu'il boit : quelle figure ?",
+       "r": "Une métonymie d'effet (avec une hyperbole de la bouteille)."
+      },
+      {
+       "id": "card:code:c15:011",
+       "q": "Synecdoque ?",
+       "r": "Une métonymie qui prend la partie pour le tout (les 4 roues Dunlop évoquent la voiture) ou l'inverse."
+      },
+      {
+       "id": "card:code:c15:012",
+       "q": "Hyperbole vs litote ?",
+       "r": "Hyperbole : exagérer. Litote : dire moins pour suggérer davantage (VW Coccinelle d'Ogilvy)."
+      },
+      {
+       "id": "card:code:c15:013",
+       "q": "Paradoxe vs oxymore ?",
+       "r": "Paradoxe : formulation ou image qui paraît illogique. Oxymore : variété de paradoxe liant deux réalités contradictoires (« c'est grand d'être petit »)."
+      },
+      {
+       "id": "card:code:c15:014",
+       "q": "Répétition : intérêt en communication ?",
+       "r": "Identification de la marque, rétention, connivence avec le public (Absolut Vodka) ; dans une accumulation, elle fait ressortir la différence."
+      },
+      {
+       "id": "card:code:c15:015",
+       "q": "Métamorphose ?",
+       "r": "La transformation d'un état à un autre, appuyée sur la métaphore ou l'analogie formelle ; proche de l'hybridation."
+      },
+      {
+       "id": "card:code:c15:016",
+       "q": "Mystification ?",
+       "r": "Un trompe-l'œil qui s'appuie sur une analogie formelle pour créer une confusion chez le lecteur."
+      },
+      {
+       "id": "card:code:c15:017",
+       "q": "Quelle figure n'en est pas une (piège IKEA de la simulation) ?",
+       "r": "La « justification »."
+      },
+      {
+       "id": "card:code:c15:018",
+       "q": "Pourquoi éviter les symboles de Noël tels quels ?",
+       "r": "Surexploités, ils deviennent des clichés ; détournés (surtout par analogie formelle), ils font sourire et questionnent."
+      },
+      {
+       "id": "card:code:c15:019",
+       "q": "Les figures sont-elles isolées dans une publicité ?",
+       "r": "Non : elles se superposent en permanence (ex. IKEA : hyperbole + analogie formelle + métonymie d'effet)."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:code:c15:001",
+       "q": "Quelle figure de rhétorique est « injustement convoquée » pour la publicité IKEA de la simulation ?",
+       "choix": [
+        "Analogie formelle",
+        "Hyperbole",
+        "Mystification",
+        "Justification"
+       ],
+       "bonne": 3,
+       "explication": "La justification n'est pas une figure du cours (correctif)."
+      },
+      {
+       "id": "question:code:c15:002",
+       "q": "Quelle figure n'était pas présente dans l'affiche vintage de la simulation ?",
+       "choix": [
+        "Analogie formelle",
+        "Hyperbole",
+        "Oxymore",
+        "Métaphore"
+       ],
+       "bonne": 2,
+       "explication": "Correctif : l'oxymore."
+      },
+      {
+       "id": "question:code:c15:003",
+       "q": "Dire moins pour suggérer davantage :",
+       "choix": [
+        "hyperbole",
+        "litote",
+        "oxymore",
+        "métonymie"
+       ],
+       "bonne": 1,
+       "explication": "C'est l'opposé de l'hyperbole."
+      },
+      {
+       "id": "question:code:c15:004",
+       "q": "Les seules chaussures suggèrent la présence de la femme absente :",
+       "choix": [
+        "métaphore",
+        "métonymie",
+        "hyperbole",
+        "comparaison"
+       ],
+       "bonne": 1,
+       "explication": "Une partie (un objet possédé) pour le tout."
+      },
+      {
+       "id": "question:code:c15:005",
+       "q": "« C'est grand d'être petit » (VW Up) est…",
+       "choix": [
+        "une litote",
+        "un oxymore",
+        "une allégorie",
+        "une synecdoque"
+       ],
+       "bonne": 1,
+       "explication": "Deux réalités contradictoires liées."
+      },
+      {
+       "id": "question:code:c15:006",
+       "q": "La figure favorite de l'art director selon le syllabus :",
+       "choix": [
+        "la métaphore",
+        "l'analogie formelle",
+        "la répétition",
+        "l'allégorie"
+       ],
+       "bonne": 1,
+       "explication": "Une entrée efficace dans l'image."
+      },
+      {
+       "id": "question:code:c15:007",
+       "q": "Un trompe-l'œil fondé sur une ressemblance de forme qui crée une confusion :",
+       "choix": [
+        "mystification",
+        "métamorphose",
+        "paradoxe",
+        "personnification"
+       ],
+       "bonne": 0,
+       "explication": "Ex. les affiches Dubonnet confondues avec des passants."
+      },
+      {
+       "id": "question:code:c15:008",
+       "q": "Une seule feuille géante figure l'arbre entier (Magritte) :",
+       "choix": [
+        "synecdoque",
+        "litote",
+        "répétition",
+        "oxymore"
+       ],
+       "bonne": 0,
+       "explication": "La partie pour le tout, couplée à une analogie formelle."
+      }
+     ],
+     "sources": [
+      {
+       "document": "CIS - Image - SENS et ESSSENCE DE LIMAGE LOW Syllabus 2026-27 .pdf",
+       "pages": "chapitre « Les figures de rhétorique », pp. 120-141"
+      },
+      {
+       "document": "CIS - Image - ESSENCE et SENS IMAGE 11 figures de rhétorique 26-27.pdf",
+       "pages": "slides (non transcrites)"
+      },
+      {
+       "document": "CIS - Image - Sens et Essence 11 exemples Rhetorique christmas OK.pdf",
+       "pages": "document complet"
+      }
+     ]
+    },
+    {
+     "id": "c16",
+     "titre": "Image 5 — Lecture, croix d'analyse, variables visuelles, couleur et graphique",
+     "duree": 60,
+     "resume": "## Lecture et hiérarchie\n- La lecture d'une image est une **suite d'enchaînements** : la **hiérarchie** organise les étapes. Le **sens de lecture** suit souvent celui du texte : **haut → bas, gauche → droite** (la signature de la marque souvent **en bas à droite** ; lecture en **Z**). La BD l'exploite (Hergé).\n- **Eye tracking** : suivre le trajet de l'œil et le temps d'attention. **Égérie** : personne célèbre qui **incarne** une marque et ses **valeurs** (perçues de façon subliminale). La **confusion** (peu de hiérarchie) peut être un effet de style.\n\n## La croix d'analyse (grille de l'examen)\n| Axe | Questions |\n|---|---|\n| **1. Information** | contexte, objectif, auteur ou annonceur, technique, format, période, diffusion |\n| **2. Description / composition** | ce que l'image **dénote** (1er degré) : iconicité, figuration, cadrage, composition, composants visuels et textuels |\n| **3. Perception** | articulation des composants, **hiérarchie**, **lois de la Gestalt**, **porte d'entrée**, trajet du regard |\n| **4. Signification(s)** | ce que l'image **connote** (2nd degré) : **figures de rhétorique**, symboles, **texte-visuel**, direction artistique, références |\n| **5. Conclusion** | perception d'ensemble, public, fonction remplie ?, forces et faiblesses, efficacité |\n- ==Conseil : respecter l'ordre (ce qui est **présent**, puis ce qui est **perçu** et dans quel ordre, et seulement ensuite le **sens**) et se demander « **Pourquoi ?** » (pourquoi un serpent pour le mal de dos ?).== L'analyse n'est pas un avis subjectif : elle cherche les « recettes sémiotiques ».\n- Exemples analysés : National Geographic « Planet or plastic » (analogie formelle, métamorphose, couleurs complémentaires bleu/jaune), New Balance (cœur de chaussures : mystification, métonymies), Cutty Sark (cerveau-labyrinthe : métaphore, paradoxe « Enjoy responsibly »), Greenpeace (main-iceberg : mystification, métonymie de conséquence), Amnesty (mains-plume : métonymie d'effet, litote), yoga (dos-cobra : zoomorphisme, hyperbole), Air France (lacet = traînée d'avion).\n\n## Les supports de l'image\nImage **unique** (peinture, dessin, daguerréotype, collage, gravure) vs image **multiple** (gravure, **lithographie** sur pierre, **sérigraphie**, photo avec **négatif**, quadrichromie). L'image de communication est par vocation déclinée. **Images générées** (IA) : ==en termes sémantiques, rien ne les différencie d'une autre image== ; la question est **éthique** (véracité, droits).\n\n## Les variables visuelles (Jacques Bertin)\n**7 variables rétiniennes**, **sélectives** et **associatives** : la **forme** (la variable sélective par excellence), la **couleur**, la **taille** (proportionnelle, données quantitatives), la **valeur** (intensité, niveaux de gris), la **texture** (grain), l'**orientation**, la **position** (axes x et y). La **8e** : le **temps** (Bonin).\n\n## La couleur\n- La forme est plus **sélective** que la couleur, plus **polysémique**. Couleurs primaires (jaune, rouge, bleu) + noir et blanc. Théoriciens : Goethe, **Chevreul** (contraste simultané), Kandinsky, Itten, **Albers** (*Interaction of colors*, 1963).\n- Couleurs **objectives** (naturalistes) vs **subjectives** (fauves, Der Blaue Reiter, Pop Art). Couleurs **primaires** (De Stijl, Bauhaus, Loewy). Le **rouge** : rayonnement le plus puissant. ==**Complémentaires** (vert/rouge, bleu/orange, jaune/violet) : elles se renforcent.== Couleurs **codées** (Judas en jaune, signalétique) : saisir le contexte. **Divisionnisme** (Seurat, Signac). **Quadrichromie** CMYK.\n\n## Figures de représentation et graphique\n- Plan, perspective, coupe, projections (orthogonale, cavalière, axonométrique), éclaté, plan-image, itinéraire, **topologie** (sans échelle, comme un plan de métro) ≠ topographie ; diagrammes, schémas, graphiques statistiques, réseaux, cycles, arborescences.\n- **La graphique** (information design, Bertin, Bonin) est **monosémique** (univoque) ; le **graphisme** est **polysémique**. Émetteur et récepteur partagent un **code** (légendes, unités).\n",
+     "pointsCles": [
+      "Lecture : haut → bas, gauche → droite ; signature en bas à droite ; porte d'entrée.",
+      "Croix d'analyse : information, description, perception, signification(s), conclusion.",
+      "Bertin : 7 variables (forme, couleur, taille, valeur, texture, orientation, position) + le temps.",
+      "Couleurs complémentaires : vert/rouge, bleu/orange, jaune/violet.",
+      "Graphique = monosémique ; graphisme = polysémique."
+     ],
+     "definitions": [
+      {
+       "terme": "Porte d'entrée",
+       "def": "Élément par lequel le regard entre dans l'image."
+      },
+      {
+       "terme": "Égérie",
+       "def": "Personne, souvent célèbre, choisie pour incarner une marque et ses valeurs."
+      },
+      {
+       "terme": "Variables visuelles",
+       "def": "Les 7 variables rétiniennes de Bertin pour coder l'information, plus le temps."
+      },
+      {
+       "terme": "La graphique",
+       "def": "Système de signes monosémique qui transcrit des relations entre données (information design)."
+      },
+      {
+       "terme": "Topologie",
+       "def": "Configuration de signes sans tenir compte de la taille, de l'échelle ni des distances (plan de métro)."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:code:c16:001",
+       "q": "Sens de lecture habituel d'une image ?",
+       "r": "Du haut vers le bas et de gauche à droite (pas une règle absolue) ; la signature de la marque se place souvent en bas à droite."
+      },
+      {
+       "id": "card:code:c16:002",
+       "q": "À quoi sert l'eye tracking ?",
+       "r": "À suivre le trajet de l'œil et le temps d'attention sur des parties de l'image, pour tester l'efficacité des annonces."
+      },
+      {
+       "id": "card:code:c16:003",
+       "q": "Qu'est-ce qu'une égérie ?",
+       "r": "Une personne, souvent célèbre, choisie pour incarner une marque et les valeurs qu'elle véhicule."
+      },
+      {
+       "id": "card:code:c16:004",
+       "q": "Les 5 axes de la croix d'analyse ?",
+       "r": "1. Information ; 2. Description / composition ; 3. Perception ; 4. Signification(s) ; 5. Conclusion."
+      },
+      {
+       "id": "card:code:c16:005",
+       "q": "Que met-on dans « information » ?",
+       "r": "Contexte de création, objectif, auteur ou annonceur, technique, format, période, mode de diffusion."
+      },
+      {
+       "id": "card:code:c16:006",
+       "q": "Description vs signification ?",
+       "r": "Description : ce que l'image dénote, sans interprétation. Signification : ce qu'elle connote (figures, symboles, texte-image)."
+      },
+      {
+       "id": "card:code:c16:007",
+       "q": "Que met-on dans « perception » ?",
+       "r": "La hiérarchie de lecture, les lois de la Gestalt sollicitées, la porte d'entrée et le trajet du regard."
+      },
+      {
+       "id": "card:code:c16:008",
+       "q": "Le conseil pour trouver la signification ?",
+       "r": "Se poser la question « Pourquoi ? » (pourquoi associer un serpent au mal de dos ?)."
+      },
+      {
+       "id": "card:code:c16:009",
+       "q": "L'analyse est-elle un avis personnel ?",
+       "r": "Non : elle cherche à objectiver les « recettes sémiotiques » ; l'avis personnel va dans la conclusion."
+      },
+      {
+       "id": "card:code:c16:010",
+       "q": "Planet or plastic (National Geographic) : figures ?",
+       "r": "Une analogie formelle et une métamorphose (iceberg / sac plastique), avec des couleurs complémentaires bleu et jaune."
+      },
+      {
+       "id": "card:code:c16:011",
+       "q": "Image unique vs image multiple ?",
+       "r": "Unique : peinture, dessin, daguerréotype, collage. Multiple : gravure, lithographie, sérigraphie, photo avec négatif, faite pour être reproduite."
+      },
+      {
+       "id": "card:code:c16:012",
+       "q": "Une image générée par IA est-elle différente sémantiquement ?",
+       "r": "Non : la question est éthique (véracité, droits), pas sémiologique."
+      },
+      {
+       "id": "card:code:c16:013",
+       "q": "Les 7 variables visuelles de Bertin ?",
+       "r": "Forme, couleur, taille, valeur, texture, orientation, position (+ le temps, 8e variable)."
+      },
+      {
+       "id": "card:code:c16:014",
+       "q": "Quelle est la variable sélective par excellence ?",
+       "r": "La forme."
+      },
+      {
+       "id": "card:code:c16:015",
+       "q": "La taille, pour quelles données ?",
+       "r": "Les données quantitatives : ce qui est grand est ce qui est quantitativement plus élevé."
+      },
+      {
+       "id": "card:code:c16:016",
+       "q": "Les couples de couleurs complémentaires ?",
+       "r": "Vert et rouge, bleu et orange, jaune et violet."
+      },
+      {
+       "id": "card:code:c16:017",
+       "q": "Couleurs objectives vs subjectives ?",
+       "r": "Objectives : naturalistes, fidèles au référent. Subjectives : libérées du réel (fauves, Pop Art)."
+      },
+      {
+       "id": "card:code:c16:018",
+       "q": "Pourquoi le rouge est-il particulier ?",
+       "r": "Sa puissance de rayonnement surpasse les autres teintes ; il est prisé par peintres, graphistes, idéologues et commerçants."
+      },
+      {
+       "id": "card:code:c16:019",
+       "q": "Topologie vs topographie ?",
+       "r": "Topologie : signes sans échelle ni distances (plan de métro). Topographie : signes à l'échelle (relevé de terrain)."
+      },
+      {
+       "id": "card:code:c16:020",
+       "q": "La graphique vs le graphisme ?",
+       "r": "La graphique est monosémique (univoque, codée) ; le graphisme est polysémique."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:code:c16:001",
+       "q": "Dans la croix d'analyse, les lois de la Gestalt se placent dans…",
+       "choix": [
+        "l'information",
+        "la description",
+        "la perception",
+        "la conclusion"
+       ],
+       "bonne": 2,
+       "explication": "Avec la hiérarchie et la porte d'entrée."
+      },
+      {
+       "id": "question:code:c16:002",
+       "q": "La variable visuelle sélective par excellence selon Bertin :",
+       "choix": [
+        "la couleur",
+        "la forme",
+        "la texture",
+        "l'orientation"
+       ],
+       "bonne": 1,
+       "explication": "Elle peut être figurative ou non."
+      },
+      {
+       "id": "question:code:c16:003",
+       "q": "Quel couple est complémentaire ?",
+       "choix": [
+        "rouge / orange",
+        "bleu / orange",
+        "jaune / vert",
+        "bleu / violet"
+       ],
+       "bonne": 1,
+       "explication": "Aussi vert/rouge et jaune/violet."
+      },
+      {
+       "id": "question:code:c16:004",
+       "q": "La graphique (information design) est…",
+       "choix": [
+        "polysémique",
+        "monosémique",
+        "pansémique",
+        "subjective"
+       ],
+       "bonne": 1,
+       "explication": "Univoque, grâce à un code partagé."
+      },
+      {
+       "id": "question:code:c16:005",
+       "q": "Un plan de métro relève de la…",
+       "choix": [
+        "topographie",
+        "topologie",
+        "toponymie",
+        "typologie"
+       ],
+       "bonne": 1,
+       "explication": "Sans échelle ni distances."
+      },
+      {
+       "id": "question:code:c16:006",
+       "q": "Où se place classiquement la signature d'une marque dans une annonce ?",
+       "choix": [
+        "En haut à gauche",
+        "Au centre",
+        "En bas à droite",
+        "En bas à gauche"
+       ],
+       "bonne": 2,
+       "explication": "Elle ponctue la lecture."
+      }
+     ],
+     "sources": [
+      {
+       "document": "CIS - Image - SENS et ESSSENCE DE LIMAGE LOW Syllabus 2026-27 .pdf",
+       "pages": "chapitres « Lecture et hiérarchie », « Axes d'analyse », supports, variables visuelles, couleur, figures de représentation, graphique, pp. 142-191"
+      },
+      {
+       "document": "CIS - Image - ESSENCE et SENS IMAGE 12 la croix danalyse dimages 26-27.pdf",
+       "pages": "document complet"
+      },
+      {
+       "document": "CIS - Image - Sens et Essence 12 variables visuelles NEW.pdf",
+       "pages": "slides (non transcrites)"
+      }
+     ]
+    },
+    {
+     "id": "c17",
+     "titre": "Image 6 — La simulation d'examen (avec correctif) et l'exercice 04",
+     "duree": 40,
+     "resume": "## La simulation d'examen\n**1. QCM** (chaque question sur **1 point**), à partir d'images. Réponses du **correctif** pour les questions qui ne dépendent pas de l'image :\n| Question | Réponse du correctif |\n|---|---|\n| Effet de cadre dans le cadre d'une pochette de 33 tours | **une mise en abyme** |\n| Influence d'un mouvement sur un projet d'Herbert Bayer au Bauhaus | **De Stijl** |\n| « Une figure est facilement identifiée si sa structure est simple et stable » | **loi de la prégnance** |\n| Le crocodile Lacoste se nomme précisément | **un emblème** |\n| Figure absente de l'affiche vintage | **un oxymore** |\n| Figure injustement convoquée pour la pub IKEA | **une justification** (ce n'est pas une figure) |\n| Avantage incorrect de la schématisation | **elle augmente l'iconicité** (elle la diminue) |\n| Terme incorrect pour un packaging de jus de fruit | **une métaphore** |\n\n**2. Questions ouvertes** (1 point chacune) :\n- Citation d'**Umberto Eco** : ==« Le degré **zéro** du signe n'existe pas. »==\n- Le type précis de représentation allégorique montré : **une vanité**.\n- Le triangle du signe de **Saussure** : **le signifiant**, **le signifié**, **le référent**.\n- Proposer **3 titres** qui changent diamétralement le sens d'une photo d'Henri Cartier-Bresson (glissement de sens par le texte).\n\n**3. Analyse d'image** sur **16 points** (un A4 et demi, environ **40 minutes**), en suivant la grille et en **soulignant les mots-clés** : information ; description/dénotation **/3** ; perception **/3** ; significations **/10** ; courte conclusion. L'**argumentation** est essentielle.\n\n## Le corrigé de l'analyse (Nescafé Spécial Filtre)\n- **Description** : format horizontal (paysage), point de vue frontal, photographie à **haut taux d'iconicité** ; un flacon de café moulu (étiquette Nescafé) relié à une **poire** de **vaporisateur** dorée ; texte « Encore plus riche en arôme » et logotype en bas à droite.\n- **Perception** : lois de la **forme sur un fond** et de la **familiarité** ; lecture du haut vers le bas, de gauche à droite ; porte d'entrée : le bocal-flacon ; le cordon guide vers la poire ; **similitude** (l'or lie les figures) ; début de **symétrie** (reflet).\n- **Signification** : une **métaphore** (la saveur du café comparée à un parfum), appuyée par une **analogie formelle** et une **mystification** ; une **hyperbole** (le récipient devient vaporisateur) ; un texte discret proche d'une **litote** ; la marque nommée deux fois (**répétition**) ; le brun évoque le café, l'**or** la préciosité ; le parfum, **symbole** du luxe.\n- **Conclusion** : avis personnel sur la pertinence du support, la direction artistique, la réalisation.\n\nMéthode proposée : répondre **sans support**, rédiger l'analyse (40 min max), vérifier avec le syllabus, puis comparer au correctif.\n\n## Exercice 04 : la signalétique fumeurs / non-fumeurs (corrigé)\n- Une **cigarette schématique** suggère l'action de fumer par **métonymie de possession** ; une **forme schématique** (la fumée) l'illustre par **métonymie d'effet**.\n- Le **blanc** en bas de l'affiche évoque l'**espace**.\n- ==Un **nouveau signe** naît de la **synthèse** de **deux symboles connus**.==\n- **Code couleur** : fumeurs en **gris**, non-fumeurs en **bleu** ; un **texte redondant** confirme le message.\n- Les figures de rhétorique sont récurrentes dans les images qui veulent communiquer **vite, efficacement et au plus grand nombre**.\n",
+     "pointsCles": [
+      "QCM à 1 point, questions ouvertes à 1 point, analyse sur 16 points (dont 10 pour les significations).",
+      "Eco : « Le degré zéro du signe n'existe pas. »",
+      "Correctif Nescafé : métaphore café-parfum + analogie formelle + mystification + hyperbole + litote + répétition + symbole.",
+      "Ex. 04 : métonymie de possession (cigarette), d'effet (fumée), synthèse de deux symboles, gris/bleu, texte redondant."
+     ],
+     "definitions": [
+      {
+       "terme": "Métonymie de possession (ex. 04)",
+       "def": "La cigarette schématique suggère l'action de fumer."
+      },
+      {
+       "terme": "Métonymie d'effet (ex. 04)",
+       "def": "La forme schématique de la fumée illustre le concept de fumer."
+      }
+     ],
+     "fiches": [
+      {
+       "id": "card:code:c17:001",
+       "q": "Les 3 parties de l'examen d'image (simulation) ?",
+       "r": "Un QCM (1 point par question), des questions ouvertes (1 point chacune), une analyse d'image sur 16 points."
+      },
+      {
+       "id": "card:code:c17:002",
+       "q": "Barème de l'analyse d'image ?",
+       "r": "Description/dénotation /3, perception /3, significations /10 (avec information et courte conclusion)."
+      },
+      {
+       "id": "card:code:c17:003",
+       "q": "Combien de temps et d'espace pour l'analyse ?",
+       "r": "Environ 40 minutes, sur un A4 et demi ; lisible, courte, dense, pertinente, mots-clés soulignés."
+      },
+      {
+       "id": "card:code:c17:004",
+       "q": "Compléter la citation d'Umberto Eco : « Le degré … du signe n'existe pas. »",
+       "r": "Zéro : « Le degré zéro du signe n'existe pas. »"
+      },
+      {
+       "id": "card:code:c17:005",
+       "q": "Quel type précis de représentation allégorique le correctif de la simulation donne-t-il ?",
+       "r": "Une vanité."
+      },
+      {
+       "id": "card:code:c17:006",
+       "q": "Le triangle du signe selon Saussure (question ouverte) ?",
+       "r": "Le signifiant, le signifié et le référent."
+      },
+      {
+       "id": "card:code:c17:007",
+       "q": "Nescafé : quelle figure principale ?",
+       "r": "Une métaphore qui compare la saveur du café à une fragrance de parfum."
+      },
+      {
+       "id": "card:code:c17:008",
+       "q": "Nescafé : quelles autres figures ?",
+       "r": "Analogie formelle, mystification, hyperbole (le récipient devient vaporisateur), litote (texte discret), répétition (marque nommée deux fois), symbole (le parfum = luxe)."
+      },
+      {
+       "id": "card:code:c17:009",
+       "q": "Nescafé : quelles lois de la Gestalt ?",
+       "r": "La forme sur un fond et la familiarité ; la similitude de couleur (l'or) ; un début de symétrie (le reflet)."
+      },
+      {
+       "id": "card:code:c17:010",
+       "q": "Ex. 04 : cigarette et fumée ?",
+       "r": "La cigarette : métonymie de possession ; la fumée : métonymie d'effet."
+      },
+      {
+       "id": "card:code:c17:011",
+       "q": "Ex. 04 : comment le nouveau signe est-il créé ?",
+       "r": "Par la synthèse intelligente de deux signes (symboles) connus."
+      },
+      {
+       "id": "card:code:c17:012",
+       "q": "Ex. 04 : code couleur ?",
+       "r": "Gris pour les fumeurs, bleu pour les non-fumeurs ; un texte redondant confirme."
+      },
+      {
+       "id": "card:code:c17:013",
+       "q": "Pourquoi les figures de rhétorique sont-elles si fréquentes dans les images de communication ?",
+       "r": "Parce que ces images veulent communiquer vite, efficacement et au plus grand nombre."
+      }
+     ],
+     "quiz": [
+      {
+       "id": "question:code:c17:001",
+       "q": "« Le degré … du signe n'existe pas » (Umberto Eco) :",
+       "choix": [
+        "zéro",
+        "absolu",
+        "premier",
+        "pur"
+       ],
+       "bonne": 0,
+       "explication": "Correctif de la simulation."
+      },
+      {
+       "id": "question:code:c17:002",
+       "q": "Dans la grille d'analyse, quelle partie pèse le plus ?",
+       "choix": [
+        "Description / dénotation",
+        "Perception",
+        "Significations",
+        "Information"
+       ],
+       "bonne": 2,
+       "explication": "/10 sur 16."
+      },
+      {
+       "id": "question:code:c17:003",
+       "q": "Dans le corrigé Nescafé, la saveur du café est comparée à un parfum par…",
+       "choix": [
+        "une métaphore",
+        "une litote",
+        "une synecdoque",
+        "un oxymore"
+       ],
+       "bonne": 0,
+       "explication": "Appuyée par une analogie formelle et une mystification."
+      },
+      {
+       "id": "question:code:c17:004",
+       "q": "Dans l'ex. 04, la cigarette schématique suggère l'action de fumer par…",
+       "choix": [
+        "métonymie de possession",
+        "métonymie d'effet",
+        "hyperbole",
+        "oxymore"
+       ],
+       "bonne": 0,
+       "explication": "La fumée relève de la métonymie d'effet."
+      },
+      {
+       "id": "question:code:c17:005",
+       "q": "Dans l'ex. 04, quelle couleur désigne l'espace non-fumeurs ?",
+       "choix": [
+        "Gris",
+        "Bleu",
+        "Rouge",
+        "Vert"
+       ],
+       "bonne": 1,
+       "explication": "Fumeurs en gris."
+      }
+     ],
+     "sources": [
+      {
+       "document": "CIS - Image - Exemple test.pdf",
+       "pages": "document complet"
+      },
+      {
+       "document": "CIS - Image - Exemple test CORRECTIF.pdf",
+       "pages": "document complet"
+      },
+      {
+       "document": "CIS - Image - Essence et sens exercice 04 CORRECTIF.pdf",
+       "pages": "document complet"
       }
      ]
     }

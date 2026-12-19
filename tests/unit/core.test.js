@@ -71,6 +71,11 @@ test("markdown : titres, sommaire, listes, tableaux et encadrés", () => {
   assert.match(html, /<blockquote><p><strong>Note<\/strong> encadré<\/p><\/blockquote>/);
 });
 
+test("markdown : bloc de code échappé et préservé tel quel", () => {
+  const { html } = md("Avant :\n```\nif (x < 400) {\n  x = x * 2; // <b>\n}\n```\nAprès.");
+  assert.match(html, /<p>Avant :<\/p><pre><code>if \(x &lt; 400\) \{\n  x = x \* 2; \/\/ &lt;b&gt;\n\}<\/code><\/pre><p>Après.<\/p>/);
+});
+
 test("markdown : slug supprime accents et ponctuation", () => {
   assert.equal(slug("L'école de Palo Alto (1967) !"), "l-ecole-de-palo-alto-1967");
 });

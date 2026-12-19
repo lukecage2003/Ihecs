@@ -1,5 +1,13 @@
 # Journal des modifications
 
+## 0.13.0 — Code, image & son : toute la matière de l'écrit de janvier
+
+### Ajouté
+- **Code** (D. Leynen) : 5 chapitres de Code #0 à #8 (algorithmes, p5.js, formes et couleurs, HSB et variables, conditions, Pong, boucles et tableaux, événements, plein écran, hasard). Le QCM de révision #8 (20 questions corrigées) est repris dans l'auto-test.
+- **Son** (S. Schmitz) : 3 chapitres tirés du syllabus *Essence et Sens du Son* (origines et essence du son ; physique, physiologie et psychoacoustique ; manipulation, design sonore et sound studies).
+- **Image** (M. Bries) : 6 chapitres tirés du syllabus *Essence et sens de l'image* (signe, iconicité et schématisation ; Bauhaus et Gestalt ; composition, connotation, mots et images ; figures de rhétorique ; croix d'analyse, variables visuelles et couleur), plus la simulation d'examen avec les réponses du correctif et l'exercice 04 corrigé.
+- Le rendu des cours affiche les **blocs de code** (texte échappé, test unitaire).
+
 ## 0.12.0 — Nouveaux documents de décembre et dates d'examen
 
 ### Ajouté

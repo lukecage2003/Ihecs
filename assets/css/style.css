@@ -413,6 +413,8 @@ svg { flex-shrink: 0; }
   margin: 1.4em 0; padding: 16px 20px; border-radius: 14px; background: var(--accent-soft); font-size: 16px;
 }
 .prose blockquote p:last-child { margin-bottom: 0; }
+.prose pre { overflow-x: auto; margin: 1em 0; padding: 12px 14px; border-radius: 10px; background: var(--surface-2); font-family: var(--mono); font-size: .86em; line-height: 1.5; }
+.prose pre code { padding: 0; background: none; font-size: 1em; }
 .table-wrap { overflow-x: auto; margin: 1.2em 0; border-radius: 12px; border: 1px solid var(--line); }
 .prose table { border-collapse: collapse; width: 100%; font-size: 15px; }
 .prose th, .prose td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }

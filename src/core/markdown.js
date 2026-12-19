@@ -24,7 +24,7 @@ export function inline(s) {
 
 export const slug = (s) => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
-const isBlockStart = (l) => /^(#{1,4}\s|>|\s*[-*]\s|\s*\d+\.\s|\||---\s*$)/.test(l);
+const isBlockStart = (l) => /^(#{1,4}\s|>|\s*[-*]\s|\s*\d+\.\s|\||---\s*$|```)/.test(l);
 const cells = (r) => r.replace(/^\||\|\s*$/g, "").split(/(?<!\\)\|/).map((x) => x.trim());
 
 /** @returns {{html: string, toc: {id: string, t: string}[]}} */
@@ -42,6 +42,12 @@ export function md(src) {
       html += "<h" + lvl + ' id="' + id + '">' + inline(mm[2]) + "</h" + lvl + ">"; i++; continue;
     }
     if (/^---\s*$/.test(l)) { html += "<hr>"; i++; continue; }
+    if (/^```/.test(l)) {
+      const buf = []; i++;
+      while (i < lines.length && !/^```/.test(lines[i])) { buf.push(lines[i]); i++; }
+      i++;
+      html += "<pre><code>" + esc(buf.join("\n")) + "</code></pre>"; continue;
+    }
     if (l.startsWith(">")) {
       const buf = [];
       while (i < lines.length && lines[i].startsWith(">")) { buf.push(lines[i].replace(/^>\s?/, "")); i++; }
