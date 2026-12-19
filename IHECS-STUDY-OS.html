@@ -9,7 +9,7 @@
 <meta name="description" content="Tableau de bord de révision : résumés, fiches, quiz, examens et planning.">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ybR+muecQ3/atE6mxrIVbUfbNWwU75vlUeO86EaM3zU='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ozXVgB/cxKWIfYSYaYoMU3G3O5+zjJ8JfTYNLj5PJVc='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
 /* Révisions — interface inspirée d'Apple
@@ -646,6 +646,26 @@ kbd { font-family: var(--font); font-size: 11px; padding: 1px 6px; border-radius
 .methode-list { margin: 0; padding-left: 20px; display: grid; gap: 10px; line-height: 1.55; }
 .recall-written { margin-top: 12px; padding: 12px 14px; border-radius: 12px; border: 1px dashed var(--line-strong); line-height: 1.5; overflow-wrap: anywhere; }
 
+/* Mission du jour (tableau de bord) */
+.mission { margin-bottom: 16px; border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent); }
+.mission-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.mission-head .h-sec { margin: 4px 0 0; }
+.mission-next { margin: 16px 0 6px; padding: 16px; border-radius: 16px; background: var(--accent-soft); }
+.mn-label { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+.mn-body { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.mn-body .dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.mn-tx { flex: 1 1 220px; min-width: 0; }
+.mn-title { font-size: 17px; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
+.mission-foot { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 12px; font-size: 14px; }
+.subject-card.is-past { opacity: .62; }
+.subject-card.is-past:hover { opacity: 1; }
+.nowrap { white-space: nowrap; }
+@media (max-width: 640px) {
+  .mission .task-list { display: none; }
+  .mission-head .h-sec { font-size: 20px; }
+  .mn-body .btn { width: 100%; justify-content: center; }
+}
+
 </style>
 </head>
 <body>
@@ -1167,7 +1187,24 @@ function taskRow(t) {
   return '<div class="task' + (on ? " done" : "") + '"><button class="check' + (on ? " on" : "") + '" data-task="' + esc(t.key) + '" type="button" aria-label="Marquer comme fait" aria-pressed="' + on + '">' + ic("check", 13) + '</button><span class="dot" style="background:' + safeColor(t.m.couleur) + '"></span><div class="tx"><div class="tt">' + esc(t.titre) + '</div><div class="ts">' + esc(t.sub || "") + (t.min ? " · " + t.min + " min" : "") + "</div></div>" + (t.href ? '<a class="btn btn-plain btn-sm" href="' + t.href + '">Ouvrir</a>' : "") + "</div>";
 }
 
-return { statusPill, bar, ring, tile, dot, banner, statTile, taskRow };
+/** Couleurs du bandeau d'examen : une couleur claire est assombrie pour que le texte blanc reste lisible. */
+function heroColors(hex) {
+  const h = String(hex).replace("#", "");
+  const v = (i) => { const c = parseInt(h.slice(i, i + 2), 16) / 255; return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); };
+  const lum = h.length === 6 ? 0.2126 * v(0) + 0.7152 * v(2) + 0.0722 * v(4) : 0;
+  return lum > 0.35
+    ? { a: "color-mix(in srgb, " + hex + " 62%, #000)", b: "color-mix(in srgb, " + hex + " 34%, #000)" }
+    : { a: hex, b: "color-mix(in srgb, " + hex + " 55%, #000)" };
+}
+
+/** Matières triées : examens à venir (le plus proche d'abord), puis sans date, puis passés. */
+function sortByExam(list, today) {
+  const t = +today;
+  const rank = (m) => { const d = m.examen && m.examen.date ? Date.parse(m.examen.date) : NaN; return isNaN(d) ? [1, 0] : d < t ? [2, -d] : [0, d]; };
+  return list.slice().sort((a, b) => { const x = rank(a), y = rank(b); return x[0] - y[0] || x[1] - y[1]; });
+}
+
+return { statusPill, bar, ring, tile, dot, banner, statTile, taskRow, heroColors, sortByExam };
 })();
 
 // ---- src/ui/components/spotlight.js
@@ -2976,7 +3013,7 @@ const __m24 = (() => {
 const { esc } = __m0;
 const { ic } = __m7;
 const { subjectProgress } = __m13;
-const { dueCards } = __m12;
+const { dueCards, orderDue } = __m12;
 const { app } = __m6;
 const { $ } = __m9;
 const { openSearch } = __m11;
@@ -2996,7 +3033,7 @@ const { dot } = __m10;
 
 function renderShell(route) {
   const D = app.content;
-  const due = dueCards(D, app.state.cartes, app.today()).length;
+  const due = orderDue(dueCards(D, app.state.cartes, app.today()), app.state.cartes, app.state.lu, app.today()).revoir;
   const cur = (href) => (route.nav === href ? ' class="active" aria-current="page"' : "");
   const a = (href, label, icon, badge) => '<a href="' + href + '"' + cur(href) + '><span class="nav-ico">' + ic(icon, 18) + '</span><span class="t">' + label + "</span>" + (badge ? '<span class="badge">' + badge + "</span>" : "") + "</a>";
   const demo = app.workspace && app.workspace.kind === "demo" ? '<span class="pill pill-warn" title="Cours fictifs">Démo</span>' : app.workspace && app.workspace.kind === "copy" && app.workspace.source !== "local" ? '<span class="pill pill-info" title="Copie de tes cours sur cet appareil">Copie</span>' : '<span class="pill pill-good" title="Ton espace académique">Mon espace</span>';
@@ -3663,10 +3700,10 @@ const { ic } = __m7;
 const { lastWeek, streak } = __m4;
 const { buildPlan } = __m30;
 const { overall, subjectProgress } = __m13;
-const { dueCards } = __m12;
+const { dueCards, orderDue } = __m12;
 const { app } = __m6;
 const { renderTimer } = __m31;
-const { banner, bar, ring, statTile, taskRow, tile } = __m10;
+const { banner, bar, heroColors, ring, sortByExam, statTile, taskRow, tile } = __m10;
 // Tableau de bord.
 
 
@@ -3688,7 +3725,9 @@ function homeView() {
   const next = upcoming[0];
   const hour = app.now().getHours();
   const hello = (hour < 5 ? "Bonne nuit" : hour < 18 ? "Bonjour" : "Bonsoir") + (st.prenom ? " " + esc(st.prenom) : "");
-  const due = dueCards(app.content, st.cartes, t0).length;
+  const dueList = dueCards(app.content, st.cartes, t0);
+  const due = dueList.length;
+  const split = orderDue(dueList, st.cartes, st.lu, t0);
   const plan = buildPlan(app.content, st, t0);
   const todayPlan = (plan.find((d) => d.k === dayKey(t0)) || { tasks: [] }).tasks.filter((x) => !x.exam);
   const str = streak(st.journal || {}, t0);
@@ -3697,8 +3736,8 @@ function homeView() {
   if (next) {
     const ex = examDate(next), n = daysBetween(t0, ex);
     const ready = subjectProgress(st, next);
-    const col = safeColor(next.couleur);
-    hero = '<div class="hero-exam" style="--hero-a:' + col + ";--hero-b:color-mix(in srgb, " + col + ' 55%, #000)">' +
+    const hc = heroColors(safeColor(next.couleur));
+    hero = '<div class="hero-exam" style="--hero-a:' + hc.a + ";--hero-b:" + hc.b + '">' +
       '<div><div class="eyebrow">Prochain examen</div><h2 class="h-exam">' + esc(next.nom) + '</h2><div class="meta">' + cap(fmtLong(ex)) + " à " + fmtTime(ex) + " · " + esc(next.examen.type || "") + "</div></div>" +
       '<div class="countdown"><div><div class="num">' + (n === 0 ? "Auj." : n) + '</div><div class="unit">' + (n === 0 ? "c'est aujourd'hui" : n === 1 ? "jour restant" : "jours restants") + '</div></div><div><div class="num">' + Math.round(ready * 100) + '<span style="font-size:.45em">%</span></div><div class="unit">préparé</div></div>' +
       '<a class="btn" href="#m-' + next.id + '" style="margin-left:auto">Réviser ' + ic("chev", 16) + "</a></div></div>";
@@ -3706,11 +3745,11 @@ function homeView() {
     hero = '<div class="hero-exam"><div><div class="eyebrow">Examens</div><h2 class="h-exam">Aucun examen à venir</h2><div class="meta">Aucune date d\'examen n\'est enregistrée.</div></div></div>';
   }
 
-  const subjects = app.M.map((m) => {
+  const subjects = sortByExam(app.M, t0).map((m) => {
     const p = subjectProgress(st, m), ex = examDate(m), n = ex ? daysBetween(t0, ex) : null;
     const chip = n == null ? "" : n < 0 ? '<span class="pill pill-neutral">Passé</span>' : n <= 7 ? '<span class="pill pill-bad">J-' + n + "</span>" : n <= 21 ? '<span class="pill pill-warn">J-' + n + "</span>" : '<span class="pill pill-neutral">J-' + n + "</span>";
     const nch = (m.chapitres || []).length;
-    return '<a class="card subject-card" href="#m-' + m.id + '"><div class="top">' + tile(m) + chip + '</div><div><div class="name">' + esc(m.nom) + '</div><div class="prof">' + esc(m.prof || "") + " · " + (m.credits || "?") + " ECTS</div></div>" + bar(p, m.couleur) +
+    return '<a class="card subject-card' + (n != null && n < 0 ? " is-past" : "") + '" href="#m-' + m.id + '"><div class="top">' + tile(m) + chip + '</div><div><div class="name">' + esc(m.nom) + '</div><div class="prof">' + esc([m.prof, m.credits ? m.credits + " ECTS" : ""].filter(Boolean).join(" · ")) + "</div></div>" + bar(p, m.couleur) +
       '<div class="foot"><span>' + (nch ? nch + " chapitre" + (nch > 1 ? "s" : "") : "Cours à ajouter") + '</span><span class="tnum">' + Math.round(p * 100) + " %</span></div></a>";
   }).join("");
 
@@ -3718,30 +3757,41 @@ function homeView() {
   const max = Math.max(5, ...week.map((w) => w.v));
   const weekHtml = '<div class="week" role="img" aria-label="Activité des 7 derniers jours : ' + week.map((w) => w.v).join(", ") + '">' + week.map((w) => '<div class="col' + (w.today ? " today" : "") + '"><span class="v">' + (w.v || "") + '</span><div class="b' + (w.v ? "" : " zero") + '" style="height:' + Math.max(3, (w.v / max) * 82) + '%"></div><span class="lbl">' + cap(fmt(w.d, { weekday: "narrow" })) + "</span></div>").join("") + "</div>";
 
-  const tasksHtml = todayPlan.length ? '<div class="task-list">' + todayPlan.slice(0, 6).map(taskRow).join("") + "</div>" + (todayPlan.length > 6 ? '<a href="#planning" class="small">+ ' + (todayPlan.length - 6) + " autres tâches</a>" : "")
-    : '<p class="muted">Rien de prévu aujourd\'hui. Profite pour revoir tes fiches.</p>';
+  const todo = todayPlan.filter((x) => !st.plan[x.key]);
+  const doneN = todayPlan.length - todo.length;
+  const leftMin = todo.reduce((a, x) => a + (x.min || 0), 0);
+  const dur = (n) => (n >= 60 ? Math.floor(n / 60) + "\u00a0h" + (n % 60 ? "\u00a0" + String(n % 60).padStart(2, "0") : "") : n + "\u00a0min");
+  const nextT = todo[0];
+  const mission = !todayPlan.length ? "" :
+    '<section class="card mission" aria-labelledby="mission-title"><div class="mission-head"><div><div class="eyebrow">Ta mission du jour</div><h2 class="h-sec" id="mission-title">' +
+    (todo.length ? todo.length + " tâche" + (todo.length > 1 ? "s" : "") + " · <span class=\"nowrap\">≈\u00a0" + dur(leftMin) + "</span> restantes" : "Mission accomplie pour aujourd'hui") + "</h2></div>" +
+    ring(todayPlan.length ? doneN / todayPlan.length : 0, 56, 6, "var(--good)", '<span class="small tnum" style="font-weight:600">' + doneN + "/" + todayPlan.length + "</span>") + "</div>" +
+    (nextT ? '<div class="mission-next"><div class="mn-label">' + ic("play", 14) + 'À faire maintenant</div><div class="mn-body"><span class="dot" style="background:' + safeColor(nextT.m.couleur) + '"></span><div class="mn-tx"><div class="mn-title">' + esc(nextT.titre) + '</div><div class="small muted">' + esc(nextT.sub || "") + (nextT.min ? " · " + nextT.min + " min" : "") + "</div></div>" +
+      (nextT.href ? '<a class="btn" href="' + nextT.href + '">Commencer ' + ic("chev", 16) + "</a>" : "") + "</div></div>" +
+      (todo.length > 1 ? '<div class="task-list">' + todo.slice(1, 5).map(taskRow).join("") + "</div>" : "") +
+      '<div class="mission-foot"><a href="#planning">' + (todo.length > 5 ? "+ " + (todo.length - 5) + " autres tâches · " : "") + 'Tout le planning</a><a href="#methode">Comment travailler ?</a></div>'
+      : '<p class="muted" style="margin:8px 0 0">Bravo. Si tu as encore de l\'énergie : <a href="#revision">tes points faibles</a>, puis repos.</p>') + "</section>";
 
   const emptyReal = app.workspace.kind === "real" && !app.M.length
     ? '<div class="card empty" style="margin-bottom:16px"><div class="icon-tile" style="background:var(--good-soft);color:var(--good)">' + ic("check") + '</div><h2 class="h-sec">Ton espace est prêt</h2><p>Il est enregistré dans ton dossier Google Drive « ' + esc(app.workspace.folderName || "") + " ». Il est vide pour l'instant, sans aucun cours d'exemple. Ajoute tes cours avec un fichier de cours préparé avec Claude.</p><a class=\"btn\" href=\"#importer\">Importer mes cours</a></div>"
     : "";
   const html = banner() +
     '<header class="page-head"><div><div class="eyebrow">' + cap(fmtLong(app.now())) + '</div><h1 class="h-large">' + hello + "</h1></div></header>" + emptyReal +
-    '<section class="hero">' + hero +
+    mission + '<section class="hero">' + hero +
     '<div class="card overall"><div class="h-card">Progression globale</div><div class="overall-top">' + ring(o.p, 132, 14, "var(--accent)", '<div style="font-size:30px;font-weight:700;letter-spacing:-.03em">' + Math.round(o.p * 100) + '%</div><div class="small muted">global</div>') +
     '<div class="legend"><div><i style="background:var(--accent)"></i>' + o.lu + "/" + o.chapters + ' chapitres lus</div><div><i style="background:var(--good)"></i>' + o.mast + "/" + o.cards + ' fiches maîtrisées</div><div><i style="background:var(--warn)"></i>' + o.done + "/" + o.chapters + " chapitres maîtrisés</div></div></div>" +
-    '<a class="btn btn-ghost" href="#revision">' + ic("cards", 16) + (due ? "Réviser " + due + " fiche" + (due > 1 ? "s" : "") : "Toutes les fiches sont à jour") + "</a></div></section>" +
+    '<a class="btn btn-ghost" href="#revision">' + ic("cards", 16) + (due ? "Réviser mes fiches" : "Toutes les fiches sont à jour") + "</a></div></section>" +
     '<section class="grid g-4 section" style="margin-top:16px">' +
-    statTile("cards", "var(--accent)", "Fiches du jour", due, "", '<a href="#revision">Commencer</a>') +
+    statTile("cards", "var(--accent)", "Fiches à revoir", split.revoir, "", '<span class="small muted">+ ' + split.nouvelles + ' nouvelles · <a href="#revision">Commencer</a></span>') +
     statTile("flame", "#ff9f0a", "Série", str, str > 1 ? "jours" : "jour", '<span class="small muted">Révise chaque jour</span>') +
     statTile("target", "var(--good)", "Chapitres maîtrisés", o.done, "/ " + o.chapters, '<span class="small muted">Au moins 85 %</span>') +
     statTile("timer", "#bf5af2", "Temps de focus", Math.round(st.focus.min || 0), "min", '<span class="small muted">Au total</span>') +
     "</section>" +
     '<section class="section"><div class="section-head"><h2 class="h-sec">Mes matières</h2><a href="#examens">Voir les examens</a></div><div class="grid g-auto">' + subjects + "</div></section>" +
     '<section class="section grid g-3">' +
-    '<div class="card" style="grid-column:span 2;min-width:0"><div class="section-head" style="margin-bottom:4px"><h2 class="h-card">Aujourd\'hui</h2><span><a href="#methode">La méthode</a> · <a href="#planning">Planning complet</a></span></div>' + tasksHtml + "</div>" +
-    '<div class="card"><h2 class="h-card">Focus</h2><p class="small muted" style="margin:4px 0 14px">Sessions de travail de 25 minutes.</p><div id="focus-slot"></div></div>' +
-    "</section>" +
-    '<section class="section"><div class="card"><div class="section-head" style="margin-bottom:0"><h2 class="h-card">Activité des 7 derniers jours</h2><span class="small muted">Fiches et questions travaillées</span></div>' + weekHtml + "</div></section>";
+    '<div class="card" style="grid-column:span 2;min-width:0"><div class="section-head" style="margin-bottom:0"><h2 class="h-card">Activité des 7 derniers jours</h2><span class="small muted">Fiches et questions travaillées</span></div>' + weekHtml + "</div>" +
+    '<div class="card"><h2 class="h-card">Focus</h2><p class="small muted" style="margin:4px 0 14px">25 minutes sans téléphone, puis 5 minutes de pause.</p><div id="focus-slot"></div></div>' +
+    "</section>";
   return { html, bind: renderTimer };
 }
 
@@ -4276,7 +4326,7 @@ const { banner, bar, ring, statusPill, tile } = __m10;
 
 function subjectsView() {
   const html = banner() + '<header class="page-head"><div><div class="eyebrow">' + esc(app.content.annee || "") + '</div><h1 class="h-large">Matières</h1></div></header><div class="list">' +
-    app.M.map((m) => { const p = subjectProgress(app.state, m); return '<a class="row" href="#m-' + m.id + '">' + tile(m) + '<div class="rx"><div class="rt">' + esc(m.nom) + '</div><div class="rs">' + (m.chapitres || []).length + " chapitres · " + (m.credits || "?") + ' ECTS</div></div><div class="rbar">' + bar(p, m.couleur) + '</div><span class="tnum small muted">' + Math.round(p * 100) + '%</span><span class="chev">' + ic("chev", 16) + "</span></a>"; }).join("") + "</div>";
+    app.M.map((m) => { const p = subjectProgress(app.state, m); return '<a class="row" href="#m-' + m.id + '">' + tile(m) + '<div class="rx"><div class="rt">' + esc(m.nom) + '</div><div class="rs">' + (m.chapitres || []).length + " chapitres" + (m.credits ? " · " + m.credits + " ECTS" : "") + '</div></div><div class="rbar">' + bar(p, m.couleur) + '</div><span class="tnum small muted">' + Math.round(p * 100) + '%</span><span class="chev">' + ic("chev", 16) + "</span></a>"; }).join("") + "</div>";
   return { html };
 }
 
@@ -4297,7 +4347,7 @@ function subjectView(m) {
   const editable = app.real || (app.workspace.kind === "copy" && app.workspace.source === "local");
   const editBtn = editable ? '<button type="button" class="btn btn-plain btn-sm" id="exam-edit">' + ic("pen", 16) + "Modifier</button>" : "";
   const examCard = '<div class="card" id="exam-card"><div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h2 class="h-card">Examen</h2>' + editBtn + "</div>" + (ex ? '<div style="display:flex;align-items:baseline;gap:10px;margin-top:10px"><span class="stat-val">' + (n < 0 ? "Passé" : "J-" + n) + '</span><span class="muted small">' + cap(fmtLong(ex)) + ", " + fmtTime(ex) + "</span></div>" : "") +
-    '<dl class="kv"><dt>Type</dt><dd>' + esc(e.type || "À préciser") + "</dd><dt>Durée</dt><dd>" + esc(e.duree || "À préciser") + "</dd><dt>Pondération</dt><dd>" + esc(e.poids || "À préciser") + "</dd><dt>Lieu</dt><dd>" + esc(e.lieu || "À préciser") + "</dd></dl>" +
+    (() => { const kv = [["Type", e.type], ["Durée", e.duree], ["Pondération", e.poids], ["Lieu", e.lieu]].filter((x) => x[1]); return kv.length ? '<dl class="kv">' + kv.map((x) => "<dt>" + x[0] + "</dt><dd>" + esc(x[1]) + "</dd>").join("") + "</dl>" : ""; })() +
     ((e.consignes || []).length ? '<div class="eyebrow" style="margin:20px 0 10px">Consignes</div><ul class="bullets">' + e.consignes.map((x) => "<li>" + ic("check", 16) + "<span>" + esc(x) + "</span></li>").join("") + "</ul>" : "") + "</div>";
 
   const files = (m.fichiers || []).length ? '<div class="files">' + m.fichiers.map((f, i) => {
@@ -4309,7 +4359,7 @@ function subjectView(m) {
     : '<p class="small muted" style="margin:6px 0 0">Aucun document enregistré pour cette matière.</p>';
 
   const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + "<span>" + esc(m.nom) + "</span></nav>" +
-    '<header class="subject-hero">' + tile(m, true) + '<div class="info"><h1 class="h-large">' + esc(m.nom) + '</h1><div class="meta-row"><span>' + ic("people") + esc(m.prof || "") + "</span><span>" + ic("award") + (m.credits || "?") + " ECTS</span><span>" + ic("calendar") + esc(m.quadrimestre || "") + "</span></div></div>" +
+    '<header class="subject-hero">' + tile(m, true) + '<div class="info"><h1 class="h-large">' + esc(m.nom) + '</h1><div class="meta-row">' + (m.prof ? "<span>" + ic("people") + esc(m.prof) + "</span>" : "") + (m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : "") + (m.quadrimestre ? "<span>" + ic("calendar") + esc(m.quadrimestre) + "</span>" : "") + "</div></div>" +
     ring(p, 96, 10, m.couleur, '<div style="font-size:22px;font-weight:700">' + Math.round(p * 100) + "%</div>") + "</header>" +
     '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#blanc-' + m.id + '">' + ic("exam", 16) + "Examen blanc · " + nQuiz + " questions</a>" : "") + "</div>" + chapters + "</div>" +
     '<div class="grid" style="min-width:0">' + examCard + '<div class="card"><h2 class="h-card">Documents du cours</h2>' + files + "</div></div></div>";

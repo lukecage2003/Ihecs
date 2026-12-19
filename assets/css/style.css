@@ -631,3 +631,23 @@ kbd { font-family: var(--font); font-size: 11px; padding: 1px 6px; border-radius
 .methode-scroll { overflow-x: auto; }
 .methode-list { margin: 0; padding-left: 20px; display: grid; gap: 10px; line-height: 1.55; }
 .recall-written { margin-top: 12px; padding: 12px 14px; border-radius: 12px; border: 1px dashed var(--line-strong); line-height: 1.5; overflow-wrap: anywhere; }
+
+/* Mission du jour (tableau de bord) */
+.mission { margin-bottom: 16px; border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent); }
+.mission-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.mission-head .h-sec { margin: 4px 0 0; }
+.mission-next { margin: 16px 0 6px; padding: 16px; border-radius: 16px; background: var(--accent-soft); }
+.mn-label { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+.mn-body { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.mn-body .dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.mn-tx { flex: 1 1 220px; min-width: 0; }
+.mn-title { font-size: 17px; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
+.mission-foot { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 12px; font-size: 14px; }
+.subject-card.is-past { opacity: .62; }
+.subject-card.is-past:hover { opacity: 1; }
+.nowrap { white-space: nowrap; }
+@media (max-width: 640px) {
+  .mission .task-list { display: none; }
+  .mission-head .h-sec { font-size: 20px; }
+  .mn-body .btn { width: 100%; justify-content: center; }
+}

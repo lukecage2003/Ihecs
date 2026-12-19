@@ -3,7 +3,7 @@
 import { esc } from "../core/html.js";
 import { ic } from "../core/icons.js";
 import { subjectProgress } from "../domain/progress.js";
-import { dueCards } from "../domain/srs.js";
+import { dueCards, orderDue } from "../domain/srs.js";
 import { app } from "./app.js";
 import { $ } from "./dom.js";
 import { openSearch } from "./components/spotlight.js";
@@ -12,7 +12,7 @@ import { dot } from "./widgets.js";
 
 export function renderShell(route) {
   const D = app.content;
-  const due = dueCards(D, app.state.cartes, app.today()).length;
+  const due = orderDue(dueCards(D, app.state.cartes, app.today()), app.state.cartes, app.state.lu, app.today()).revoir;
   const cur = (href) => (route.nav === href ? ' class="active" aria-current="page"' : "");
   const a = (href, label, icon, badge) => '<a href="' + href + '"' + cur(href) + '><span class="nav-ico">' + ic(icon, 18) + '</span><span class="t">' + label + "</span>" + (badge ? '<span class="badge">' + badge + "</span>" : "") + "</a>";
   const demo = app.workspace && app.workspace.kind === "demo" ? '<span class="pill pill-warn" title="Cours fictifs">Démo</span>' : app.workspace && app.workspace.kind === "copy" && app.workspace.source !== "local" ? '<span class="pill pill-info" title="Copie de tes cours sur cet appareil">Copie</span>' : '<span class="pill pill-good" title="Ton espace académique">Mon espace</span>';

@@ -35,3 +35,20 @@ export function taskRow(t) {
   const on = !!app.state.plan[t.key];
   return '<div class="task' + (on ? " done" : "") + '"><button class="check' + (on ? " on" : "") + '" data-task="' + esc(t.key) + '" type="button" aria-label="Marquer comme fait" aria-pressed="' + on + '">' + ic("check", 13) + '</button><span class="dot" style="background:' + safeColor(t.m.couleur) + '"></span><div class="tx"><div class="tt">' + esc(t.titre) + '</div><div class="ts">' + esc(t.sub || "") + (t.min ? " · " + t.min + " min" : "") + "</div></div>" + (t.href ? '<a class="btn btn-plain btn-sm" href="' + t.href + '">Ouvrir</a>' : "") + "</div>";
 }
+
+/** Couleurs du bandeau d'examen : une couleur claire est assombrie pour que le texte blanc reste lisible. */
+export function heroColors(hex) {
+  const h = String(hex).replace("#", "");
+  const v = (i) => { const c = parseInt(h.slice(i, i + 2), 16) / 255; return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); };
+  const lum = h.length === 6 ? 0.2126 * v(0) + 0.7152 * v(2) + 0.0722 * v(4) : 0;
+  return lum > 0.35
+    ? { a: "color-mix(in srgb, " + hex + " 62%, #000)", b: "color-mix(in srgb, " + hex + " 34%, #000)" }
+    : { a: hex, b: "color-mix(in srgb, " + hex + " 55%, #000)" };
+}
+
+/** Matières triées : examens à venir (le plus proche d'abord), puis sans date, puis passés. */
+export function sortByExam(list, today) {
+  const t = +today;
+  const rank = (m) => { const d = m.examen && m.examen.date ? Date.parse(m.examen.date) : NaN; return isNaN(d) ? [1, 0] : d < t ? [2, -d] : [0, d]; };
+  return list.slice().sort((a, b) => { const x = rank(a), y = rank(b); return x[0] - y[0] || x[1] - y[1]; });
+}

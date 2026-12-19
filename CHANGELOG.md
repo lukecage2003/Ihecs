@@ -1,5 +1,13 @@
 # Journal des modifications
 
+## 0.15.1 — Interface : mission du jour
+
+### Modifié
+- Tableau de bord : **« Ta mission du jour »** en haut (tâches restantes, temps estimé, la tâche à faire maintenant avec un gros bouton « Commencer », puis les suivantes ; sur téléphone, seulement la tâche du moment).
+- Bandeau « Prochain examen » lisible quelle que soit la couleur de la matière (le jaune était illisible avec du texte blanc).
+- Fiches : « Fiches à revoir » et le nombre de nouvelles au lieu d'un total de 2044 ; le badge du menu ne compte plus que les fiches à revoir.
+- Matières triées par date d'examen (passées en dernier, grisées) ; « ? ECTS » et les champs d'examen « À préciser » vides ne s'affichent plus.
+
 ## 0.15.0 — Plan d'attaque : tout apprendre en deux semaines
 
 ### Ajouté
