@@ -12,6 +12,8 @@ import { readStructure, saveStructure } from "../../storage/real-workspace.js";
 import { LOCAL_MANIFEST, readLocal, saveLocal } from "../workspace.js";
 import { fileAt } from "../../storage/folder.js";
 import { banner, bar, ring, statusPill, tile } from "../widgets.js";
+import { EXPORTS } from "../../content/exports.js";
+import { pdfHref } from "./downloads.js";
 
 export function subjectsView() {
   const html = banner() + '<header class="page-head"><div><div class="eyebrow">' + esc(app.content.annee || "") + '</div><h1 class="h-large">Matières</h1></div></header><div class="list">' +
@@ -47,11 +49,15 @@ export function subjectView(m) {
   }).join("") + "</div>"
     : '<p class="small muted" style="margin:6px 0 0">Aucun document enregistré pour cette matière.</p>';
 
+  const pdfs = EXPORTS.filter((x) => x.m === m.id);
+  const pdfCard = pdfs.length ? '<div class="card" id="pdf-card"><div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h2 class="h-card">Fiches PDF</h2><a class="small" href="#telecharger">Partager</a></div><div class="files">' +
+    pdfs.map((x) => '<a class="file" href="' + esc(pdfHref(x.file, typeof location !== "undefined" ? location : null)) + '" download="' + esc(x.file) + '"><span class="ext pdf">pdf</span><span><b style="font-weight:500">' + esc(x.titre) + '</b><br><span class="small muted">' + x.pages + " pages · Télécharger</span></span></a>").join("") + "</div></div>" : "";
+  const defi = (m.chapitres || []).some((c) => (c.quiz || []).length) ? '<a class="btn btn-plain btn-sm" href="#defi">' + ic("flame", 16) + "Défi éclair</a>" : "";
   const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + "<span>" + esc(m.nom) + "</span></nav>" +
     '<header class="subject-hero">' + tile(m, true) + '<div class="info"><h1 class="h-large">' + esc(m.nom) + '</h1><div class="meta-row">' + (m.prof ? "<span>" + ic("people") + esc(m.prof) + "</span>" : "") + (m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : "") + (m.quadrimestre ? "<span>" + ic("calendar") + esc(m.quadrimestre) + "</span>" : "") + "</div></div>" +
     ring(p, 96, 10, m.couleur, '<div style="font-size:22px;font-weight:700">' + Math.round(p * 100) + "%</div>") + "</header>" +
-    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#blanc-' + m.id + '">' + ic("exam", 16) + "Examen blanc · " + nQuiz + " questions</a>" : "") + "</div>" + chapters + "</div>" +
-    '<div class="grid" style="min-width:0">' + examCard + '<div class="card"><h2 class="h-card">Documents du cours</h2>' + files + "</div></div></div>";
+    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#blanc-' + m.id + '">' + ic("exam", 16) + "Examen blanc · " + nQuiz + " questions</a>" : "") + defi + "</div>" + chapters + "</div>" +
+    '<div class="grid" style="min-width:0">' + examCard + pdfCard + '<div class="card"><h2 class="h-card">Documents du cours</h2>' + files + "</div></div></div>";
   return { html, bind: () => { bindDocuments(m); bindEdit(m); } };
 }
 

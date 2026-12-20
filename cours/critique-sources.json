@@ -69,6 +69,12 @@
        "def": "Mélange d'information et de divertissement (cité à propos du Huffington Post)."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Critiquer ≠ rejeter",
+       "texte": "Critique = **vigilance** (porte **ouverte**) ; dogmatisme = porte **fermée**. Critique des sources = évaluer la **fiabilité** d'une information."
+      }
+     ],
      "fiches": [
       {
        "id": "card:crit:c1:001",
@@ -382,6 +388,12 @@
        "def": "La langue de bois démocratique, qui répète chaque jour que rien ne va."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Hirschman : c'est « IMP-ossible »",
+       "texte": "Les 3 travers de la rhétorique réactionnaire : **I**nanité, **M**ise en péril, **P**ervers (effet pervers)."
+      }
+     ],
      "fiches": [
       {
        "id": "card:crit:c3:001",
@@ -579,6 +591,12 @@
       {
        "terme": "Suggestionné",
        "def": "À qui on a inspiré une croyance sans qu'il en ait conscience."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Propagande ou apparat ?",
+       "texte": "Le **dictateur convainc** (propagande, pour devenir ou rester au pouvoir) ; le **roi brille** (apparat, parce qu'il est roi). Le Bon : **unité mentale, contagion, meneur, prestige**."
       }
      ],
      "fiches": [
@@ -788,6 +806,12 @@
        "def": "Méthode douce de persuasion par suggestion indirecte."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Klemperer : l'arsenic",
+       "texte": "Les mots de la LTI agissent comme de **minuscules doses d'arsenic** : on les avale sans s'en rendre compte, l'effet vient plus tard."
+      }
+     ],
      "fiches": [
       {
        "id": "card:crit:c5:001",
@@ -985,6 +1009,12 @@
        "def": "Commission créée en 1917 par le gouvernement américain pour faire basculer l'opinion en faveur de la guerre."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Bernays, neveu de Freud",
+       "texte": "La **psychanalyse** de l'oncle au service de la **publicité** du neveu : relations publiques, « flambeaux de la liberté »."
+      }
+     ],
      "fiches": [
       {
        "id": "card:crit:c6:001",
@@ -1179,6 +1209,12 @@
       {
        "terme": "Perturbateurs endocriniens",
        "def": "Substances chimiques néfastes pour la santé."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Illusion de vérité",
+       "texte": "**Répéter**, c'est rendre **crédible** — même avec l'étiquette « douteux ». Les plus **analytiques** sont les plus **sceptiques**."
       }
      ],
      "fiches": [

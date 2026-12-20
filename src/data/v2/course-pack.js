@@ -101,6 +101,11 @@ export function validatePack(pack, opts = {}) {
         else if (itemIds.has(q.id)) push(C, Q + " : identifiant « " + q.id + " » en double");
         else itemIds.add(q.id);
       });
+      const as = c.astuces || [];
+      if (!Array.isArray(as) || as.length > 20) push(C, "astuces invalides");
+      else as.forEach((a, ai) => {
+        if (!isObj(a) || !isStr(a.titre) || !a.titre.trim() || !isStr(a.texte) || !a.texte.trim() || a.titre.length > 200 || a.texte.length > 2000) push(C, "astuce " + (ai + 1) + " : titre ou texte manquant");
+      });
     });
   });
   return e;
@@ -110,7 +115,7 @@ export function validatePack(pack, opts = {}) {
 function normalizeSubject(s, meta) {
   const pick = (o, keys) => Object.fromEntries(keys.filter((k) => o[k] !== undefined).map((k) => [k, o[k]]));
   return Object.assign(pick(s, ["id", "nom", "prof", "credits", "quadrimestre", "couleur", "icone", "examen", "documents"]), {
-    chapitres: s.chapitres.map((c) => pick(c, ["id", "titre", "duree", "resume", "pointsCles", "definitions", "fiches", "quiz", "questionsExamen", "sources"])),
+    chapitres: s.chapitres.map((c) => pick(c, ["id", "titre", "duree", "resume", "pointsCles", "definitions", "fiches", "quiz", "questionsExamen", "astuces", "sources"])),
     importedFrom: meta
   });
 }

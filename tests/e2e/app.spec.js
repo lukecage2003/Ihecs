@@ -25,7 +25,7 @@ test.afterEach(async ({}, info) => {
   expect(info.external, "requêtes externes").toEqual([]);
 });
 
-const ROUTES = ["accueil", "matieres", "m-socio", "m-anglais", "c-socio-c1-resume", "c-socio-c1-essentiel", "c-socio-c1-fiches", "c-socio-c1-quiz", "c-socio-c1-examen", "blanc-droit", "revision", "examens", "planning", "methode", "parametres"];
+const ROUTES = ["accueil", "matieres", "m-socio", "m-anglais", "c-socio-c1-resume", "c-socio-c1-essentiel", "c-socio-c1-fiches", "c-socio-c1-quiz", "c-socio-c1-examen", "blanc-droit", "revision", "examens", "planning", "methode", "defi", "telecharger", "parametres"];
 
 test("toutes les pages s'affichent, sans défilement horizontal", async ({ page }) => {
   for (const r of ROUTES) {
@@ -210,7 +210,8 @@ test("rappel de mémoire : l'essentiel est caché pendant l'écriture, puis le r
 test("méthode : la page présente le calendrier et les techniques", async ({ page }) => {
   await page.goto(APP + "#methode");
   await expect(page.getByRole("heading", { name: "Tout apprendre en deux semaines" })).toBeVisible();
-  await expect(page.getByText("Pratique de récupération")).toBeVisible();
+  await expect(page.getByText("Pratique de récupération", { exact: true })).toBeVisible();
+  await expect(page.locator("#memoriser")).toContainText("Palais de mémoire");
 });
 
 test("questions d'examen : écrire, voir la réponse modèle, s'auto-évaluer", async ({ page }) => {
@@ -256,4 +257,66 @@ test("planning : export du planning en fichier d'agenda (.ics)", async ({ page }
   expect(txt.startsWith("BEGIN:VCALENDAR")).toBe(true);
   expect(txt).toMatch(/DTSTART:\d{8}T140000\r\n/);
   expect(txt).toContain("SUMMARY:Examen : ");
+});
+
+test("l'essentiel : astuces « Pour retenir » et texte à trous", async ({ page }) => {
+  await page.goto(APP + "#c-socio-c1-essentiel");
+  await expect(page.locator("#essentiel-astuces")).toContainText("Lasswell sur les 5 doigts");
+  await page.getByRole("button", { name: "Texte à trous" }).click();
+  const holes = page.locator("[data-hole]");
+  const n = await holes.count();
+  expect(n).toBeGreaterThan(3);
+  await expect(page.locator("#cloze-bar")).toContainText("0 / " + n);
+  await holes.first().click();
+  await expect(holes.first()).toHaveClass(/open/);
+  await expect(page.locator("#cloze-bar")).toContainText("1 / " + n);
+  await page.getByRole("button", { name: "Tout révéler" }).click();
+  await expect(page.locator("#cloze-bar")).toContainText(n + " / " + n);
+  await page.getByRole("button", { name: "Revoir en clair" }).click();
+  await expect(holes).toHaveCount(0);
+  // Le rappel de mémoire cache aussi les astuces.
+  await page.getByRole("button", { name: "Commencer" }).click();
+  await expect(page.locator("#essentiel-astuces")).toBeHidden();
+});
+
+test("défi éclair : répondre, arrêter, bilan et record", async ({ page }) => {
+  await page.goto(APP + "#defi");
+  await expect(page.getByRole("heading", { name: "Défi éclair" })).toBeVisible();
+  await page.getByRole("button", { name: /Toutes les matières/ }).click();
+  await page.getByRole("button", { name: "Lancer le défi" }).click();
+  await expect(page.locator("#defi-left")).toBeVisible();
+  const first = page.locator("[data-dj]").first();
+  await first.click();
+  await expect(page.locator(".choice.right")).toHaveCount(1);
+  const good = await first.evaluate((b) => b.classList.contains("right"));
+  await expect(page.locator("#defi-score")).toHaveText(good ? "10" : "0");
+  await page.getByRole("button", { name: "Arrêter" }).click();
+  await expect(page.locator(".defi-end")).toContainText((good ? 1 : 0) + "/1");
+  const rec = (await state(page)).plan["defi|all"];
+  if (good) expect(rec).toBe(10); else expect(rec).toBeUndefined();
+  if (!good) await expect(page.locator(".defi-miss")).toHaveCount(1);
+  await page.getByRole("button", { name: "Changer de matière" }).click();
+  await expect(page.getByRole("button", { name: "Lancer le défi" })).toBeVisible();
+});
+
+test("fiches PDF : liens de téléchargement vers le site et partage", async ({ page }) => {
+  await page.addInitScript(() => { window.__shared = []; navigator.share = (d) => { window.__shared.push(d); return Promise.resolve(); }; });
+  await page.goto(APP + "#telecharger");
+  await expect(page.getByRole("heading", { name: "Fiches PDF" })).toBeVisible();
+  const dl = page.locator("a[data-dl]");
+  expect(await dl.count()).toBeGreaterThanOrEqual(6);
+  const href = await page.locator('a[data-dl="Fiche-synthese-histoire.pdf"]').getAttribute("href");
+  expect(href).toBe("https://lukecage2003.github.io/Ihecs/exports/Fiche-synthese-histoire.pdf");
+  await expect(page.locator('a[data-dl="Fiche-synthese-histoire.pdf"]')).toHaveAttribute("download", "Fiche-synthese-histoire.pdf");
+  await page.locator('[data-share="Fiche-synthese-histoire.pdf"]').click();
+  const shared = await page.evaluate(() => window.__shared);
+  expect(shared[0].url).toBe("https://lukecage2003.github.io/Ihecs/exports/Fiche-synthese-histoire.pdf");
+});
+
+test("tableau de bord : niveau, badges et accès rapides", async ({ page }) => {
+  await page.goto(APP + "#accueil");
+  await expect(page.locator(".game")).toContainText("XP");
+  await expect(page.locator(".badge-it")).toHaveCount(13);
+  await page.locator(".quick-card.q-defi").click();
+  await expect(page).toHaveURL(/#defi$/);
 });

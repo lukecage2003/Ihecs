@@ -1,5 +1,17 @@
 # Journal des modifications
 
+## 0.17.0 — Mémoriser vite, Défi éclair, fiches PDF à partager
+
+### Ajouté
+- **« Pour retenir »** dans « L'essentiel » : 75 moyens mnémotechniques (acronymes, phrases-clés, séries de dates) pour Histoire, Philosophie, Code, Médias, Critique des sources et Expression écrite. Chacun est construit uniquement avec des faits du chapitre, vérifiés dans le texte du cours. Nouveau champ facultatif `astuces` dans les fichiers de cours.
+- **Texte à trous** sur les points clés : dates, nombres et noms propres masqués, on les dit de tête puis on clique pour vérifier.
+- **Défi éclair** (`#defi`) : 60 secondes de questions de quiz, par matière ou toutes mélangées, combo jusqu'à ×5, erreur = −3 s, bilan avec les réponses à revoir et record enregistré.
+- **Niveaux, XP et 13 badges** sur le tableau de bord et dans la barre latérale, calculés à partir de la progression (rien de plus n'est enregistré).
+- **Fiches PDF** (`#telecharger`) : télécharger, ouvrir ou partager (partage natif ou lien copié) les PDF de chaque matière ; carte « Fiches PDF » sur chaque page de matière. Les PDF sont désormais publiés avec le site.
+- **Fiches de synthèse** (2 à 5 pages, deux colonnes) pour 6 matières : points clés, astuces mémoire, définitions. Les cours complets incluent aussi les astuces.
+- Méthode : section **« Mémoriser vite et facilement »** (acronymes, palais de mémoire, double codage, blocs, s'enseigner à voix haute, répétition 1-3-7 jours, se tester en jouant).
+- Tableau de bord : accès rapides (Défi éclair, Fiches PDF, Mémoriser vite).
+
 ## 0.16.0 — Expression écrite, questions d'examen, écoute, agenda
 
 ### Ajouté

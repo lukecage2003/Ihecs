@@ -487,6 +487,16 @@
        "def": "À l'écran, les lumières R, V et B s'additionnent ; les trois à 255 donnent du blanc."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Le repère comme une page",
+       "texte": "L'origine (0, 0) est **en haut à gauche**, comme le début d'une page que tu lis ; **y descend**. **C**ircle au **C**entre, **R**ect au coin."
+      },
+      {
+       "titre": "setup / draw",
+       "texte": "**setup** = « s'installer » (**une** fois) ; **draw** = « dessiner » (**60 fois** par seconde). Le dernier dessiné passe **devant**."
+      }
+     ],
      "fiches": [
       {
        "id": "card:code:c4:001",
@@ -759,6 +769,12 @@
        "def": "Zone du code où une variable peut être utilisée : globale (partout) ou locale (dans son bloc)."
       }
      ],
+     "astuces": [
+      {
+       "titre": "HSB : 360 – 100 – 100 – 1",
+       "texte": "Teinte = un **tour de cercle** (360°), saturation et luminosité en **pourcentage** (100), opacité de **0 à 1**."
+      }
+     ],
      "fiches": [
       {
        "id": "card:code:c5:001",
@@ -952,6 +968,12 @@
       {
        "terme": "Condition imbriquée",
        "def": "Condition écrite dans le bloc d'une autre condition."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "= ou === ?",
+       "texte": "**=** range (une flèche vers la gauche) ; **===** compare (trois traits = je vérifie bien). **&&** = les deux ; **||** = au moins un."
       }
      ],
      "fiches": [
@@ -1193,6 +1215,12 @@
        "def": "Numéro de la place d'un élément dans un tableau."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Compter les tours",
+       "texte": "`i < 10` → **10 tours** (0 à 9) ; `<=` ajoute **un tour**. Tableau : indices de **0 à length − 1**."
+      }
+     ],
      "fiches": [
       {
        "id": "card:code:c7:001",
@@ -1406,6 +1434,12 @@
       {
        "terme": "Pavage de Truchet",
        "def": "Motif obtenu en tirant à pile ou face une des deux diagonales dans chaque case d'une grille."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Clic unique ou maintenu ?",
+       "texte": "**mousePressed()** = un « déclic », une fois ; **mouseIsPressed** = « est enfoncé », tant que tu appuies. **random** = au hasard ; **noise** = des valeurs **voisines** (lisse)."
       }
      ],
      "fiches": [
@@ -1789,6 +1823,12 @@
        "def": "La fréquence perçue dépend de la vitesse de la source : une sirène est plus aiguë en approchant."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Géo, bio, anthropo",
+       "texte": "**Géo** = la Terre (vent, pluie), **bio** = le vivant non humain, **anthropo** = l'humain (Bernie Krause). L'oreille n'a **pas de paupières**."
+      }
+     ],
      "fiches": [
       {
        "id": "card:code:c9:001",
@@ -2080,6 +2120,12 @@
       {
        "terme": "Effet McGurk",
        "def": "Ce que l'on voit des lèvres modifie le son que l'on croit entendre."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Les 4 propriétés : H-I-D-T",
+       "texte": "**H**auteur (Hz), **I**ntensité (dB), **D**urée, **T**imbre. Repères : **20 Hz – 20 kHz**, douleur à **130 dB**."
       }
      ],
      "fiches": [
@@ -2596,6 +2642,12 @@
        "def": "Signe très schématisé au sens partagé et univoque, pour une lecture instantanée."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Le triangle du signe",
+       "texte": "**Signifiant** = ce que je **perçois** ; **signifié** = ce que je **pense** ; **référent** = la **chose réelle**. Iconicité **↑** quand schématisation **↓** (balançoire)."
+      }
+     ],
      "fiches": [
       {
        "id": "card:code:c12:001",
@@ -2817,6 +2869,12 @@
       {
        "terme": "Continuité / fermeture",
        "def": "Capacité à relier des formes par une logique et à fermer virtuellement une figure incomplète."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Bauhaus : 19 → 33",
+       "texte": "Né à **Weimar en 1919** (Gropius), fermé en **1933**. Gestalt : la **prégnance** gagne toujours (forme la plus simple)."
       }
      ],
      "fiches": [
@@ -3046,6 +3104,12 @@
       {
        "terme": "Emblème",
        "def": "Figure ou couleur représentant, incarnant une marque, un pays, une ville, une équipe."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Texte et image : R-C-D",
+       "texte": "**R**edondance, **C**omplémentarité (la plus courante), **D**iscordance. **Dénotation** = ce qu'on voit ; **connotation** = ce que ça évoque."
       }
      ],
      "fiches": [
@@ -3285,6 +3349,12 @@
       {
        "terme": "Mystification",
        "def": "Trompe-l'œil fondé sur une analogie formelle, qui crée une confusion."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Hyperbole ou litote ?",
+       "texte": "**Hyper** = plus : on **exagère**. **Litote** : on dit **moins** pour faire entendre **plus**. L'**analogie formelle** : deux formes qui se ressemblent (figure préférée de l'art director)."
       }
      ],
      "fiches": [
@@ -3536,6 +3606,12 @@
       {
        "terme": "Topologie",
        "def": "Configuration de signes sans tenir compte de la taille, de l'échelle ni des distances (plan de métro)."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "La croix d'analyse : I-D-P-S-C",
+       "texte": "**I**nformation, **D**escription, **P**erception, **S**ignification(s), **C**onclusion. Complémentaires : **vert/rouge, bleu/orange, jaune/violet**."
       }
      ],
      "fiches": [

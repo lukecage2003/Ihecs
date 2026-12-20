@@ -184,3 +184,18 @@ test("questions d'examen : validées, identifiants uniques, conservées à l'imp
   const sub = plan.nextStructure.subjects.find((s) => s.id === p.subjects[0].id);
   assert.equal(sub.chapitres[0].questionsExamen[0].r, "Réponse modèle.");
 });
+
+test("astuces mémoire : validées et conservées à l'import", () => {
+  const p = clone(PACK);
+  const ch = p.subjects[0].chapitres[0];
+  ch.astuces = [{ titre: "Acronyme", texte: "**A**-**B**-**C**" }];
+  assert.deepEqual(validatePack(p, { iconNames: ICON_NAMES }), []);
+  const x = clone(p); x.subjects[0].chapitres[0].astuces = [{ titre: "", texte: "t" }];
+  assert.ok(validatePack(x, { iconNames: ICON_NAMES }).some((m) => /astuce 1/.test(m)));
+  const y = clone(p); y.subjects[0].chapitres[0].astuces = "x";
+  assert.ok(validatePack(y, { iconNames: ICON_NAMES }).some((m) => /astuces invalides/.test(m)));
+  const plan = planImport(empty(), p, opts());
+  assert.ok(plan.ok, (plan.errors || []).join(" "));
+  const sub = plan.nextStructure.subjects.find((s) => s.id === p.subjects[0].id);
+  assert.equal(sub.chapitres[0].astuces[0].titre, "Acronyme");
+});

@@ -12,6 +12,8 @@ import { activateCopy, activateDemo, activateReal, hasBuiltin, openLocal, active
 import { chapterView, mockExamView } from "./ui/views/chapter.js";
 import { homeView } from "./ui/views/home.js";
 import { methodeView } from "./ui/views/methode.js";
+import { defiView } from "./ui/views/defi.js";
+import { downloadsView } from "./ui/views/downloads.js";
 import { settingsView } from "./ui/views/settings.js";
 import { importView } from "./ui/views/import.js";
 import { examsView, planningView, revisionView } from "./ui/views/study.js";
@@ -65,6 +67,8 @@ function viewFor(r) {
     case "exams": return examsView();
     case "planning": return planningView();
     case "methode": return methodeView();
+    case "defi": return defiView();
+    case "downloads": return downloadsView();
     case "settings": return settingsView();
     case "import": return importView();
     default: return notFoundView(r.id);

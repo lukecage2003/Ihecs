@@ -137,6 +137,9 @@ Autour de Gregory Bateson puis de Paul Watzlawick, des chercheurs californiens �
             { q: "Différence entre communication digitale et analogique ?", r: "Digitale : les mots, le code arbitraire. Analogique : le non-verbal (gestes, ton, posture)." },
             { q: "Modèle télégraphique contre modèle orchestral : qui fait cette opposition ?", r: "Yves Winkin, dans La nouvelle communication (1981)." }
           ],
+          astuces: [
+            { titre: "Lasswell sur les 5 doigts", texte: "**Qui** dit **quoi**, par **quel canal**, à **qui**, avec **quel effet** : un doigt par question." }
+          ],
           questionsExamen: [
             { q: "Présentez le modèle de Lasswell et ses limites.", r: "Lasswell (1948) : qui dit quoi, par quel canal, à qui, avec quel effet. Chaque question correspond à un champ d'étude ; le modèle reste linéaire." }
           ],

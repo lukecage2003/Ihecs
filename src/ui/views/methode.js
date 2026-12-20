@@ -18,6 +18,16 @@ const TECHNIQUES = [
   ["Sommeil", "La mémoire se consolide pendant le sommeil. Une nuit blanche fait perdre plus qu'elle ne fait gagner.", "Le planning garde les deux derniers jours avant chaque examen pour réviser, pas pour découvrir."]
 ];
 
+const MEMO = [
+  ["pen", "Acronymes et phrases-clés", "Prends la première lettre de chaque élément d'une liste et fabrique un mot ou une phrase absurde. Plus c'est drôle, mieux ça colle.", "les causes de 14-18 : « Nos Rivaux Arment Tous leurs Alliés » (nationalismes, rivalités, armements, territoires, alliances)."],
+  ["home", "Palais de mémoire", "Imagine un trajet que tu connais par cœur (ta maison). Pose chaque élément à retenir dans une pièce, avec une image frappante. Pour réciter, refais le trajet.", "les dates d'histoire : 1789 dans l'entrée, 1815 dans la cuisine…"],
+  ["eye", "Images mentales et double codage", "Associe chaque notion à une image ou un petit schéma. Mot + image = deux chemins vers le souvenir.", "le roseau pensant de Pascal : un roseau qui plie mais réfléchit."],
+  ["cards", "Découper en blocs (chunking)", "La mémoire immédiate tient environ 4 à 7 éléments. Regroupe : une liste de 66 dates = 11 blocs de 6, par période.", "1989 · 1990 · 1991 : la fin de la guerre froide en un seul bloc."],
+  ["mic", "S'enseigner à voix haute", "Explique le chapitre comme à un ami, sans notes (technique Feynman). Ce que tu n'arrives pas à dire, tu ne le sais pas encore.", "utilise « Écouter le résumé », puis redis-le avec tes mots."],
+  ["calendar", "Répéter : 1 jour, 3 jours, 7 jours", "Revois une notion le lendemain, puis 3 jours après, puis une semaine après. Chaque rappel réussi fait durer le souvenir plus longtemps.", "c'est ce que fait la Révision du jour avec tes fiches."],
+  ["timer", "Se tester sous pression (en jouant)", "Le Défi éclair et le texte à trous obligent à retrouver l'info vite : c'est de la pratique de récupération, en plus ludique.", "60 secondes, combo ×5 : bats ton record chaque soir."]
+];
+
 const PIEGES = [
   "Relire et surligner : ça donne l'impression de savoir (le texte paraît familier), mais on retient peu. Ferme le cours et teste-toi.",
   "Tout faire la veille : on oublie très vite ce qu'on bourre en une fois. Le planning étale le travail.",
@@ -52,6 +62,9 @@ export function methodeView() {
     "<li><div><b>Quiz.</b> Vise 80 % ; lis l'explication de chaque erreur. Sous 80 %, relis la partie concernée.</div></li>" +
     "<li><div><b>Le lendemain : rappel de mémoire</b> (10 min), puis les fiches reviennent seules dans la Révision du jour.</div></li>" +
     "</ol></div></section>" +
+    '<section class="section card" id="memoriser"><div class="section-head"><h2 class="h-sec">' + ic("brain", 20) + " Mémoriser vite et facilement</h2><a href=\"#defi\">Jouer au Défi éclair</a></div>" +
+    '<p class="muted" style="margin:0 0 14px">Des moyens mnémotechniques (« Pour retenir ») sont déjà prêts dans l\'onglet « L\'essentiel » de chaque chapitre. Voici comment en fabriquer toi-même.</p><div class="memo-grid">' +
+    MEMO.map((t) => '<div class="memo"><div class="memo-ico">' + ic(t[0], 20) + "</div><div><b>" + esc(t[1]) + "</b><p>" + esc(t[2]) + '</p><p class="small muted"><i>Exemple :</i> ' + esc(t[3]) + "</p></div></div>").join("") + "</div></section>" +
     '<section class="section card"><h2 class="h-sec" style="margin-bottom:12px">Les techniques qui marchent</h2><div class="methode-scroll"><table class="methode-table"><thead><tr><th>Technique</th><th>Ce que c\'est</th><th>Dans le site</th></tr></thead><tbody>' +
     TECHNIQUES.map((t) => "<tr><td><b>" + esc(t[0]) + "</b></td><td>" + esc(t[1]) + "</td><td>" + esc(t[2]) + "</td></tr>").join("") +
     '</tbody></table></div><p class="small muted" style="margin-top:12px">Ces techniques sont parmi les mieux établies par la recherche sur l\'apprentissage (par exemple la synthèse de Dunlosky et collègues, 2013, qui classe le test de soi et la pratique espacée comme les plus utiles, et la relecture et le surlignage comme peu utiles).</p></section>' +

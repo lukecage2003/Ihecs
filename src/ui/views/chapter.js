@@ -8,6 +8,7 @@ import { cardKey } from "../../domain/srs.js";
 import { app } from "../app.js";
 import { mountFlashcards } from "../components/flashcards.js";
 import { mountQuiz } from "../components/quiz.js";
+import { clozeSegments } from "../../domain/cloze.js";
 import { $, $$, shuffle, toast } from "../dom.js";
 import { statusPill } from "../widgets.js";
 
@@ -41,7 +42,9 @@ export function chapterView(m, c, tab) {
       '<div id="recall-zone" hidden><label class="small muted" for="recall-text">Tout ce que tu sais (mots-clés, phrases, schémas en texte) :</label><textarea id="recall-text" class="recall-text" rows="8" placeholder="Écris de mémoire…"></textarea>' +
       '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px"><button class="btn" id="recall-check" type="button">' + ic("check", 16) + 'Comparer avec le cours</button><button class="btn btn-plain" id="recall-cancel" type="button">Annuler</button></div></div>' +
       '<div id="recall-result" hidden></div></div>' : "";
-    body = '<div class="grid" style="gap:16px">' + recall + '<div class="card" id="essentiel-points"><h2 class="h-card" style="margin-bottom:16px">Points clés</h2><div class="keypoints">' + (c.pointsCles || []).map((k) => '<div class="keypoint"><span class="kpi">' + ic("check", 14) + "</span><div>" + inline(k) + "</div></div>").join("") + "</div></div>" +
+    const astuces = (c.astuces || []).length ? '<div class="card astuces" id="essentiel-astuces"><div class="astuces-head">' + ic("brain", 20) + '<div><h2 class="h-card">Pour retenir</h2><p class="small muted" style="margin:2px 0 0">Moyens mnémotechniques construits uniquement avec le contenu du chapitre.</p></div></div><div class="astuces-grid">' +
+      c.astuces.map((a) => '<div class="astuce"><div class="astuce-t">' + inline(a.titre) + '</div><div class="astuce-x">' + inline(a.texte) + "</div></div>").join("") + "</div></div>" : "";
+    body = '<div class="grid" style="gap:16px">' + recall + astuces + '<div class="card" id="essentiel-points"><div class="kp-head"><h2 class="h-card">Points clés</h2>' + (nk ? '<button class="btn btn-plain btn-sm" id="cloze-toggle" type="button" aria-pressed="false">' + ic("eye", 14) + "<span>Texte à trous</span></button>" : "") + '</div><div class="cloze-bar" id="cloze-bar" role="status" hidden></div><div class="keypoints" id="keypoints">' + keypointsHtml(c, false) + "</div></div>" +
       ((c.definitions || []).length ? '<div class="card" id="essentiel-defs"><h2 class="h-card" style="margin-bottom:16px">Définitions</h2><dl class="defs">' + c.definitions.map((d) => '<div class="def"><dt>' + esc(d.terme) + "</dt><dd>" + inline(d.def) + "</dd></div>").join("") + "</dl></div>" : "") + "</div>";
   } else if (tab === "fiches") {
     body = '<div id="fc-slot"></div>';
@@ -71,6 +74,37 @@ export function chapterView(m, c, tab) {
   return { html, bind: () => bindChapter(m, c, tab) };
 }
 
+// Points clés, en clair ou en « texte à trous » (chaque trou se révèle d'un clic).
+function keypointsHtml(c, cloze) {
+  return (c.pointsCles || []).map((k) => '<div class="keypoint"><span class="kpi">' + ic("check", 14) + "</span><div>" +
+    (cloze ? clozeSegments(k).map((g) => g.hole ? '<button type="button" class="hole" data-hole aria-label="Révéler le mot masqué" style="min-width:' + Math.min(14, Math.max(3, g.t.length)) + 'ch"><span>' + esc(g.t) + "</span></button>" : esc(g.t)).join("") : inline(k)) +
+    "</div></div>").join("");
+}
+
+function bindCloze(c) {
+  const btn = $("#cloze-toggle"), box = $("#keypoints"), bar = $("#cloze-bar");
+  let on = false, done = false;
+  const update = () => {
+    const all = $$("[data-hole]", box), seen = all.filter((h) => h.classList.contains("open")).length;
+    bar.innerHTML = "<span><b>" + seen + " / " + all.length + "</b> trous révélés · Dis le mot <i>avant</i> de cliquer.</span>" + (seen < all.length ? ' <button class="btn btn-plain btn-sm" type="button" id="cloze-all">Tout révéler</button>' : "");
+    const ca = $("#cloze-all");
+    if (ca) ca.onclick = () => { all.forEach((h) => h.classList.add("open")); update(); };
+    if (all.length && seen === all.length && !done) { done = true; app.log(1); app.save(); }
+  };
+  btn.onclick = () => {
+    on = !on;
+    done = false;
+    btn.setAttribute("aria-pressed", String(on));
+    btn.querySelector("span").textContent = on ? "Revoir en clair" : "Texte à trous";
+    box.innerHTML = keypointsHtml(c, on);
+    bar.hidden = !on;
+    if (on) {
+      $$("[data-hole]", box).forEach((h) => (h.onclick = () => { h.classList.add("open"); h.setAttribute("aria-label", h.textContent); update(); }));
+      update();
+    }
+  };
+}
+
 function bindChapter(m, c, tab) {
   const k = chapKey(m, c);
   // Navigation au clavier entre onglets (flèches, Début, Fin).
@@ -88,6 +122,7 @@ function bindChapter(m, c, tab) {
   const mr = $("#mark-read");
   if (mr) mr.onclick = () => { app.state.lu[k] = true; app.log(2); app.save(); toast("Chapitre marqué comme lu"); app.render(); };
   if (tab === "essentiel" && $("#recall")) bindRecall(m, c);
+  if (tab === "essentiel" && $("#cloze-toggle")) bindCloze(c);
   if (tab === "resume" && $("#tts")) bindSpeech();
   if (tab === "examen") bindExamQuestions(m, c);
   if (tab === "fiches") {
@@ -179,7 +214,7 @@ function bindExamQuestions(m, c) {
 // Rappel de mémoire (« blurting ») : on cache l'essentiel, on écrit de mémoire,
 // puis on coche les points clés retrouvés. Le texte écrit n'est pas enregistré.
 function bindRecall(m, c) {
-  const hide = (on) => ["#essentiel-points", "#essentiel-defs"].forEach((sel) => { const el = $(sel); if (el) el.hidden = on; });
+  const hide = (on) => ["#essentiel-astuces", "#essentiel-points", "#essentiel-defs"].forEach((sel) => { const el = $(sel); if (el) el.hidden = on; });
   const zone = $("#recall-zone"), res = $("#recall-result"), start = $("#recall-start");
   start.onclick = () => { hide(true); zone.hidden = false; res.hidden = true; start.hidden = true; $("#recall-text").focus(); };
   $("#recall-cancel").onclick = () => { hide(false); zone.hidden = true; start.hidden = false; };

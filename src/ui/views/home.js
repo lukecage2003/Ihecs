@@ -4,6 +4,7 @@ import { cap, daysBetween, dayKey, examDate, fmt, fmtLong, fmtTime, startOfDay }
 import { esc, safeColor } from "../../core/html.js";
 import { ic } from "../../core/icons.js";
 import { lastWeek, streak } from "../../domain/activity.js";
+import { gameProfile } from "../../domain/gamify.js";
 import { buildPlan } from "../../domain/planner.js";
 import { overall, subjectProgress } from "../../domain/progress.js";
 import { dueCards, orderDue } from "../../domain/srs.js";
@@ -66,12 +67,24 @@ export function homeView() {
       '<div class="mission-foot"><a href="#planning">' + (todo.length > 5 ? "+ " + (todo.length - 5) + " autres tâches · " : "") + 'Tout le planning</a><a href="#methode">Comment travailler ?</a></div>'
       : '<p class="muted" style="margin:8px 0 0">Bravo. Si tu as encore de l\'énergie : <a href="#revision">tes points faibles</a>, puis repos.</p>') + "</section>";
 
+  const g = gameProfile(app.content, st, t0);
+  const got = g.badges.filter((b) => b.got).length;
+  const quick = '<section class="quick" aria-label="Accès rapides">' +
+    '<a class="quick-card q-defi" href="#defi"><span class="quick-ico">' + ic("flame", 22) + '</span><span><b>Défi éclair</b><span class="small">60 s pour battre ton record</span></span>' + ic("chev", 16) + "</a>" +
+    '<a class="quick-card q-pdf" href="#telecharger"><span class="quick-ico">' + ic("doc", 22) + '</span><span><b>Fiches PDF</b><span class="small">Télécharger et partager</span></span>' + ic("chev", 16) + "</a>" +
+    '<a class="quick-card q-memo" href="#methode"><span class="quick-ico">' + ic("brain", 22) + '</span><span><b>Mémoriser vite</b><span class="small">Les techniques qui marchent</span></span>' + ic("chev", 16) + "</a></section>";
+  const game = '<section class="section card game" aria-labelledby="game-title"><div class="game-top"><div class="game-lvl">' +
+    ring(g.ratio, 84, 8, "#ff9f0a", '<div class="game-lvl-n">' + g.level + '</div><div class="small muted">niveau</div>') +
+    '<div><div class="eyebrow">Ta progression</div><h2 class="h-sec" id="game-title">' + esc(g.title) + ' · <span class="tnum">' + g.xp + ' XP</span></h2><p class="small muted" style="margin:4px 0 0">Encore <b class="tnum">' + (g.need - g.into) + " XP</b> pour le niveau " + (g.level + 1) + ". Gagne de l'XP en lisant (+20), en maîtrisant des fiches (+3), en réussissant les quiz, les questions d'examen (+15) et en révisant chaque jour (+10).</p></div></div>" +
+    '<div class="badges-head"><h3 class="h-card">Badges</h3><span class="small muted tnum">' + got + " / " + g.badges.length + '</span></div><div class="badges">' +
+    g.badges.map((b) => '<div class="badge-it' + (b.got ? " got" : "") + '" title="' + esc(b.desc) + '"><span class="badge-ico">' + ic(b.icon, 18) + '</span><span class="badge-t">' + esc(b.titre) + '</span><span class="badge-d">' + esc(b.desc) + "</span></div>").join("") + "</div></section>";
+
   const emptyReal = app.workspace.kind === "real" && !app.M.length
     ? '<div class="card empty" style="margin-bottom:16px"><div class="icon-tile" style="background:var(--good-soft);color:var(--good)">' + ic("check") + '</div><h2 class="h-sec">Ton espace est prêt</h2><p>Il est enregistré dans ton dossier Google Drive « ' + esc(app.workspace.folderName || "") + " ». Il est vide pour l'instant, sans aucun cours d'exemple. Ajoute tes cours avec un fichier de cours préparé avec Claude.</p><a class=\"btn\" href=\"#importer\">Importer mes cours</a></div>"
     : "";
   const html = banner() +
     '<header class="page-head"><div><div class="eyebrow">' + cap(fmtLong(app.now())) + '</div><h1 class="h-large">' + hello + "</h1></div></header>" + emptyReal +
-    mission + '<section class="hero">' + hero +
+    mission + quick + '<section class="hero">' + hero +
     '<div class="card overall"><div class="h-card">Progression globale</div><div class="overall-top">' + ring(o.p, 132, 14, "var(--accent)", '<div style="font-size:30px;font-weight:700;letter-spacing:-.03em">' + Math.round(o.p * 100) + '%</div><div class="small muted">global</div>') +
     '<div class="legend"><div><i style="background:var(--accent)"></i>' + o.lu + "/" + o.chapters + ' chapitres lus</div><div><i style="background:var(--good)"></i>' + o.mast + "/" + o.cards + ' fiches maîtrisées</div><div><i style="background:var(--warn)"></i>' + o.done + "/" + o.chapters + " chapitres maîtrisés</div></div></div>" +
     '<a class="btn btn-ghost" href="#revision">' + ic("cards", 16) + (due ? "Réviser mes fiches" : "Toutes les fiches sont à jour") + "</a></div></section>" +
@@ -81,6 +94,7 @@ export function homeView() {
     statTile("target", "var(--good)", "Chapitres maîtrisés", o.done, "/ " + o.chapters, '<span class="small muted">Au moins 85 %</span>') +
     statTile("timer", "#bf5af2", "Temps de focus", Math.round(st.focus.min || 0), "min", '<span class="small muted">Au total</span>') +
     "</section>" +
+    game +
     '<section class="section"><div class="section-head"><h2 class="h-sec">Mes matières</h2><a href="#examens">Voir les examens</a></div><div class="grid g-auto">' + subjects + "</div></section>" +
     '<section class="section grid g-3">' +
     '<div class="card" style="grid-column:span 2;min-width:0"><div class="section-head" style="margin-bottom:0"><h2 class="h-card">Activité des 7 derniers jours</h2><span class="small muted">Fiches et questions travaillées</span></div>' + weekHtml + "</div>" +

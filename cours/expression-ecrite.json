@@ -112,6 +112,12 @@
        "def": "Centre collégial de développement de matériel didactique (Québec) : diagnostics, fiches et exercices gratuits."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Le barème en 2 chiffres",
+       "texte": "Dictée /70 : **−4** par faute (**−2** pour une ponctuation légère) ; BD /30 : **−2** par faute. Dispense : **14/20**. Réflexe : **entoure** chaque mot dont tu n'es pas sûr à 100 %, puis vérifie-le."
+      }
+     ],
      "fiches": [
       {
        "id": "card:ecri:c1:001",
@@ -319,6 +325,12 @@
        "def": "Série de Bill Watterson dont sont souvent tirées les BD d'examen."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Les 6 phrases = les 6 étapes",
+       "texte": "Une phrase par étape : **situation initiale, élément perturbateur, réaction, développement, coup de théâtre, situation finale**."
+      }
+     ],
      "fiches": [
       {
        "id": "card:ecri:c2:001",
@@ -476,6 +488,12 @@
       {
        "terme": "Inversion sujet-verbe",
        "def": "Le sujet est placé après le verbe (S'y ajoutaient de légers vertiges) : piège d'accord."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "La dictée type : 3 – 4 – 5 – 5",
+       "texte": "**3** ponctuation, **4** lexique, **5** grammaire, **5** conjugaison = **17** pièges."
       }
      ],
      "fiches": [
@@ -805,6 +823,16 @@
        "def": "Le générique (rue, mer, mont) prend la minuscule, le spécifique (Lepic, Rouge, Blanc) la majuscule."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Le circonflexe tombé",
+       "texte": "« Le **chapeau** de la **cime** est tombé dans l'**abîme** ; celui du **boiteux** est tombé dans la **boîte**. » (fiche du cours)"
+      },
+      {
+       "titre": "Garde + adjectif",
+       "texte": "**Garde champêtre** (adjectif : pas de trait d'union) ; **garde-chasse** (nom : trait d'union)."
+      }
+     ],
      "fiches": [
       {
        "id": "card:ecri:c4:001",
@@ -1048,6 +1076,16 @@
       {
        "terme": "Dérivé",
        "def": "Mot de la même famille qui révèle la lettre muette (sang → sanguin)."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Qui double ?",
+       "texte": "Seules **C, F, L, M, N, P, R, S, T** peuvent doubler ; **jamais après u**, **jamais après un é- initial**."
+      },
+      {
+       "titre": "Les préfixes : in- et a-",
+       "texte": "**in-** + voyelle = **un seul n** (inavouable) ; **in-** + n/m = **inn-/imm-** (innombrable, immobile). Le **a-** privatif garde **un seul p** : apathie, apatride, apolitique."
       }
      ],
      "fiches": [
@@ -1303,6 +1341,16 @@
       {
        "terme": "Sens ordinal",
        "def": "Le numéral indique un rang (page quatre-vingt) : il reste invariable."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Les 7 mots en -ou qui prennent x",
+       "texte": "« Viens, mon **chou**, mon **bijou**, mon **joujou**, sur mes **genoux**, et jette des **cailloux** à ce **hibou** plein de **poux**. »"
+      },
+      {
+       "titre": "Les 5 couleurs qui s'accordent",
+       "texte": "**Rose, mauve, pourpre, écarlate, fauve** : toutes les autres couleurs issues d'un nom (orange, marron…) restent invariables."
       }
      ],
      "fiches": [
@@ -1582,6 +1630,12 @@
        "def": "H devant lequel on ne fait ni élision ni liaison (la honte) ; s'oppose au h muet (l'herbe)."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Les tests de remplacement",
+       "texte": "**a** → avait · **ou** → ou bien · **quoique** → bien que · **ce** → le/un/son · **s'est** → suivi d'un participe passé."
+      }
+     ],
      "fiches": [
       {
        "id": "card:ecri:c7:001",
@@ -1820,6 +1874,12 @@
       {
        "terme": "Proposition complétive",
        "def": "Subordonnée introduite par que, complément d'un verbe (je veux que…), qui impose souvent le subjonctif."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Futur ou conditionnel ?",
+       "texte": "Passe à **nous** : « nous souhaiter**ons** » (futur, **-rai**) ou « nous souhaiter**ions** » (conditionnel, **-rais**). Et **jamais** de conditionnel après **si**."
       }
      ],
      "fiches": [
@@ -2074,6 +2134,16 @@
       {
        "terme": "Verbe occasionnellement pronominal",
        "def": "Verbe qui existe aussi sans se (se laver, se parler) : il suit la règle du COD placé avant."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Avoir attend le COD",
+       "texte": "Avec **avoir**, le participe **attend** le COD : s'il est arrivé **avant**, on accorde (« les pommes, il **les** a mangé**es** ») ; s'il arrive **après**, on n'accorde pas."
+      },
+      {
+       "titre": "Féminin pour entendre",
+       "texte": "Mets le participe au **féminin** : craint**e**, acquis**e**, di**te** → tu entends la lettre finale."
       }
      ],
      "fiches": [
@@ -2340,6 +2410,12 @@
        "def": "Forme en -ant/-ent employée comme adjectif, variable (une personne fatigante)."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Adjectif ou participe ?",
+       "texte": "L'**adjectif** est plus court : fati**gant**, convain**cant**, négli**gent** ; le **participe** garde le verbe : fati**guant**, convain**quant**, négli**geant**."
+      }
+     ],
      "fiches": [
       {
        "id": "card:ecri:c10:001",
@@ -2567,6 +2643,12 @@
       {
        "terme": "Soudure",
        "def": "Écriture en un seul mot d'un ancien composé (weekend, extraterrestre)."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Nouvelle orthographe : ce qui garde le chapeau",
+       "texte": "Le circonflexe tombe sur **i** et **u**, sauf **dû, mûr, sûr, jeûne** et **croître** : « je suis **sûr** que le fruit est **mûr** et **dû** au **jeûne** »."
       }
      ],
      "fiches": [

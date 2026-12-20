@@ -47,6 +47,7 @@ Exemple complet (cours fictifs) : [`fixtures/packs/exemple-cours.json`](../fixtu
           "fiches": [{ "id": "card:socio:c1:001", "q": "Question ?", "r": "Réponse." }],
           "quiz": [{ "id": "question:socio:c1:001", "q": "…", "choix": ["A", "B", "C", "D"], "bonne": 1, "explication": "…" }],
           "questionsExamen": [{ "id": "exam:socio:c1:001", "q": "Question ouverte de type examen", "r": "Réponse modèle." }],
+          "astuces": [{ "titre": "Moyen mnémotechnique", "texte": "Phrase ou acronyme qui encode **uniquement** des éléments du chapitre." }],
           "sources": [{ "document": "cours/socio/chapitre-1.pdf", "pages": "3-12" }]
         }
       ]
@@ -67,6 +68,7 @@ Exemple complet (cours fictifs) : [`fixtures/packs/exemple-cours.json`](../fixtu
 | `documents[].chemin` | Chemin **relatif** dans ton dossier (`cours/…`), sans `..`. Le fichier est ouvert depuis ton dossier Drive, jamais téléchargé d'Internet. |
 | `resume` | Markdown simple : titres `##`, listes, tableaux, **gras**, *italique*, ==surligné==, encadrés `>` |
 | `quiz` | 2 à 4 `choix` ; `bonne` = index de la bonne réponse (0 pour la première) |
+| `astuces` | Facultatif. Moyens mnémotechniques `{ titre, texte }` (20 max, `**gras**` autorisé), affichés dans « L'essentiel » |
 | `questionsExamen` | Facultatif. Questions ouvertes : `q` (énoncé) et `r` (réponse modèle), avec un `id` stable comme les fiches |
 | Taille | 20 Mo au maximum par fichier |
 

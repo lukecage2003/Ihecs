@@ -1,6 +1,7 @@
 # Publication du site sur GitHub Pages : https://lukecage2003.github.io/Ihecs/
-# Publie UNIQUEMENT le fichier autonome IHECS-STUDY-OS.html (code + démonstration
-# fictive). Les données personnelles restent dans le dossier Google Drive de
+# Publie le fichier autonome IHECS-STUDY-OS.html (code + cours intégrés) et les
+# fiches PDF du dossier exports/ (téléchargeables et partageables depuis le site).
+# Les données personnelles (progression) restent dans le dossier Google Drive de
 # l'utilisateur et ne passent jamais par GitHub.
 name: Pages
 
@@ -37,10 +38,11 @@ jobs:
       - name: Vérifier que le fichier publié correspond au code source
         run: node scripts/build.mjs --check
 
-      - name: Préparer le site (un seul fichier)
+      - name: Préparer le site (page + fiches PDF)
         run: |
-          mkdir -p _site
+          mkdir -p _site/exports
           cp IHECS-STUDY-OS.html _site/index.html
+          cp exports/*.pdf _site/exports/
           touch _site/.nojekyll
 
       - uses: actions/upload-pages-artifact@v3

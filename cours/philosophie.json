@@ -121,6 +121,16 @@
        "def": "Règle d'or de l'éthique d'Aristote : l'équilibre entre le trop et le trop peu."
       }
      ],
+     "astuces": [
+      {
+       "titre": "La lignée S → P → A",
+       "texte": "**S**ocrate, maître de **P**laton, lui-même maître d'**A**ristote : un « **SPA** » de la philosophie grecque. Platon = **idéaliste** (les Idées, le ciel) ; Aristote = **empiriste** (l'expérience, la terre)."
+      },
+      {
+       "titre": "Le juste milieu",
+       "texte": "Le **courage** est au milieu entre **lâcheté** (trop peu) et **témérité** (trop) : la vertu est une balance."
+      }
+     ],
      "fiches": [
       {
        "id": "card:filo:c1:001",
@@ -393,6 +403,12 @@
        "def": "Capacité à raisonner à partir de principes éloignés de l'usage commun mais faciles à manier."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Descartes = Doute, Pascal = Pari",
+       "texte": "**D**escartes **D**oute (puis « Je pense donc je suis ») ; **P**ascal **P**arie (tout gagner ou ne rien perdre). Le **roseau pensant** : fragile, mais il pense."
+      }
+     ],
      "fiches": [
       {
        "id": "card:filo:c2:001",
@@ -659,6 +675,16 @@
        "def": "Chez Kant, l'incapacité de se servir de son entendement sans être guidé par autrui, dont l'homme est lui-même responsable."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Les 4 questions de Kant : S-D-E-H",
+       "texte": "Que puis-je **S**avoir ? Que dois-je faire (**D**evoir) ? Que m'est-il permis d'**E**spérer ? Qu'est-ce que l'**H**omme ? Les 3 Critiques : **81 – 88 – 90**."
+      },
+      {
+       "titre": "Hypothétique ou catégorique ?",
+       "texte": "**Hypo**thétique = avec un « **si** » (si tu veux X, fais Y) ; **catégorique** = sans condition (« Agis de telle sorte que ta maxime puisse devenir loi universelle »)."
+      }
+     ],
      "fiches": [
       {
        "id": "card:filo:c3:001",
@@ -907,6 +933,12 @@
       {
        "terme": "Réévaluation des valeurs",
        "def": "Nouvelle manière, réclamée par Nietzsche, d'interpréter et de hiérarchiser les valeurs."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Les remèdes de Schopenhauer : A-P-D",
+       "texte": "**A**rt (surtout la musique), **P**itié, **D**étachement. La vie oscille de la **souffrance** à l'**ennui**, comme un pendule."
       }
      ],
      "fiches": [
@@ -1162,6 +1194,12 @@
        "def": "« Dieu, c'est-à-dire la Nature » (Spinoza) : Dieu comme puissance de création identique à la nature."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Bergson en deux colonnes",
+       "texte": "**Intelligence** → matière, solide, outil, science. **Intuition** → esprit, **durée**, vie (élan vital). Le temps vécu est une **mélodie**, pas une règle graduée."
+      }
+     ],
      "fiches": [
       {
        "id": "card:filo:c5:001",
@@ -1395,6 +1433,12 @@
        "def": "Société qui veut des loisirs plutôt que la culture et consomme les objets culturels comme les autres biens."
       }
      ],
+     "astuces": [
+      {
+       "titre": "La vita activa : T-O-A",
+       "texte": "**T**ravail (animal laborans) : ne dure pas · **Œ**uvre (homo faber) : dure, crée un monde · **A**ction (zoon politikon) : révèle **qui** nous sommes."
+      }
+     ],
      "fiches": [
       {
        "id": "card:filo:c6:001",
@@ -1623,6 +1667,12 @@
       {
        "terme": "Moi profond",
        "def": "Chez Bergson, le « moi d'en bas », sous la croûte des habitudes ; l'acte libre en émane."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Les 7 opérations : « Élise Lit Ces Textes Puis Tout Rit »",
+       "texte": "**É**lucider, **L**ibérer, se **C**onnaître, **T**ransmettre, **P**rospecter, **T**ransformer, **R**éjouir — dans l'ordre du cours."
       }
      ],
      "fiches": [
@@ -2095,6 +2145,12 @@
        "def": "Progrès existentiel vers la formulation du sens de sa vie ; circulaire par initiation, non capitalisable, fragile."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Le système technicien d'Ellul : A-U-U-T",
+       "texte": "**A**utonome, **U**nitaire, **U**niversel, **T**otal."
+      }
+     ],
      "fiches": [
       {
        "id": "card:filo:c9:001",
@@ -2385,6 +2441,12 @@
        "def": "Distinguer ce qui est précieux de ce qui est secondaire, ce qui nous construit de ce qui nous occupe."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Le triangle du sens",
+       "texte": "**Sensation** (je sens) · **Signification** (je comprends) · **Orientation** (je deviens). Quand les trois ne se parlent plus : l'**absurde**."
+      }
+     ],
      "fiches": [
       {
        "id": "card:filo:c10:001",
@@ -2628,6 +2690,12 @@
       {
        "terme": "Décentrement",
        "def": "Mouvement de La Conquête du bonheur : passer des passions autocentrées à l'appartenance au monde."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Russell : 5 causes, 5 sources",
+       "texte": "Malheur : **égocentrisme, ennui/agitation, compétition, envie, culpabilité**. Bonheur : **enthousiasme, affection, travail, effort et résignation, intérêts impersonnels**. Image : le malheur **enferme**, le bonheur **ouvre**."
       }
      ],
      "fiches": [

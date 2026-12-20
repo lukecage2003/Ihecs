@@ -157,6 +157,12 @@
        "def": "Cohabitation du passé et du présent dans les bases de données numériques, comme une mémoire totale."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Internet en 3 dates : 69 – 83 – 91",
+       "texte": "ARPANET **1969** → TCP/IP **1983** → Web (Berners-Lee, CERN) **1991**. Le Web = **URL + http + html**. **1 octet = 8 bits**."
+      }
+     ],
      "fiches": [
       {
        "id": "card:medi:c1:001",
@@ -495,6 +501,12 @@
       {
        "terme": "EdgeRank",
        "def": "Algorithme de Facebook classant le fil selon l'affinité, le poids et la date."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "EdgeRank : A-P-D",
+       "texte": "**A**ffinité, **P**oids, **D**ate. Le **1er résultat** capte **40 %** des clics."
       }
      ],
      "fiches": [
@@ -1062,6 +1074,12 @@
        "def": "Exposition choisie de certains aspects de son intimité pour obtenir validation et reconnaissance (Tisseron)."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Les publics en réseau (boyd) : P-R-E-R",
+       "texte": "**P**érennité, **R**éplication, **E**xtensibilité, **R**echerche → audiences invisibles, contextes effondrés, public/privé flou."
+      }
+     ],
      "fiches": [
       {
        "id": "card:medi:c4:001",
@@ -1343,6 +1361,12 @@
       {
        "terme": "Ostracisme",
        "def": "Régulation communautaire informelle qui isole les utilisateurs déviants (Casilli)."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "RGPD 4 %, DSA 6 %",
+       "texte": "Le **RGPD** (**2018**) frappe jusqu'à **4 %** ; le **DSA** (**2024**), plus récent, frappe plus fort : **6 %**."
       }
      ],
      "fiches": [
@@ -2177,6 +2201,12 @@
       {
        "terme": "Accessibilité numérique",
        "def": "Adaptation de l'environnement numérique pour que chacun, quelles que soient ses capacités, accède aux contenus de manière équitable et autonome."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Les 3 fractures : Avoir, Utiliser, Participer",
+       "texte": "1er degré : **avoir** l'accès ; 2e degré : savoir l'**utiliser** ; 3e degré : **participer** à la société."
       }
      ],
      "fiches": [
@@ -3176,6 +3206,12 @@
        "def": "Principe défendu par l'Europe pour que la culture ne soit pas traitée comme une marchandise ordinaire dans les accords commerciaux."
       }
      ],
+     "astuces": [
+      {
+       "titre": "La chaîne des médias",
+       "texte": "**1450** Gutenberg → **1631** Gazette → **1794** télégraphe Chappe → **1836** La Presse → **1876** téléphone → **1895** Lumière → **1927** BBC. Un média nouveau par siècle, puis tout s'accélère."
+      }
+     ],
      "fiches": [
       {
        "id": "card:medi:c9:001",
@@ -3427,6 +3463,12 @@
        "def": "Approche (École de Chicago) pour laquelle les significations se construisent dans les interactions et l'interprétation des symboles."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Lasswell : 5 questions",
+       "texte": "**Qui** dit **quoi**, par **quel canal**, à **qui**, avec **quels effets** ? Compte-les sur les 5 doigts de la main."
+      }
+     ],
      "fiches": [
       {
        "id": "card:medi:c10:001",
@@ -3616,6 +3658,16 @@
       {
        "terme": "Communication politique (Wolton)",
        "def": "Espace où s'échangent les discours contradictoires des hommes politiques, des journalistes et de l'opinion publique via les sondages."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Agenda setting en une phrase",
+       "texte": "Les médias ne disent pas **quoi penser**, mais **à quoi penser**. Spirale du silence : **peur de l'isolement** → on se tait."
+      },
+      {
+       "titre": "Two-step flow",
+       "texte": "Médias → **leaders d'opinion** → **groupes primaires** : deux marches d'escalier."
       }
      ],
      "fiches": [
@@ -3884,6 +3936,12 @@
        "def": "Faire valider par un récepteur qu'on veut tromper une description du réel favorable à l'émetteur, présentée comme sûre."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Procédés de propagande : « Sans Gros Orchestre, Tout Coule »",
+       "texte": "**S**implification, **G**rossissement, **O**rchestration, **T**ransfusion, **C**ontagion."
+      }
+     ],
      "fiches": [
       {
        "id": "card:medi:c12:001",
@@ -4104,6 +4162,12 @@
       {
        "terme": "Opinion publique comme artefact",
        "def": "Chez Champagne, représentation produite par des acteurs et des techniques (sondages) qui devient elle-même un élément du jeu politique."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "McLuhan : chaud ou froid ?",
+       "texte": "**Chaud** = haute définition, peu à compléter (radio, cinéma). **Froid** = faible définition, le public complète (téléphone, télévision). « Le message, c'est le **médium**. »"
       }
      ],
      "fiches": [
