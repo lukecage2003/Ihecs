@@ -1,5 +1,15 @@
 # Journal des modifications
 
+## 0.20.0 — Chaque cours enrichi
+
+### Ajouté
+- **40 nouvelles astuces mémoire** (115 au total) : tous les chapitres de Code, Critique des sources, Médias et Philosophie en ont désormais, ainsi que l'Économie politique (11 chapitres), la Narration et le Néerlandais. Chaque astuce n'utilise que des faits du chapitre ; les nombres et les termes ont été vérifiés dans le texte du cours (deux formulations absentes du cours ont été remplacées par les termes exacts).
+- **28 nouvelles questions d'examen** (126 au total) : Économie (11), Narration (13), Néerlandais, Code (simulation d'examen), Médias (histoire des médias, lectures complémentaires). Leurs réponses modèles sont composées des points clés du chapitre.
+- **Fiches de synthèse et cours complets PDF** pour l'Économie politique, la Narration et le Néerlandais (20 PDF au total) ; PDF de Code, Philosophie, Médias et Critique régénérés avec les nouvelles astuces.
+
+### Modifié
+- Fiches PDF : matières classées par date d'examen.
+
 ## 0.19.0 — Salle de jeux : Associer, Vrai ou faux, Surprends-moi
 
 ### Ajouté

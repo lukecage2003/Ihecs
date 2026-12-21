@@ -1902,6 +1902,16 @@
        "def": "Transmettre : entre les opérations qui mènent vers soi et celles qui reconduisent vers le monde."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Le trajet du chapitre : S → T → P",
+       "texte": "**S**e connaître → **T**ransmettre → **P**rospecter : du soi vers le monde, avec **transmettre** comme charnière."
+      },
+      {
+       "titre": "Qui a dit quoi ?",
+       "texte": "**Pascal** : « Le moi est **haïssable** ». **Rousseau** : la vanité est une **toile d'araignée** tendue dans l'opinion d'autrui. **Nietzsche** : **soixante-dix fois sept peaux**. **Montaigne** : « Chacun appelle **barbarie** ce qui n'est pas de son usage ». Vérités de **tête** vs vérités de **ventre**."
+      }
+     ],
      "fiches": [
       {
        "id": "card:filo:c8:001",

@@ -805,6 +805,16 @@
        "def": "Article conçu uniquement pour attirer le lecteur et générer des revenus publicitaires."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Klein : « Chaque Internaute Témoigne Intensément »",
+       "texte": "Typologie de Klein : **C**orrespondance, **I**nterpellation, **T**émoignage, **I**nformation (axes implication × interactivité)."
+      },
+      {
+       "titre": "Les nouvelles enquêtes : F-D-O",
+       "texte": "**F**act-checking, **D**ata journalisme (leaks), **O**SINT (Bellingcat)."
+      }
+     ],
      "fiches": [
       {
        "id": "card:medi:c3:001",
@@ -1646,6 +1656,16 @@
        "def": "Transfert des savoir-faire des travailleurs cognitifs vers l'IA, au risque de les déqualifier."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Pourquoi les GAFAM gagnent tout : R-E-C-A",
+       "texte": "**R**endements croissants, **E**ffets de réseau, **C**oûts de transaction, **A**pprentissage → *winner takes all*. États-Unis + Chine = **90 %** des plateformes ; DMA : **7** gatekeepers ; impôt minimum **15 %** (OCDE, 2024)."
+      },
+      {
+       "titre": "L'empreinte : 2 à 4 %",
+       "texte": "Le numérique = **2 à 4 %** des gaz à effet de serre, soit environ **2× l'aviation** ; **moitié** production, **moitié** usage."
+      }
+     ],
      "fiches": [
       {
        "id": "card:medi:c6:001",
@@ -1935,6 +1955,16 @@
       {
        "terme": "Machinima",
        "def": "Film tourné au sein d'un jeu vidéo grâce à son moteur graphique."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Mème ≠ buzz",
+       "texte": "Le **buzz** se partage tel quel ; le **mème** (Dawkins, **1976**) se **réapproprie et se modifie**."
+      },
+      {
+       "titre": "Télécharger illégalement : P-D-S-U",
+       "texte": "**P**2P, **D**irect download, **S**treaming, **U**senet. En droit belge, c'est de la **contrefaçon** (loi du **15 mai 2007**), **pas du vol**."
       }
      ],
      "fiches": [
@@ -2407,6 +2437,16 @@
        "def": "Dispositif de Bentham analysé par Foucault : voir sans être vu, ce qui pousse chacun à s'autodiscipliner."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Deux angles",
+       "texte": "Les politiques des États **envers** le numérique (accès, censure, e-administration, surveillance) et la politique **par** le numérique (campagnes, contre-pouvoirs). Accès à Internet = liberté d'expression : **La Rue 2011**, **art. 19** DUDH."
+      },
+      {
+       "titre": "La surveillance en 3 étapes",
+       "texte": "**Echelon** → **PRISM** (Snowden) → **crédit social** chinois. Et la leçon : « trop de données tue les données »."
+      }
+     ],
      "fiches": [
       {
        "id": "card:medi:c14:001",
@@ -2759,6 +2799,16 @@
        "def": "Selon Gonnet, tensions qui obligent chaque acteur à expliciter ses pratiques éducatives."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Les compétences en escalier : I-I-S",
+       "texte": "**I**nstrumentales (l'outil) → **I**nformationnelles (formelles, substantielles) → **S**tratégiques. DigComp : **5** domaines, **21** compétences, **4** niveaux."
+      },
+      {
+       "titre": "Trois postures : P-S-A",
+       "texte": "**P**rotectrice, **S**élective, **A**utonomisante — à articuler, pas à opposer. Et trois éducations : **par** le numérique, **au** numérique, **aux** médias (critique)."
+      }
+     ],
      "fiches": [
       {
        "id": "card:medi:c15:001",
@@ -3030,6 +3080,12 @@
        "def": "Très gros comptes qui suffisent à dicter l'agenda discursif d'une plateforme."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Deux lectures, deux idées",
+       "texte": "**Ertzscheid** : ouvrir le code ne suffit plus, il faut penser les **architectures** toxiques et la gouvernance. **Lachance** : l'IA devient **confidente** des ados ; de l'attente minimale à l'**attente abolie**."
+      }
+     ],
      "fiches": [
       {
        "id": "card:medi:c16:001",
@@ -3130,6 +3186,13 @@
        ],
        "bonne": 1,
        "explication": "Pas de risque d'invalidation ni de mépréhension."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c16:001",
+       "q": "Que retiens-tu des lectures d'Ertzscheid et de Lachance ?",
+       "r": "Ertzscheid : ouvrir le code ne suffit plus ; il faut penser les architectures techniques toxiques et la gouvernance. Lachance : l'IA devient confidente et conseillère des ados ; de l'attente minimale à l'attente abolie."
       }
      ],
      "sources": [
@@ -3410,6 +3473,13 @@
        ],
        "bonne": 1,
        "explication": "Le retour de l'oral avec l'audiovisuel."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:medi:c9:001",
+       "q": "Retrace les grandes étapes de l'histoire des médias, de l'écriture au numérique.",
+       "r": "Du signe (30 000 av. J.-C.) au cunéiforme (3000) puis à l'alphabet phénicien (2000). Gutenberg (1450) : caractères mobiles et presse ; la Renaissance fait de l'idée un objet de communication. La Gazette de Renaudot (1631) ; presse des Lumières, médiatrice citoyens/pouvoir. Télégraphe (Chappe, 1794 ; électrique, 1837), agences (Reuter, Havas, Wolff), manipulation. Téléphone (Bell/Meucci, 1876), monopole et service universel, utopie communicationnelle. Presse de masse : Girardin, La Presse (1836), publicité, roman-feuilleton. Cinéma (Plateau, Lumière 1895), usages non décidés d'avance, censure (code Hays). Radio : de la circulation à la diffusion ; BBC (1927), Nielsen, radios noires ; TV : Baird, Zworykin, publicité vs service public, vedettisation. Numérique : von Neumann, Shannon, réseaux sociaux (Six Degrees → TikTok), convergence, McLuhan, Bougnoux."
       }
      ],
      "sources": [

@@ -220,6 +220,13 @@
        "explication": "On comprend souvent le sens de son roman après coup."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:nara:c1:001",
+       "q": "D'où vient l'idée de départ d'un roman selon Lavachery ?",
+       "r": "Vision romantique (Auster, inspiration) contre vision pragmatique (Boyd, entreprise délibérée) : la vérité est entre les deux. L'auteur est double : l'écrivain inspiré et un regard critique et froid. L'idée de départ peut être une image, une vision précise, une idée thématique ou une idée formelle. Les idées viennent à l'improviste ; souvent deux idées se fécondent (Carrie). Une idée doit être bonne pour soi ; l'évaluer en la portant en soi, puis par le synopsis et l'écriture."
+      }
+     ],
      "sources": [
       {
        "document": "NARA1129 - Syllabus narration 2026.pdf",
@@ -264,6 +271,12 @@
       {
        "terme": "Dénouement",
        "def": "Résolution finale de l'intrigue."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Trois écoles du plan",
+       "texte": "**Improvisateurs** (à processus), **préparateurs** (à programme), **milieu du gué** — celui de Lavachery, avec le **synopsis** (3 000 à 5 000 signes)."
       }
      ],
      "fiches": [
@@ -378,6 +391,13 @@
        "explication": "Comme chez Proust ou Vargas Llosa."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:nara:c2:001",
+       "q": "Quelles sont les écoles du plan et qu'est-ce que l'intrigue ?",
+       "r": "Trois écoles du plan : improvisateurs (à processus), préparateurs (à programme), milieu du gué. Lavachery est au milieu du gué et utilise la méthode du synopsis. Le synopsis : 3 000 à 5 000 signes pour un roman, centré sur l'intrigue jusqu'au dénouement. Ce qu'on peut ôter sans gêner l'action n'est pas de l'intrigue ; l'intrigue est une chaîne logique d'événements."
+      }
+     ],
      "sources": [
       {
        "document": "NARA1129 - Syllabus narration 2026.pdf",
@@ -452,6 +472,12 @@
       {
        "terme": "Hareng rouge",
        "def": "Fausse piste destinée à égarer le lecteur ou le spectateur."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Le schéma narratif : P-O-O",
+       "texte": "**P**rotagoniste – **O**bjectif – **O**bstacles. Obstacles : externes, **internes** (plus forts), externes d'origine interne. Le protagoniste = celui qui vit le **plus de conflit**."
       }
      ],
      "fiches": [
@@ -593,6 +619,13 @@
        "explication": "C'est lui qui vit le plus de conflit."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:nara:c3:001",
+       "q": "Présente le schéma narratif protagoniste – objectif – obstacles.",
+       "r": "Le conflit (anxiété, frustration) est à la base des histoires et favorise l'identification. Le protagoniste est le personnage qui vit le plus de conflit, pas forcément le héros (Salieri, Haddock). Objectifs : général, locaux (liés au général), secondaires (indépendants). Obstacles externes, internes (plus forts) et externes d'origine interne. Schéma narratif : protagoniste – objectif – obstacles, plus productif que le schéma classique."
+      }
+     ],
      "sources": [
       {
        "document": "NARA1129 - Syllabus narration 2026.pdf",
@@ -624,6 +657,12 @@
       {
        "terme": "Ironie dramatique diffuse",
        "def": "Ironie dramatique implicite : le lecteur devine une information sans que le narrateur la lui ait donnée."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "L'ironie dramatique : I-E-R",
+       "texte": "**I**nstallation, **E**xploitation, **R**ésolution. Le lecteur **sait** ce qu'un personnage **ignore**."
       }
      ],
      "fiches": [
@@ -704,6 +743,13 @@
        ],
        "bonne": 1,
        "explication": "Exemple d'ironie dramatique diffuse."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:nara:c4:001",
+       "q": "Qu'est-ce que l'ironie dramatique et pourquoi est-elle efficace ?",
+       "r": "L'ironie dramatique donne au lecteur une information qu'au moins un personnage ignore. Trois phases : installation, exploitation, résolution. Elle attise la curiosité et valorise le lecteur, qui se sent supérieur au personnage. Elle n'a d'intérêt que si elle est exploitée narrativement (Stendhal, Dumas)."
       }
      ],
      "sources": [
@@ -853,6 +899,13 @@
        "explication": "Le détail singulier rend le récit plus plausible."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:nara:c5:001",
+       "q": "Comment rendre un roman crédible ?",
+       "r": "Crédibilité et logique sont des obsessions : éviter coïncidences, deus ex machina, happy ends flagrants. Mais l'invraisemblable passe s'il n'alerte pas l'intelligence du lecteur (La Mort aux trousses, les aigles du Seigneur des anneaux). Procédés : détails matériels, obstacles rendant un épisode moins providentiel (Robinson), détail singulier, narrateur aux connaissances limitées, anecdotes authentiques. La préparation place un élément en amont pour rendre un événement crédible (Working Girl, Cormier)."
+      }
+     ],
      "sources": [
       {
        "document": "NARA1129 - Syllabus narration 2026.pdf",
@@ -974,6 +1027,13 @@
        ],
        "bonne": 1,
        "explication": "L'originalité doit servir la crédibilité."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:nara:c6:001",
+       "q": "En quoi consiste le devoir d'originalité ?",
+       "r": "L'originalité concerne personnages, décors, intrigues et scènes. Le romancier est un metteur en scène : priver le lecteur de certaines images attise l'imagination (Spielberg, Dumas). Chasser les clichés : passages entre mondes, lieux (auberge), objets (Faucon Millenium), batailles (Waterloo chez Stendhal). Originalité et crédibilité sont liées ; l'originalité gratuite mène au maniérisme."
       }
      ],
      "sources": [
@@ -1134,6 +1194,13 @@
        ],
        "bonne": 2,
        "explication": "Garder un œil critique sur ce qu'on écrit."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:nara:c7:001",
+       "q": "Comment construire des personnages marquants ?",
+       "r": "L'attachement aux personnages fait relire un roman plus que l'intrigue ou le style. Sources : modèles fondus, personnage historique + auteur, auteur diffracté, source littéraire ; l'imagination pure n'existe pas. Les grands héros sont contrastés (d'Artagnan, Nemo, Athos) et peuvent évoluer (d'Artagnan aigri). Le protagoniste doit être moteur et avoir des objectifs clairs (anti-modèle : Oblomov). Méchants absolus vs méchants à facettes (Richelieu, Lecter, Long John Silver)."
       }
      ],
      "sources": [
@@ -1299,6 +1366,13 @@
        "explication": "Copenhague vue par Axel dans Voyage au centre de la terre."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:nara:c8:001",
+       "q": "Comment décrire personnages et décors pour un lecteur contemporain ?",
+       "r": "Le lecteur contemporain est impatient : narrations rapides, concentration réduite, culture visuelle étendue. On peut ne pas décrire ses personnages ; sinon, quelques traits bien choisis, distillés, et tôt dans le récit. Procédés : le contraste (Rousseau), le point de vue subjectif d'un personnage (O'Brian), la description dans le mouvement (Stendhal). Les décors sont plus difficiles : suggérer (Stevenson), juger, rendre le décor suggestif (Chandler), mobiliser tous les sens (Simenon). Décrire de mémoire filtre l'essentiel ; « il n'y a qu'un seul art : l'art d'omettre »."
+      }
+     ],
      "sources": [
       {
        "document": "NARA1129 - Syllabus narration 2026.pdf",
@@ -1344,6 +1418,12 @@
       {
        "terme": "Style indirect",
        "def": "Rapporter les paroles par la narration plutôt qu'en dialogue direct."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Flaubert 20 %, Balzac 49 %",
+       "texte": "Flaubert réserve la parole aux scènes principales (**20 %** de dialogues), Balzac en met **49 %**. Un dialogue = du **temps réel** : il ralentit et donne de l'importance."
       }
      ],
      "fiches": [
@@ -1466,6 +1546,13 @@
        ],
        "bonne": 1,
        "explication": "Elles sont penchées pour avoir l'air droites."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:nara:c9:001",
+       "q": "Qu'est-ce qu'un bon dialogue de roman ?",
+       "r": "Le dialogue est du temps réel : il ralentit le récit et donne de l'importance à celui qui parle. Chaque dialogue doit avoir une fonction et/ou un attrait ; couper les répliques en trop. Un bon dialogue n'imite pas la réalité mot pour mot (colonnes grecques de Céline). Personnaliser chaque voix (Proust) ; prudence avec accents, défauts de prononciation et argot. Éviter les faux dialogues : l'interlocuteur sait déjà ce qu'on lui dit."
       }
      ],
      "sources": [
@@ -1593,6 +1680,13 @@
        ],
        "bonne": 1,
        "explication": "L'angoisse se nourrit d'intervalles sereins."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:nara:c10:001",
+       "q": "Comment gérer l'espace et le temps dans un roman ?",
+       "r": "Dessiner une carte avant d'écrire : situer les personnages, rendre les trajets réalistes (Tolkien, Stevenson). Tenir un tableau chronologique (dates, intrigue principale, intrigue secondaire). Le temps se dilate et se contracte ; l'ellipse est un talent précieux. Alterner tension et intervalles sereins ; une tension constante est contre-productive."
       }
      ],
      "sources": [
@@ -1742,6 +1836,13 @@
        "explication": "Dans Entrez dans la danse ; affaire de goût."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:nara:c11:001",
+       "q": "Quels pièges guettent le roman historique ?",
+       "r": "Chez Scott, l'Histoire est le sujet ; chez Stevenson, un décor. Éviter les anachronismes de fait ; certaines entorses sont volontaires (Dumas, O'Brian) et mieux vaut les signaler. Les anachronismes d'esprit (pensées, sentiments modernes) sont les plus graves. Viser une illusion crédible du passé grâce à une longue imprégnation (O'Brian, Yourcenar)."
+      }
+     ],
      "sources": [
       {
        "document": "NARA1129 - Syllabus narration 2026.pdf",
@@ -1787,6 +1888,12 @@
       {
        "terme": "Nulla dies sine linea",
        "def": "« Pas un jour sans une ligne » : devise de Zola sur la régularité de l'écriture."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "La vitre d'Orwell",
+       "texte": "La bonne prose est une **vitre transparente** : la **clarté** d'abord. Défauts à chasser : superlatifs, métaphores en excès, « ! » et « … », adverbes en **-ment**, voix passive, style haché."
       }
      ],
      "fiches": [
@@ -1906,6 +2013,13 @@
        "explication": "Pas un jour sans une ligne."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:nara:c12:001",
+       "q": "Quelles sont les qualités et les défauts du style selon le cours ?",
+       "r": "La clarté est la première qualité du style ; on peut être profond et simple (Kafka). Le maniérisme fait écran à l'histoire ; la bonne prose est une vitre transparente (Orwell). Défauts : superlatifs, métaphores en excès, points de suspension et d'exclamation, adverbes en -ment, voix passive, style haché. Un seul « que »/« qui » par phrase ; de deux mots, choisir le moindre."
+      }
+     ],
      "sources": [
       {
        "document": "NARA1129 - Syllabus narration 2026.pdf",
@@ -1946,6 +2060,12 @@
       {
        "terme": "Tapuscrit",
        "def": "Manuscrit dactylographié envoyé à un éditeur."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Le manuscrit en chiffres",
+       "texte": "A4, corps **13-14**, interligne **1,15-1,5**, **33-34** lignes, texte justifié, pages numérotées ; **tiret cadratin** pour les dialogues."
       }
      ],
      "fiches": [
@@ -2272,6 +2392,13 @@
        ],
        "bonne": 0,
        "explication": "Histoire des mentalités."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:nara:c14:001",
+       "q": "À quoi sert la fiction, et quels genres du récit faut-il connaître ?",
+       "r": "La fiction veut émouvoir, tenir en haleine, intéresser — pas démontrer. La fiction n'est pas une évasion mais une autre manière de voir le réel ; elle est vitale. Elle permet d'entrer dans la pensée d'autrui : identification (neurones miroirs). Connaître les genres du récit : anecdote, apologue, autobiographie, biographie, chronique, conte, épopée, journal, légende, mythe, nouvelle, roman. Constantes : l'intérêt tient à la manière de raconter ; enjeu et identification sont indispensables."
       }
      ],
      "sources": [

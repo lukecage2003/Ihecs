@@ -5,6 +5,8 @@ import { esc, safeColor } from "../../core/html.js";
 import { ic } from "../../core/icons.js";
 import { EXPORTS } from "../../content/exports.js";
 import { $$, toast } from "../dom.js";
+import { app } from "../app.js";
+import { sortByExam } from "../widgets.js";
 
 export const SITE_URL = "https://lukecage2003.github.io/Ihecs/";
 
@@ -23,6 +25,10 @@ export function downloadsView() {
     if (!g) groups.push((g = { m: x.m, nom: x.nom, couleur: x.couleur, icone: x.icone, items: [] }));
     g.items.push(x);
   }
+  // Matières dans l'ordre des examens (le plus proche d'abord), puis les autres.
+  const order = sortByExam(app.M, app.today()).map((m) => m.id);
+  const rank = (id) => (order.indexOf(id) < 0 ? 999 : order.indexOf(id));
+  groups.sort((a, b) => rank(a.m) - rank(b.m));
   const loc = typeof location !== "undefined" ? location : null;
   const card = (x) => {
     const href = pdfHref(x.file, loc);

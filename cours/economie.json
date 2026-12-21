@@ -188,6 +188,12 @@
        "def": "Bien rival et exclusif (ordinateur personnel, pomme)."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Évaluer une politique : E-E-S",
+       "texte": "**E**fficacité, **É**quité, **S**outenabilité. Et quatre biens selon rivalité et exclusivité : **privés, clubs, communs, publics**."
+      }
+     ],
      "fiches": [
       {
        "id": "card:ecop:c1:001",
@@ -381,6 +387,13 @@
        "explication": "Exclusive (payante) mais non rivale (hors congestion)."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecop:c1:001",
+       "q": "Qu'est-ce que l'économie, et selon quels critères évalue-t-on une politique économique ?",
+       "r": "L'économie étudie l'emploi de ressources rares pour satisfaire les besoins d'hommes vivant en société. Il faut distinguer jugements de valeur (normatifs) et constats empiriques. Les politiques s'évaluent selon l'efficacité, l'équité et la soutenabilité. Coût d'opportunité : valeur de la meilleure alternative abandonnée. Les individus réagissent aux incitations (taxes, primes, normes)."
+      }
+     ],
      "sources": [
       {
        "document": "ECOP1126 - EcoPol Chapitre 0 - Introduction.pdf",
@@ -453,6 +466,12 @@
       {
        "terme": "Effet Cantillon",
        "def": "Une injection de monnaie a un effet progressif et différencié sur les prix."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Les écoles dans l'ordre : « Mes Parents Cuisinent Mal, Kevin Fait Les courses »",
+       "texte": "**M**ercantilistes → **P**hysiocrates → **C**lassiques → **M**arx → **K**eynes (1936) → **F**riedman → nouveaux classiques (**L**ucas). « Économie politique » : **1615**, Montchrestien."
       }
      ],
      "fiches": [
@@ -621,6 +640,13 @@
        "explication": "Montchrestien, Traité de l'économie politique."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecop:c2:001",
+       "q": "Présente l'origine du terme « économie politique » et la succession des grandes écoles.",
+       "r": "Économie vient de oïkos (maison) et nomos (règle) ; politique de politikos (citoyen). L'expression « économie politique » apparaît en 1615 avec Montchrestien. Mercantilistes (État, métaux précieux) → physiocrates (nature, laisser-faire) → classiques (marché, lois universelles). Marx : analyse matérialiste et succession des modes de production. Keynes (1936) : demande effective, esprit animal, intervention de l'État en crise. Friedman : l'inflation est monétaire ; séparation des politiques monétaire et budgétaire. Nouveaux classiques (Lucas) : agents rationnels qui anticipent."
+      }
+     ],
      "sources": [
       {
        "document": "ECOP1126 - EcoPol Chapitre 1 - Définition et histoire.pdf",
@@ -715,6 +741,12 @@
       {
        "terme": "Bonheur national brut",
        "def": "Indicateur du Bhoutan fondé sur des seuils de suffisance, inscrit dans la Constitution en 2008."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Le PIB en une formule",
+       "texte": "**Y = C + I + G + (X − M)** : consommation, investissement, dépenses publiques, exportations moins importations. Règles européennes : déficit **≤ 3 %**, dette **≤ 60 %** du PIB."
       }
      ],
      "fiches": [
@@ -910,6 +942,13 @@
        "explication": "Inscrit dans sa Constitution en 2008."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecop:c3:001",
+       "q": "Qu'est-ce que le PIB, comment le calcule-t-on et quelles sont ses limites ?",
+       "r": "Le PIB mesure la valeur des biens et services finaux nouvellement produits sur le territoire pendant une période. On ne compte que les biens finaux pour éviter le double comptage. Trois approches du PIB : production, dépenses, revenus ; Y = C + I + G + (X − M). PIB réel = PIB nominal corrigé de l'inflation ; la PPA corrige l'effet monnaie. Le PIB ignore inégalités, environnement, travail domestique, loisirs et économie souterraine. Alternatives : IDH, IPV, épargne véritable, BNB, Donut."
+      }
+     ],
      "sources": [
       {
        "document": "ECOP1126 - EcoPol Chapitre 2 - Indicateurs.pdf",
@@ -989,6 +1028,12 @@
       {
        "terme": "Capture politique",
        "def": "Situation où les politiques publiques reflètent surtout les préférences des groupes les plus riches."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Du plus au moins inégal",
+       "texte": "**Richesse** > **revenu marchand** > **revenu disponible** (= revenus primaires − impôts et cotisations + prestations sociales). Gini de **0** (égalité) à **1** ; les **10 %** les plus riches causent **48 %** des émissions."
       }
      ],
      "fiches": [
@@ -1157,6 +1202,13 @@
        "explication": "Elle remplace le travail routinier et valorise les compétences complémentaires."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecop:c4:001",
+       "q": "Comment mesurer les inégalités et comment ont-elles évolué ?",
+       "r": "Les inégalités augmentent depuis les années 1970 ; leur baisse antérieure venait des chocs (crise, guerre). Différence ≠ inégalité ≠ injustice. La richesse est plus inégalement répartie que le revenu marchand, lui-même plus inégal que le revenu disponible. Courbe de Lorenz : plus elle s'éloigne de la diagonale, plus c'est inégal ; Gini de 0 à 1. Productivité et fin de la segmentation réduisent les inégalités ; l'automatisation les accroît à court terme."
+      }
+     ],
      "sources": [
       {
        "document": "ECOP1126 - EcoPol Chapitre 3 - Inégalités.pdf",
@@ -1206,6 +1258,12 @@
       {
        "terme": "Tarif douanier",
        "def": "Taxe qui rend les importations plus chères et réduit les gains à l'échange."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Absolu ou comparatif ?",
+       "texte": "**Absolu** = produire **plus** avec autant ou moins de facteurs. **Comparatif** = le **coût d'opportunité le plus faible** ; on ne peut pas l'avoir dans les deux biens. Les **différences de coûts d'opportunité** sont la source des gains à l'échange."
       }
      ],
      "fiches": [
@@ -1308,6 +1366,13 @@
        "explication": "Ils atteignent des niveaux inaccessibles en autarcie."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecop:c5:001",
+       "q": "Explique la différence entre avantage absolu et avantage comparatif, et la source des gains à l'échange.",
+       "r": "L'échange permet la spécialisation et améliore la situation de chacun par rapport à l'autarcie. Avantage absolu : produire plus avec autant ou moins de facteurs. Avantage comparatif : avoir le coût d'opportunité le plus faible. On ne peut pas avoir l'avantage comparatif dans les deux biens. Les différences de coûts d'opportunité sont la source des gains à l'échange."
+      }
+     ],
      "sources": [
       {
        "document": "ECOP1126 - EcoPol Chapitre 4 - Les marchés.pdf",
@@ -1375,6 +1440,12 @@
       {
        "terme": "Prix plancher",
        "def": "Prix minimum légal ; contraignant s'il est supérieur au prix d'équilibre, il crée un excédent."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Glisser ou déplacer ?",
+       "texte": "Le **prix** fait **glisser** le long de la courbe ; tout autre déterminant la **déplace**. Analyse en 3 étapes : **quelle courbe, quel sens, quel nouvel équilibre**. Plafond → **pénurie** ; plancher → **excédent**."
       }
      ],
      "fiches": [
@@ -1538,6 +1609,13 @@
        "explication": "Offre → droite et demande → gauche : le prix baisse ; la quantité est ambiguë."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecop:c6:001",
+       "q": "Explique les lois de l'offre et de la demande, l'équilibre et l'effet d'un prix plafond ou plancher.",
+       "r": "Loi de la demande : le prix monte, la quantité demandée baisse (courbe décroissante). Loi de l'offre : le prix monte, la quantité offerte monte (courbe croissante). Le prix fait glisser le long de la courbe ; les autres déterminants la déplacent. L'équilibre est atteint quand offre = demande ; surplus et pénurie poussent le prix vers l'équilibre. Analyse en trois étapes : quelle courbe, quel sens, quel nouvel équilibre. Prix plafond contraignant → pénurie ; prix plancher contraignant → excédent."
+      }
+     ],
      "sources": [
       {
        "document": "ECOP1126 - EcoPol Chapitre 5 - Offre et demande.pdf",
@@ -1632,6 +1710,12 @@
       {
        "terme": "Marché des droits à polluer",
        "def": "Marché où s'échangent des quotas d'émission, dont la confrontation de l'offre et de la demande fixe le prix."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Corriger une externalité : R-T-M",
+       "texte": "**R**églementation, **T**axe/subvention pigouvienne, **M**arché des droits à polluer. Externalité **négative** → on produit **trop** ; **positive** → **pas assez**."
       }
      ],
      "fiches": [
@@ -1800,6 +1884,13 @@
        "explication": "Des échanges mutuellement avantageux n'ont plus lieu."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecop:c7:001",
+       "q": "Qu'est-ce que le surplus total, et pourquoi taxes et externalités posent-elles problème ?",
+       "r": "Surplus du consommateur = volonté de payer − prix payé (aire sous la demande, au-dessus du prix). Surplus du producteur = prix reçu − coût (aire au-dessus de l'offre, sous le prix). Surplus total = valeur pour les acheteurs − coûts ; une allocation qui le maximise est efficiente. Une taxe réduit les quantités échangées et crée une perte sèche supérieure aux recettes perdues par les agents. Externalité négative : trop produit ; positive : pas assez produit par rapport à l'optimum social. Trois instruments : réglementation, taxe/subvention pigouvienne, marché des droits à polluer."
+      }
+     ],
      "sources": [
       {
        "document": "ECOP1126 - EcoPol Chapitre 6 - Surplus.pdf",
@@ -1882,6 +1973,12 @@
       {
        "terme": "Concurrence monopolistique",
        "def": "Marché avec plusieurs entreprises, des produits différenciés et une libre entrée."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Contre le monopole : A-R-E-R",
+       "texte": "**A**ntitrust, **R**églementation des prix, **E**ntreprise publique, **R**ien faire. Concurrence parfaite : **prix = coût marginal**, profit nul à long terme."
       }
      ],
      "fiches": [
@@ -2045,6 +2142,13 @@
        "explication": "Les entrées de concurrents ramènent le profit à zéro."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecop:c8:001",
+       "q": "Compare la concurrence parfaite et le monopole, et donne les réponses possibles au monopole.",
+       "r": "Concurrence parfaite : nombreux agents, biens identiques, libre entrée ; preneurs de prix ; prix = coût marginal ; profit nul à long terme. Le monopole naît de barrières à l'entrée : ressource essentielle, droit exclusif, monopole naturel. Le monopole est faiseur de prix et produit moins que la quantité qui maximise le surplus total. Quatre réponses au monopole : antitrust, réglementation des prix, entreprise publique, ne rien faire."
+      }
+     ],
      "sources": [
       {
        "document": "ECOP1126 - EcoPol Chapitre 7 - Comportement entreprises.pdf",
@@ -2120,6 +2224,12 @@
       {
        "terme": "Modèle insider-outsider",
        "def": "Les salariés en place forment les nouveaux ; baisser leurs salaires nuit à la productivité, d'où des salaires rigides."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Les 3 chômages : F-S-C",
+       "texte": "**F**rictionnel, **S**tructurel, **C**yclique. Trois taux : **chômage** (difficulté à trouver), **activité** (volonté de travailler), **emploi** (disponibilité des emplois)."
       }
      ],
      "fiches": [
@@ -2283,6 +2393,13 @@
        "explication": "Les salaires « justes » dépassent le salaire de marché."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecop:c9:001",
+       "q": "Définis le chômage, ses types et explique pourquoi le taux de chômage le sous-estime.",
+       "r": "Chômeur : sans emploi, disponible, cherchant activement ; il fait partie de la population active. Taux de chômage (difficulté à trouver), taux d'activité (volonté de travailler), taux d'emploi (disponibilité des emplois). Le taux de chômage sous-estime le besoin d'emploi (découragés, temps partiels subis…). Trois types : frictionnel, structurel, cyclique. Keynes : le chômage vient d'une demande insuffisante ; baisser les salaires aggrave la crise."
+      }
+     ],
      "sources": [
       {
        "document": "ECOP1126 - EcoPol Chapitre 8 - Marché du travail.pdf",
@@ -2375,6 +2492,12 @@
       {
        "terme": "Politique monétaire restrictive",
        "def": "Limiter la masse monétaire et augmenter les taux pour freiner l'activité et l'inflation."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "La monnaie : « Échanger, Réserver, Compter »",
+       "texte": "Trois fonctions : moyen d'**échange**, **réserve** de valeur, unité de **compte**. **M1 ⊂ M2 ⊂ M3** (liquidité décroissante). BCE : inflation proche de **2 %** ; taux **↓** contre la récession, **↑** contre l'inflation."
       }
      ],
      "fiches": [
@@ -2570,6 +2693,13 @@
        "explication": "Siège à Francfort."
       }
      ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecop:c10:001",
+       "q": "Quelles sont les fonctions de la monnaie, comment est-elle créée et comment agit la BCE ?",
+       "r": "Trois fonctions de la monnaie : moyen d'échange, réserve de valeur, unité de compte. Les banques commerciales créent de la monnaie en accordant des crédits. BCE : mandat de stabilité des prix (inflation proche de 2 %) ; Eurosystème = BCE + BCN. Taux de refinancement principal ; corridor entre facilité de dépôt et facilité de prêt marginal ; QE. Politique expansionniste (taux ↓) contre récession ; restrictive (taux ↑) contre l'inflation."
+      }
+     ],
      "sources": [
       {
        "document": "ECOP1126 - EcoPol Chapitre 9 - La monnaie.pdf",
@@ -2644,6 +2774,12 @@
       {
        "terme": "Entreprise à but d'emploi (EBE)",
        "def": "Employeur créé dans les TZCLD pour engager en CDI les chômeurs de longue durée volontaires d'un territoire."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Les principes d'Ostrom en 7",
+       "texte": "**Limites** claires, **règles** explicites, **surveillance**, **sanctions** graduelles, résolution des **conflits**, **participation**, **autonomie** — contre la « tragédie » de Hardin. Donut : entre **plancher social** et **plafond environnemental**."
       }
      ],
      "fiches": [
@@ -2815,6 +2951,13 @@
        ],
        "bonne": 2,
        "explication": "Dix territoires, portés par ATD Quart Monde."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:ecop:c11:001",
+       "q": "Présente la thèse d'Ostrom sur les communs et le modèle du Donut.",
+       "r": "Ostrom (Nobel 2009) : les communautés peuvent gérer durablement les communs par l'auto-gouvernance, contre la « tragédie » de Hardin. Principes d'Ostrom : limites claires, règles explicites, surveillance, sanctions graduelles, résolution des conflits, participation, autonomie. Donut (Raworth, 2012) : un espace sûr et juste entre plancher social et plafond environnemental."
       }
      ],
      "sources": [

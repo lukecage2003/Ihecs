@@ -70,6 +70,12 @@
        "def": "Répondre, expliquer, préciser, illustrer, nuancer : pour développer une réponse d'environ 1 minute sans structures difficiles."
       }
      ],
+     "astuces": [
+      {
+       "titre": "La règle d'or : V2",
+       "texte": "Phrase courte, **verbe conjugué en 2e position**. Si tu hésites, **want** plutôt qu'**omdat**. Et une phrase de secours : *Kunt u de vraag herhalen?*"
+      }
+     ],
      "fiches": [
       {
        "id": "card:neer:c1:001",
@@ -414,6 +420,13 @@
        ],
        "bonne": 2,
        "explication": "Conseil 11 : ton oral ne s'arrête pas à cause d'une erreur."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:neer:c1:001",
+       "q": "Quels sont les conseils pour réussir l'oral (Speak up Mondeling) ?",
+       "r": "Communiquer, pas réciter : une phrase simple et correcte vaut mieux qu'une phrase compliquée. Ne traduis pas du français : pars du néerlandais que tu connais. Phrases courtes, verbe conjugué en 2e position ; want plutôt qu'omdat si tu hésites. Environ 40 questions, environ 1 minute chacune : regroupe-les et utilise la méthode en 5 étapes. Entraîne-toi à voix haute avec des mots-clés, sans texte rédigé ; revois la prononciation (Ressources pp. 114-121)."
       }
      ],
      "sources": [

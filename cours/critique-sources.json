@@ -221,6 +221,16 @@
        "def": "Ouvrage de Raymond Aron (1955) contre la crédulité et le dogmatisme communiste des intellectuels français."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Ni pour ni contre par principe",
+       "texte": "Le **critique** n'a pas raison par principe ; le **mainstream** n'a pas tort par principe. Premier réflexe : **qui parle ?** Toute propagande se présente comme une **lutte contre la propagande** adverse, et le propagandiste se dit **en minorité**."
+      },
+      {
+       "titre": "Dunning-Kruger = surconfiance",
+       "texte": "Se plaindre de ne pas pouvoir critiquer… en critiquant : ces **paradoxes** du discours critique s'expliquent par l'effet **Dunning-Kruger**, ou effet de **surconfiance**. Repères : Aron, *L'Opium des intellectuels* (**1955**) ; Barthes, *Mythologies* (**1957**)."
+      }
+     ],
      "fiches": [
       {
        "id": "card:crit:c2:001",

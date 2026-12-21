@@ -104,6 +104,12 @@
        "def": "Qui ne peut pas être repassé en seconde session (La Fabrique d'images)."
       }
      ],
+     "astuces": [
+      {
+       "titre": "L'UE en 3 nombres : 7 + 6 + 2 = 15",
+       "texte": "**Code, image & son 7** (écrit, janvier) + **ILM 6** (écrit, juin) + **La Fabrique 2** (travaux) = **15 ECTS**. UE validée à **50 %** de moyenne pondérée, sans minimum par AA ; mais **aucun travail de La Fabrique = UE perdue**."
+      }
+     ],
      "fiches": [
       {
        "id": "card:code:c1:001",
@@ -245,6 +251,12 @@
        "def": "Esquisse au crayon d'une mise en page, faite avant la réalisation sur Canva."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Les exercices : 10 – 15 – 25",
+       "texte": "Ex. 1 = **10**, ex. 2 = **15**, ex. 3 = **25** points. 2a = **lettres**, 2b = **mots**, 2c = **abécédaire** : de la lettre au mot, puis à l'alphabet entier. Dépôt sur **Learn** uniquement, jamais par mail."
+      }
+     ],
      "fiches": [
       {
        "id": "card:code:c2:001",
@@ -377,6 +389,12 @@
       {
        "terme": "Pensée algorithmique",
        "def": "Logique inhérente au code : décomposer un problème en étapes et règles exécutables."
+      }
+     ],
+     "astuces": [
+      {
+       "titre": "Trois profs, trois sens",
+       "texte": "**Bries** regarde (image), **Schmitz** écoute (son), **Leynen** programme (code). Au Q2, **ILM** élargit : photo, design graphique, son, vidéo, IA."
       }
      ],
      "fiches": [
@@ -2425,6 +2443,16 @@
        "def": "Entreprise de musique fonctionnelle (années 1930) pour les lieux de travail puis de commerce."
       }
      ],
+     "astuces": [
+      {
+       "titre": "La pub sonore : N-E-A-I",
+       "texte": "Quatre fonctions du son publicitaire : **N**arrative, **É**motionnelle, **A**ttentionnelle, **I**dentitaire. Le **sonal** = logo sonore ; l'**identité sonore** = tous les sons de la marque."
+      },
+      {
+       "titre": "Sonoriser ou sonifier ?",
+       "texte": "**Sonoriser** = **ajouter** une bande-son ; **sonifier** = **concevoir** le son d'un objet pour lui donner du sens (Bobrie). Schafer : paysage **hi-fi** (sons discernables sur un faible bruit de fond) vs **lo-fi** (densité et masquages)."
+      }
+     ],
      "fiches": [
       {
        "id": "card:code:c11:001",
@@ -3833,6 +3861,16 @@
        "def": "La forme schématique de la fumée illustre le concept de fumer."
       }
      ],
+     "astuces": [
+      {
+       "titre": "Le barème : 1 – 1 – 16",
+       "texte": "QCM **1** point, question ouverte **1** point, analyse sur **16** (dont **10** pour les significations) : l'essentiel des points est dans le **sens**."
+      },
+      {
+       "titre": "Le correctif Nescafé : « Mon Ami Max Hume Le Rare Sumatra »",
+       "texte": "**M**étaphore (café-parfum), **A**nalogie formelle, **M**ystification, **H**yperbole, **L**itote, **R**épétition, **S**ymbole. Et Eco : « Le **degré zéro** du signe n'existe pas. »"
+      }
+     ],
      "fiches": [
       {
        "id": "card:code:c17:001",
@@ -3960,6 +3998,13 @@
        ],
        "bonne": 1,
        "explication": "Fumeurs en gris."
+      }
+     ],
+     "questionsExamen": [
+      {
+       "id": "exam:code:c17:001",
+       "q": "Présente le barème de l'examen d'image et les figures relevées dans le correctif Nescafé.",
+       "r": "QCM à 1 point, questions ouvertes à 1 point, analyse sur 16 points (dont 10 pour les significations). Correctif Nescafé : métaphore café-parfum + analogie formelle + mystification + hyperbole + litote + répétition + symbole. Eco : « Le degré zéro du signe n'existe pas. »"
       }
      ],
      "sources": [

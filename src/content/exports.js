@@ -22,7 +22,7 @@ export const EXPORTS = [
   "titre": "Fiche de synthèse",
   "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
   "pages": 4,
-  "ko": 305
+  "ko": 313
  },
  {
   "file": "Cours-complet-code-image-son.pdf",
@@ -33,8 +33,8 @@ export const EXPORTS = [
   "kind": "complet",
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 64,
-  "ko": 1027
+  "pages": 66,
+  "ko": 1037
  },
  {
   "file": "Revision-code-image-son.pdf",
@@ -58,7 +58,7 @@ export const EXPORTS = [
   "titre": "Fiche de synthèse",
   "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
   "pages": 2,
-  "ko": 197
+  "ko": 218
  },
  {
   "file": "Cours-complet-critique-des-sources.pdf",
@@ -70,7 +70,7 @@ export const EXPORTS = [
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
   "pages": 29,
-  "ko": 687
+  "ko": 689
  },
  {
   "file": "Fiche-synthese-expression-ecrite.pdf",
@@ -129,8 +129,8 @@ export const EXPORTS = [
   "kind": "synthese",
   "titre": "Fiche de synthèse",
   "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
-  "pages": 5,
-  "ko": 326
+  "pages": 6,
+  "ko": 339
  },
  {
   "file": "Cours-complet-medias.pdf",
@@ -141,8 +141,56 @@ export const EXPORTS = [
   "kind": "complet",
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 89,
-  "ko": 1296
+  "pages": 91,
+  "ko": 1310
+ },
+ {
+  "file": "Fiche-synthese-narration.pdf",
+  "m": "nara",
+  "nom": "Narration",
+  "couleur": "#ff375f",
+  "icone": "pen",
+  "kind": "synthese",
+  "titre": "Fiche de synthèse",
+  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
+  "pages": 4,
+  "ko": 248
+ },
+ {
+  "file": "Cours-complet-narration.pdf",
+  "m": "nara",
+  "nom": "Narration",
+  "couleur": "#ff375f",
+  "icone": "pen",
+  "kind": "complet",
+  "titre": "Cours complet",
+  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
+  "pages": 47,
+  "ko": 824
+ },
+ {
+  "file": "Fiche-synthese-neerlandais.pdf",
+  "m": "neer",
+  "nom": "Néerlandais",
+  "couleur": "#ff9f0a",
+  "icone": "globe",
+  "kind": "synthese",
+  "titre": "Fiche de synthèse",
+  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
+  "pages": 1,
+  "ko": 157
+ },
+ {
+  "file": "Cours-complet-neerlandais.pdf",
+  "m": "neer",
+  "nom": "Néerlandais",
+  "couleur": "#ff9f0a",
+  "icone": "globe",
+  "kind": "complet",
+  "titre": "Cours complet",
+  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
+  "pages": 13,
+  "ko": 424
  },
  {
   "file": "Fiche-synthese-philosophie.pdf",
@@ -154,7 +202,7 @@ export const EXPORTS = [
   "titre": "Fiche de synthèse",
   "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
   "pages": 4,
-  "ko": 275
+  "ko": 276
  },
  {
   "file": "Cours-complet-philosophie.pdf",
@@ -165,7 +213,31 @@ export const EXPORTS = [
   "kind": "complet",
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 62,
-  "ko": 1016
+  "pages": 63,
+  "ko": 1018
+ },
+ {
+  "file": "Fiche-synthese-economie.pdf",
+  "m": "ecop",
+  "nom": "Économie politique",
+  "couleur": "#30d158",
+  "icone": "chart",
+  "kind": "synthese",
+  "titre": "Fiche de synthèse",
+  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
+  "pages": 4,
+  "ko": 293
+ },
+ {
+  "file": "Cours-complet-economie.pdf",
+  "m": "ecop",
+  "nom": "Économie politique",
+  "couleur": "#30d158",
+  "icone": "chart",
+  "kind": "complet",
+  "titre": "Cours complet",
+  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
+  "pages": 52,
+  "ko": 867
  }
 ];
