@@ -78,7 +78,8 @@ export function contentFromStructure(structure, manifest) {
     ecole: "IHECS",
     annee: manifest.workspace.name,
     session: null,
-    matieres: (structure.subjects || []).map((s) => ({
+    masquees: (structure.subjects || []).filter((s) => s && s.masquee).map((s) => ({ id: s.id, nom: s.nom || s.name })),
+    matieres: (structure.subjects || []).filter((s) => s && !s.masquee).map((s) => ({
       id: s.id, nom: s.nom || s.name, prof: s.prof || s.teacher || "", credits: s.credits == null ? null : s.credits,
       quadrimestre: s.quadrimestre || s.semester || "", couleur: s.couleur || s.color || "#8e8e93", icone: s.icone || s.icon || "book",
       examen: s.examen || s.exam || null,

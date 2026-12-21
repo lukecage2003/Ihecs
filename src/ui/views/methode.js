@@ -38,6 +38,20 @@ const PIEGES = [
   "Travailler une seule matière toute la journée : mélange 2 à 4 matières, comme le planning."
 ];
 
+// Règles officielles des examens (Règlements académiques IHECS 2025-2026, dernière version publiée en ligne).
+const REGLEMENT_URL = "https://www.ihecs.be/sites/default/files/uploads/docs/2025-2026/ihecs_reglement_2025-2026_pagesbd.pdf";
+const JOUR_J = [
+  ["Carte d'étudiant", "Sois à l'heure dans ton local avec ta carte d'étudiant. Sans carte (ni carte d'identité), l'enseignant peut refuser de te faire passer l'examen."],
+  ["Retard", "Un retard n'est accepté qu'en cas de force majeure, et seulement si personne n'a encore quitté la salle. Tu n'as pas de temps en plus."],
+  ["Téléphone et montre", "Tes affaires vont à l'avant de la salle. Aucun appareil sur toi, même éteint (GSM, montre connectée, oreillettes) : c'est considéré comme une tentative de fraude. La tricherie avérée donne 0/20."],
+  ["QCM", "Lis la feuille de consignes : des points négatifs sont possibles en cas de mauvaise réponse. Écris nom, prénom, matricule et numéro du questionnaire sur la feuille de réponses, sinon c'est « pas présenté » (0/20)."],
+  ["Sortir", "Tu ne peux pas partir avant 15 minutes, ni sans avoir remis ta copie."],
+  ["Absence", "Ne pas se présenter = « PP » (pas présenté) et l'unité n'est pas validée. Avec un motif légitime, préviens vite : l'examen peut être déplacé dans la même session si c'est possible."],
+  ["Réussite", "Tout est noté sur 20, la réussite est à 10/20. Dans une même unité (UE), les activités se compensent sauf exception prévue dans la fiche UE : c'est le total de l'unité qui doit atteindre 10/20."],
+  ["Si ça rate en janvier", "En bloc 1, une unité du 1er quadrimestre ratée en janvier peut être représentée en juin et en août-septembre. Seule la dernière note compte. Le relevé de janvier est provisoire."],
+  ["Après", "Va à la consultation des copies : c'est fait pour comprendre tes erreurs et en parler avec l'enseignant."]
+];
+
 export function methodeView() {
   const t0 = app.today();
   const upcoming = app.M.filter((m) => examDate(m) && startOfDay(examDate(m)) >= t0).sort((a, b) => examDate(a) - examDate(b));
@@ -75,8 +89,12 @@ export function methodeView() {
     '<div class="card"><h2 class="h-card" style="margin-bottom:12px">Les 2 derniers jours avant un examen</h2><ul class="methode-list">' +
     "<li><b>J-2 :</b> toutes les fiches de la matière, mélangées ; puis les <a href=\"#revision\">points faibles</a>.</li>" +
     "<li><b>J-1 :</b> examen blanc en conditions réelles (sans le cours, chronométré), puis relis seulement ce que tu as raté. Pas de nouveau chapitre.</li>" +
-    "<li><b>La veille au soir :</b> couche-toi tôt. Prépare carte d'étudiant, stylos, salle et heure (page <a href=\"#examens\">Examens</a>).</li>" +
+    "<li><b>La veille au soir :</b> couche-toi tôt. Prépare carte d'étudiant, stylos, salle et heure (page <a href=\"#examens\">Examens</a>). Pas de montre connectée (voir les règles du jour J plus bas).</li>" +
     "<li><b>Le jour J :</b> lis toutes les questions d'abord, commence par ce que tu sais, garde 5 minutes pour te relire.</li>" +
-    "</ul></div></section>";
+    "</ul></div></section>" +
+    '<section class="section card" id="jour-j"><h2 class="h-sec" style="margin-bottom:6px">' + ic("check", 20) + " Le jour J à l'IHECS : ce que dit le règlement</h2>" +
+    '<p class="small muted" style="margin:0 0 12px">Résumé du règlement officiel des examens de l\'IHECS. La forme de chaque examen (questions ouvertes, QCM, oral, travail) est fixée dans la fiche de l\'unité : vérifie-la sur l\'intranet.</p>' +
+    '<dl class="kv">' + JOUR_J.map((r) => "<dt>" + esc(r[0]) + "</dt><dd>" + esc(r[1]) + "</dd>").join("") + "</dl>" +
+    '<p class="small muted" style="margin-top:12px">Source : <a href="' + REGLEMENT_URL + '" target="_blank" rel="noopener">Règlements académiques IHECS 2025-2026</a> (règlement spécifique des examens, art. 3, 5, 7, 8, 15, 19, 21, 34 ; règlement général, art. 103, 114, 132). C\'est la dernière version publiée en ligne : en cas de doute, la version 2026-2027 de l\'intranet fait foi.</p></section>';
   return { html };
 }

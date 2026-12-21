@@ -3,7 +3,7 @@
 
 import COURS from "../content/cours-integres.js";
 import { WORKSPACES, realWorkspace } from "../content/workspaces.js";
-import { mergePacks, planImport } from "../data/v2/course-pack.js";
+import { mergePacks, planImport, setSubjectHidden } from "../data/v2/course-pack.js";
 import { ICON_NAMES } from "../core/icons.js";
 import { contentFromStructure, newStructure, reviewEntry, validateStructure } from "../data/v2/workspace.js";
 import { loadState, saveState } from "../state/store.js";
@@ -144,12 +144,31 @@ async function syncBuiltin() {
   await setPref(COPY_PREF, Object.assign({}, await getPref(COPY_PREF), { builtinVersion: builtinVersion() }));
 }
 
+// Matières dont l'examen est passé, retirées des cours intégrés : masquées une seule fois
+// (rien n'est effacé ; elles peuvent être réaffichées dans Réglages › Mes matières).
+const RETIRED_BUILTIN = ["engl", "neer"];
+async function hideRetired() {
+  if (typeof window !== "undefined" && window.__IHECS_TEST_NO_BUILTIN__) return;
+  const c = await getPref(COPY_PREF);
+  const done = new Set(c.retiredHidden || []);
+  let structure = c.structure, changed = false;
+  for (const id of RETIRED_BUILTIN) {
+    if (done.has(id)) continue;
+    done.add(id);
+    const r = setSubjectHidden(structure, id, true);
+    if (r.structure) { structure = r.structure; changed = true; }
+  }
+  if (changed) { const res = await saveLocal(structure, c.rev || 0); if (!res.ok) throw new Error(res.error); }
+  await setPref(COPY_PREF, Object.assign({}, await getPref(COPY_PREF), { retiredHidden: [...done] }));
+}
+
 export async function openLocal() {
   if (!(await hasLocal())) {
     const now = new Date();
     await setPref(COPY_PREF, { structure: newStructure({ workspaceId: crypto.randomUUID(), now }), source: "local", fileName: "", importedAt: now.toISOString(), rev: 0 });
   }
   await syncBuiltin();
+  await hideRetired();
   await setPref("startWith", "local");
   // Demande au navigateur de ne pas effacer ces données pour faire de la place.
   try { if (navigator.storage && navigator.storage.persist) await navigator.storage.persist(); } catch (e) { /* facultatif */ }

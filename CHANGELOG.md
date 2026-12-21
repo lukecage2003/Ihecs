@@ -1,5 +1,14 @@
 # Journal des modifications
 
+## 0.21.0 — Anglais et Néerlandais retirés, règles du jour J
+
+### Retiré
+- **Anglais et Néerlandais** (examens déjà passés) ne font plus partie des cours intégrés, ni des PDF à télécharger (17 PDF). Dans un espace existant, ces deux matières sont **masquées** une seule fois, automatiquement : rien n'est effacé, la progression est gardée.
+
+### Ajouté
+- **Réglages › Mes matières** : masquer une matière déjà passée, ou la réafficher, à tout moment. Une matière masquée reste masquée quand le cours est mis à jour.
+- **Méthode › Le jour J à l'IHECS** : les règles officielles des examens (carte d'étudiant, retard, appareils interdits, QCM et points négatifs, absence « PP », réussite à 10/20 et compensation dans une unité, seconde chance en juin et en août-septembre pour les unités de janvier en bloc 1, consultation des copies), résumées depuis les Règlements académiques IHECS 2025-2026 publiés sur ihecs.be, avec le lien vers la source.
+
 ## 0.20.0 — Chaque cours enrichi
 
 ### Ajouté

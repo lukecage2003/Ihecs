@@ -214,7 +214,8 @@ export function planImport(structure, pack, opts) {
   const clashes = [...added, ...replaced].flatMap((s) => s.chapitres.flatMap((c) => [...(c.fiches || []), ...(c.quiz || []), ...(c.questionsExamen || [])].map((x) => x.id))).filter((id) => taken.has(id));
   if (clashes.length) return { ok: false, errors: ["Identifiants déjà utilisés par une autre matière de ton espace : " + [...new Set(clashes)].slice(0, 10).join(", ")] };
   // Les modifications faites dans le site (date d'examen, crédits…) survivent au remplacement.
-  const replacedMap = new Map(replaced.map((s) => [s.id.toLowerCase(), applyUserEdits(normalizeSubject(s, metaOf(s)), existing.get(s.id.toLowerCase()).userEdits)]));
+  const keepHidden = (out, old) => (old && old.masquee ? Object.assign(out, { masquee: true }) : out);
+  const replacedMap = new Map(replaced.map((s) => [s.id.toLowerCase(), keepHidden(applyUserEdits(normalizeSubject(s, metaOf(s)), existing.get(s.id.toLowerCase()).userEdits), existing.get(s.id.toLowerCase()))]));
   const subjects = (structure.subjects || []).map((s) => replacedMap.get(String(s.id).toLowerCase()) || s).concat(added.map((s) => normalizeSubject(s, metaOf(s))));
   const nextStructure = Object.assign({}, structure, {
     updatedAt: opts.now.toISOString(),
@@ -225,6 +226,21 @@ export function planImport(structure, pack, opts) {
   if (sErr.length) return { ok: false, errors: sErr };
   const count = (list) => list.reduce((a, s) => ({ chapitres: a.chapitres + s.chapitres.length, fiches: a.fiches + s.chapitres.reduce((n, c) => n + (c.fiches || []).length, 0), questions: a.questions + s.chapitres.reduce((n, c) => n + (c.quiz || []).length, 0) }), { chapitres: 0, fiches: 0, questions: 0 });
   return { ok: true, added, replaced, skipped, changed, counts: count([...added, ...replaced]), nextStructure };
+}
+
+/**
+ * Masque (ou réaffiche) une matière sans rien effacer : son contenu et la progression
+ * associée restent intacts. Fonction pure ; retourne { structure, errors }.
+ */
+export function setSubjectHidden(structure, id, hidden) {
+  const subs = structure && Array.isArray(structure.subjects) ? structure.subjects : [];
+  const i = subs.findIndex((s) => isObj(s) && String(s.id).toLowerCase() === String(id).toLowerCase());
+  if (i < 0) return { structure: null, errors: ["Matière introuvable : " + id + "."] };
+  const next = Object.assign({}, subs[i]);
+  if (hidden) next.masquee = true; else Reflect.deleteProperty(next, "masquee");
+  const subjects = subs.slice();
+  subjects[i] = next;
+  return { structure: Object.assign({}, structure, { subjects }), errors: [] };
 }
 
 /* ---------------- Modification d'une matière dans le site ---------------- */

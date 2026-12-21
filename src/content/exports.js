@@ -1,18 +1,6 @@
 // Généré à partir du dossier exports/ (fiches PDF publiées avec le site). Ne pas modifier à la main.
 export const EXPORTS = [
  {
-  "file": "Revision-anglais.pdf",
-  "m": "engl",
-  "nom": "Anglais",
-  "couleur": "#0a84ff",
-  "icone": "mic",
-  "kind": "revision",
-  "titre": "Pages de révision",
-  "desc": "Révision ciblée pour l'examen.",
-  "pages": 18,
-  "ko": 433
- },
- {
   "file": "Fiche-synthese-code-image-son.pdf",
   "m": "code",
   "nom": "Code, image et son",
@@ -167,30 +155,6 @@ export const EXPORTS = [
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
   "pages": 47,
   "ko": 824
- },
- {
-  "file": "Fiche-synthese-neerlandais.pdf",
-  "m": "neer",
-  "nom": "Néerlandais",
-  "couleur": "#ff9f0a",
-  "icone": "globe",
-  "kind": "synthese",
-  "titre": "Fiche de synthèse",
-  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
-  "pages": 1,
-  "ko": 157
- },
- {
-  "file": "Cours-complet-neerlandais.pdf",
-  "m": "neer",
-  "nom": "Néerlandais",
-  "couleur": "#ff9f0a",
-  "icone": "globe",
-  "kind": "complet",
-  "titre": "Cours complet",
-  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 13,
-  "ko": 424
  },
  {
   "file": "Fiche-synthese-philosophie.pdf",

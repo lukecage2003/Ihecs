@@ -9,7 +9,10 @@ import { applyTheme } from "../theme.js";
 import { inspectFolder, createWorkspace } from "../../storage/real-workspace.js";
 import { permission } from "../../storage/folder.js";
 import { deviceId } from "../../storage/prefs.js";
-import { activateReal, forgetFolder, openLocal, parseCopy, saveCopy, storedRoot, switchToDemo, sync } from "../workspace.js";
+import { activateReal, forgetFolder, LOCAL_MANIFEST, openLocal, parseCopy, readLocal, saveCopy, saveLocal, storedRoot, switchToDemo, sync } from "../workspace.js";
+import { setSubjectHidden } from "../../data/v2/course-pack.js";
+import { contentFromStructure } from "../../data/v2/workspace.js";
+import { readStructure, saveStructure } from "../../storage/real-workspace.js";
 
 export function settingsView() {
   const S = app.state, w = app.workspace;
@@ -21,8 +24,9 @@ export function settingsView() {
     '<div class="form-row"><div class="fl"><b>Sauvegarder ma progression</b><span>Copie un code à garder, ou télécharge un fichier, pour la retrouver sur un autre appareil.</span></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-plain btn-sm" id="exp-copy" type="button">Copier</button><button class="btn btn-plain btn-sm" id="exp-dl" type="button">Télécharger</button><button class="btn btn-sm" id="exp-share" type="button" hidden>Envoyer vers mon autre appareil</button></div></div>' +
     '<div class="form-row"><div class="fl"><label for="imp-text"><b>Restaurer une sauvegarde</b></label><span>Colle le code copié ou choisis le fichier. Une sauvegarde invalide est refusée sans toucher à ta progression.</span></div><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><input class="input" id="imp-text" type="text" placeholder="Colle le code ici"><button class="btn btn-plain btn-sm" id="imp-go" type="button">Restaurer</button><label class="btn btn-plain btn-sm" for="imp-file">Fichier…</label><input id="imp-file" type="file" accept="application/json,.json" hidden></div></div>' +
     '<div class="form-row"><div class="fl"><b>Réinitialiser</b><span>Efface toute la progression (fiches, quiz, planning).</span></div><div class="confirm" id="reset-zone"><button class="btn btn-danger btn-sm" id="reset" type="button">Réinitialiser</button></div></div></div>' +
+    subjectsCard() +
     '<div class="card section"><h2 class="h-card">Raccourcis clavier</h2><dl class="kv"><dt><kbd>⌘</kbd> <kbd>K</kbd></dt><dd>Rechercher partout</dd><dt><kbd>Espace</kbd></dt><dd>Retourner une fiche</dd><dt><kbd>1</kbd> à <kbd>4</kbd></dt><dd>Noter une fiche (à revoir, difficile, bien, facile)</dd><dt><kbd>A</kbd> à <kbd>D</kbd></dt><dd>Répondre à une question de quiz</dd><dt><kbd>Entrée</kbd></dt><dd>Question suivante</dd><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Changer d\'onglet dans un chapitre</dd></dl></div>';
-  return { html, bind: () => { bindSettings(); renderWorkspaceCard(); } };
+  return { html, bind: () => { bindSettings(); renderWorkspaceCard(); bindSubjects(); } };
 }
 
 /* ---------------- Carte « Mon espace académique » ---------------- */
@@ -185,4 +189,34 @@ function bindSettings() {
     $("#reset-no").onclick = () => app.render();
     $("#reset-no").focus();
   };
+}
+
+/* ---------------- Carte « Mes matières » : masquer / réafficher ---------------- */
+
+const canEditSubjects = () => !!(app.real || (app.workspace.kind === "copy" && app.workspace.source === "local"));
+
+function subjectsCard() {
+  if (!canEditSubjects()) return "";
+  const shown = app.M || [], hidden = (app.content && app.content.masquees) || [];
+  const row = (s, isHidden) => '<li style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0"><span>' + esc(s.nom || s.id) + (isHidden ? ' <span class="pill">masquée</span>' : "") + '</span><button type="button" class="btn btn-plain btn-sm" data-hide="' + esc(s.id) + '" data-hidden="' + (isHidden ? "0" : "1") + '">' + (isHidden ? "Réafficher" : "Masquer") + "</button></li>";
+  return '<div class="card section" id="subj-card"><h2 class="h-card">Mes matières</h2><p class="small muted">Masque une matière déjà passée : elle disparaît du site, mais ta progression est gardée et tu peux la réafficher à tout moment.</p><ul style="list-style:none;padding:0;margin:8px 0 0">' +
+    shown.map((s) => row(s, false)).join("") + hidden.map((s) => row(s, true)).join("") + '</ul><div id="subj-err" role="alert" class="small" style="color:var(--bad)"></div></div>';
+}
+
+function bindSubjects() {
+  $$("[data-hide]").forEach((b) => (b.onclick = async () => {
+    const id = b.dataset.hide, hide = b.dataset.hidden === "1", err = $("#subj-err");
+    b.disabled = true;
+    try {
+      const cur = app.real ? await readStructure(app.real.root, app.real.manifest.workspace.id) : await readLocal();
+      const r = setSubjectHidden(cur.data, id, hide);
+      if (r.errors.length) { err.textContent = r.errors.join(" "); b.disabled = false; return; }
+      const res = app.real ? await saveStructure(app.real.root, { next: r.structure, expectedHash: cur.hash, now: new Date() }) : await saveLocal(r.structure, cur.hash);
+      if (!res.ok) { err.textContent = res.error; b.disabled = false; return; }
+      app.content = contentFromStructure(r.structure, app.real ? app.real.manifest : LOCAL_MANIFEST);
+      if (app.refreshChrome) app.refreshChrome();
+      app.render();
+      toast(hide ? "Matière masquée (progression gardée)" : "Matière réaffichée");
+    } catch (x) { err.textContent = "L'enregistrement a échoué : " + x.message; b.disabled = false; }
+  }));
 }
