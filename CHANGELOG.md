@@ -1,5 +1,18 @@
 # Journal des modifications
 
+## 0.19.0 — Salle de jeux : Associer, Vrai ou faux, Surprends-moi
+
+### Ajouté
+- Page **Jeux** (`#jeux`) qui regroupe tous les formats : Défi éclair, Associer, Vrai ou faux, Frise des dates, Carnet d'erreurs, Texte à trous (chapitre au hasard de l'examen le plus proche).
+- **Associer** (`#associer`) : 5 termes et 5 définitions d'un même chapitre à relier, au chrono (+3 s par erreur), record par matière.
+- **Vrai ou faux** (`#vrai-faux`) : 15 définitions ; une fausse est la définition d'un autre terme de la même matière (rien d'inventé), correction immédiate, touches V et F, série en cours, bilan des erreurs.
+- **Surprends-moi** : choisit l'activité la plus utile (carnet d'erreurs, fiches du jour, Défi sur l'examen le plus proche, frise, jeux de définitions) avec une part de hasard.
+- Deux badges : « Infaillible » (15/15 à Vrai ou faux) et « Touche-à-tout » (les 4 jeux).
+- Mission du jour : lien « Lassé ? Change de format ».
+
+### Modifié
+- Menu : une seule entrée « Jeux » (Défi éclair et Frise y sont rangés). Sur téléphone, « Jeux » remplace « Examens » dans la barre du bas ; les examens sont accessibles par l'icône en haut.
+
 ## 0.18.0 — Frise des dates, carnet d'erreurs, défier un ami
 
 ### Ajouté

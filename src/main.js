@@ -14,6 +14,7 @@ import { homeView } from "./ui/views/home.js";
 import { methodeView } from "./ui/views/methode.js";
 import { defiView } from "./ui/views/defi.js";
 import { friseView } from "./ui/views/frise.js";
+import { jeuxView } from "./ui/views/jeux.js";
 import { downloadsView } from "./ui/views/downloads.js";
 import { settingsView } from "./ui/views/settings.js";
 import { importView } from "./ui/views/import.js";
@@ -70,6 +71,7 @@ function viewFor(r) {
     case "methode": return methodeView();
     case "defi": return defiView();
     case "frise": return friseView();
+    case "jeux": return jeuxView();
     case "downloads": return downloadsView();
     case "settings": return settingsView();
     case "import": return importView();

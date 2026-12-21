@@ -15,6 +15,7 @@ import { sortByExam } from "../widgets.js";
 const DURATION = 60;
 const PENALTY = 3;
 let pick = "all";
+export const setDefiPick = (k) => { pick = k; };
 
 const poolOf = (key) => app.M.filter((m) => key === "all" || m.id === key).flatMap((m) =>
   (m.chapitres || []).flatMap((c) => (c.quiz || []).filter((q) => q && Array.isArray(q.choix) && q.choix.length >= 2).map((q) => Object.assign({ _m: m, _c: c }, q))));

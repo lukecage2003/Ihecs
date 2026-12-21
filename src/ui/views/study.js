@@ -15,7 +15,8 @@ import { $, $$, shuffle, toast } from "../dom.js";
 import { banner, bar, dot, ring, taskRow } from "../widgets.js";
 
 let revFilter = "";
-let revMode = "jour"; // "jour" : fiches dues · "faibles" : fiches vues mais encore fragiles
+let revMode = "jour"; // "jour" : fiches dues · "faibles" : fiches vues mais encore fragiles · "erreurs" : carnet d'erreurs
+export const setRevMode = (m) => { revMode = m; };
 
 export function revisionView() {
   const t0 = app.today(), cartes = app.state.cartes;

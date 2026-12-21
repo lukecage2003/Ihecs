@@ -39,7 +39,9 @@ export function gameStats(content, state, today) {
   }
   const days = Object.values(state.journal || {}).filter((v) => v > 0).length;
   const friseBest = Number(plan["frise|date"]) || 0;
-  return { lu, mastered, perfect, quizSum, qe, rappels, defiBest, friseBest, days, streak: streak(state.journal || {}, today), focus: Math.round((state.focus && state.focus.min) || 0) };
+  const played = new Set(Object.keys(plan).filter((k) => plan[k] && /^(defi|frise|assoc|vf)\|/.test(k)).map((k) => k.split("|")[0])).size;
+  const vfBest = Math.max(0, ...Object.entries(plan).filter(([k]) => k.startsWith("vf|")).map(([, v]) => Number(v) || 0));
+  return { lu, mastered, perfect, quizSum, qe, rappels, defiBest, friseBest, played, vfBest, days, streak: streak(state.journal || {}, today), focus: Math.round((state.focus && state.focus.min) || 0) };
 }
 
 export function xpOf(s) {
@@ -60,6 +62,8 @@ export const BADGES = [
   { id: "s7", icon: "flame", titre: "Inarrêtable", desc: "7 jours de suite", ok: (s) => s.streak >= 7 },
   { id: "d200", icon: "timer", titre: "Éclair", desc: "200 points au Défi éclair", ok: (s) => s.defiBest >= 200 },
   { id: "t8", icon: "clock", titre: "Maître du temps", desc: "8/10 à « Quelle date ? »", ok: (s) => s.friseBest >= 8 },
+  { id: "vf15", icon: "check", titre: "Infaillible", desc: "15/15 à Vrai ou faux", ok: (s) => s.vfBest >= 15 },
+  { id: "j4", icon: "award", titre: "Touche-à-tout", desc: "Jouer aux 4 jeux", ok: (s) => s.played >= 4 },
   { id: "f120", icon: "clock", titre: "Concentré", desc: "2 h de focus au total", ok: (s) => s.focus >= 120 },
 ];
 

@@ -64,13 +64,13 @@ export function homeView() {
     (nextT ? '<div class="mission-next"><div class="mn-label">' + ic("play", 14) + 'À faire maintenant</div><div class="mn-body"><span class="dot" style="background:' + safeColor(nextT.m.couleur) + '"></span><div class="mn-tx"><div class="mn-title">' + esc(nextT.titre) + '</div><div class="small muted">' + esc(nextT.sub || "") + (nextT.min ? " · " + nextT.min + " min" : "") + "</div></div>" +
       (nextT.href ? '<a class="btn" href="' + nextT.href + '">Commencer ' + ic("chev", 16) + "</a>" : "") + "</div></div>" +
       (todo.length > 1 ? '<div class="task-list">' + todo.slice(1, 5).map(taskRow).join("") + "</div>" : "") +
-      '<div class="mission-foot"><a href="#planning">' + (todo.length > 5 ? "+ " + (todo.length - 5) + " autres tâches · " : "") + 'Tout le planning</a><a href="#methode">Comment travailler ?</a></div>'
+      '<div class="mission-foot"><a href="#planning">' + (todo.length > 5 ? "+ " + (todo.length - 5) + " autres tâches · " : "") + 'Tout le planning</a><span class="mission-links"><a href="#jeux">Lassé ? Change de format</a><a href="#methode">Comment travailler ?</a></span></div>'
       : '<p class="muted" style="margin:8px 0 0">Bravo. Si tu as encore de l\'énergie : <a href="#revision">tes points faibles</a>, puis repos.</p>') + "</section>";
 
   const g = gameProfile(app.content, st, t0);
   const got = g.badges.filter((b) => b.got).length;
   const quick = '<section class="quick" aria-label="Accès rapides">' +
-    '<a class="quick-card q-defi" href="#defi"><span class="quick-ico">' + ic("flame", 22) + '</span><span><b>Défi éclair</b><span class="small">60 s pour battre ton record</span></span>' + ic("chev", 16) + "</a>" +
+    '<a class="quick-card q-defi" href="#jeux"><span class="quick-ico">' + ic("flame", 22) + '</span><span><b>Jeux</b><span class="small">Défi, Associer, Vrai ou faux…</span></span>' + ic("chev", 16) + "</a>" +
     '<a class="quick-card q-pdf" href="#telecharger"><span class="quick-ico">' + ic("doc", 22) + '</span><span><b>Fiches PDF</b><span class="small">Télécharger et partager</span></span>' + ic("chev", 16) + "</a>" +
     '<a class="quick-card q-frise" href="#frise"><span class="quick-ico">' + ic("clock", 22) + '</span><span><b>Frise des dates</b><span class="small">Les dates par cœur, en jouant</span></span>' + ic("chev", 16) + "</a>" +
     '<a class="quick-card q-memo" href="#methode"><span class="quick-ico">' + ic("brain", 22) + '</span><span><b>Mémoriser vite</b><span class="small">Les techniques qui marchent</span></span>' + ic("chev", 16) + "</a></section>";

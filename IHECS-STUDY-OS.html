@@ -9,7 +9,7 @@
 <meta name="description" content="Tableau de bord de révision : résumés, fiches, quiz, examens et planning.">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-SzapyDYcXo7/EMXyW3c45kq662TXtf69YtmgrqbTKj4='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-3T1L34lHV2Q2dvi+CYO+ema0ZIRKXgNRB3Ngv+QFuNE='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
 /* Révisions — interface inspirée d'Apple
@@ -840,6 +840,50 @@ kbd { font-family: var(--font); font-size: 11px; padding: 1px 6px; border-radius
 @media (max-width: 600px) { .frise-date, .frise-hole { min-width: 0; } }
 @media (max-width: 600px) { .quick-card .small { display: none; } .quick-ico { width: 36px; height: 36px; } }
 
+/* ---------- v0.19 : salle de jeux ---------- */
+.surprise { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; background: linear-gradient(135deg, rgba(191, 90, 242, 0.14), rgba(10, 132, 255, 0.1)), var(--surface); }
+.game-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.game-card { display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: var(--r); background: var(--surface); box-shadow: var(--shadow); color: var(--fg); border: 0; font: inherit; text-align: left; cursor: pointer; transition: transform 0.15s var(--ease); }
+.game-card:hover { transform: translateY(-2px); }
+.game-card > svg { color: var(--fg-3); flex-shrink: 0; }
+.game-ico { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; color: #fff; flex-shrink: 0; }
+.game-tx { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.game-tx > span { color: var(--fg-2); font-size: 14px; }
+.game-tx .game-rec { display: inline-flex; align-items: center; gap: 4px; color: #c77700; font-weight: 600; font-size: 12.5px; }
+.g-defi .game-ico { background: linear-gradient(135deg, #ff9f0a, #ff375f); }
+.g-assoc .game-ico { background: linear-gradient(135deg, #64d2ff, #0a84ff); }
+.g-vf .game-ico { background: linear-gradient(135deg, #30d158, #248a3d); }
+.g-frise .game-ico { background: linear-gradient(135deg, #bf5af2, #5e5ce6); }
+.g-err .game-ico { background: linear-gradient(135deg, #ff6961, #d70015); }
+.g-cloze .game-ico { background: linear-gradient(135deg, #ffd60a, #ff9f0a); }
+.jeu-back { margin-bottom: 12px; }
+.assoc { display: flex; flex-direction: column; gap: 14px; }
+.assoc-terms { display: flex; flex-wrap: wrap; gap: 8px; }
+.assoc-t { padding: 10px 14px; border-radius: 999px; border: 2px solid var(--line-strong); background: var(--surface); color: var(--fg); font: inherit; font-weight: 600; cursor: pointer; }
+.assoc-defs { display: grid; gap: 8px; }
+.assoc-d { text-align: left; padding: 12px 14px; border-radius: 14px; border: 2px solid var(--line-strong); background: var(--surface); color: var(--fg); font: inherit; line-height: 1.45; cursor: pointer; overflow-wrap: anywhere; }
+.assoc-t:hover:not(:disabled), .assoc-d:hover:not(:disabled) { background: var(--surface-2); }
+.assoc-t.sel { border-color: var(--accent); background: var(--accent-soft); }
+.assoc-t.ok, .assoc-d.ok { border-color: var(--good); background: var(--good-soft); color: var(--fg); cursor: default; opacity: 0.75; }
+.assoc-t.ko, .assoc-d.ko { border-color: var(--bad); background: var(--bad-soft); animation: shake 0.3s; }
+.vf { display: flex; flex-direction: column; gap: 16px; transition: box-shadow 0.2s var(--ease); }
+.vf.flash-ok { box-shadow: 0 0 0 3px var(--good), var(--shadow); }
+.vf.flash-ko { box-shadow: 0 0 0 3px var(--bad), var(--shadow); }
+.vf-q { padding: 18px; border-radius: 16px; background: var(--surface-2); }
+.vf-term { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 8px; }
+.vf-def { font-size: 17px; line-height: 1.55; }
+.vf-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.vf-btns .btn { justify-content: center; padding: 14px; font-size: 17px; }
+.vf-no { background: var(--bad); }
+.vf-yes { background: var(--good); }
+.vf-btns .btn:disabled { opacity: 0.4; }
+.vf-btns .btn.right { opacity: 1; box-shadow: 0 0 0 3px var(--fg); }
+.vf-btns kbd { font-size: 11px; margin-left: 6px; font-family: var(--mono); background: rgba(255, 255, 255, 0.25); color: #fff; border: 0; border-radius: 5px; padding: 1px 6px; box-shadow: none; }
+.vf-streak { display: inline-flex; align-items: center; gap: 3px; color: #ff9f0a; font-weight: 700; }
+@media (max-width: 600px) { .vf-btns kbd { display: none; } .vf-term { font-size: 19px; } .surprise .btn { width: 100%; justify-content: center; } }
+@media (prefers-reduced-motion: reduce) { .assoc-t.ko, .assoc-d.ko { animation: none; } .game-card:hover { transform: none; } }
+.mission-links { display: inline-flex; gap: 16px; flex-wrap: wrap; }
+
 </style>
 </head>
 <body>
@@ -883,11 +927,11 @@ return { esc, safeColor };
 const __m1 = (() => {
 
 // Analyse du hash en route. Pur.
-// Routes : #accueil #matieres #revision #examens #planning #methode #defi #frise #telecharger #parametres #importer
+// Routes : #accueil #matieres #revision #examens #planning #methode #jeux #associer #vrai-faux #defi #frise #telecharger #parametres #importer
 //          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #blanc-<matiere>
 
 const CHAPTER_TABS = ["resume", "essentiel", "fiches", "quiz", "examen"];
-const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", defi: "defi", frise: "frise", telecharger: "downloads", parametres: "settings", matieres: "subjects", importer: "import" };
+const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", jeux: "jeux", associer: "jeux", "vrai-faux": "jeux", defi: "defi", frise: "frise", telecharger: "downloads", parametres: "settings", matieres: "subjects", importer: "import" };
 
 function parseRoute(hash, content) {
   const M = (content && content.matieres) || [];
@@ -899,7 +943,8 @@ function parseRoute(hash, content) {
     return { name: "chapter", m, c: m && (m.chapitres || []).find((x) => x.id === mm[2]), t: mm[3], nav: "#m-" + mm[1], tab: "#matieres" };
   }
   if ((mm = h.match(/^blanc-([a-z0-9]+)$/i))) return { name: "blanc", m: M.find((x) => x.id === mm[1]), nav: "#m-" + mm[1], tab: "#matieres" };
-  if (SIMPLE[h]) return { name: SIMPLE[h], nav: "#" + h, tab: "#" + h };
+  const GROUP = { defi: "#jeux", frise: "#jeux", associer: "#jeux", "vrai-faux": "#jeux" };
+  if (SIMPLE[h]) return { name: SIMPLE[h], nav: GROUP[h] || "#" + h, tab: GROUP[h] || "#" + h };
   return { name: "unknown", id: h };
 }
 
@@ -3258,7 +3303,9 @@ function gameStats(content, state, today) {
   }
   const days = Object.values(state.journal || {}).filter((v) => v > 0).length;
   const friseBest = Number(plan["frise|date"]) || 0;
-  return { lu, mastered, perfect, quizSum, qe, rappels, defiBest, friseBest, days, streak: streak(state.journal || {}, today), focus: Math.round((state.focus && state.focus.min) || 0) };
+  const played = new Set(Object.keys(plan).filter((k) => plan[k] && /^(defi|frise|assoc|vf)\|/.test(k)).map((k) => k.split("|")[0])).size;
+  const vfBest = Math.max(0, ...Object.entries(plan).filter(([k]) => k.startsWith("vf|")).map(([, v]) => Number(v) || 0));
+  return { lu, mastered, perfect, quizSum, qe, rappels, defiBest, friseBest, played, vfBest, days, streak: streak(state.journal || {}, today), focus: Math.round((state.focus && state.focus.min) || 0) };
 }
 
 function xpOf(s) {
@@ -3279,6 +3326,8 @@ const BADGES = [
   { id: "s7", icon: "flame", titre: "Inarrêtable", desc: "7 jours de suite", ok: (s) => s.streak >= 7 },
   { id: "d200", icon: "timer", titre: "Éclair", desc: "200 points au Défi éclair", ok: (s) => s.defiBest >= 200 },
   { id: "t8", icon: "clock", titre: "Maître du temps", desc: "8/10 à « Quelle date ? »", ok: (s) => s.friseBest >= 8 },
+  { id: "vf15", icon: "check", titre: "Infaillible", desc: "15/15 à Vrai ou faux", ok: (s) => s.vfBest >= 15 },
+  { id: "j4", icon: "award", titre: "Touche-à-tout", desc: "Jouer aux 4 jeux", ok: (s) => s.played >= 4 },
   { id: "f120", icon: "clock", titre: "Concentré", desc: "2 h de focus au total", ok: (s) => s.focus >= 120 },
 ];
 
@@ -3337,15 +3386,15 @@ function renderShell(route) {
     '<div class="brand"><div class="brand-mark">' + ic("book", 18) + '</div><div><div class="brand-name">Révisions ' + demo + '</div><div class="brand-sub">' + esc(D.ecole || "") + " · " + esc((D.annee || "").split("—")[0].trim()) + "</div></div></div>" +
     levelChip() +
     '<button class="search-btn" id="open-search" type="button">' + ic("search", 16) + "Rechercher<kbd>⌘K</kbd></button>" +
-    '<nav class="nav" aria-label="Principal">' + a("#accueil", "Tableau de bord", "home") + a("#revision", "Révision du jour", "cards", due || "") + a("#examens", "Examens", "exam") + a("#planning", "Planning", "plan") + a("#methode", "Méthode", "target") + a("#defi", "Défi éclair", "flame") + a("#frise", "Frise des dates", "clock") + a("#telecharger", "Fiches PDF", "doc") + "</nav>" +
+    '<nav class="nav" aria-label="Principal">' + a("#accueil", "Tableau de bord", "home") + a("#revision", "Révision du jour", "cards", due || "") + a("#jeux", "Jeux", "flame") + a("#examens", "Examens", "exam") + a("#planning", "Planning", "plan") + a("#methode", "Méthode", "target") + a("#telecharger", "Fiches PDF", "doc") + "</nav>" +
     '<div class="nav-label" id="nav-subjects">Matières</div><nav class="nav" aria-labelledby="nav-subjects">' +
     app.M.map((m) => '<a href="#m-' + m.id + '"' + cur("#m-" + m.id) + ">" + dot(m) + '<span class="t">' + esc(m.nom) + '</span><span class="badge">' + Math.round(subjectProgress(app.state, m) * 100) + "%</span></a>").join("") +
     "</nav>" +
     '<nav class="nav" style="margin-top:14px" aria-label="Réglages">' + a("#parametres", "Réglages", "gear") + "</nav>" +
     '<div class="sidebar-foot" id="sync-status" role="status">' + (syncLine || esc(D.session ? D.session.nom : "")) + "</div>";
   const t = (href, label, icon) => '<a href="' + href + '"' + (route.tab === href ? ' class="active" aria-current="page"' : "") + ">" + ic(icon, 24) + label + "</a>";
-  $("#tabbar").innerHTML = t("#accueil", "Accueil", "home") + t("#matieres", "Matières", "book") + t("#revision", "Révision", "cards") + t("#examens", "Examens", "exam") + t("#planning", "Planning", "plan");
-  $("#mobile-top").innerHTML = '<div class="brand"><div class="brand-mark">' + ic("book", 18) + '</div><div class="brand-name">Révisions ' + demo + '</div></div><div style="display:flex;gap:8px"><button class="icon-btn" id="open-search-m" type="button" aria-label="Rechercher">' + ic("search", 18) + '</button><a class="icon-btn" href="#parametres" aria-label="Réglages">' + ic("gear", 18) + "</a></div>";
+  $("#tabbar").innerHTML = t("#accueil", "Accueil", "home") + t("#matieres", "Matières", "book") + t("#revision", "Révision", "cards") + t("#jeux", "Jeux", "flame") + t("#planning", "Planning", "plan");
+  $("#mobile-top").innerHTML = '<div class="brand"><div class="brand-mark">' + ic("book", 18) + '</div><div class="brand-name">Révisions ' + demo + '</div></div><div style="display:flex;gap:8px"><a class="icon-btn" href="#examens" aria-label="Examens">' + ic("exam", 18) + '</a><button class="icon-btn" id="open-search-m" type="button" aria-label="Rechercher">' + ic("search", 18) + '</button><a class="icon-btn" href="#parametres" aria-label="Réglages">' + ic("gear", 18) + "</a></div>";
   $("#open-search").onclick = openSearch;
   $("#open-search-m").onclick = openSearch;
 }
@@ -4286,13 +4335,13 @@ function homeView() {
     (nextT ? '<div class="mission-next"><div class="mn-label">' + ic("play", 14) + 'À faire maintenant</div><div class="mn-body"><span class="dot" style="background:' + safeColor(nextT.m.couleur) + '"></span><div class="mn-tx"><div class="mn-title">' + esc(nextT.titre) + '</div><div class="small muted">' + esc(nextT.sub || "") + (nextT.min ? " · " + nextT.min + " min" : "") + "</div></div>" +
       (nextT.href ? '<a class="btn" href="' + nextT.href + '">Commencer ' + ic("chev", 16) + "</a>" : "") + "</div></div>" +
       (todo.length > 1 ? '<div class="task-list">' + todo.slice(1, 5).map(taskRow).join("") + "</div>" : "") +
-      '<div class="mission-foot"><a href="#planning">' + (todo.length > 5 ? "+ " + (todo.length - 5) + " autres tâches · " : "") + 'Tout le planning</a><a href="#methode">Comment travailler ?</a></div>'
+      '<div class="mission-foot"><a href="#planning">' + (todo.length > 5 ? "+ " + (todo.length - 5) + " autres tâches · " : "") + 'Tout le planning</a><span class="mission-links"><a href="#jeux">Lassé ? Change de format</a><a href="#methode">Comment travailler ?</a></span></div>'
       : '<p class="muted" style="margin:8px 0 0">Bravo. Si tu as encore de l\'énergie : <a href="#revision">tes points faibles</a>, puis repos.</p>') + "</section>";
 
   const g = gameProfile(app.content, st, t0);
   const got = g.badges.filter((b) => b.got).length;
   const quick = '<section class="quick" aria-label="Accès rapides">' +
-    '<a class="quick-card q-defi" href="#defi"><span class="quick-ico">' + ic("flame", 22) + '</span><span><b>Défi éclair</b><span class="small">60 s pour battre ton record</span></span>' + ic("chev", 16) + "</a>" +
+    '<a class="quick-card q-defi" href="#jeux"><span class="quick-ico">' + ic("flame", 22) + '</span><span><b>Jeux</b><span class="small">Défi, Associer, Vrai ou faux…</span></span>' + ic("chev", 16) + "</a>" +
     '<a class="quick-card q-pdf" href="#telecharger"><span class="quick-ico">' + ic("doc", 22) + '</span><span><b>Fiches PDF</b><span class="small">Télécharger et partager</span></span>' + ic("chev", 16) + "</a>" +
     '<a class="quick-card q-frise" href="#frise"><span class="quick-ico">' + ic("clock", 22) + '</span><span><b>Frise des dates</b><span class="small">Les dates par cœur, en jouant</span></span>' + ic("chev", 16) + "</a>" +
     '<a class="quick-card q-memo" href="#methode"><span class="quick-ico">' + ic("brain", 22) + '</span><span><b>Mémoriser vite</b><span class="small">Les techniques qui marchent</span></span>' + ic("chev", 16) + "</a></section>";
@@ -4690,6 +4739,7 @@ const { sortByExam } = __m10;
 const DURATION = 60;
 const PENALTY = 3;
 let pick = "all";
+const setDefiPick = (k) => { pick = k; };
 
 const poolOf = (key) => app.M.filter((m) => key === "all" || m.id === key).flatMap((m) =>
   (m.chapitres || []).flatMap((c) => (c.quiz || []).filter((q) => q && Array.isArray(q.choix) && q.choix.length >= 2).map((q) => Object.assign({ _m: m, _c: c }, q))));
@@ -4817,7 +4867,7 @@ function confetti() {
   setTimeout(() => box.remove(), 3400);
 }
 
-return { defiView, confetti };
+return { setDefiPick, defiView, confetti };
 })();
 
 // ---- src/domain/timeline.js
@@ -5042,8 +5092,522 @@ function showFrise(slot, items) {
 return { friseView };
 })();
 
-// ---- src/ui/views/settings.js
+// ---- src/domain/games.js
 const __m42 = (() => {
+
+// Jeux construits uniquement avec les définitions du cours : « Associer » et « Vrai ou faux ».
+// Une affirmation fausse associe un terme à la définition d'un AUTRE terme de la même matière :
+// aucun contenu n'est inventé. Pur : aucun accès au DOM.
+
+const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+
+function shuffled(a, rnd) {
+  const x = a.slice();
+  for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; }
+  return x;
+}
+
+/** Définitions du cours (une par terme et par matière), sans celles qui citent leur propre terme. */
+function definitionsOf(content, filter) {
+  const out = [], seen = new Set();
+  for (const m of (content && content.matieres) || []) {
+    if (filter && filter !== "all" && m.id !== filter) continue;
+    for (const c of m.chapitres || []) for (const d of c.definitions || []) {
+      if (!d || !d.terme || !d.def) continue;
+      const k = m.id + "|" + norm(d.terme);
+      if (seen.has(k)) continue;
+      seen.add(k);
+      const t = norm(d.terme);
+      // Une définition qui contient son propre terme rendrait le jeu trivial.
+      if (t.length > 3 && norm(d.def).includes(t)) continue;
+      out.push({ m, c, terme: d.terme, def: d.def });
+    }
+  }
+  return out;
+}
+
+/** n paires terme/définition, de préférence d'un même chapitre (plus difficile, plus cohérent). */
+function pickPairs(defs, n = 5, rnd = Math.random) {
+  const byChap = new Map();
+  for (const d of defs) { const k = d.m.id + "|" + d.c.id; if (!byChap.has(k)) byChap.set(k, []); byChap.get(k).push(d); }
+  const rich = shuffled([...byChap.values()].filter((l) => l.length >= n), rnd);
+  const pool = rich.length ? rich[0] : defs;
+  const out = [], defsSeen = new Set();
+  for (const d of shuffled(pool, rnd)) {
+    const k = norm(d.def);
+    if (defsSeen.has(k)) continue;
+    defsSeen.add(k);
+    out.push(d);
+    if (out.length === n) break;
+  }
+  return out;
+}
+
+/**
+ * n affirmations « terme : définition », environ la moitié fausses.
+ * Une fausse utilise la définition d'un autre terme de la même matière (du même chapitre si possible).
+ */
+function makeTrueFalse(defs, n = 15, rnd = Math.random) {
+  const out = [];
+  for (const d of shuffled(defs, rnd).slice(0, n)) {
+    let truth = rnd() < 0.5;
+    let shown = d.def;
+    if (!truth) {
+      const same = defs.filter((x) => x.m === d.m && x.c === d.c && norm(x.def) !== norm(d.def));
+      const others = same.length ? same : defs.filter((x) => x.m === d.m && norm(x.def) !== norm(d.def));
+      if (others.length) shown = others[Math.floor(rnd() * others.length)].def;
+      else truth = true;
+    }
+    out.push({ m: d.m, c: d.c, terme: d.terme, real: d.def, shown, truth });
+  }
+  return out;
+}
+
+/** Suggestion « Surprends-moi » : l'activité la plus utile maintenant, avec un peu de hasard. */
+function suggest({ errors = 0, due = 0, nextExam = null, hasDates = false, hasDefs = false }, rnd = Math.random) {
+  const opts = [];
+  if (errors > 0) opts.push({ w: 3, href: "#revision", mode: "erreurs", titre: "Vide ton carnet d'erreurs", sub: errors + " question" + (errors > 1 ? "s" : "") + " ratée" + (errors > 1 ? "s" : "") + " à retravailler" });
+  if (due > 0) opts.push({ w: 3, href: "#revision", titre: "Tes fiches du jour", sub: due + " fiche" + (due > 1 ? "s" : "") + " à revoir" });
+  if (nextExam) opts.push({ w: 2, href: "#defi", pick: nextExam.id, titre: "Défi éclair : " + nextExam.nom, sub: "60 secondes sur la matière de ton prochain examen" });
+  if (hasDates) opts.push({ w: 1, href: "#frise", titre: "Frise des dates", sub: "Remets 5 événements dans l'ordre" });
+  if (hasDefs) {
+    opts.push({ w: 1, href: "#jeux", game: "assoc", titre: "Associer", sub: "5 termes, 5 définitions : le plus vite possible" });
+    opts.push({ w: 1, href: "#jeux", game: "vf", titre: "Vrai ou faux", sub: "15 définitions : vraies ou échangées ?" });
+  }
+  if (!opts.length) return null;
+  const total = opts.reduce((a, o) => a + o.w, 0);
+  let r = rnd() * total;
+  for (const o of opts) { r -= o.w; if (r < 0) return o; }
+  return opts[opts.length - 1];
+}
+
+return { definitionsOf, pickPairs, makeTrueFalse, suggest };
+})();
+
+// ---- src/domain/ics.js
+const __m43 = (() => {
+const { dayKey } = __m3;
+// Export du planning vers un agenda (fichier .ics, RFC 5545). Fonctions pures.
+// Une séance de révision par jour (heure choisie, durée = somme des tâches) et un
+// événement par examen. Les séances sont en heure « flottante » : elles s'affichent
+// à l'heure choisie dans le fuseau de l'appareil qui importe le fichier.
+
+
+
+const pad = (n) => String(n).padStart(2, "0");
+
+/** Échappe un texte pour une propriété iCalendar. */
+function icsEscape(s) {
+  return String(s == null ? "" : s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
+}
+
+/** Replie une ligne à 75 octets (UTF-8), sans couper un caractère. */
+function icsFold(line) {
+  const enc = new TextEncoder();
+  if (enc.encode(line).length <= 75) return line;
+  const out = [];
+  let cur = "", size = 0, limit = 75;
+  for (const ch of line) {
+    const b = enc.encode(ch).length;
+    if (size + b > limit) { out.push(cur); cur = ""; size = 0; limit = 74; }
+    cur += ch; size += b;
+  }
+  out.push(cur);
+  return out.join("\r\n ");
+}
+
+const utcStamp = (d) => d.getUTCFullYear() + pad(d.getUTCMonth() + 1) + pad(d.getUTCDate()) + "T" + pad(d.getUTCHours()) + pad(d.getUTCMinutes()) + pad(d.getUTCSeconds()) + "Z";
+const floating = (k, h, m) => k.replace(/-/g, "") + "T" + pad(h) + pad(m) + "00";
+
+/**
+ * @param {Array<{k:string,d:Date,tasks:object[],min:number}>} plan  résultat de buildPlan
+ * @param {{hour?:number, now?:Date, url?:string}} opts
+ * @returns {string} contenu du fichier .ics
+ */
+function buildIcs(plan, opts = {}) {
+  const hour = Number.isInteger(opts.hour) && opts.hour >= 0 && opts.hour <= 23 ? opts.hour : 9;
+  const now = opts.now || new Date();
+  const url = opts.url || "";
+  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//IHECS STUDY OS//Planning//FR", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Révisions IHECS"];
+  const alarm = (desc, before) => ["BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + icsEscape(desc), "TRIGGER:-" + before, "END:VALARM"];
+  for (const day of plan || []) {
+    const work = (day.tasks || []).filter((t) => !t.exam);
+    for (const t of (day.tasks || []).filter((x) => x.exam)) {
+      const ex = t.m && t.m.examen && t.m.examen.date ? new Date(t.m.examen.date) : null;
+      if (!ex || Number.isNaN(ex.getTime())) continue;
+      const end = new Date(ex.getTime() + 60 * 60000);
+      const cons = (t.m.examen.consignes || [])[0] || "";
+      L.push("BEGIN:VEVENT", "UID:exam-" + t.m.id + "-" + day.k + "@ihecs-study-os", "DTSTAMP:" + utcStamp(now),
+        "DTSTART:" + utcStamp(ex), "DTEND:" + utcStamp(end), "SUMMARY:" + icsEscape(t.titre),
+        "DESCRIPTION:" + icsEscape(cons + (cons ? "\n" : "") + "Heure de fin : voir l'horaire d'examens."));
+      L.push(...alarm("Examen demain : " + t.m.nom, "PT15H"), "END:VEVENT");
+    }
+    if (!work.length) continue;
+    const min = Math.max(30, Math.round(day.min || work.reduce((a, t) => a + (t.min || 0), 0)) || 30);
+    const endMin = hour * 60 + min;
+    const endDay = endMin >= 24 * 60 ? null : endMin;
+    const lines = work.map((t) => "• " + t.titre + (t.min ? " (" + t.min + " min)" : "") + (t.sub ? " — " + t.sub : ""));
+    const h = Math.floor(min / 60), mm = min % 60;
+    const dur = (h ? h + " h" + (mm ? " " + pad(mm) : "") : mm + " min");
+    L.push("BEGIN:VEVENT", "UID:revision-" + day.k + "@ihecs-study-os", "DTSTAMP:" + utcStamp(now),
+      "DTSTART:" + floating(day.k, hour, 0),
+      endDay === null ? "DURATION:PT" + min + "M" : "DTEND:" + floating(day.k, Math.floor(endDay / 60), endDay % 60),
+      "SUMMARY:" + icsEscape("Révisions (≈ " + dur + ", " + work.length + " tâche" + (work.length > 1 ? "s" : "") + ")"),
+      "DESCRIPTION:" + icsEscape(lines.join("\n") + (url ? "\n\nOuvrir le site : " + url : "") + "\nFais des pauses : 25 min de travail, 5 min de pause."));
+    if (url) L.push("URL:" + url);
+    L.push(...alarm("Révisions dans 10 minutes", "PT10M"), "END:VEVENT");
+  }
+  L.push("END:VCALENDAR");
+  return L.map(icsFold).join("\r\n") + "\r\n";
+}
+
+const icsFileName = (today) => "revisions-ihecs-" + dayKey(today) + ".ics";
+
+return { icsEscape, icsFold, buildIcs, icsFileName };
+})();
+
+// ---- src/ui/views/study.js
+const __m44 = (() => {
+const { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } = __m3;
+const { esc } = __m0;
+const { ic } = __m7;
+const { buildIcs, icsFileName } = __m43;
+const { buildPlan } = __m33;
+const { subjectProgress } = __m13;
+const { allCards, dueCards, orderDue, weakCards } = __m12;
+const { app } = __m6;
+const { mountFlashcards } = __m27;
+const { mountQuiz } = __m30;
+const { errorItems } = __m29;
+const { $, $$, shuffle, toast } = __m9;
+const { banner, bar, dot, ring, taskRow } = __m10;
+// Révision du jour, examens, planning.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+let revFilter = "";
+let revMode = "jour"; // "jour" : fiches dues · "faibles" : fiches vues mais encore fragiles · "erreurs" : carnet d'erreurs
+const setRevMode = (m) => { revMode = m; };
+
+function revisionView() {
+  const t0 = app.today(), cartes = app.state.cartes;
+  const count = (f) => revMode === "erreurs" ? errorItems(app.content, app.state.plan, f).length : (revMode === "faibles" ? weakCards(app.content, cartes, f) : dueCards(app.content, cartes, t0, f)).length;
+  const btn = (id, label) => '<button type="button" aria-pressed="' + (revFilter === id) + '" class="' + (revFilter === id ? "on" : "") + '" data-filter="' + id + '">' + label + "</button>";
+  const mbtn = (id, label) => '<button type="button" aria-pressed="' + (revMode === id) + '" class="' + (revMode === id ? "on" : "") + '" data-mode="' + id + '">' + label + "</button>";
+  const modes = '<div class="seg" role="group" aria-label="Type de révision" style="margin-bottom:12px">' + mbtn("jour", "À réviser aujourd'hui · " + dueCards(app.content, cartes, t0).length) + mbtn("faibles", "Points faibles · " + weakCards(app.content, cartes).length) + mbtn("erreurs", "Mes erreurs · " + errorItems(app.content, app.state.plan).length) + "</div>";
+  const chips = '<div class="seg" role="group" aria-label="Filtrer par matière" style="margin-bottom:22px">' + btn("", "Toutes · " + count("")) +
+    app.M.filter((m) => (m.chapitres || []).length).map((m) => btn(m.id, esc(m.nom.split(" ")[0]) + " · " + count(m.id))).join("") + "</div>";
+  const lead = revMode === "erreurs"
+    ? "Ton carnet d'erreurs : chaque question ratée dans un quiz, un examen blanc ou le Défi éclair arrive ici, les plus ratées d'abord. Réponds juste et elle sort du carnet. C'est là que tu gagnes le plus de points."
+    : revMode === "faibles"
+    ? "Les fiches que tu as notées « À revoir » ou « Difficile » et pas encore consolidées, les plus fragiles d'abord. Tu peux les revoir maintenant, même si elles ne sont pas encore dues."
+    : (() => { const o = orderDue(dueCards(app.content, cartes, t0, revFilter), cartes, app.state.lu, t0); return "Les fiches reviennent au bon moment : plus tu les connais, plus elles s'espacent (1, 2, 4, 8, 16 puis 32 jours). Ordre de travail : <b>" + o.revoir + " à revoir</b> d'abord, puis <b>" + o.nouvelles + " nouvelles</b> (celles des chapitres déjà lus, puis celles de l'examen le plus proche). Pas besoin de tout faire en un jour : arrête-toi quand tu sens que tu ne retiens plus."; })();
+  const html = '<header class="page-head"><div><div class="eyebrow">Répétition espacée</div><h1 class="h-large">Révision du jour</h1><p class="lead">' + lead + "</p></div></header>" +
+    modes + chips + '<div id="fc-slot"></div>';
+  const bind = () => {
+    $$("[data-filter]").forEach((b) => (b.onclick = () => { revFilter = b.dataset.filter; app.render(); }));
+    $$("[data-mode]").forEach((b) => (b.onclick = () => { revMode = b.dataset.mode; app.render(); }));
+    if (revMode === "erreurs") {
+      const errs = errorItems(app.content, app.state.plan, revFilter).map((e) => Object.assign({ _m: e.m.nom + " · " + e.c.titre }, e.q));
+      if (!errs.length) $("#fc-slot").innerHTML = '<div class="card empty"><div class="icon-tile" style="background:var(--good-soft);color:var(--good)">' + ic("check") + '</div><p>Aucune erreur dans ton carnet' + (revFilter ? " pour cette matière" : "") + '. Fais un quiz ou un <a href="#defi">Défi éclair</a> : les questions ratées apparaîtront ici.</p></div>';
+      else mountQuiz($("#fc-slot"), errs, null, { report: true });
+    } else if (revMode === "faibles") mountFlashcards($("#fc-slot"), weakCards(app.content, app.state.cartes, revFilter), { emptyText: "Aucun point faible pour l'instant : les fiches notées « À revoir » ou « Difficile » apparaîtront ici." });
+    else mountFlashcards($("#fc-slot"), orderDue(dueCards(app.content, app.state.cartes, app.today(), revFilter), app.state.cartes, app.state.lu, app.today(), shuffle).list, { allCards: allCards(app.content, revFilter), emptyText: "Aucune fiche à réviser aujourd'hui. Les prochaines reviendront automatiquement." });
+  };
+  return { html, bind };
+}
+
+function examsView() {
+  const t0 = app.today();
+  const list = app.M.filter(examDate).sort((a, b) => examDate(a) - examDate(b));
+  const html = '<header class="page-head"><div><div class="eyebrow">' + esc(app.content.session ? app.content.session.nom : "") + '</div><h1 class="h-large">Examens</h1><p class="lead">Dates, formats, pondérations et consignes de chaque examen.</p></div></header>' + banner() +
+    (list.length ? "" : '<div class="card empty"><p>Aucune date d\'examen enregistrée pour l\'instant.</p></div>') +
+    '<div class="timeline">' + list.map((m) => {
+      const ex = examDate(m), n = daysBetween(t0, ex), p = subjectProgress(app.state, m), e = m.examen;
+      const chip = n < 0 ? '<span class="pill pill-neutral">Passé</span>' : n === 0 ? '<span class="pill pill-bad">Aujourd\'hui</span>' : '<span class="pill ' + (n <= 7 ? "pill-bad" : n <= 21 ? "pill-warn" : "pill-neutral") + '">Dans ' + n + " jour" + (n > 1 ? "s" : "") + "</span>";
+      return '<div class="card exam-row' + (n < 0 ? " past" : "") + '"><div class="datebox"><div class="m">' + fmt(ex, { month: "short" }) + '</div><div class="d">' + ex.getDate() + '</div><div class="w">' + fmt(ex, { weekday: "short" }) + " " + fmtTime(ex) + "</div></div>" +
+        '<div style="min-width:0"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">' + dot(m) + '<a class="h-card" style="color:var(--fg)" href="#m-' + m.id + '">' + esc(m.nom) + "</a></div>" +
+        '<div class="meta-row"><span>' + ic("exam") + esc(e.type || "") + "</span><span>" + ic("clock") + esc(e.duree || "") + "</span><span>" + ic("pin") + esc(e.lieu || "") + "</span></div>" +
+        '<div class="small muted" style="margin-top:6px">Pondération : ' + esc(e.poids || "à préciser") + "</div>" +
+        ((e.consignes || []).length ? "<details><summary>Consignes (" + e.consignes.length + ")</summary><ul>" + e.consignes.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></details>" : "") + "</div>" +
+        '<div class="er-right">' + chip + '<div style="width:140px;max-width:100%">' + bar(p, m.couleur) + '</div><span class="small muted tnum">Préparé à ' + Math.round(p * 100) + " %</span></div></div>";
+    }).join("") + "</div>" + undatedExams();
+  return { html };
+}
+
+// Matières dont l'examen est décrit mais pas encore daté : affichées à part,
+// pour que leur format, leurs crédits et leurs consignes restent visibles.
+function undatedExams() {
+  const has = (e) => e && (e.type || e.duree || e.poids || e.lieu || (e.consignes || []).length);
+  const list = app.M.filter((m) => !examDate(m) && has(m.examen));
+  if (!list.length) return "";
+  return '<h2 class="h-sec" style="margin:32px 0 12px">Date à confirmer</h2><div class="timeline">' + list.map((m) => {
+    const e = m.examen, p = subjectProgress(app.state, m);
+    const meta = [e.type ? "<span>" + ic("exam") + esc(e.type) + "</span>" : "", e.duree ? "<span>" + ic("clock") + esc(e.duree) + "</span>" : "", e.lieu ? "<span>" + ic("pin") + esc(e.lieu) + "</span>" : "", m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : ""].join("");
+    return '<div class="card exam-row"><div class="datebox"><div class="m">date</div><div class="d">?</div><div class="w">' + esc(m.quadrimestre || "") + "</div></div>" +
+      '<div style="min-width:0"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">' + dot(m) + '<a class="h-card" style="color:var(--fg)" href="#m-' + m.id + '">' + esc(m.nom) + "</a></div>" +
+      (meta ? '<div class="meta-row">' + meta + "</div>" : "") +
+      (e.poids ? '<div class="small muted" style="margin-top:6px">Pondération : ' + esc(e.poids) + "</div>" : "") +
+      ((e.consignes || []).length ? "<details><summary>Consignes (" + e.consignes.length + ")</summary><ul>" + e.consignes.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></details>" : "") + "</div>" +
+      '<div class="er-right"><span class="pill pill-neutral">Date à confirmer</span><div style="width:140px;max-width:100%">' + bar(p, m.couleur) + '</div><span class="small muted tnum">Préparé à ' + Math.round(p * 100) + " %</span></div></div>";
+  }).join("") + "</div>";
+}
+
+const fmtDur = (n) => (n >= 60 ? Math.floor(n / 60) + " h" + (n % 60 ? " " + String(n % 60).padStart(2, "0") : "") : n + " min");
+
+function planningView() {
+  const t0 = app.today();
+  const plan = buildPlan(app.content, app.state, t0);
+  const tk = dayKey(t0), tomorrow = dayKey(addDays(t0, 1));
+  const total = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam).length, 0);
+  const done = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam && app.state.plan[t.key]).length, 0);
+  const html = '<header class="page-head"><div><div class="eyebrow">Généré automatiquement</div><h1 class="h-large">Planning de révision</h1><p class="lead">Environ 4 h de cours par jour, plusieurs matières mélangées, pour finir chaque matière 3 jours avant son examen. Le lendemain d\'un chapitre : rappel de mémoire. Chaque jour : fiches. J-2 : toutes les fiches ; J-1 : examen blanc. Le planning se recalcule avec ta progression. <a href="#methode">Pourquoi cette méthode ?</a></p></div>' +
+    '<div class="card" style="padding:16px 20px;display:flex;align-items:center;gap:14px">' + ring(total ? done / total : 0, 52, 6, "var(--good)", '<span class="small" style="font-weight:600">' + (total ? Math.round((done / total) * 100) : 0) + "%</span>") + '<div><b class="tnum">' + done + " / " + total + '</b><div class="small muted">tâches faites</div></div></div></header>' +
+    (plan.length ? '<div class="card ics-card" id="ics-card"><div class="recall-head"><div><h2 class="h-card">Ajouter le planning à mon agenda</h2><p class="small muted" style="margin:4px 0 0">Un fichier .ics avec une séance de révision par jour (et la liste des tâches) et tes examens, avec rappels. Ouvre-le sur ton téléphone ou importe-le dans Google Agenda, Outlook ou Calendrier. Si ton planning change, télécharge-le à nouveau.</p></div></div>' +
+      '<div class="ics-row"><label class="small" for="ics-hour">Heure de début des révisions</label><select class="input" id="ics-hour" style="width:auto">' + [8, 9, 10, 13, 14, 15, 17, 19].map((h) => '<option value="' + h + '"' + (h === 9 ? " selected" : "") + ">" + h + " h</option>").join("") + '</select><button class="btn" id="ics-dl" type="button">' + ic("calendar", 16) + "Télécharger (.ics)</button></div></div>" : "") +
+    '<div class="card">' + (plan.length ? plan.map((d) => {
+      const isT = d.k === tk;
+      return '<div class="plan-day' + (isT ? " is-today" : "") + '"><div class="pd-date">' + (isT ? "Aujourd'hui" : d.k === tomorrow ? "Demain" : cap(fmt(d.d, { weekday: "long" }))) + "<small>" + fmt(d.d, { day: "numeric", month: "long" }) + "</small>" + (d.min ? '<small class="tnum">≈ ' + fmtDur(d.min) + "</small>" : "") + '</div><div class="task-list" style="min-width:0">' +
+        d.tasks.map((t) => t.exam ? '<div class="exam-flag">' + ic("exam", 18) + esc(t.titre) + '<span style="font-weight:400;margin-left:auto">' + esc(t.sub) + "</span></div>" : taskRow(t)).join("") + "</div></div>";
+    }).join("") : '<div class="empty"><p>Aucun examen à venir.</p></div>') + "</div>";
+  const bind = () => {
+    const b = $("#ics-dl");
+    if (!b) return;
+    b.onclick = () => {
+      try {
+        const url = /^https?:/.test(location.protocol) ? location.origin + location.pathname : "";
+        const txt = buildIcs(plan, { hour: parseInt($("#ics-hour").value, 10), now: new Date(), url });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([txt], { type: "text/calendar;charset=utf-8" }));
+        a.download = icsFileName(t0);
+        document.body.appendChild(a); a.click(); a.remove();
+        toast("Fichier d'agenda téléchargé : ouvre-le pour l'ajouter");
+      } catch (e) { toast("Téléchargement impossible ici."); }
+    };
+  };
+  return { html, bind };
+}
+
+return { setRevMode, revisionView, examsView, planningView };
+})();
+
+// ---- src/ui/views/jeux.js
+const __m45 = (() => {
+const { esc, safeColor } = __m0;
+const { ic } = __m7;
+const { inline } = __m26;
+const { examDate, startOfDay } = __m3;
+const { errorItems } = __m29;
+const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m42;
+const { dueCards } = __m12;
+const { extractDates } = __m40;
+const { app } = __m6;
+const { $, $$, shuffle, toast } = __m9;
+const { sortByExam } = __m10;
+const { confetti, setDefiPick } = __m39;
+const { setRevMode } = __m44;
+// Salle de jeux : tous les jeux de révision au même endroit, plus « Associer » et « Vrai ou faux »
+// (construits avec les définitions du cours) et « Surprends-moi ».
+// Records : plan["assoc|<matière>"] (secondes, plus bas = mieux), plan["vf|<matière>"] (bonnes réponses).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+let game = null;
+const GAME_HASH = { assoc: "#associer", vf: "#vrai-faux" };
+const goGame = (g) => { if (location.hash === GAME_HASH[g]) app.render(); else location.hash = GAME_HASH[g]; };
+let pick = "all";
+const VF_N = 15, PAIRS = 5;
+
+const rec = (k) => Number(app.state.plan[k + "|" + pick]) || 0;
+const subjectsWithDefs = () => sortByExam(app.M, app.today()).filter((m) => definitionsOf(app.content, m.id).length >= PAIRS);
+
+function jeuxView() {
+  game = location.hash === "#associer" ? "assoc" : location.hash === "#vrai-faux" ? "vf" : null;
+  const subs = subjectsWithDefs();
+  if (pick !== "all" && !subs.some((m) => m.id === pick)) pick = "all";
+  const nDates = extractDates(app.content).length;
+  const defi = Math.max(0, ...Object.entries(app.state.plan).filter(([k]) => k.startsWith("defi|")).map(([, v]) => Number(v) || 0));
+  const card = (cls, icon, titre, sub, recTxt, attr) => '<' + (attr.startsWith("href") ? "a " : 'button type="button" ') + attr + ' class="game-card ' + cls + '"><span class="game-ico">' + ic(icon, 24) + '</span><span class="game-tx"><b>' + titre + "</b><span>" + sub + "</span>" + (recTxt ? '<span class="game-rec">' + ic("award", 12) + recTxt + "</span>" : "") + "</span>" + ic("chev", 16) + "</" + (attr.startsWith("href") ? "a" : "button") + ">";
+  const chips = '<div class="defi-chips" role="group" aria-label="Matière des jeux">' + [["all", "Toutes les matières", ""]].concat(subs.map((m) => [m.id, m.nom, m.couleur])).map(([id, nom, col]) =>
+    '<button type="button" class="defi-chip' + (pick === id ? " on" : "") + '" aria-pressed="' + (pick === id) + '" data-jpick="' + esc(id) + '">' + (col ? '<span class="dot" style="background:' + safeColor(col) + '"></span>' : ic("shuffle", 14)) + "<span>" + esc(nom) + "</span></button>").join("") + "</div>";
+  const hub = '<section class="card surprise"><div><div class="eyebrow">Pas envie de choisir ?</div><h2 class="h-sec">Surprends-moi</h2><p class="small muted" style="margin:4px 0 0">Je choisis l\'activité la plus utile maintenant (erreurs, fiches du jour, prochain examen), avec une part de hasard.</p></div><button class="btn btn-lg" type="button" id="surprise">' + ic("shuffle", 18) + "Au hasard</button></section>" +
+    '<div class="game-grid">' +
+    card("g-defi", "flame", "Défi éclair", "60 s de quiz, combo jusqu'à ×5", defi ? "Record " + defi + " pts" : "", 'href="#defi"') +
+    card("g-assoc", "people", "Associer", PAIRS + " termes ↔ " + PAIRS + " définitions, chrono", rec("assoc") ? "Record " + rec("assoc") + " s" : "", 'href="#associer"') +
+    card("g-vf", "check", "Vrai ou faux", VF_N + " définitions : vraies ou échangées ?", rec("vf") ? "Record " + rec("vf") + "/" + VF_N : "", 'href="#vrai-faux"') +
+    (nDates ? card("g-frise", "clock", "Frise des dates", nDates + " dates à remettre dans l'ordre", "", 'href="#frise"') : "") +
+    card("g-err", "target", "Carnet d'erreurs", errorItems(app.content, app.state.plan).length + " question(s) ratée(s) à retravailler", "", 'href="#revision" data-err') +
+    card("g-cloze", "eye", "Texte à trous", "Les points clés d'un chapitre, mots cachés", "", 'href="' + clozeHref() + '"') +
+    "</div>";
+  const html = '<header class="page-head"><div><div class="eyebrow">Réviser sans s\'ennuyer</div><h1 class="h-large">Jeux</h1><p class="lead">Change de jeu dès que tu sens la lassitude : chaque format fait travailler ta mémoire autrement, et c\'est toujours ton cours.</p></div></header>' +
+    (game ? '<div class="jeu-back"><a class="btn btn-plain btn-sm" href="#jeux">' + ic("back", 16) + 'Tous les jeux</a></div><div class="card" style="margin-bottom:14px"><h2 class="h-card" style="margin-bottom:10px">' + (game === "assoc" ? "Associer" : "Vrai ou faux") + " · matière</h2>" + chips + '</div><div id="jeu-slot"></div>' : hub);
+  return { html, bind };
+}
+
+// Chapitre au hasard (lu de préférence) de la matière du prochain examen, onglet « L'essentiel ».
+function clozeHref() {
+  const t0 = app.today();
+  const next = app.M.filter((m) => examDate(m) && startOfDay(examDate(m)) >= t0 && (m.chapitres || []).length).sort((a, b) => examDate(a) - examDate(b))[0] || app.M.find((m) => (m.chapitres || []).length);
+  if (!next) return "#matieres";
+  const ch = next.chapitres.filter((c) => (c.pointsCles || []).length);
+  const read = ch.filter((c) => app.state.lu[next.id + "|" + c.id]);
+  const list = read.length ? read : ch;
+  const c = list[Math.floor(Math.random() * list.length)] || next.chapitres[0];
+  return "#c-" + next.id + "-" + c.id + "-essentiel";
+}
+
+function bind() {
+  $$("[data-err]").forEach((a) => (a.onclick = () => setRevMode("erreurs")));
+  $$("[data-jpick]").forEach((b) => (b.onclick = () => { pick = b.dataset.jpick; app.render(); }));
+  const s = $("#surprise");
+  if (s) s.onclick = surprise;
+  const slot = $("#jeu-slot");
+  if (slot && game === "assoc") playAssoc(slot);
+  if (slot && game === "vf") playVF(slot);
+}
+
+function surprise() {
+  const t0 = app.today();
+  const nextExam = app.M.filter((m) => examDate(m) && startOfDay(examDate(m)) >= t0 && (m.chapitres || []).some((c) => (c.quiz || []).length)).sort((a, b) => examDate(a) - examDate(b))[0] || null;
+  const o = suggest({ errors: errorItems(app.content, app.state.plan).length, due: dueCards(app.content, app.state.cartes, t0).length, nextExam, hasDates: extractDates(app.content).length > 0, hasDefs: definitionsOf(app.content).length >= PAIRS });
+  if (!o) { toast("Rien à proposer pour l'instant."); return; }
+  if (o.mode) setRevMode(o.mode);
+  if (o.pick) setDefiPick(o.pick);
+  toast(o.titre + " · " + o.sub);
+  if (o.game) goGame(o.game);
+  else if (location.hash === o.href) app.render();
+  else location.hash = o.href;
+}
+
+function saveRecord(k, v, better) {
+  const key = k + "|" + pick, prev = Number(app.state.plan[key]) || 0;
+  const isRec = v > 0 && (!prev || better(v, prev));
+  if (isRec) app.state.plan[key] = v;
+  app.save();
+  app.refreshChrome();
+  return { isRec, prev };
+}
+
+// --- Associer : toucher un terme puis sa définition.
+function playAssoc(slot) {
+  const pairs = pickPairs(definitionsOf(app.content, pick), PAIRS);
+  if (pairs.length < 2) { slot.innerHTML = '<div class="card empty"><p>Pas assez de définitions pour ce jeu.</p></div>'; return; }
+  const terms = shuffle(pairs.map((p, i) => i)), defs = shuffle(pairs.map((p, i) => i));
+  const start = Date.now();
+  let sel = null, found = 0, errors = 0, over = false;
+  const from = pairs[0].c;
+  slot.innerHTML = '<div class="card assoc"><div class="frise-top"><span class="small muted">' + esc(pairs[0].m.nom) + (pairs.every((p) => p.c === from) ? " · " + esc(from.titre) : "") + '</span><span class="small muted"><span class="tnum" id="as-time">0</span> s · <span class="tnum" id="as-err">0</span> erreur(s)</span></div>' +
+    '<p class="small muted" style="margin:0">Touche un terme, puis sa définition.</p><div class="assoc-terms">' + terms.map((i) => '<button type="button" class="assoc-t" data-at="' + i + '">' + esc(pairs[i].terme) + "</button>").join("") + '</div><div class="assoc-defs">' +
+    defs.map((i) => '<button type="button" class="assoc-d" data-ad="' + i + '">' + inline(pairs[i].def) + "</button>").join("") + "</div></div>";
+  const tick = setInterval(() => { if (over || !document.body.contains(slot)) { clearInterval(tick); return; } $("#as-time", slot).textContent = Math.floor((Date.now() - start) / 1000); }, 250);
+  const t = (i) => $('[data-at="' + i + '"]', slot), d = (i) => $('[data-ad="' + i + '"]', slot);
+  $$("[data-at]", slot).forEach((b) => (b.onclick = () => {
+    if (b.disabled) return;
+    $$("[data-at]", slot).forEach((x) => x.classList.remove("sel"));
+    sel = +b.dataset.at;
+    b.classList.add("sel");
+  }));
+  $$("[data-ad]", slot).forEach((b) => (b.onclick = () => {
+    if (b.disabled || sel === null) { if (sel === null && !b.disabled) toast("Touche d'abord un terme"); return; }
+    const j = +b.dataset.ad;
+    if (j === sel) {
+      [t(sel), b].forEach((x) => { x.classList.remove("sel"); x.classList.add("ok"); x.disabled = true; });
+      found++; sel = null; app.log(1);
+      if (found === pairs.length) finish();
+    } else {
+      errors++;
+      $("#as-err", slot).textContent = errors;
+      [t(sel), b].forEach((x) => { x.classList.add("ko"); setTimeout(() => x.classList.remove("ko"), 450); });
+    }
+  }));
+  function finish() {
+    over = true;
+    clearInterval(tick);
+    const secs = Math.max(1, Math.round((Date.now() - start) / 1000)) + errors * 3;
+    const r = saveRecord("assoc", secs, (a, b) => a < b);
+    if (r.isRec) confetti();
+    slot.insertAdjacentHTML("beforeend", '<section class="card defi-end" style="margin-top:14px"><div class="eyebrow">' + (r.isRec ? "Nouveau record !" : "Bravo") + '</div><div class="defi-big tnum">' + secs + '<span style="font-size:.4em"> s</span></div><div class="muted">temps (+3 s par erreur)' + (r.prev ? " · record : " + Math.min(r.prev, secs) + " s" : "") + '</div><div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px"><button class="btn" type="button" id="as-again">' + ic("reset", 16) + 'Encore 5</button><button class="btn btn-plain" type="button" id="as-vf">Jouer à Vrai ou faux</button></div></section>');
+    $("#as-again", slot).onclick = () => playAssoc(slot);
+    $("#as-vf", slot).onclick = () => goGame("vf");
+    $("#as-again", slot).focus({ preventScroll: true });
+  }
+}
+
+// --- Vrai ou faux : la définition affichée est-elle celle du terme ?
+function playVF(slot) {
+  const items = makeTrueFalse(definitionsOf(app.content, pick), VF_N);
+  if (!items.length) { slot.innerHTML = '<div class="card empty"><p>Pas assez de définitions pour ce jeu.</p></div>'; return; }
+  let i = 0, score = 0, streak = 0, best = 0, locked = false;
+  const missed = [];
+  const show = () => {
+    if (!document.body.contains(slot)) return;
+    if (i >= items.length) return finish();
+    const x = items[i];
+    locked = false;
+    slot.innerHTML = '<div class="card vf"><div class="frise-top"><span class="small muted">' + (i + 1) + " / " + items.length + " · " + esc(x.m.nom) + '</span><span class="small muted">Score <b class="tnum">' + score + "</b>" + (streak >= 3 ? ' · <span class="vf-streak">' + ic("flame", 12) + streak + " d'affilée</span>" : "") + "</span></div>" +
+      '<div class="vf-q"><div class="vf-term">' + esc(x.terme) + '</div><div class="vf-def">' + inline(x.shown) + "</div></div>" +
+      '<div class="vf-btns"><button class="btn vf-no" type="button" data-vf="0">' + ic("reset", 16) + 'Faux <kbd>F</kbd></button><button class="btn vf-yes" type="button" data-vf="1">' + ic("check", 16) + 'Vrai <kbd>V</kbd></button></div><div id="vf-after" aria-live="polite"></div></div>';
+    $$("[data-vf]", slot).forEach((b) => (b.onclick = () => answer(b.dataset.vf === "1")));
+  };
+  const answer = (said) => {
+    if (locked) return;
+    locked = true;
+    const x = items[i], good = said === x.truth;
+    if (good) { score++; streak++; best = Math.max(best, streak); } else { streak = 0; missed.push(x); }
+    app.log(1);
+    $$("[data-vf]", slot).forEach((b) => { b.disabled = true; if ((b.dataset.vf === "1") === x.truth) b.classList.add("right"); });
+    $(".vf", slot).classList.add(good ? "flash-ok" : "flash-ko");
+    $("#vf-after", slot).innerHTML = '<div class="explain"><b style="color:' + (good ? "var(--good)" : "var(--bad)") + '">' + (good ? "Correct" : "Raté") + "</b> " + (x.truth ? "C'est bien la définition de « " + esc(x.terme) + " »." : "Faux : la vraie définition de « " + esc(x.terme) + " » est : " + inline(x.real)) + '</div><div style="display:flex;justify-content:flex-end;margin-top:12px"><button class="btn" type="button" id="vf-next">' + (i + 1 < items.length ? "Suivante" : "Résultat") + ic("chev", 16) + "</button></div>";
+    $("#vf-next", slot).onclick = () => { i++; show(); };
+    $("#vf-next", slot).focus({ preventScroll: true });
+  };
+  const finish = () => {
+    app.keyHandler = null;
+    const r = saveRecord("vf", score, (a, b) => a > b);
+    if (r.isRec && score >= 10) confetti();
+    slot.innerHTML = '<section class="card defi-end"><div class="eyebrow">' + (r.isRec ? "Nouveau record !" : "Terminé") + '</div><div class="defi-big tnum">' + score + '<span style="font-size:.4em"> / ' + items.length + '</span></div><div class="muted">Meilleure série : ' + best + '</div><div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px"><button class="btn" type="button" id="vf-again">' + ic("reset", 16) + 'Rejouer</button><button class="btn btn-plain" type="button" id="vf-assoc">Jouer à Associer</button></div></section>' +
+      (missed.length ? '<section class="card" style="margin-top:16px"><h2 class="h-card">À revoir</h2><div class="defi-missed">' + missed.map((x) => '<div class="defi-miss"><b>' + esc(x.terme) + '</b><div class="defi-ans">' + ic("check", 14) + "<span>" + inline(x.real) + '</span></div><div class="small muted">' + esc(x.m.nom) + " · " + esc(x.c.titre) + "</div></div>").join("") + "</div></section>" : "");
+    $("#vf-again", slot).onclick = () => playVF(slot);
+    $("#vf-assoc", slot).onclick = () => goGame("assoc");
+  };
+  app.keyHandler = (e) => {
+    if (!document.body.contains(slot) || !$(".vf", slot) || e.target.closest("input, textarea")) return;
+    const k = e.key.toLowerCase();
+    if (!locked && (k === "v" || k === "f")) { e.preventDefault(); answer(k === "v"); }
+    else if (locked && e.key === "Enter" && document.activeElement && document.activeElement.id !== "vf-next") { e.preventDefault(); i++; show(); }
+  };
+  show();
+}
+
+return { jeuxView };
+})();
+
+// ---- src/ui/views/settings.js
+const __m46 = (() => {
 const { dayKey, fmtTime } = __m3;
 const { esc } = __m0;
 const { blankState, decodeBackup, encodeBackup, validateBackup } = __m5;
@@ -5247,7 +5811,7 @@ return { settingsView };
 })();
 
 // ---- src/ui/views/import.js
-const __m43 = (() => {
+const __m47 = (() => {
 const { esc } = __m0;
 const { ic, ICON_NAMES } = __m7;
 const { LIMITS, mergePacks, planImport, validatePack } = __m19;
@@ -5363,226 +5927,8 @@ function bindImport() {
 return { importView };
 })();
 
-// ---- src/domain/ics.js
-const __m44 = (() => {
-const { dayKey } = __m3;
-// Export du planning vers un agenda (fichier .ics, RFC 5545). Fonctions pures.
-// Une séance de révision par jour (heure choisie, durée = somme des tâches) et un
-// événement par examen. Les séances sont en heure « flottante » : elles s'affichent
-// à l'heure choisie dans le fuseau de l'appareil qui importe le fichier.
-
-
-
-const pad = (n) => String(n).padStart(2, "0");
-
-/** Échappe un texte pour une propriété iCalendar. */
-function icsEscape(s) {
-  return String(s == null ? "" : s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
-}
-
-/** Replie une ligne à 75 octets (UTF-8), sans couper un caractère. */
-function icsFold(line) {
-  const enc = new TextEncoder();
-  if (enc.encode(line).length <= 75) return line;
-  const out = [];
-  let cur = "", size = 0, limit = 75;
-  for (const ch of line) {
-    const b = enc.encode(ch).length;
-    if (size + b > limit) { out.push(cur); cur = ""; size = 0; limit = 74; }
-    cur += ch; size += b;
-  }
-  out.push(cur);
-  return out.join("\r\n ");
-}
-
-const utcStamp = (d) => d.getUTCFullYear() + pad(d.getUTCMonth() + 1) + pad(d.getUTCDate()) + "T" + pad(d.getUTCHours()) + pad(d.getUTCMinutes()) + pad(d.getUTCSeconds()) + "Z";
-const floating = (k, h, m) => k.replace(/-/g, "") + "T" + pad(h) + pad(m) + "00";
-
-/**
- * @param {Array<{k:string,d:Date,tasks:object[],min:number}>} plan  résultat de buildPlan
- * @param {{hour?:number, now?:Date, url?:string}} opts
- * @returns {string} contenu du fichier .ics
- */
-function buildIcs(plan, opts = {}) {
-  const hour = Number.isInteger(opts.hour) && opts.hour >= 0 && opts.hour <= 23 ? opts.hour : 9;
-  const now = opts.now || new Date();
-  const url = opts.url || "";
-  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//IHECS STUDY OS//Planning//FR", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Révisions IHECS"];
-  const alarm = (desc, before) => ["BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + icsEscape(desc), "TRIGGER:-" + before, "END:VALARM"];
-  for (const day of plan || []) {
-    const work = (day.tasks || []).filter((t) => !t.exam);
-    for (const t of (day.tasks || []).filter((x) => x.exam)) {
-      const ex = t.m && t.m.examen && t.m.examen.date ? new Date(t.m.examen.date) : null;
-      if (!ex || Number.isNaN(ex.getTime())) continue;
-      const end = new Date(ex.getTime() + 60 * 60000);
-      const cons = (t.m.examen.consignes || [])[0] || "";
-      L.push("BEGIN:VEVENT", "UID:exam-" + t.m.id + "-" + day.k + "@ihecs-study-os", "DTSTAMP:" + utcStamp(now),
-        "DTSTART:" + utcStamp(ex), "DTEND:" + utcStamp(end), "SUMMARY:" + icsEscape(t.titre),
-        "DESCRIPTION:" + icsEscape(cons + (cons ? "\n" : "") + "Heure de fin : voir l'horaire d'examens."));
-      L.push(...alarm("Examen demain : " + t.m.nom, "PT15H"), "END:VEVENT");
-    }
-    if (!work.length) continue;
-    const min = Math.max(30, Math.round(day.min || work.reduce((a, t) => a + (t.min || 0), 0)) || 30);
-    const endMin = hour * 60 + min;
-    const endDay = endMin >= 24 * 60 ? null : endMin;
-    const lines = work.map((t) => "• " + t.titre + (t.min ? " (" + t.min + " min)" : "") + (t.sub ? " — " + t.sub : ""));
-    const h = Math.floor(min / 60), mm = min % 60;
-    const dur = (h ? h + " h" + (mm ? " " + pad(mm) : "") : mm + " min");
-    L.push("BEGIN:VEVENT", "UID:revision-" + day.k + "@ihecs-study-os", "DTSTAMP:" + utcStamp(now),
-      "DTSTART:" + floating(day.k, hour, 0),
-      endDay === null ? "DURATION:PT" + min + "M" : "DTEND:" + floating(day.k, Math.floor(endDay / 60), endDay % 60),
-      "SUMMARY:" + icsEscape("Révisions (≈ " + dur + ", " + work.length + " tâche" + (work.length > 1 ? "s" : "") + ")"),
-      "DESCRIPTION:" + icsEscape(lines.join("\n") + (url ? "\n\nOuvrir le site : " + url : "") + "\nFais des pauses : 25 min de travail, 5 min de pause."));
-    if (url) L.push("URL:" + url);
-    L.push(...alarm("Révisions dans 10 minutes", "PT10M"), "END:VEVENT");
-  }
-  L.push("END:VCALENDAR");
-  return L.map(icsFold).join("\r\n") + "\r\n";
-}
-
-const icsFileName = (today) => "revisions-ihecs-" + dayKey(today) + ".ics";
-
-return { icsEscape, icsFold, buildIcs, icsFileName };
-})();
-
-// ---- src/ui/views/study.js
-const __m45 = (() => {
-const { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } = __m3;
-const { esc } = __m0;
-const { ic } = __m7;
-const { buildIcs, icsFileName } = __m44;
-const { buildPlan } = __m33;
-const { subjectProgress } = __m13;
-const { allCards, dueCards, orderDue, weakCards } = __m12;
-const { app } = __m6;
-const { mountFlashcards } = __m27;
-const { mountQuiz } = __m30;
-const { errorItems } = __m29;
-const { $, $$, shuffle, toast } = __m9;
-const { banner, bar, dot, ring, taskRow } = __m10;
-// Révision du jour, examens, planning.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-let revFilter = "";
-let revMode = "jour"; // "jour" : fiches dues · "faibles" : fiches vues mais encore fragiles
-
-function revisionView() {
-  const t0 = app.today(), cartes = app.state.cartes;
-  const count = (f) => revMode === "erreurs" ? errorItems(app.content, app.state.plan, f).length : (revMode === "faibles" ? weakCards(app.content, cartes, f) : dueCards(app.content, cartes, t0, f)).length;
-  const btn = (id, label) => '<button type="button" aria-pressed="' + (revFilter === id) + '" class="' + (revFilter === id ? "on" : "") + '" data-filter="' + id + '">' + label + "</button>";
-  const mbtn = (id, label) => '<button type="button" aria-pressed="' + (revMode === id) + '" class="' + (revMode === id ? "on" : "") + '" data-mode="' + id + '">' + label + "</button>";
-  const modes = '<div class="seg" role="group" aria-label="Type de révision" style="margin-bottom:12px">' + mbtn("jour", "À réviser aujourd'hui · " + dueCards(app.content, cartes, t0).length) + mbtn("faibles", "Points faibles · " + weakCards(app.content, cartes).length) + mbtn("erreurs", "Mes erreurs · " + errorItems(app.content, app.state.plan).length) + "</div>";
-  const chips = '<div class="seg" role="group" aria-label="Filtrer par matière" style="margin-bottom:22px">' + btn("", "Toutes · " + count("")) +
-    app.M.filter((m) => (m.chapitres || []).length).map((m) => btn(m.id, esc(m.nom.split(" ")[0]) + " · " + count(m.id))).join("") + "</div>";
-  const lead = revMode === "erreurs"
-    ? "Ton carnet d'erreurs : chaque question ratée dans un quiz, un examen blanc ou le Défi éclair arrive ici, les plus ratées d'abord. Réponds juste et elle sort du carnet. C'est là que tu gagnes le plus de points."
-    : revMode === "faibles"
-    ? "Les fiches que tu as notées « À revoir » ou « Difficile » et pas encore consolidées, les plus fragiles d'abord. Tu peux les revoir maintenant, même si elles ne sont pas encore dues."
-    : (() => { const o = orderDue(dueCards(app.content, cartes, t0, revFilter), cartes, app.state.lu, t0); return "Les fiches reviennent au bon moment : plus tu les connais, plus elles s'espacent (1, 2, 4, 8, 16 puis 32 jours). Ordre de travail : <b>" + o.revoir + " à revoir</b> d'abord, puis <b>" + o.nouvelles + " nouvelles</b> (celles des chapitres déjà lus, puis celles de l'examen le plus proche). Pas besoin de tout faire en un jour : arrête-toi quand tu sens que tu ne retiens plus."; })();
-  const html = '<header class="page-head"><div><div class="eyebrow">Répétition espacée</div><h1 class="h-large">Révision du jour</h1><p class="lead">' + lead + "</p></div></header>" +
-    modes + chips + '<div id="fc-slot"></div>';
-  const bind = () => {
-    $$("[data-filter]").forEach((b) => (b.onclick = () => { revFilter = b.dataset.filter; app.render(); }));
-    $$("[data-mode]").forEach((b) => (b.onclick = () => { revMode = b.dataset.mode; app.render(); }));
-    if (revMode === "erreurs") {
-      const errs = errorItems(app.content, app.state.plan, revFilter).map((e) => Object.assign({ _m: e.m.nom + " · " + e.c.titre }, e.q));
-      if (!errs.length) $("#fc-slot").innerHTML = '<div class="card empty"><div class="icon-tile" style="background:var(--good-soft);color:var(--good)">' + ic("check") + '</div><p>Aucune erreur dans ton carnet' + (revFilter ? " pour cette matière" : "") + '. Fais un quiz ou un <a href="#defi">Défi éclair</a> : les questions ratées apparaîtront ici.</p></div>';
-      else mountQuiz($("#fc-slot"), errs, null, { report: true });
-    } else if (revMode === "faibles") mountFlashcards($("#fc-slot"), weakCards(app.content, app.state.cartes, revFilter), { emptyText: "Aucun point faible pour l'instant : les fiches notées « À revoir » ou « Difficile » apparaîtront ici." });
-    else mountFlashcards($("#fc-slot"), orderDue(dueCards(app.content, app.state.cartes, app.today(), revFilter), app.state.cartes, app.state.lu, app.today(), shuffle).list, { allCards: allCards(app.content, revFilter), emptyText: "Aucune fiche à réviser aujourd'hui. Les prochaines reviendront automatiquement." });
-  };
-  return { html, bind };
-}
-
-function examsView() {
-  const t0 = app.today();
-  const list = app.M.filter(examDate).sort((a, b) => examDate(a) - examDate(b));
-  const html = '<header class="page-head"><div><div class="eyebrow">' + esc(app.content.session ? app.content.session.nom : "") + '</div><h1 class="h-large">Examens</h1><p class="lead">Dates, formats, pondérations et consignes de chaque examen.</p></div></header>' + banner() +
-    (list.length ? "" : '<div class="card empty"><p>Aucune date d\'examen enregistrée pour l\'instant.</p></div>') +
-    '<div class="timeline">' + list.map((m) => {
-      const ex = examDate(m), n = daysBetween(t0, ex), p = subjectProgress(app.state, m), e = m.examen;
-      const chip = n < 0 ? '<span class="pill pill-neutral">Passé</span>' : n === 0 ? '<span class="pill pill-bad">Aujourd\'hui</span>' : '<span class="pill ' + (n <= 7 ? "pill-bad" : n <= 21 ? "pill-warn" : "pill-neutral") + '">Dans ' + n + " jour" + (n > 1 ? "s" : "") + "</span>";
-      return '<div class="card exam-row' + (n < 0 ? " past" : "") + '"><div class="datebox"><div class="m">' + fmt(ex, { month: "short" }) + '</div><div class="d">' + ex.getDate() + '</div><div class="w">' + fmt(ex, { weekday: "short" }) + " " + fmtTime(ex) + "</div></div>" +
-        '<div style="min-width:0"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">' + dot(m) + '<a class="h-card" style="color:var(--fg)" href="#m-' + m.id + '">' + esc(m.nom) + "</a></div>" +
-        '<div class="meta-row"><span>' + ic("exam") + esc(e.type || "") + "</span><span>" + ic("clock") + esc(e.duree || "") + "</span><span>" + ic("pin") + esc(e.lieu || "") + "</span></div>" +
-        '<div class="small muted" style="margin-top:6px">Pondération : ' + esc(e.poids || "à préciser") + "</div>" +
-        ((e.consignes || []).length ? "<details><summary>Consignes (" + e.consignes.length + ")</summary><ul>" + e.consignes.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></details>" : "") + "</div>" +
-        '<div class="er-right">' + chip + '<div style="width:140px;max-width:100%">' + bar(p, m.couleur) + '</div><span class="small muted tnum">Préparé à ' + Math.round(p * 100) + " %</span></div></div>";
-    }).join("") + "</div>" + undatedExams();
-  return { html };
-}
-
-// Matières dont l'examen est décrit mais pas encore daté : affichées à part,
-// pour que leur format, leurs crédits et leurs consignes restent visibles.
-function undatedExams() {
-  const has = (e) => e && (e.type || e.duree || e.poids || e.lieu || (e.consignes || []).length);
-  const list = app.M.filter((m) => !examDate(m) && has(m.examen));
-  if (!list.length) return "";
-  return '<h2 class="h-sec" style="margin:32px 0 12px">Date à confirmer</h2><div class="timeline">' + list.map((m) => {
-    const e = m.examen, p = subjectProgress(app.state, m);
-    const meta = [e.type ? "<span>" + ic("exam") + esc(e.type) + "</span>" : "", e.duree ? "<span>" + ic("clock") + esc(e.duree) + "</span>" : "", e.lieu ? "<span>" + ic("pin") + esc(e.lieu) + "</span>" : "", m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : ""].join("");
-    return '<div class="card exam-row"><div class="datebox"><div class="m">date</div><div class="d">?</div><div class="w">' + esc(m.quadrimestre || "") + "</div></div>" +
-      '<div style="min-width:0"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">' + dot(m) + '<a class="h-card" style="color:var(--fg)" href="#m-' + m.id + '">' + esc(m.nom) + "</a></div>" +
-      (meta ? '<div class="meta-row">' + meta + "</div>" : "") +
-      (e.poids ? '<div class="small muted" style="margin-top:6px">Pondération : ' + esc(e.poids) + "</div>" : "") +
-      ((e.consignes || []).length ? "<details><summary>Consignes (" + e.consignes.length + ")</summary><ul>" + e.consignes.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></details>" : "") + "</div>" +
-      '<div class="er-right"><span class="pill pill-neutral">Date à confirmer</span><div style="width:140px;max-width:100%">' + bar(p, m.couleur) + '</div><span class="small muted tnum">Préparé à ' + Math.round(p * 100) + " %</span></div></div>";
-  }).join("") + "</div>";
-}
-
-const fmtDur = (n) => (n >= 60 ? Math.floor(n / 60) + " h" + (n % 60 ? " " + String(n % 60).padStart(2, "0") : "") : n + " min");
-
-function planningView() {
-  const t0 = app.today();
-  const plan = buildPlan(app.content, app.state, t0);
-  const tk = dayKey(t0), tomorrow = dayKey(addDays(t0, 1));
-  const total = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam).length, 0);
-  const done = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam && app.state.plan[t.key]).length, 0);
-  const html = '<header class="page-head"><div><div class="eyebrow">Généré automatiquement</div><h1 class="h-large">Planning de révision</h1><p class="lead">Environ 4 h de cours par jour, plusieurs matières mélangées, pour finir chaque matière 3 jours avant son examen. Le lendemain d\'un chapitre : rappel de mémoire. Chaque jour : fiches. J-2 : toutes les fiches ; J-1 : examen blanc. Le planning se recalcule avec ta progression. <a href="#methode">Pourquoi cette méthode ?</a></p></div>' +
-    '<div class="card" style="padding:16px 20px;display:flex;align-items:center;gap:14px">' + ring(total ? done / total : 0, 52, 6, "var(--good)", '<span class="small" style="font-weight:600">' + (total ? Math.round((done / total) * 100) : 0) + "%</span>") + '<div><b class="tnum">' + done + " / " + total + '</b><div class="small muted">tâches faites</div></div></div></header>' +
-    (plan.length ? '<div class="card ics-card" id="ics-card"><div class="recall-head"><div><h2 class="h-card">Ajouter le planning à mon agenda</h2><p class="small muted" style="margin:4px 0 0">Un fichier .ics avec une séance de révision par jour (et la liste des tâches) et tes examens, avec rappels. Ouvre-le sur ton téléphone ou importe-le dans Google Agenda, Outlook ou Calendrier. Si ton planning change, télécharge-le à nouveau.</p></div></div>' +
-      '<div class="ics-row"><label class="small" for="ics-hour">Heure de début des révisions</label><select class="input" id="ics-hour" style="width:auto">' + [8, 9, 10, 13, 14, 15, 17, 19].map((h) => '<option value="' + h + '"' + (h === 9 ? " selected" : "") + ">" + h + " h</option>").join("") + '</select><button class="btn" id="ics-dl" type="button">' + ic("calendar", 16) + "Télécharger (.ics)</button></div></div>" : "") +
-    '<div class="card">' + (plan.length ? plan.map((d) => {
-      const isT = d.k === tk;
-      return '<div class="plan-day' + (isT ? " is-today" : "") + '"><div class="pd-date">' + (isT ? "Aujourd'hui" : d.k === tomorrow ? "Demain" : cap(fmt(d.d, { weekday: "long" }))) + "<small>" + fmt(d.d, { day: "numeric", month: "long" }) + "</small>" + (d.min ? '<small class="tnum">≈ ' + fmtDur(d.min) + "</small>" : "") + '</div><div class="task-list" style="min-width:0">' +
-        d.tasks.map((t) => t.exam ? '<div class="exam-flag">' + ic("exam", 18) + esc(t.titre) + '<span style="font-weight:400;margin-left:auto">' + esc(t.sub) + "</span></div>" : taskRow(t)).join("") + "</div></div>";
-    }).join("") : '<div class="empty"><p>Aucun examen à venir.</p></div>') + "</div>";
-  const bind = () => {
-    const b = $("#ics-dl");
-    if (!b) return;
-    b.onclick = () => {
-      try {
-        const url = /^https?:/.test(location.protocol) ? location.origin + location.pathname : "";
-        const txt = buildIcs(plan, { hour: parseInt($("#ics-hour").value, 10), now: new Date(), url });
-        const a = document.createElement("a");
-        a.href = URL.createObjectURL(new Blob([txt], { type: "text/calendar;charset=utf-8" }));
-        a.download = icsFileName(t0);
-        document.body.appendChild(a); a.click(); a.remove();
-        toast("Fichier d'agenda téléchargé : ouvre-le pour l'ajouter");
-      } catch (e) { toast("Téléchargement impossible ici."); }
-    };
-  };
-  return { html, bind };
-}
-
-return { revisionView, examsView, planningView };
-})();
-
 // ---- src/ui/views/subjects.js
-const __m46 = (() => {
+const __m48 = (() => {
 const { cap, daysBetween, examDate, fmtLong, fmtTime } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -5727,7 +6073,7 @@ return { subjectsView, subjectView };
 })();
 
 // ---- src/main.js
-const __m47 = (() => {
+const __m49 = (() => {
 const { esc } = __m0;
 const { parseRoute } = __m1;
 const { permission } = __m2;
@@ -5742,12 +6088,14 @@ const { homeView } = __m35;
 const { methodeView } = __m36;
 const { defiView } = __m39;
 const { friseView } = __m41;
+const { jeuxView } = __m45;
 const { downloadsView } = __m38;
-const { settingsView } = __m42;
-const { importView } = __m43;
-const { examsView, planningView, revisionView } = __m45;
-const { subjectsView, subjectView } = __m46;
+const { settingsView } = __m46;
+const { importView } = __m47;
+const { examsView, planningView, revisionView } = __m44;
+const { subjectsView, subjectView } = __m48;
 // Point d'entrée : charge l'espace de travail, l'état, puis gère la navigation.
+
 
 
 
@@ -5819,6 +6167,7 @@ function viewFor(r) {
     case "methode": return methodeView();
     case "defi": return defiView();
     case "frise": return friseView();
+    case "jeux": return jeuxView();
     case "downloads": return downloadsView();
     case "settings": return settingsView();
     case "import": return importView();

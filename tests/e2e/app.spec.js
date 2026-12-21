@@ -25,7 +25,7 @@ test.afterEach(async ({}, info) => {
   expect(info.external, "requêtes externes").toEqual([]);
 });
 
-const ROUTES = ["accueil", "matieres", "m-socio", "m-anglais", "c-socio-c1-resume", "c-socio-c1-essentiel", "c-socio-c1-fiches", "c-socio-c1-quiz", "c-socio-c1-examen", "blanc-droit", "revision", "examens", "planning", "methode", "defi", "frise", "telecharger", "parametres"];
+const ROUTES = ["accueil", "matieres", "m-socio", "m-anglais", "c-socio-c1-resume", "c-socio-c1-essentiel", "c-socio-c1-fiches", "c-socio-c1-quiz", "c-socio-c1-examen", "blanc-droit", "revision", "examens", "planning", "methode", "jeux", "associer", "vrai-faux", "defi", "frise", "telecharger", "parametres"];
 
 test("toutes les pages s'affichent, sans défilement horizontal", async ({ page }) => {
   for (const r of ROUTES) {
@@ -316,9 +316,9 @@ test("fiches PDF : liens de téléchargement vers le site et partage", async ({ 
 test("tableau de bord : niveau, badges et accès rapides", async ({ page }) => {
   await page.goto(APP + "#accueil");
   await expect(page.locator(".game")).toContainText("XP");
-  await expect(page.locator(".badge-it")).toHaveCount(14);
+  await expect(page.locator(".badge-it")).toHaveCount(16);
   await page.locator(".quick-card.q-defi").click();
-  await expect(page).toHaveURL(/#defi$/);
+  await expect(page).toHaveURL(/#jeux$/);
 });
 
 test("frise des dates : remettre dans l'ordre, retrouver la date, réviser la frise", async ({ page }) => {
@@ -347,4 +347,50 @@ test("révision : le carnet d'erreurs vide explique comment il se remplit", asyn
   await page.goto(APP + "#revision");
   await page.getByRole("button", { name: /Mes erreurs · 0/ }).click();
   await expect(page.locator("#fc-slot")).toContainText("Aucune erreur dans ton carnet");
+});
+
+test("jeux : la salle de jeux mène à chaque jeu, et « Au hasard » propose une activité", async ({ page }) => {
+  await page.goto(APP + "#jeux");
+  await expect(page.getByRole("heading", { name: "Jeux", exact: true })).toBeVisible();
+  await expect(page.locator(".game-card")).toHaveCount(6);
+  await page.locator(".game-card.g-defi").click();
+  await expect(page).toHaveURL(/#defi$/);
+  await page.goto(APP + "#jeux");
+  await page.getByRole("button", { name: "Au hasard" }).click();
+  await expect(page).not.toHaveURL(/#accueil$/);
+  await expect(page.locator("#view h1").first()).toBeVisible();
+});
+
+test("associer : relier les 5 termes à leur définition, avec erreurs comptées", async ({ page }) => {
+  await page.goto(APP + "#jeux");
+  await page.locator(".game-card.g-assoc").click();
+  const terms = page.locator("[data-at]");
+  await expect(terms).toHaveCount(5);
+  const n = 5;
+  // Une erreur volontaire : un terme et une définition qui ne vont pas ensemble.
+  const t0 = await terms.first().getAttribute("data-at");
+  await terms.first().click();
+  await page.locator('[data-ad]:not([data-ad="' + t0 + '"])').first().click();
+  await expect(page.locator("#as-err")).toHaveText("1");
+  for (let i = 0; i < n; i++) {
+    await page.locator('[data-at="' + i + '"]').click();
+    await page.locator('[data-ad="' + i + '"]').click();
+  }
+  await expect(page.locator(".assoc-d.ok")).toHaveCount(5);
+  await expect(page.locator(".defi-end")).toContainText("+3 s par erreur");
+  await page.getByRole("button", { name: "Jouer à Vrai ou faux" }).click();
+  await expect(page.locator(".vf-term")).toBeVisible();
+});
+
+test("vrai ou faux : répondre au clavier, correction et bilan", async ({ page }) => {
+  await page.goto(APP + "#jeux");
+  await page.locator(".game-card.g-vf").click();
+  await expect(page.locator(".vf-term")).toBeVisible();
+  const total = Number((await page.locator(".vf .frise-top .small").first().innerText()).match(/\/ (\d+)/)[1]);
+  for (let i = 0; i < total; i++) {
+    await page.keyboard.press(i % 2 ? "v" : "f");
+    await expect(page.locator("#vf-after .explain")).toBeVisible();
+    await page.locator("#vf-next").click();
+  }
+  await expect(page.locator(".defi-end")).toContainText("/ " + total);
 });
