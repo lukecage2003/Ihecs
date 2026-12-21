@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "FILO1114 — Philosophie (Pascal Chabot)",
- "createdAt": "2026-12-16T22:00:00.000Z",
+ "createdAt": "2026-12-21T20:00:00.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du syllabus FILO1114 2026-2027 (Pascal Chabot) déposé dans le dossier Drive IHECS STUDY OS."
@@ -19,6 +19,7 @@
     "consignes": [
      "Examen : vendredi 8 janvier 2027, de 9 h à 10 h 30, salle B155 (horaire d'examens).",
      "Répondre par écrit aux questions de synthèse et aux questions en marge du syllabus.",
+     "Les 28 « questions en marge » du syllabus (Socrate → Nietzsche, plus les domaines de la philosophie) sont dans l'onglet Examen des chapitres, avec la page du syllabus : ce sont elles qu'il faut savoir rédiger.",
      "Soigner l’expression, l’argumentation et la précision des définitions."
     ],
     "date": "2027-01-08T08:00:00.000Z"
@@ -313,6 +314,60 @@
      ],
      "questionsExamen": [
       {
+       "id": "exam:filo:c1:101",
+       "q": "Qui était Socrate ? En quoi peut-on dire qu'il a hérité du métier de sa mère et qu'il l'a transposé sur le plan moral et intellectuel ?",
+       "r": "Socrate (470-399 av. J.-C.) est le père de la philosophie ; il n'a rien écrit, sa pensée nous est connue par les dialogues de Platon, son élève. Il vivait dans le dénuement, de manière ascétique, et irritait ses contemporains par son ironie et en mettant en doute leurs certitudes. Sa mère était sage-femme : elle accouchait les corps ; Socrate « accouche les esprits » (un « sage-homme », dit Montaigne) : c'est la maïeutique. Par des dialogues et des suites de questions, il évacue d'abord les opinions toutes faites (doxa) en montrant leur fausseté par des contre-exemples, puis pousse son interlocuteur à un effort personnel de pensée pour aboutir à une idée juste. Sa mission : rendre l'âme aussi bonne que possible.",
+       "marge": "p. 8"
+      },
+      {
+       "id": "exam:filo:c1:102",
+       "q": "Quelles sont les deux grandes maximes de l'enseignement de Socrate ? En quoi se distingue-t-il par là des sophistes, auxquels on a pourtant essayé de l'apparenter ?",
+       "r": "Première maxime : « Je sais que je ne sais rien ». Cette « nescience » est une virginité mentale : un esprit débarrassé des habitudes de pensée et de l'opinion (doxa), libre pour la recherche philosophique ; lui ne croit pas savoir ce qu'il ne sait pas. Deuxième maxime : « Connais-toi toi-même » (fronton du temple d'Apollon à Delphes) : la connaissance de soi est la condition de la connaissance des autres et de la connaissance objective (exemple d'Alcibiade, qui veut conseiller Athènes sans rien savoir). Les sophistes, « sages » payés pour enseigner l'art de la parole aux citoyens fortunés (premiers professionnels de la communication), ont de l'assurance et un avis sur tout ; Socrate leur oppose le doute et le questionnement, sans réponse toute préparée.",
+       "marge": "p. 9"
+      },
+      {
+       "id": "exam:filo:c1:103",
+       "q": "Quelle est la méthode socratique ? Comment se constitue-t-elle par opposition au bon sens, ainsi qu'en témoigne l'exemple du dialogue du Ménon sur la vertu ?",
+       "r": "Dans le Ménon, à la question « Qu'est-ce que la vertu ? », Ménon procède par énumération d'exemples (vertu de l'homme, de la femme, de l'enfant…) : il reste dans le bon sens, l'opinion (doxa). Socrate use de l'ironie pour introduire le doute et cherche ce qui unit tous ces exemples (image de l'essaim d'abeilles). Sa recherche va de la multiplicité des exemples à l'unicité de l'idée : atteindre l'essence de la vertu, immuable, saisie par l'esprit, alors que le concret changeant est saisi par les sens. La philosophie est ainsi une conversion : tourner le dos aux fausses évidences. Cette méthode s'appelle la dialectique (du dialogue) : l'opposition des thèses est le moteur de la discussion.",
+       "marge": "p. 11"
+      },
+      {
+       "id": "exam:filo:c1:104",
+       "q": "Quelle est la théorie de l'amour développée par Socrate dans le Banquet de Platon ? Quel lien inédit y est opéré entre l'amour et la philosophie ?",
+       "r": "Socrate rapporte les propos de Diotime : l'amour (Eros) est intermédiaire entre le divin et le mortel, un démon (daïmon), messager entre les hommes et les dieux. Fils de Poros (l'expédient) et de Penia (la pauvreté), il désire ce dont il manque et sait que le bien et le beau sont désirables ; il est tendance à la possession perpétuelle du bien. L'amour est un parcours initiatique en trois degrés : la beauté corporelle, puis la beauté des âmes, des occupations et des règles de conduite, enfin la beauté de la connaissance, jusqu'à la contemplation du beau en soi. Cette initiation est proprement philosophique : elle décrit le cheminement de la philosophie vers la science du beau ; Platon a intellectualisé la beauté (d'où l'amour « platonique »).",
+       "marge": "p. 13"
+      },
+      {
+       "id": "exam:filo:c1:105",
+       "q": "Quels furent les arguments des juges athéniens qui condamnèrent Socrate à la peine de mort ? En quoi cette condamnation constitue-t-elle un événement fondateur pour la philosophie ?",
+       "r": "La plainte : Socrate est coupable de ne pas croire aux dieux de l'État et d'introduire de nouvelles divinités (impiété), et de corrompre les jeunes gens. Contexte en 399 av. J.-C. : Athènes, épuisée par 30 ans de guerres, cherche des boucs émissaires et se méfie des intellectuels. Devant 501 juges, Socrate refuse les deux accusations et se dit le meilleur éducateur de la jeunesse ; il refuse de cesser de philosopher. Condamné par 281 voix contre 220, il boit la ciguë après 30 jours. Événement fondateur : son exécution reste un modèle d'injustice ; il symbolise le sage qui a raison contre tous et n'abdique pas ses convictions pour sauver sa vie (courage souvent comparé à celui du Christ). Il fonde aussi une morale absolutiste, où les valeurs comptent plus que la vie.",
+       "marge": "p. 14"
+      },
+      {
+       "id": "exam:filo:c1:106",
+       "q": "Qu'est-ce que l'allégorie de la caverne nous enseigne sur la conception platonicienne de l'existence ?",
+       "r": "Une allégorie représente une idée abstraite par des symboles concrets. Pour Platon, nos sens ne nous livrent que des illusions : la caverne est le lieu de l'illusion où les hommes sont emprisonnés, loin d'une vérité qu'ils ignorent ; le monde sensible n'est qu'apparence. Les prisonniers (le commun des mortels) prennent les ombres pour la réalité. Le prisonnier libéré sort, voit les objets puis le soleil, cause de toutes choses, et ne veut plus retourner dans la caverne (s'il y retournait, il serait tué). La remontée représente l'ascension de l'âme vers le monde intelligible que permet la philosophie ; le soleil représente l'idée du Bien. La philosophie se présente comme élucidation et libération.",
+       "marge": "p. 17"
+      },
+      {
+       "id": "exam:filo:c1:107",
+       "q": "En quoi Aristote peut-il être considéré comme le fondateur de la logique ?",
+       "r": "Logique vient de logos : à la fois langage et raison. En étudiant le langage, Aristote en a formalisé les règles. Sa pièce maîtresse est la théorie du syllogisme : trois propositions où la conclusion découle nécessairement de deux prémisses (« Tous les hommes sont mortels ; or Socrate est un homme ; donc Socrate est mortel »). Si les prémisses sont vraies, la conclusion est nécessairement vraie : c'est un instrument pour valider des déductions. Il a aussi dressé la liste des erreurs de raisonnement (ex. prémisse majeure non universelle : « Quelques hommes sont blancs… »). Il a ainsi donné ses lois à la pensée.",
+       "marge": "p. 20"
+      },
+      {
+       "id": "exam:filo:c1:108",
+       "q": "Quel est le trait majeur qui distingue la pensée d'Aristote de celle de Platon ?",
+       "r": "Platon est idéaliste, tourné vers le monde des idées. Aristote est davantage empiriste : la connaissance découle de l'observation et de l'expérience plutôt que de la contemplation des idées ; il décrit les faits avant de les interpréter (anthropologie, biologie, astronomie). Ils représentent deux grandes tendances de l'esprit humain. Aristote n'a pas négligé la spéculation : il est aussi l'inventeur de la métaphysique, science de l'Être en tant qu'être. En politique aussi, il analyse plutôt que de proposer une cité idéale.",
+       "marge": "p. 21"
+      },
+      {
+       "id": "exam:filo:c1:109",
+       "q": "Quelle est la règle d'or de l'éthique d'Aristote ? Comment utilise-t-il cette règle d'or pour déterminer le meilleur régime de gouvernement ?",
+       "r": "La règle d'or est le juste milieu (la juste mesure) : l'équilibre entre le trop et le trop peu, car les maux naissent de l'excès ; le courage est un équilibre entre la lâcheté et la témérité. Il s'oppose aux morales fanatiques ; le bonheur, fin suprême de la vie, naît de cette recherche, dans une vie gouvernée par la raison. L'homme est un « animal politique » : la cité (polis) est naturelle et seule capable de créer le bonheur commun. Pour le meilleur régime, il applique encore le juste milieu : il préfère les régimes modérés et tempérés où la classe moyenne joue un rôle important, et craint les gouvernements des très riches ou des très pauvres.",
+       "marge": "p. 21"
+      },
+      {
        "id": "exam:filo:c1:001",
        "q": "Expliquez la maïeutique et la méthode socratique.",
        "r": "Comme sa mère sage-femme, Socrate « accouche les esprits » par le questionnement. Il part de « Je sais que je ne sais rien » (contre les sophistes) et de « Connais-toi toi-même ». Dans le Ménon, la méthode fait passer de la multiplicité des exemples à l'unicité de l'idée : c'est la dialectique."
@@ -580,6 +635,60 @@
       }
      ],
      "questionsExamen": [
+      {
+       "id": "exam:filo:c2:101",
+       "q": "Quelle démarche permet à Descartes de faire l'expérience du Cogito ? Quel est son statut dans sa philosophie ?",
+       "r": "Dans les Méditations métaphysiques, Descartes cherche un point d'Archimède, un point fixe et assuré. Sa méthode est la méditation personnelle (« rentrer en soi-même ») et le doute : les illusions d'optique (mannequin, mirage) montrent que les sens peuvent tromper. Le doute est systématique et universel : il suspend son jugement, doute de ses sensations, de son corps, et même de Dieu à ce stade. Ce qui résiste : je suis certain d'exister dans la mesure où je pense (cogito) ; même un trompeur ne peut faire que je ne sois rien tant que je pense. Statut : « Je pense donc je suis » (cogito ergo sum) est la vérité indubitable, son propre critère, sur laquelle il bâtit toute sa philosophie.",
+       "marge": "p. 24"
+      },
+      {
+       "id": "exam:filo:c2:102",
+       "q": "Pour Descartes, la connaissance provient-elle de l'esprit ou des sensations ? Comment le prouve-t-il ?",
+       "r": "La question est épistémologique : connaissons-nous le réel par les sens ou par l'entendement (l'esprit) ? Il prend un morceau de cire : on le décrit d'abord par les sens (odeur, couleur, dureté, son). Approché du feu, toutes ces qualités changent, et pourtant c'est la même cire : son identité se conserve malgré les changements d'apparence. La connaissance ne vient donc pas des sensations, trop changeantes. Ni de l'imagination, qui est finie, alors que la cire peut prendre une infinité de formes. C'est l'entendement, « inspection de l'esprit », qui connaît vraiment : notre vision est toujours déjà construite par l'esprit.",
+       "marge": "p. 26"
+      },
+      {
+       "id": "exam:filo:c2:103",
+       "q": "Quelles sont les deux grandes distinctions opérées par Descartes dans son épistémologie ? Pourquoi ont-elles été par la suite souvent critiquées ?",
+       "r": "1) Qualités premières et qualités secondes : les qualités secondes (odeur, goût, malléabilité) sont changeantes et ne donnent pas d'idées claires et distinctes ; la qualité première est l'étendue géométrique, que la science peut connaître : la chose est réduite à une res extensa. Critique : c'est une mathématisation du monde, qui ne tient pas compte des odeurs ou saveurs. 2) Res extensa et res cogitans : la chose étendue (le corps, les choses) et la chose pensante (le cogito, l'âme). Critique : une frontière entre l'esprit et les corps, une philosophie mentale et rationaliste qui s'éloigne du réel et du concret ; les empiristes la contestent, Koestler parle de « catastrophe cartésienne ».",
+       "marge": "p. 27"
+      },
+      {
+       "id": "exam:filo:c2:104",
+       "q": "En quoi la philosophie cartésienne est-elle emblématique du projet moderne d'amélioration des conditions de vie des hommes grâce à la science ?",
+       "r": "Avec Descartes s'ouvre la modernité : rupture avec la tradition et la scolastique aristotélicienne ; la méditation personnelle vaut plus que les traditions dogmatiques. Il s'appuie sur les sciences : le modèle de la vérité devient mathématique et physique ; on dit qu'il a offert sa méthode à la science moderne. Il cherche « le plus utile » : une philosophie pratique pour nous rendre « comme maîtres et possesseurs de la nature », et pour la conservation de la santé, premier bien (rôle de la médecine). Rupture avec la conception judéo-chrétienne d'une terre créée par Dieu dont nous ne sommes pas possesseurs. Nous en sommes les héritiers (technologies), mais ce projet est critiqué : nature exploitée et défigurée, moyens de destruction à grande échelle.",
+       "marge": "p. 28"
+      },
+      {
+       "id": "exam:filo:c2:105",
+       "q": "En quoi Pascal était-il bien plus qu'un philosophe ? Quel événement a modifié totalement sa conception de l'existence et sa vocation intellectuelle ?",
+       "r": "Blaise Pascal (1623-1662) est un génie scientifique précoce : à 17 ans il résout des problèmes de géométrie, en 1643 il invente la Pascaline, machine à calculer ancêtre de nos ordinateurs ; il a l'idée des transports publics à Paris (ancêtre de l'autobus). Proche du jansénisme, passionné de théologie, il mène aussi une vie libre dans les cercles libertins. Son style, concis et original, inspire la prose française. En 1654, un grave accident de carrosse à Vincennes lui fait frôler la mort ; la nuit du 23 novembre 1654, il vit une crise mystique et rédige le Mémorial (« Dieu d'Abraham… non des philosophes et des savants »), cousu dans son habit. Dès lors, la recherche de Dieu devient le centre de son existence.",
+       "marge": "p. 30"
+      },
+      {
+       "id": "exam:filo:c2:106",
+       "q": "Quelle conception se fait Pascal de la vie humaine ?",
+       "r": "Pour Pascal, l'ignorance de l'homme est absolue (« Je ne sais qui m'a mis au monde… ») ; sa seule certitude est qu'il doit un jour mourir. La condition humaine est absurde et irrationnelle. L'homme est perdu entre deux infinis : l'infiniment grand (« Le silence éternel de ces espaces infinis m'effraie ») et l'infiniment petit (le ciron), à égale distance de l'ange et de la bête. Mais cette fragilité s'accompagne d'une noblesse : la pensée fait sa grandeur ; l'homme est un « roseau pensant », plus noble que l'univers qui le tue car il sait qu'il meurt. Fragile et noble, il oscille entre désespoir et espoir fou, qui le fait parier sur Dieu.",
+       "marge": "p. 31"
+      },
+      {
+       "id": "exam:filo:c2:107",
+       "q": "Qu'est-ce que le pari de Pascal ?",
+       "r": "Le pari porte sur l'existence de Dieu : Pascal ne cherche pas à la prouver, il pèse les conséquences du pour et du contre, pour convaincre l'incrédule de dépasser le divertissement. Si l'on parie que Dieu existe et qu'il existe, on gagne le paradis ; s'il n'existe pas, on ne perd rien. Si l'on parie qu'il n'existe pas et qu'il existe, on perd le paradis ; s'il n'existe pas, on ne gagne rien. Nouveauté : présenter l'existence de Dieu comme une probabilité et faire de la foi l'objet d'un choix rationnel. Critique : on perdrait la possibilité d'une vie absolument libre, voire libertine ; ces critiques montrent que la question de Dieu ne peut être traitée comme un choix rationnel.",
+       "marge": "p. 33"
+      },
+      {
+       "id": "exam:filo:c2:108",
+       "q": "Qu'est-ce que le divertissement ? Quelle est sa fonction aux yeux de Pascal ?",
+       "r": "Le divertissement (du latin divertere, se détourner de) est tout ce par quoi nous fuyons le spectacle de notre condition faible et misérable : les jeux, les amusements, mais aussi le travail et les responsabilités (aujourd'hui la télévision, le cinéma, les réseaux sociaux). « Tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre. » Même un roi sans divertissement songe à la mort et devient malheureux. Sa fonction : fuite devant les vraies questions et refus de chercher une réponse. Pascal ne condamne pas toute activité humaine, il en dévoile le sens, surtout négatif ; son constat est tragique et pessimiste.",
+       "marge": "p. 34"
+      },
+      {
+       "id": "exam:filo:c2:109",
+       "q": "Quelle distinction Pascal opère-t-il entre l'esprit de finesse et l'esprit de géométrie ?",
+       "r": "L'esprit de géométrie part de principes éloignés de l'usage commun, parfois difficiles à appliquer, mais faciles à manier, qui mènent à des raisonnements valides. L'esprit de finesse utilise des principes qui sont dans l'usage commun, devant les yeux de tout le monde, mais si nombreux et délicats qu'on les sent plutôt qu'on ne les voit : il faut voir la chose d'un seul regard, non par progrès de raisonnement. Ils se trouvent rarement chez une même personne : c'est une « grâce » quand ils sont réunis. Distinction inspirée par le chevalier de Méré (l'« honnête homme », le flair, la courtoisie) ; les deux esprits sont complémentaires et il faut chercher leur équilibre.",
+       "marge": "p. 35"
+      },
       {
        "id": "exam:filo:c2:001",
        "q": "Expliquez le doute cartésien et le cogito.",
@@ -857,6 +966,42 @@
      ],
      "questionsExamen": [
       {
+       "id": "exam:filo:c3:101",
+       "q": "Qui était Emmanuel Kant ?",
+       "r": "Emmanuel Kant (1724-1804) est le plus illustre des philosophes allemands, celui qui a opéré la révolution philosophique la plus profonde. Né dans une famille de onze enfants, il est marqué par le piétisme (chrétiens luthériens qui insistent sur la piété personnelle). Vers 60 ans, il rédige trois critiques : Critique de la raison pure (1781, ce que l'on peut connaître), Critique de la raison pratique (1788, l'action et la morale), Critique de la faculté de juger (1790, le beau). Sa vie est d'une grande rigueur (sa promenade quotidienne à heure fixe), mais il aime les conversations de table. Il meurt en 1804 en disant « Es ist gut ».",
+       "marge": "p. 37"
+      },
+      {
+       "id": "exam:filo:c3:102",
+       "q": "Quelles sont pour Emmanuel Kant les quatre questions fondamentales de la philosophie ? Pourquoi, selon lui, la connaissance philosophique demeure toujours « subjectivement historique » ?",
+       "r": "1) Que puis-je savoir ? (métaphysique) : seulement les phénomènes (Critique de la raison pure). 2) Que dois-je faire ? (morale) : mon devoir, par respect pour la loi morale (Critique de la raison pratique). 3) Que m'est-il permis d'espérer ? (religion) : Dieu, la liberté et l'immortalité de l'âme, indémontrables mais exigés par l'éthique. 4) Qu'est-ce que l'homme ? (anthropologie), à laquelle les trois autres se ramènent. La philosophie est infinie, jamais achevée : on ne peut pas l'apprendre comme une doctrine, seulement apprendre à philosopher. Elle est « subjectivement historique » car le philosophe pense avec les concepts de son époque et en confrontation avec le savoir de son temps, contrairement aux mathématiques (2+2=4 vaut à toute époque). Un philosophe coupé des sciences serait un misologue.",
+       "marge": "p. 39"
+      },
+      {
+       "id": "exam:filo:c3:103",
+       "q": "Quelle différence fondamentale est établie par Kant entre les phénomènes et les noumènes ? En quoi cette distinction fait-elle de son projet philosophique une « critique » ?",
+       "r": "Le phénomène est ce qui est objet d'expérience pour nous, la chose telle qu'elle nous apparaît : c'est lui seul que nous pouvons connaître. Le noumène est la chose en soi, telle qu'elle est réellement : il est inconnaissable (contrairement à Platon, pour qui les idées sont accessibles), même s'il existe et reste une « idée régulatrice ». Le sujet organise la connaissance par sa sensibilité et son entendement, et ne peut sortir du monde des phénomènes : la métaphysique n'est pas une science et ne le sera jamais, tandis que la science des phénomènes est fondée et légitimée. « Critique » désigne cette méthode qui réfléchit sur le fondement de notre connaissance : analyser notre conscience du monde plutôt que dire ce qu'est le monde. C'est la révolution copernicienne : la raison au centre de la connaissance.",
+       "marge": "p. 41"
+      },
+      {
+       "id": "exam:filo:c3:104",
+       "q": "Pourquoi la « bonne volonté » est-elle le fondement de la morale pour Kant ?",
+       "r": "La volonté est la faculté de se déterminer à agir d'après la représentation de lois : c'est une raison pratique ; la morale ne peut reposer sur la seule expérience. L'intelligence, le courage, la persévérance peuvent être bons, mais aussi mauvais si on en fait un mauvais usage (il existe des tyrannies fondées sur l'intelligence et la persévérance) : ils ne peuvent fonder la morale. Seule la bonne volonté (volonté pure, bonne intention) est bonne sans restriction : elle ne tire pas sa bonté de ses effets mais d'elle-même. Même impuissante, elle brille « comme une pierre précieuse ». Kant met ainsi l'accent sur l'intériorité de la vie morale : les bonnes intentions sont déterminantes.",
+       "marge": "p. 42"
+      },
+      {
+       "id": "exam:filo:c3:105",
+       "q": "Quel est pour Kant l'impératif moral catégorique ? Quelle est la signification de ce caractère « catégorique » ?",
+       "r": "Un impératif est une détermination de la volonté sous forme de contrainte (le verbe devoir). L'impératif hypothétique est conditionnel : un moyen en vue d'une fin (si je veux jouer du piano, je dois faire mes gammes), valable seulement dans un contexte. L'impératif catégorique ordonne sans condition : il vaut toujours, quel que soit le contexte ; il n'est pas un moyen mais une fin en soi. Formule : « Agis uniquement d'après la maxime qui fait que tu peux vouloir en même temps qu'elle devienne une loi universelle » (fais ton devoir sans condition) ; autre formule : traiter l'humanité toujours comme une fin et jamais simplement comme un moyen. Objections : morale sans bien qui motive l'action ; Péguy : « Le kantisme a les mains pures, mais il n'a pas de mains ».",
+       "marge": "p. 44"
+      },
+      {
+       "id": "exam:filo:c3:106",
+       "q": "Pourquoi la pensée de Kant est-elle emblématique de la philosophie des lumières ?",
+       "r": "Les Lumières (Aufklärung) : mouvement du XVIIIe siècle, croyance au progrès, foi dans la raison, défiance envers la religion et la tradition. Kant met le sujet au centre de la connaissance et refuse de subordonner la raison aux pouvoirs religieux. En morale, il donne au sujet une autonomie : avec l'impératif catégorique, il détermine seul ce qu'il convient de faire, sans dépendre des dogmes (sans être athée : Dieu reste une réponse à « Que puis-je espérer ? »). Les Lumières sont la sortie de l'homme de sa minorité, dont il est responsable (paresse et lâcheté) ; devise : sapere aude, « ose savoir ». Selon Foucault, c'est une des premières époques à penser sa propre actualité. En politique, refus du tyran et de la monarchie de droit divin : Kant soutient la Révolution française.",
+       "marge": "p. 45"
+      },
+      {
        "id": "exam:filo:c3:001",
        "q": "Qu'est-ce que la révolution copernicienne de Kant ?",
        "r": "La raison (le sujet) est au centre de la connaissance et interroge la nature comme un juge. Nous ne connaissons que les phénomènes ; le noumène (chose en soi) est inconnaissable ; la métaphysique n'est pas une science."
@@ -1117,6 +1262,24 @@
       }
      ],
      "questionsExamen": [
+      {
+       "id": "exam:filo:c4:101",
+       "q": "Quel est le concept central de la philosophie de Schopenhauer ? En quoi peut-on dire que, pour construire ce concept, il hérite de la distinction kantienne entre phénomènes et noumènes et la transforme radicalement ?",
+       "r": "Le concept central est la volonté (Le monde comme volonté et comme représentation). Kant distinguait le phénomène, objet de connaissance, et le noumène, la chose en soi, inconnaissable. Schopenhauer corrige : la chose en soi peut être connue, c'est le fond de l'univers, et elle a un nom : la volonté. La volonté est l'essence intime du réel, une force qui anime la nature (la plante, l'aimant, la gravité) et se retrouve dans la conduite humaine ; la différence est de degré, non d'essence. C'est un vouloir-vivre aveugle et universel qui peut rendre l'homme malheureux ; seuls l'art, surtout la musique, la pitié et le détachement (une sorte de Nirvana) atténuent la souffrance.",
+       "marge": "p. 49"
+      },
+      {
+       "id": "exam:filo:c4:102",
+       "q": "Quelle influence exerça la pensée de Schopenhauer sur Nietzsche ? Comment ce dernier interpréta-t-il le concept de volonté ?",
+       "r": "Nietzsche a lu et médité Schopenhauer (Schopenhauer éducateur). Comme lui, il refuse que la chose en soi de Kant soit inconnaissable et veut la nommer. Schopenhauer l'appelait « volonté » ; Nietzsche va plus loin et parle de « volonté de puissance », concept fondamental de sa philosophie et « moteur » de l'univers : une force créatrice et destructrice, un flux de force et de forme. Différence : Schopenhauer ne concevait pas cette force animée d'un but ; pour Nietzsche, la volonté est une poussée de domination qui a pour mobile la puissance. La vie est puissance ; le bonheur est le sentiment que la puissance croît ; la faiblesse est déclin. L'univers dionysiaque (Dionysos contre Apollon) en est l'image.",
+       "marge": "p. 52"
+      },
+      {
+       "id": "exam:filo:c4:103",
+       "q": "Qu'est-ce que le ressentiment qui anime la morale des esclaves ? En quoi cette dernière s'oppose-t-elle à la morale des maîtres ?",
+       "r": "« Esclave » et « maître » sont des termes moraux, non politiques : l'esclave est celui chez qui le négatif l'emporte, incapable de créer, donner ou affirmer ; c'est une philosophie de la puissance, non du pouvoir. Le ressentiment n'est pas d'abord un sentiment mais une réaction au sentiment de puissance des autres : jalousie, rancœur et amertume de ceux qui ne peuvent créer. Pour Nietzsche, il est à la base des morales traditionnelles et religieuses, qui condamnent la puissance et en font un péché (ex. le mépris chrétien de l'égoïsme chez Pascal, alors que Nietzsche valorise un « grand égoïsme » créateur). La morale des esclaves dit d'abord « non » à ce qui est différent : son action est une réaction. La morale des maîtres (aristocrates, « pouvoir des meilleurs ») naît d'une affirmation triomphale d'elle-même ; elle mène au surhomme, opposé au « dernier homme ».",
+       "marge": "p. 54"
+      },
       {
        "id": "exam:filo:c4:001",
        "q": "Comparez la volonté chez Schopenhauer et chez Nietzsche.",
@@ -1846,6 +2009,12 @@
       }
      ],
      "questionsExamen": [
+      {
+       "id": "exam:filo:c7:101",
+       "q": "Montrez qu'une caractéristique de la philosophie est la diversité de ses domaines. Quels sont les principaux d'entre eux ?",
+       "r": "La philosophie se divise en branches assez bien délimitées (avec des recoupements), chacune ayant un objet propre et des questions spécifiques. La métaphysique étudie l'être dans son aspect le plus général, les objets immatériels (l'âme, Dieu) : Dieu existe-t-il ? L'ontologie est la science de l'être en soi : pourquoi y a-t-il de l'être plutôt que rien ? L'éthique ou la morale, disciplines pratiques et normatives, cherchent la meilleure conduite (le bien, le mal, la vertu). L'épistémologie est un discours sur la connaissance, ses méthodes et ses limites. L'esthétique réfléchit sur le beau et l'art. La philosophie politique traite du pouvoir : légitimité, meilleur régime. La philosophie du langage étudie les liens entre langage et pensée. S'y ajoutent la philosophie des techniques, du droit, de l'histoire ; la liste n'est pas exhaustive (philosophie de la mode, du cinéma, de l'informatique, féministe).",
+       "marge": "p. 83"
+      },
       {
        "id": "exam:filo:c7:001",
        "q": "Que signifie « élucider » et « libérer » en philosophie ?",

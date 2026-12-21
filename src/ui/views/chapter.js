@@ -54,7 +54,7 @@ export function chapterView(m, c, tab) {
     body = qs.length ? '<div class="grid" style="gap:16px"><div class="card-flat qe-intro"><b>Questions de type examen.</b> <span class="muted">Réponds par écrit sans regarder le cours, puis affiche la réponse modèle (tirée du cours) : le site coche les idées que tu as retrouvées, à toi de vérifier. Ce que tu écris n\'est pas enregistré.</span></div>' +
       qs.map((q, i) => {
         const ok = !!app.state.plan[qeKey(m, c, q, i)];
-        return '<div class="card qe" data-qe="' + i + '"><div class="qe-head"><span class="qe-num">' + (i + 1) + '</span><h2 class="h-card qe-q">' + inline(q.q) + "</h2>" + (ok ? '<span class="pill pill-good" data-qe-ok>Maîtrisée</span>' : "") + "</div>" +
+        return '<div class="card qe" data-qe="' + i + '"><div class="qe-head"><span class="qe-num">' + (i + 1) + '</span><h2 class="h-card qe-q">' + inline(q.q) + "</h2>" + (ok ? '<span class="pill pill-good" data-qe-ok>Maîtrisée</span>' : "") + "</div>" + (q.marge ? '<div class="qe-marge">' + ic("book", 13) + "Question officielle du syllabus · " + esc(String(q.marge)) + "</div>" : "") +
           '<label class="sr-only" for="qe-text-' + i + '">Ta réponse</label><textarea class="recall-text" id="qe-text-' + i + '" rows="4" placeholder="Ta réponse…"></textarea>' +
           '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px"><button class="btn btn-sm" type="button" data-qe-show="' + i + '">' + ic("eye", 14) + "Voir la réponse modèle</button></div>" +
           '<div class="qe-answer" id="qe-answer-' + i + '" hidden><div class="eyebrow">Réponse modèle (cours)</div><div class="qe-model">' + inline(q.r) + "</div>" +

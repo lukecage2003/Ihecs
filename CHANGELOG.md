@@ -1,5 +1,17 @@
 # Journal des modifications
 
+## 0.24.0 — Philosophie : les questions officielles du syllabus
+
+### Ajouté
+- **Les 28 « questions en marge » du syllabus de philosophie (P. Chabot)**. Le syllabus demande de savoir y répondre par écrit, et ce sont elles qui préparent l'examen du 8 janvier.
+  - Elles couvrent Socrate, Platon, Aristote, Descartes, Pascal, Kant, Schopenhauer, Nietzsche et les domaines de la philosophie.
+  - Chaque question est citée telle quelle, avec la page du syllabus.
+  - Sa réponse modèle est rédigée uniquement à partir du texte du syllabus.
+  - Elles apparaissent en premier dans l'onglet Examen des chapitres, marquées « Question officielle du syllabus · p. X ».
+  - La correction guidée les prend en charge.
+- **L'examen blanc de philosophie** tire désormais ses questions ouvertes parmi ces questions officielles.
+- Le **PDF « Cours complet Philosophie »** est regénéré avec ces questions.
+
 ## 0.23.0 — Ateliers d'analyse d'image et de récit de BD
 
 ### Ajouté

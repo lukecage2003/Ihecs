@@ -177,8 +177,8 @@ export const EXPORTS = [
   "kind": "complet",
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 63,
-  "ko": 1018
+  "pages": 67,
+  "ko": 1073
  },
  {
   "file": "Fiche-synthese-economie.pdf",

@@ -656,6 +656,8 @@ kbd { font-family: var(--font); font-size: 11px; padding: 1px 6px; border-radius
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .tts { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
 .qe-intro { line-height: 1.5; }
+.qe-marge { display: flex; align-items: center; gap: 6px; margin: 8px 0 10px 40px; font-size: 13px; font-weight: 600; color: var(--accent); }
+.qe-marge svg { flex-shrink: 0; }
 .qe-head { display: flex; gap: 12px; align-items: flex-start; }
 .qe-q { flex: 1; min-width: 0; line-height: 1.4; }
 .qe-num { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 14px; }

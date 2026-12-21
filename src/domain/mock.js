@@ -57,7 +57,10 @@ export function buildMock(m, rnd = Math.random) {
   const parts = [];
   if (format.qcm) parts.push({ kind: "qcm", items: spread(ch.map((c) => (c.quiz || []).map(tag(c))), COUNT.qcm, rnd) });
   if (format.short) parts.push({ kind: "short", items: spread(ch.map((c) => (c.fiches || []).map(tag(c))), COUNT.short, rnd) });
-  if (format.open) parts.push({ kind: "open", items: spread(ch.map((c) => (c.questionsExamen || []).map(tag(c))), COUNT.open, rnd) });
+  // Si le syllabus donne ses propres questions (« en marge »), l'examen blanc tire dans celles-là.
+  const hasMarge = ch.some((c) => (c.questionsExamen || []).some((q) => q.marge));
+  const openOf = (c) => (c.questionsExamen || []).filter((q) => !hasMarge || q.marge);
+  if (format.open) parts.push({ kind: "open", items: spread(ch.map((c) => openOf(c).map(tag(c))), COUNT.open, rnd) });
   const kept = parts.filter((p) => p.items.length);
   const realMinutes = examMinutes(m && m.examen);
   const budget = kept.reduce((s, p) => s + p.items.length * SECONDS[p.kind], 0);

@@ -87,3 +87,25 @@ test("examen blanc : questions réparties entre chapitres, note sur 20", () => {
   assert.equal(mock.parts[0].items[0]._m.length, 1);
   assert.equal(noteSur20([{ kind: "qcm", scores: [1, 1, 0, 0] }, { kind: "open", scores: [1] }]), 15);
 });
+
+test("examen blanc : les questions en marge du syllabus sont prioritaires", () => {
+  const m = {
+    examen: { consignes: ["Répondre par écrit aux questions."] },
+    chapitres: [
+      { titre: "A", questionsExamen: [{ id: "x:1", q: "Reformulée ?", r: "r" }, { id: "x:2", q: "Marge A ?", r: "r", marge: "p. 8" }] },
+      { titre: "B", questionsExamen: [{ id: "x:3", q: "Marge B ?", r: "r", marge: "p. 9" }] }
+    ]
+  };
+  const open = buildMock(m).parts.find((p) => p.kind === "open");
+  assert.ok(open);
+  assert.deepEqual(open.items.map((q) => q.id).sort(), ["x:2", "x:3"]);
+});
+
+test("philosophie : 28 questions en marge du syllabus, avec page et réponse", async () => {
+  const { default: COURS } = await import("../../src/content/cours-integres.js");
+  const filo = COURS.flatMap((p) => p.pack.subjects).find((s) => s.id === "filo");
+  const qs = filo.chapitres.flatMap((c) => c.questionsExamen || []).filter((q) => q.marge);
+  assert.equal(qs.length, 28);
+  assert.ok(qs.every((q) => /^p\. \d+$/.test(q.marge) && q.r.length > 200 && q.q.endsWith("?")));
+  assert.equal(new Set(qs.map((q) => q.id)).size, 28);
+});
