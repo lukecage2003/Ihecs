@@ -25,7 +25,7 @@ test.afterEach(async ({}, info) => {
   expect(info.external, "requêtes externes").toEqual([]);
 });
 
-const ROUTES = ["accueil", "matieres", "m-socio", "m-anglais", "c-socio-c1-resume", "c-socio-c1-essentiel", "c-socio-c1-fiches", "c-socio-c1-quiz", "c-socio-c1-examen", "blanc-droit", "revision", "examens", "planning", "methode", "jeux", "associer", "vrai-faux", "defi", "frise", "telecharger", "parametres"];
+const ROUTES = ["accueil", "matieres", "m-socio", "m-anglais", "c-socio-c1-resume", "c-socio-c1-essentiel", "c-socio-c1-fiches", "c-socio-c1-quiz", "c-socio-c1-examen", "blanc-droit", "epreuve-socio", "flash-socio", "dictee", "revision", "examens", "planning", "methode", "jeux", "associer", "vrai-faux", "defi", "frise", "telecharger", "parametres"];
 
 test("toutes les pages s'affichent, sans défilement horizontal", async ({ page }) => {
   for (const r of ROUTES) {

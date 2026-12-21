@@ -40,6 +40,7 @@ export function jeuxView() {
     card("g-assoc", "people", "Associer", PAIRS + " termes ↔ " + PAIRS + " définitions, chrono", rec("assoc") ? "Record " + rec("assoc") + " s" : "", 'href="#associer"') +
     card("g-vf", "check", "Vrai ou faux", VF_N + " définitions : vraies ou échangées ?", rec("vf") ? "Record " + rec("vf") + "/" + VF_N : "", 'href="#vrai-faux"') +
     (nDates ? card("g-frise", "clock", "Frise des dates", nDates + " dates à remettre dans l'ordre", "", 'href="#frise"') : "") +
+    (app.M.some((m) => m.examen && /dictée/i.test(m.examen.type || "")) ? card("g-dictee", "pen", "Dictée", "Le site dicte, puis corrige avec le barème du cours", app.state.plan.dictee ? "Dernière : " + app.state.plan.dictee.last + " faute(s)" : "", 'href="#dictee"') : "") +
     card("g-err", "target", "Carnet d'erreurs", errorItems(app.content, app.state.plan).length + " question(s) ratée(s) à retravailler", "", 'href="#revision" data-err') +
     card("g-cloze", "eye", "Texte à trous", "Les points clés d'un chapitre, mots cachés", "", 'href="' + clozeHref() + '"') +
     "</div>";

@@ -8,6 +8,7 @@ import { cardKey } from "../../domain/srs.js";
 import { app } from "../app.js";
 import { mountFlashcards } from "../components/flashcards.js";
 import { mountQuiz } from "../components/quiz.js";
+import { bindGrade, gradeHtml } from "../components/grade.js";
 import { clozeSegments } from "../../domain/cloze.js";
 import { $, $$, shuffle, toast } from "../dom.js";
 import { statusPill } from "../widgets.js";
@@ -50,7 +51,7 @@ export function chapterView(m, c, tab) {
     body = '<div id="fc-slot"></div>';
   } else if (tab === "examen") {
     const qs = c.questionsExamen || [];
-    body = qs.length ? '<div class="grid" style="gap:16px"><div class="card-flat qe-intro"><b>Questions de type examen.</b> <span class="muted">Réponds par écrit (ou à voix haute) sans regarder le cours, puis compare avec la réponse modèle, tirée du cours. Ce que tu écris n\'est pas enregistré.</span></div>' +
+    body = qs.length ? '<div class="grid" style="gap:16px"><div class="card-flat qe-intro"><b>Questions de type examen.</b> <span class="muted">Réponds par écrit sans regarder le cours, puis affiche la réponse modèle (tirée du cours) : le site coche les idées que tu as retrouvées, à toi de vérifier. Ce que tu écris n\'est pas enregistré.</span></div>' +
       qs.map((q, i) => {
         const ok = !!app.state.plan[qeKey(m, c, q, i)];
         return '<div class="card qe" data-qe="' + i + '"><div class="qe-head"><span class="qe-num">' + (i + 1) + '</span><h2 class="h-card qe-q">' + inline(q.q) + "</h2>" + (ok ? '<span class="pill pill-good" data-qe-ok>Maîtrisée</span>' : "") + "</div>" +
@@ -195,7 +196,16 @@ const qeKey = (m, c, q, i) => "qe|" + (q.id || m.id + "|" + c.id + "|" + i);
 
 function bindExamQuestions(m, c) {
   const qs = c.questionsExamen || [];
-  $$("[data-qe-show]").forEach((b) => (b.onclick = () => { const i = b.dataset.qeShow; $("#qe-answer-" + i).hidden = false; b.hidden = true; }));
+  $$("[data-qe-show]").forEach((b) => (b.onclick = () => {
+    const i = b.dataset.qeShow, box = $("#qe-answer-" + i), q = qs[+i];
+    // Correction guidée : les idées de la réponse modèle retrouvées dans ce qui a été écrit.
+    const g = gradeHtml($("#qe-text-" + i).value, q ? q.r : "");
+    const old = box.querySelector(".grade");
+    if (old) old.remove();
+    box.querySelector(".qe-rate").insertAdjacentHTML("beforebegin", g.html);
+    bindGrade(box, g.key);
+    box.hidden = false; b.hidden = true;
+  }));
   $$("[data-qe-rate]").forEach((b) => (b.onclick = () => {
     const i = +b.dataset.i, q = qs[i], r = +b.dataset.qeRate;
     if (!q) return;

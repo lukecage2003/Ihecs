@@ -1,5 +1,25 @@
 # Journal des modifications
 
+## 0.22.0 — S'entraîner au vrai examen
+
+### Ajouté
+- **Examen blanc au format réel** (`#epreuve-<matière>`, bouton « Examen blanc » de chaque matière et de la page Examens). Les parties sont déduites de la carte Examen :
+  - Histoire et Code : QCM + questions ouvertes ;
+  - Économie : QCM + réponses courtes + questions ouvertes ;
+  - Philosophie : réponses courtes + questions de synthèse ;
+  - format non précisé : QCM + questions ouvertes.
+  Les questions sont tirées dans tous les chapitres. Chronomètre à la durée réelle de l'examen quand elle est connue (Code : sans les 40 minutes de l'analyse d'image, non simulée). Aucune correction avant de rendre la copie. Ensuite : note sur 20 (barème indicatif), correction détaillée, QCM ratés envoyés dans le carnet d'erreurs, dernière et meilleure note gardées.
+- **Correction guidée des réponses écrites**. La réponse modèle est découpée en idées, et le site coche celles que tes mots retrouvent. Tu peux corriger chaque case et la note se met à jour. Disponible dans l'examen blanc et dans l'onglet Examen de chaque chapitre.
+- **Dictée** (`#dictee`, aussi dans Jeux et sur la page Expression écrite). Le site dicte à voix haute, groupe par groupe, en disant la ponctuation : première lecture, groupes, puis relecture complète. Il corrige ensuite ta copie mot à mot avec le barème du cours (−4 par faute, −2 par faute de ponctuation, sur 70) et accepte les rectifications de 1990.
+  - 89 phrases correctes, tirées des corrigés des exercices CCDMD fournis au cours (accord du verbe, participes passés, paronymes) et du modèle de récit de BD du cours.
+  - Longueur au choix (≈ 60, 150 ou 270 mots, ce dernier au format de l'examen).
+  - Mode « un ami me dicte » sans voix.
+- **Fiche dernière heure** (`#flash-<matière>`). Une page à relire juste avant l'examen : infos de l'examen, dates (Histoire), moyens mnémotechniques, points clés et définitions de chaque chapitre. Elle peut être imprimée.
+
+### Modifié
+- L'ancien examen blanc (QCM seulement) devient « QCM blanc ».
+- Méthode : J-1 = examen blanc au format réel (et dictée pour l'Expression écrite) ; une heure avant = fiche dernière heure.
+
 ## 0.21.1 — Infos d'examen séparées de la matière
 
 ### Modifié

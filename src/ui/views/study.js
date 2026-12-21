@@ -49,7 +49,7 @@ export function revisionView() {
 export function examsView() {
   const t0 = app.today();
   const list = app.M.filter(examDate).sort((a, b) => examDate(a) - examDate(b));
-  const html = '<header class="page-head"><div><div class="eyebrow">' + esc(app.content.session ? app.content.session.nom : "") + '</div><h1 class="h-large">Examens</h1><p class="lead">Dates, formats, pondérations et consignes de chaque examen.</p></div></header>' + banner() +
+  const html = '<header class="page-head"><div><div class="eyebrow">' + esc(app.content.session ? app.content.session.nom : "") + '</div><h1 class="h-large">Examens</h1><p class="lead">Dates, formats et consignes de chaque examen. Pour chaque matière : un examen blanc au format réel et une fiche dernière heure.</p></div></header>' + banner() +
     (list.length ? "" : '<div class="card empty"><p>Aucune date d\'examen enregistrée pour l\'instant.</p></div>') +
     '<div class="timeline">' + list.map((m) => {
       const ex = examDate(m), n = daysBetween(t0, ex), p = subjectProgress(app.state, m), e = m.examen;
@@ -58,10 +58,19 @@ export function examsView() {
         '<div style="min-width:0"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">' + dot(m) + '<a class="h-card" style="color:var(--fg)" href="#m-' + m.id + '">' + esc(m.nom) + "</a></div>" +
         '<div class="meta-row"><span>' + ic("exam") + esc(e.type || "") + "</span><span>" + ic("clock") + esc(e.duree || "") + "</span><span>" + ic("pin") + esc(e.lieu || "") + "</span></div>" +
         '<div class="small muted" style="margin-top:6px">Pondération : ' + esc(e.poids || "à préciser") + "</div>" +
+        trainLinks(m) +
         ((e.consignes || []).length ? "<details><summary>Consignes (" + e.consignes.length + ")</summary><ul>" + e.consignes.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></details>" : "") + "</div>" +
         '<div class="er-right">' + chip + '<div style="width:140px;max-width:100%">' + bar(p, m.couleur) + '</div><span class="small muted tnum">Préparé à ' + Math.round(p * 100) + " %</span></div></div>";
     }).join("") + "</div>" + undatedExams();
   return { html };
+}
+
+// Entraînement au format de l'examen : examen blanc, dictée (Expression écrite), fiche dernière heure.
+function trainLinks(m) {
+  const hasQ = (m.chapitres || []).some((c) => (c.quiz || []).length || (c.questionsExamen || []).length);
+  return '<div class="train-links">' + (hasQ ? '<a class="btn btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 14) + "Examen blanc</a>" : "") +
+    (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-sm" href="#dictee">' + ic("pen", 14) + "Dictée</a>" : "") +
+    '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 14) + "Dernière heure</a></div>";
 }
 
 // Matières dont l'examen est décrit mais pas encore daté : affichées à part,
@@ -77,6 +86,7 @@ function undatedExams() {
       '<div style="min-width:0"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">' + dot(m) + '<a class="h-card" style="color:var(--fg)" href="#m-' + m.id + '">' + esc(m.nom) + "</a></div>" +
       (meta ? '<div class="meta-row">' + meta + "</div>" : "") +
       (e.poids ? '<div class="small muted" style="margin-top:6px">Pondération : ' + esc(e.poids) + "</div>" : "") +
+      trainLinks(m) +
       ((e.consignes || []).length ? "<details><summary>Consignes (" + e.consignes.length + ")</summary><ul>" + e.consignes.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></details>" : "") + "</div>" +
       '<div class="er-right"><span class="pill pill-neutral">Date à confirmer</span><div style="width:140px;max-width:100%">' + bar(p, m.couleur) + '</div><span class="small muted tnum">Préparé à ' + Math.round(p * 100) + " %</span></div></div>";
   }).join("") + "</div>";

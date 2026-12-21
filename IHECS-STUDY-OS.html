@@ -9,7 +9,7 @@
 <meta name="description" content="Tableau de bord de révision : résumés, fiches, quiz, examens et planning.">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ris+TSdl5yazoXCA1sQa3S56wgF71MMFbDHQ714Qzrg='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-P3A3flyoFOxyZfgLhzEfo2dAfMlb2gd5dq7nRhLwm1U='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
 /* Révisions — interface inspirée d'Apple
@@ -884,6 +884,52 @@ kbd { font-family: var(--font); font-size: 11px; padding: 1px 6px; border-radius
 @media (prefers-reduced-motion: reduce) { .assoc-t.ko, .assoc-d.ko { animation: none; } .game-card:hover { transform: none; } }
 .mission-links { display: inline-flex; gap: 16px; flex-wrap: wrap; }
 
+/* ---------- Examen blanc au format réel, dictée, fiche dernière heure ---------- */
+.ep-bar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; position: sticky; top: 0; z-index: 3; padding: 10px 14px; margin-bottom: 16px; border-radius: var(--r); background: var(--glass-strong); backdrop-filter: blur(12px); box-shadow: var(--shadow); }
+.ep-bar .btn { margin-left: auto; white-space: nowrap; flex-shrink: 0; }
+.ep-bar #ep-count { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ep-clock { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 18px; }
+.ep-clock.low { color: var(--bad); }
+.ep-part { margin: 22px 0; }
+.ep-part > .h-sec { margin-bottom: 12px; }
+.ep-q { margin: 0 0 12px; border: 0; min-width: 0; }
+fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
+.ep-legend { display: flex; gap: 10px; align-items: flex-start; font-weight: 600; line-height: 1.45; margin-bottom: 10px; padding: 0; }
+.ep-choice { display: flex; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); margin-top: 8px; cursor: pointer; }
+.ep-choice:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+.ep-choice input { accent-color: var(--accent); width: 18px; height: 18px; flex-shrink: 0; }
+.ep-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 8px 0 12px; }
+.grade { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.grade [data-gscore] { margin-top: 10px; }
+.train-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.dt-status { font-weight: 600; margin-bottom: 10px; min-height: 1.4em; }
+.dt-run .confirm { margin-bottom: 12px; }
+.dt-text { font-size: 17px; line-height: 1.6; }
+.dt-corrected { line-height: 2; font-size: 16px; overflow-wrap: anywhere; }
+.dt-corrected del, .dt-extra { color: var(--bad); text-decoration: line-through; }
+.dt-corrected ins, .dt-miss { color: var(--good); text-decoration: underline; font-weight: 600; }
+.dt-err { background: var(--bad-soft); border-radius: 6px; padding: 1px 4px; }
+.dt-friend { margin-bottom: 12px; }
+.dt-friend p { line-height: 1.7; }
+.flash-exam { margin-bottom: 14px; }
+.flash-ch { margin-bottom: 12px; break-inside: avoid; }
+.flash-ch .h-card a { color: var(--fg); }
+.flash-kp { margin: 8px 0 0; padding-left: 20px; line-height: 1.5; }
+.flash-kp li { margin: 3px 0; }
+.flash-defs, .flash-dates { display: grid; grid-template-columns: minmax(90px, max-content) 1fr; gap: 4px 12px; margin: 10px 0 0; font-size: 14px; }
+.flash-defs dt, .flash-dates dt { font-weight: 600; }
+.flash-defs dd, .flash-dates dd { margin: 0; }
+@media (max-width: 820px) {
+  .ep-bar { top: calc(env(safe-area-inset-top, 0px) + 68px); flex-wrap: nowrap; gap: 10px; padding: 8px 10px; }
+  .ep-clock { font-size: 16px; }
+}
+@media print {
+  #sidebar, #mobile-top, #tabbar, #toast, #spotlight, .crumbs, .no-print { display: none !important; }
+  body, .card { background: #fff !important; color: #000 !important; box-shadow: none !important; }
+  .card { border: 1px solid #ddd; }
+  .astuce { box-shadow: none; border: 1px solid #eee; }
+}
+
 </style>
 </head>
 <body>
@@ -927,11 +973,11 @@ return { esc, safeColor };
 const __m1 = (() => {
 
 // Analyse du hash en route. Pur.
-// Routes : #accueil #matieres #revision #examens #planning #methode #jeux #associer #vrai-faux #defi #frise #telecharger #parametres #importer
-//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #blanc-<matiere>
+// Routes : #accueil #matieres #revision #examens #planning #methode #jeux #associer #vrai-faux #defi #frise #telecharger #parametres #importer #dictee
+//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>
 
 const CHAPTER_TABS = ["resume", "essentiel", "fiches", "quiz", "examen"];
-const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", jeux: "jeux", associer: "jeux", "vrai-faux": "jeux", defi: "defi", frise: "frise", telecharger: "downloads", parametres: "settings", matieres: "subjects", importer: "import" };
+const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", jeux: "jeux", associer: "jeux", "vrai-faux": "jeux", defi: "defi", frise: "frise", telecharger: "downloads", dictee: "dictee", parametres: "settings", matieres: "subjects", importer: "import" };
 
 function parseRoute(hash, content) {
   const M = (content && content.matieres) || [];
@@ -943,7 +989,8 @@ function parseRoute(hash, content) {
     return { name: "chapter", m, c: m && (m.chapitres || []).find((x) => x.id === mm[2]), t: mm[3], nav: "#m-" + mm[1], tab: "#matieres" };
   }
   if ((mm = h.match(/^blanc-([a-z0-9]+)$/i))) return { name: "blanc", m: M.find((x) => x.id === mm[1]), nav: "#m-" + mm[1], tab: "#matieres" };
-  const GROUP = { defi: "#jeux", frise: "#jeux", associer: "#jeux", "vrai-faux": "#jeux" };
+  if ((mm = h.match(/^(epreuve|flash)-([a-z0-9]+)$/i))) return { name: mm[1].toLowerCase(), m: M.find((x) => x.id === mm[2]), nav: "#m-" + mm[2], tab: "#matieres" };
+  const GROUP = { dictee: "#jeux", defi: "#jeux", frise: "#jeux", associer: "#jeux", "vrai-faux": "#jeux" };
   if (SIMPLE[h]) return { name: SIMPLE[h], nav: GROUP[h] || "#" + h, tab: GROUP[h] || "#" + h };
   return { name: "unknown", id: h };
 }
@@ -3776,8 +3823,128 @@ function mountQuiz(slot, items, onDone, opts = {}) {
 return { mountQuiz };
 })();
 
-// ---- src/domain/cloze.js
+// ---- src/domain/grading.js
 const __m31 = (() => {
+
+// Correction guidée d'une réponse écrite : la réponse modèle (tirée du cours) est découpée
+// en idées ; chaque idée est « retrouvée » si 40 % au moins de ses mots-clés
+// apparaissent dans ce que l'étudiant a écrit. Indicatif : l'étudiant peut corriger les cases.
+// Pur (aucun accès au DOM).
+
+const STOP = new Set(("les des une un le la de du et ou en au aux par pour sur dans avec sans sous entre vers chez " +
+  "est sont etre ete etait etaient fait faire peut peuvent doit doivent ont avoir avait " +
+  "qui que quoi dont quand comme mais donc car puis plus moins tres tout tous toute toutes " +
+  "ce cet cette ces son sa ses leur leurs lui elle elles ils il on nous vous se sy ne pas " +
+  "aussi ainsi alors meme autre autres deux trois selon cela ceci celui celle ceux celles " +
+  "chaque quelque quelques avant apres depuis encore deja entre lorsque parce dautre dune " +
+  "notamment surtout souvent bien fois quil quelle quils elles dun dans lors").split(" "));
+
+/** Minuscules, sans accents, apostrophes et tirets transformés en espaces. */
+function normalize(s) {
+  return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+    .replace(/\*\*|==|[*_`]/g, " ").replace(/[’'‘\-–—]/g, " ");
+}
+
+const stem = (w) => (/^\d+$/.test(w) ? w : w.slice(0, 6));
+
+/** Mots-clés (racines) d'un texte : mots de 4 lettres ou plus hors mots outils, et nombres. */
+function keywords(text) {
+  const out = [];
+  // Sigles (BCE, PIB, UE, CECA…) : gardés même courts.
+  for (const sig of String(text || "").match(/\b[A-ZÉ]{2,6}\b/g) || []) { const w = normalize(sig).trim(); if (w && !out.includes(w)) out.push(w); }
+  for (const w of normalize(text).split(/[^a-z0-9]+/)) {
+    if (!w) continue;
+    if (/^\d+$/.test(w) ? w.length < 2 : w.length < 4 || STOP.has(w)) continue;
+    const s = stem(w);
+    if (!out.includes(s)) out.push(s);
+  }
+  return out;
+}
+
+/** Découpe une réponse modèle en idées (phrases, points-virgules ; virgules pour les longues listes). */
+function ideas(answer) {
+  const clean = String(answer || "").replace(/\s+/g, " ").trim();
+  const n = (p) => keywords(p).length;
+  let parts = [];
+  for (const p of clean.split(/(?<=[.!?])\s+(?=[A-ZÀ-ÖÉÈ«0-9])|\s*;\s*/).map((x) => x.trim()).filter(n)) {
+    // Une longue énumération (plus de 12 mots-clés) est découpée aux virgules.
+    if (n(p) > 12) parts.push(...p.split(/,\s+/).map((x) => x.trim()).filter(n)); else parts.push(p);
+  }
+  // Les fragments trop courts (moins de 3 mots-clés) sont rattachés à l'idée précédente.
+  const out = [];
+  for (const p of parts) {
+    if (out.length && n(p) < 3) out[out.length - 1] += (/[.!?]$/.test(out[out.length - 1]) ? " " : " ; ") + p;
+    else out.push(p);
+  }
+  if (out.length > 1 && n(out[0]) < 3) out.splice(0, 2, out[0] + " " + out[1]);
+  return out;
+}
+
+/**
+ * Compare ce qui a été écrit à la réponse modèle.
+ * @returns {{ items: {text: string, total: number, found: number, ok: boolean}[], ok: number, total: number, ratio: number }}
+ */
+function grade(written, answer) {
+  const have = new Set(keywords(written));
+  const items = ideas(answer).map((text) => {
+    const kw = keywords(text), found = kw.filter((k) => have.has(k)).length;
+    return { text, total: kw.length, found, ok: found >= Math.max(1, Math.ceil(kw.length * 0.4)) };
+  });
+  const ok = items.filter((x) => x.ok).length;
+  return { items, ok, total: items.length, ratio: items.length ? ok / items.length : 0 };
+}
+
+return { normalize, keywords, ideas, grade };
+})();
+
+// ---- src/ui/components/grade.js
+const __m32 = (() => {
+const { esc } = __m0;
+const { inline } = __m26;
+const { grade } = __m31;
+const { $$ } = __m9;
+// Correction guidée : liste des idées de la réponse modèle, cochées automatiquement quand
+// elles se retrouvent dans la réponse écrite ; l'étudiant peut corriger chaque case.
+
+
+
+
+
+
+let seq = 0;
+
+/** HTML du bloc de correction. `key` sert à retrouver les cases. */
+function gradeHtml(written, answer) {
+  const g = grade(written, answer), key = "g" + ++seq;
+  return {
+    key,
+    ratio: g.ratio,
+    html: '<div class="grade" data-grade="' + key + '"><div class="eyebrow">Les idées attendues</div>' +
+      '<p class="small muted" style="margin:4px 0 8px">' + (String(written || "").trim() ? "Cochées automatiquement quand tes mots les retrouvent. Vérifie et corrige les cases : une idée dite avec d'autres mots compte aussi." : "Tu n'as rien écrit : coche les idées que tu avais en tête.") + "</p>" +
+      '<div class="recall-list">' + g.items.map((x, i) => '<label class="recall-item"><input type="checkbox" data-gi="' + i + '"' + (x.ok ? " checked" : "") + "><span>" + inline(x.text) + "</span></label>").join("") + "</div>" +
+      '<div class="small" data-gscore role="status"></div></div>'
+  };
+}
+
+/** Branche les cases ; onChange(ratio) à chaque changement (et une fois au départ). */
+function bindGrade(root, key, onChange) {
+  const box = root.querySelector('[data-grade="' + key + '"]');
+  if (!box) return;
+  const boxes = $$("[data-gi]", box), out = box.querySelector("[data-gscore]");
+  const update = () => {
+    const n = boxes.filter((b) => b.checked).length, r = boxes.length ? n / boxes.length : 0;
+    out.innerHTML = "<b>" + n + " / " + boxes.length + "</b> idée" + (boxes.length > 1 ? "s" : "") + " · " + esc(r >= 0.8 ? "Réponse complète." : r >= 0.5 ? "Il manque des idées : relis celles non cochées." : "Réponse trop incomplète : relis le passage du cours.");
+    if (onChange) onChange(r);
+  };
+  boxes.forEach((b) => (b.onchange = update));
+  update();
+}
+
+return { gradeHtml, bindGrade };
+})();
+
+// ---- src/domain/cloze.js
+const __m33 = (() => {
 
 // Texte à trous : on masque dans un point clé les éléments les plus « mémorisables »
 // (nombres et dates, puis noms propres, puis mots longs). Pur : aucun accès au DOM.
@@ -3827,7 +3994,7 @@ return { plainText, clozeSegments };
 })();
 
 // ---- src/ui/views/chapter.js
-const __m32 = (() => {
+const __m34 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline, md } = __m26;
@@ -3836,10 +4003,12 @@ const { cardKey } = __m12;
 const { app } = __m6;
 const { mountFlashcards } = __m27;
 const { mountQuiz } = __m30;
-const { clozeSegments } = __m31;
+const { bindGrade, gradeHtml } = __m32;
+const { clozeSegments } = __m33;
 const { $, $$, shuffle, toast } = __m9;
 const { statusPill } = __m10;
 // Chapitre : onglets Résumé, L'essentiel, Fiches, Quiz, Questions d'examen (motif ARIA « tabs »).
+
 
 
 
@@ -3891,7 +4060,7 @@ function chapterView(m, c, tab) {
     body = '<div id="fc-slot"></div>';
   } else if (tab === "examen") {
     const qs = c.questionsExamen || [];
-    body = qs.length ? '<div class="grid" style="gap:16px"><div class="card-flat qe-intro"><b>Questions de type examen.</b> <span class="muted">Réponds par écrit (ou à voix haute) sans regarder le cours, puis compare avec la réponse modèle, tirée du cours. Ce que tu écris n\'est pas enregistré.</span></div>' +
+    body = qs.length ? '<div class="grid" style="gap:16px"><div class="card-flat qe-intro"><b>Questions de type examen.</b> <span class="muted">Réponds par écrit sans regarder le cours, puis affiche la réponse modèle (tirée du cours) : le site coche les idées que tu as retrouvées, à toi de vérifier. Ce que tu écris n\'est pas enregistré.</span></div>' +
       qs.map((q, i) => {
         const ok = !!app.state.plan[qeKey(m, c, q, i)];
         return '<div class="card qe" data-qe="' + i + '"><div class="qe-head"><span class="qe-num">' + (i + 1) + '</span><h2 class="h-card qe-q">' + inline(q.q) + "</h2>" + (ok ? '<span class="pill pill-good" data-qe-ok>Maîtrisée</span>' : "") + "</div>" +
@@ -4036,7 +4205,16 @@ const qeKey = (m, c, q, i) => "qe|" + (q.id || m.id + "|" + c.id + "|" + i);
 
 function bindExamQuestions(m, c) {
   const qs = c.questionsExamen || [];
-  $$("[data-qe-show]").forEach((b) => (b.onclick = () => { const i = b.dataset.qeShow; $("#qe-answer-" + i).hidden = false; b.hidden = true; }));
+  $$("[data-qe-show]").forEach((b) => (b.onclick = () => {
+    const i = b.dataset.qeShow, box = $("#qe-answer-" + i), q = qs[+i];
+    // Correction guidée : les idées de la réponse modèle retrouvées dans ce qui a été écrit.
+    const g = gradeHtml($("#qe-text-" + i).value, q ? q.r : "");
+    const old = box.querySelector(".grade");
+    if (old) old.remove();
+    box.querySelector(".qe-rate").insertAdjacentHTML("beforebegin", g.html);
+    bindGrade(box, g.key);
+    box.hidden = false; b.hidden = true;
+  }));
   $$("[data-qe-rate]").forEach((b) => (b.onclick = () => {
     const i = +b.dataset.i, q = qs[i], r = +b.dataset.qeRate;
     if (!q) return;
@@ -4118,8 +4296,961 @@ function mockExamView(m) {
 return { chapterView, speechChunks, mockExamView };
 })();
 
+// ---- src/content/dictees.js
+const __m35 = (() => {
+
+// Généré par scripts/dictee_build.py (hors dépôt) : phrases correctes tirées des corrigés
+// des exercices CCDMD fournis au cours d'Expression écrite, et le modèle de récit de BD du cours.
+const DICTEES = [
+ {
+  "theme": "Accord du verbe",
+  "t": "J'estime que tu as raison de ne pas être content."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Il veut refaire le trajet avant que Julie et André n'arrivent."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "On hésite souvent à ce carrefour qui est peu visible ; plusieurs se trompent d'ailleurs de direction."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Tous les joueurs de tennis célèbres participent à ces tournois prestigieux."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "À cause des remarques des actionnaires, Paul et toi hésitez à poursuivre les recherches sur les causes du déficit."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Voici des plantes aquatiques qui plongent leurs racines dans le sable."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Je préfère qu'on utilise des enveloppes pour ces documents."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Est-ce que cela vaut la peine que les guides offrent des excuses pour une si petite erreur de parcours ?"
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Je crois que toi et moi sommes d'accord pour que les moniteurs de natation obtiennent de meilleures conditions de travail."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Tu dois te procurer une clé si tu veux avoir accès à ce bureau."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Nos voisins se disputent souvent à propos des factures qu'ils reçoivent par erreur."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Nos amis musiciens gardent de bons souvenirs de leurs rencontres avec les groupes de la région."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Et maintenant commence, après les présentations d'usage, le récital des débutants qui dure dix minutes."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Les nouvelles du sport ! Voilà tout ce qui les intéresse dans le journal du matin."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Voici ce que réclament avec insistance les joueurs de l'équipe adverse. Est-ce que ça t'ennuie vraiment ?"
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Pourquoi écouter les petites annonces ? Ça te prend un temps précieux."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Même si on annonce des averses pour demain, l'organisateur de la fête champêtre que nous offrent les marchands continue quand même ses préparatifs."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "En effet, c'est bien moi qui, après trois tours de scrutin, occuperai pour la prochaine année le poste de président que revendiquaient mes adversaires."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "C'est toi, en ce moment, qui représentes les nouvelles tendances du mouvement étudiant."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Quand tout fonctionne comme on le souhaite, on ne s'inquiète pas."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Tous les témoins de l'accident qui se présentent devant le juge confirment les résultats de l'enquête."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Ça me fait toujours plaisir de recevoir les clients que m'amène Marcel."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Les jeunes de l'école qui participent à ces compétitions régionales s'entraînent depuis un an."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "C'est sur toi que comptent les écologistes pour qu'on les accueille dans ce groupe de discussion."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Voici la question sur laquelle hésitent tous les concurrents et qui les laisse sans réponse !"
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "À cet endroit commence, près des dortoirs, le sentier des chalets qui mène au lac."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "De sombres pensées lui tournent dans la tête."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Les coûts du traitement varient d'un dentiste à l'autre."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Mes deux frères et moi partagions un appartement."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Comme on était tous très chargés, on avançait péniblement."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Il y avait des rafales de vent qui le faisaient souvent tomber."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "À leur âge, retourner aux études implique beaucoup de volonté."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Aux parents, qui s'étaient inquiétés, ça ne leur avait pas plu du tout."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Sarven, comme tous ses amis, porte des jeans déchirés."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Dans le brouillard qui s'épaississait autour de nous, on pouvait à peine voir nos mains tendues."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Ce serait bien si vous et vos enfants pouviez être en vacances au même moment."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Ils étaient très satisfaits du restaurant : ils avaient vraiment bien mangé et bien bu."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Quand je vous aurai parlé, vous changerez sûrement d'avis."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Comme je la rencontrais pour la première fois et qu'on m'avait beaucoup parlé d'elle, j'étais un peu intimidé."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Toute la famille était réunie autour de la table."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Ils ont tous été arrêtés parce que l'un d'entre eux les avait dénoncés."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Si je l'avais moins souvent fâchée ces temps-ci, je pourrais avouer plus facilement ma dernière bêtise à ma mère."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "La prochaine fois que je passerai vous voir, je n'oublierai pas de vous rapporter le disque que vous m'avez prêté."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "C'était toujours moi qui faisais la cuisine."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "On leur avait donné des conseils de prudence, mais ils n'y avaient pas cru et ils se sont fait attraper."
+ },
+ {
+  "theme": "Accord du verbe",
+  "t": "Je lui faisais confiance, et elle m'a trompée, moi, sa propre fille !"
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "Voici la maison que mes voisins se sont achetée."
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "Hélène s'est fabriqué un étui pour sa boussole."
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "Ces spécimens lui ont été envoyés pour qu'il en prenne connaissance."
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "Cela vous est-il déjà arrivé d'avoir des hallucinations ?"
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "Ces promoteurs se sont nui en faisant des offres peu réalistes."
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "Julie s'est apporté du travail pour la fin de semaine."
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "Quand ses parents ont appris la nouvelle, ils se sont évanouis."
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "Pendant la visite du verger, les invités se sont cueilli quelques pommes."
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "Savez-vous pourquoi Hélène s'est absentée la semaine dernière ?"
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "Ils se sont raconté des histoires toute la soirée."
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "Croyez-vous qu'ils se sont parlé depuis notre dernière rencontre ?"
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "Mes parents se sont construit un chalet dans les Laurentides."
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "Les partisans se sont arraché les derniers billets pour ce spectacle."
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "Dès la fin du printemps, les parcs publics sont envahis par les citoyens."
+ },
+ {
+  "theme": "Participe passé avec être et verbes pronominaux",
+  "t": "André et Isabelle se sont attendus après la classe."
+ },
+ {
+  "theme": "Participe passé avec avoir",
+  "t": "Mes amis m'ont bien conseillé, et j'ai réglé ce litige sans l'aide d'un avocat."
+ },
+ {
+  "theme": "Participe passé avec avoir",
+  "t": "Quand vous avez parlé de cette question avec Nadine, a-t-elle accepté votre point de vue ?"
+ },
+ {
+  "theme": "Participe passé avec avoir",
+  "t": "Pierre est inquiet, car on ne lui a pas encore remis de note pour son dernier travail, qu'il avait particulièrement soigné."
+ },
+ {
+  "theme": "Participe passé avec avoir",
+  "t": "Je ne connaissais pas le chemin, mais je l'ai rapidement trouvé grâce au croquis que vous m'aviez remis avant de partir."
+ },
+ {
+  "theme": "Participe passé avec avoir",
+  "t": "Isabelle a perdu beaucoup de temps avec ce nouveau logiciel qu'on ne lui avait pas bien présenté."
+ },
+ {
+  "theme": "Participe passé avec avoir",
+  "t": "Je vous ai raconté toute l'affaire. Êtes-vous satisfait ou avez-vous encore des questions ?"
+ },
+ {
+  "theme": "Participe passé avec avoir",
+  "t": "Nous avions déjà longuement discuté ensemble ce point et, pourtant, encore ce matin, vous m'avez de nouveau présenté des objections."
+ },
+ {
+  "theme": "Participe passé avec avoir",
+  "t": "Sylvie n'avait pas vu cette interdiction de stationner, et ça lui a coûté une forte amende."
+ },
+ {
+  "theme": "Participe passé avec avoir",
+  "t": "À midi, j'ai rencontré Jacques ; après l'avoir quitté, j'ai aussitôt regagné mon bureau, car j'avais d'autres rendez-vous."
+ },
+ {
+  "theme": "Participe passé avec avoir",
+  "t": "Le conseil que vous m'aviez donné ne m'a pas beaucoup aidé cette fois-ci."
+ },
+ {
+  "theme": "Participe passé avec avoir",
+  "t": "Vous dites que vous n'avez pas encore reçu ce message ? Pourtant, je vous assure que je l'ai envoyé hier."
+ },
+ {
+  "theme": "Participe passé avec avoir",
+  "t": "Quand on vous aura présenté notre nouveau modèle, vous ne pourrez pas prétendre que vous l'aviez déjà utilisé : il est totalement inédit."
+ },
+ {
+  "theme": "Confusions lexicales et paronymes",
+  "t": "La nouvelle signalisation routière accorde la priorité aux piétons. L'Église catholique consacre la primauté absolue du pape. À qualification égale, les plus anciens employés auront la priorité pour ces nouveaux postes."
+ },
+ {
+  "theme": "Confusions lexicales et paronymes",
+  "t": "Pour renouveler notre inventaire, nous soldons régulièrement une partie de notre marchandise. Ce marchand avait absolument besoin d'argent liquide. Il a dû brader une partie de sa marchandise pour payer ses fournisseurs. Chaque fin de saison, les commerces consentent à accorder à leurs clients des escomptes peu significatifs et ils réussissent ainsi à solder une partie de leur inventaire."
+ },
+ {
+  "theme": "Confusions lexicales et paronymes",
+  "t": "Qui gagnera la coupe Stanley cette année ? Nous attendons vos pronostics. Pour ce qui est de la guérison complète de ce malade, le médecin pose un pronostic positif. À partir des symptômes qu'il a observés, le médecin a établi un diagnostic nuancé."
+ },
+ {
+  "theme": "Confusions lexicales et paronymes",
+  "t": "Ces données paraissent tous les deux mois. Ce sont des données bimestrielles. Ce magazine paraît deux fois par mois. C'est un magazine bimensuel. Cette revue paraît six fois par année. C'est une revue bimestrielle."
+ },
+ {
+  "theme": "Confusions lexicales et paronymes",
+  "t": "Cette équipe s'est rendue à la finale à cause de la confiance mutuelle qui y règne. Ce couple doit son bonheur à la confiance réciproque que chacun se témoigne. Quoi de plus beau que l'amour réciproque entre une mère et son enfant !"
+ },
+ {
+  "theme": "Confusions lexicales et paronymes",
+  "t": "Il y a des failles dans cette argumentation ; elle est déficiente. Il ne faut pas hésiter à renvoyer au fabricant un appareil défectueux. On a diagnostiqué chez cet enfant un faible retard intellectuel dû à une intelligence déficiente."
+ },
+ {
+  "theme": "Confusions lexicales et paronymes",
+  "t": "À la fin de la discussion, les deux antagonistes s'étaient réconciliés. À la fin du spectacle, le protagoniste a été chaudement applaudi. Dans toute intrigue, il ne peut y avoir qu'un seul protagoniste."
+ },
+ {
+  "theme": "Confusions lexicales et paronymes",
+  "t": "Même en s'approchant, on voit à peine à travers cette porte de verre translucide. Comme l'entrée principale possède une incrustation en verre transparent, on peut nettement voir qui se présente à la porte. Dans l'âme transparente de l'héroïne, on pouvait lire les sentiments d'amour et d'espoir."
+ },
+ {
+  "theme": "Confusions lexicales et paronymes",
+  "t": "Pour payer une facture dans une semaine, il est toujours possible de faire un chèque postdaté. Comme son paiement était en retard, il a antidaté son chèque en espérant qu'il éviterait ainsi de payer des intérêts. À la signature d'un bail, plusieurs propriétaires exigent des chèques postdatés."
+ },
+ {
+  "theme": "Confusions lexicales et paronymes",
+  "t": "La nuit, Mylène se lève et marche dans son sommeil : elle est somnambule. Ce groupe de musiciens aime se divertir la nuit : ce sont de véritables noctambules. Si la vie appartient aux gens qui fêtent toute la nuit, les noctambules seront aux premiers rangs."
+ },
+ {
+  "theme": "Modèle de récit de BD (cours)",
+  "t": "Au travers d'une porte vitrée, un oiseau fait des grimaces à un chat."
+ },
+ {
+  "theme": "Modèle de récit de BD (cours)",
+  "t": "Le félin, distrait par ce spectacle, renverse un vase placé sur son chemin, et, ce faisant, le brise."
+ },
+ {
+  "theme": "Modèle de récit de BD (cours)",
+  "t": "Catastrophé par cette maladresse, il lui faut penser à un stratagème pour se sortir de cette situation et éviter la colère de son maître."
+ },
+ {
+  "theme": "Modèle de récit de BD (cours)",
+  "t": "Il se saisit alors d'un marqueur et commence à dessiner quelque chose sur le sol."
+ },
+ {
+  "theme": "Modèle de récit de BD (cours)",
+  "t": "Quelle n'est pas la stupeur du volatile de découvrir que des traces de pattes d'oiseau relient maintenant le vase brisé à la porte vitrée !"
+ },
+ {
+  "theme": "Modèle de récit de BD (cours)",
+  "t": "Tel est finalement pris qui croyait prendre…"
+ }
+];
+
+return { DICTEES };
+})();
+
+// ---- src/domain/dictee.js
+const __m36 = (() => {
+
+// Dictée : découpage en groupes de mots à lire, texte à prononcer (ponctuation dite à voix
+// haute), comparaison mot à mot de la copie avec le texte et barème du cours
+// (−4 par faute, −2 par faute de ponctuation, sur 70). Pur (aucun accès au DOM).
+
+const L = "A-Za-zÀ-ÖØ-öø-ÿŒœÆæ0-9";
+const TOKEN = new RegExp("[" + L + "]+(?:-[" + L + "]+)*'?|[.,;:!?…«»()–—]", "g");
+const PUNCT = /^[.,;:!?…«»()–—]$/;
+
+/** Uniformise apostrophes, espaces et points de suspension. */
+function clean(s) {
+  return String(s || "").replace(/[’‘ʼ]/g, "'").replace(/\.\.\./g, "…").replace(/[\u00a0\u202f]/g, " ");
+}
+
+/** Mots et signes de ponctuation, dans l'ordre. « l'» et « est-ce » restent d'un seul tenant. */
+function tokens(s) {
+  return clean(s).match(TOKEN) || [];
+}
+
+const isPunct = (t) => PUNCT.test(t);
+
+// Rectifications de 1990 : l'accent circonflexe sur i et u est facultatif (sauf mots ambigus),
+// « évènement » et « événement » sont admis tous les deux.
+const KEEP_HAT = new Set(["dû", "dûe", "dûs", "dûes", "sûr", "sûre", "sûrs", "sûres", "mûr", "mûre", "mûrs", "mûres", "jeûne", "jeûnes", "croît", "croîs"]);
+const variant = (w) => (KEEP_HAT.has(w.toLowerCase()) ? w : w.replace(/î/g, "i").replace(/û/g, "u")).replace(/événement/g, "évènement").replace(/Événement/g, "Évènement");
+
+/** Deux graphies équivalentes ? (casse et accents comptent, sauf variantes admises). */
+function same(a, b) {
+  return a === b || variant(a) === variant(b);
+}
+
+/**
+ * Aligne la copie sur le texte (distance d'édition mot à mot : un mot mal écrit compte
+ * pour une substitution, un mot oublié ou ajouté pour une faute).
+ * @returns {{ops: {type: "ok"|"sub"|"miss"|"extra", want?: string, got?: string}[], words: number, punct: number, fautes: number, note: number}}
+ */
+function compare(expected, written) {
+  const a = tokens(expected), b = tokens(written), n = a.length, m = b.length;
+  const subCost = (x, y) => (same(x, y) ? 0 : isPunct(x) === isPunct(y) ? 1 : 3);
+  const dp = Array.from({ length: n + 1 }, () => new Uint32Array(m + 1));
+  for (let i = n; i >= 0; i--) for (let j = m; j >= 0; j--) {
+    if (i === n) dp[i][j] = m - j;
+    else if (j === m) dp[i][j] = n - i;
+    else dp[i][j] = Math.min(dp[i + 1][j + 1] + subCost(a[i], b[j]), dp[i + 1][j] + 1, dp[i][j + 1] + 1);
+  }
+  const ops = [];
+  let i = 0, j = 0;
+  while (i < n || j < m) {
+    if (i < n && j < m && dp[i][j] === dp[i + 1][j + 1] + subCost(a[i], b[j])) {
+      ops.push(same(a[i], b[j]) ? { type: "ok", want: a[i], got: b[j] } : { type: "sub", want: a[i], got: b[j] }); i++; j++;
+    } else if (i < n && dp[i][j] === dp[i + 1][j] + 1) { ops.push({ type: "miss", want: a[i] }); i++; }
+    else { ops.push({ type: "extra", got: b[j] }); j++; }
+  }
+  // « daccord » pour « d'accord » : une seule faute, pas deux.
+  const flat = (s) => s.replace(/['-]/g, "");
+  for (let k = 0; k + 1 < ops.length; k++) {
+    const x = ops[k], y = ops[k + 1];
+    if (x.type === "sub" && y.type === "miss" && flat(x.got) === flat(x.want + y.want)) { ops.splice(k, 2, { type: "sub", want: x.want + (x.want.endsWith("'") ? "" : " ") + y.want, got: x.got }); }
+    else if (x.type === "miss" && y.type === "sub" && flat(y.got) === flat(x.want + y.want)) { ops.splice(k, 2, { type: "sub", want: x.want + (x.want.endsWith("'") ? "" : " ") + y.want, got: y.got }); }
+  }
+  let words = 0, punct = 0;
+  for (const o of ops) {
+    if (o.type === "ok") continue;
+    if (isPunct(o.want || o.got)) punct++; else words++;
+  }
+  return { ops, words, punct, fautes: words + punct, note: Math.max(0, 70 - 4 * words - 2 * punct) };
+}
+
+const SAY = { ",": "virgule", ";": "point-virgule", ":": "deux-points", ".": "point", "?": "point d'interrogation", "!": "point d'exclamation", "…": "points de suspension", "«": "ouvrez les guillemets", "»": "fermez les guillemets", "(": "ouvrez la parenthèse", ")": "fermez la parenthèse", "–": "tiret", "—": "tiret" };
+
+/** Groupes de mots à dicter (coupés à la ponctuation, 7 mots au plus). */
+function groups(sentence, max = 7) {
+  const out = [];
+  let cur = [], words = 0;
+  for (const t of tokens(sentence)) {
+    cur.push(t);
+    if (isPunct(t)) { if (/[,;:.!?…)»]/.test(t)) { out.push(cur); cur = []; words = 0; } continue; }
+    words++;
+    if (words >= max) { out.push(cur); cur = []; words = 0; }
+  }
+  if (cur.length) out.push(cur);
+  // Une ponctuation seule est rattachée au groupe précédent.
+  return out.reduce((acc, g) => { if (acc.length && g.every(isPunct)) acc[acc.length - 1].push(...g); else acc.push(g); return acc; }, []);
+}
+
+/** Texte à prononcer pour un groupe : la ponctuation est dite en toutes lettres. */
+function spoken(group) {
+  return group.map((t) => (isPunct(t) ? ", " + (SAY[t] || "") + "," : t)).join(" ").replace(/\s+,/g, ",").replace(/' /g, "'").trim();
+}
+
+/** Texte lu en entier, sans dire la ponctuation (première et dernière lecture). */
+function plain(sentence) {
+  return clean(sentence);
+}
+
+/**
+ * Compose une dictée d'environ `target` mots en tirant des phrases au hasard.
+ * @param {{t: string, theme: string}[]} pool
+ */
+function buildDictation(pool, target, rnd = Math.random) {
+  const idx = pool.map((_, i) => i);
+  for (let i = idx.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [idx[i], idx[j]] = [idx[j], idx[i]]; }
+  const out = [];
+  let words = 0;
+  for (const i of idx) {
+    if (words >= target) break;
+    const w = tokens(pool[i].t).filter((t) => !isPunct(t)).length;
+    if (words && words + w > target * 1.15) continue;
+    out.push(pool[i]); words += w;
+  }
+  return { sentences: out, words };
+}
+
+return { clean, tokens, isPunct, same, compare, groups, spoken, plain, buildDictation };
+})();
+
+// ---- src/domain/mock.js
+const __m37 = (() => {
+
+// Examen blanc au format réel : les parties (QCM, réponses courtes, questions ouvertes)
+// sont déduites de la carte « Examen » de la matière ; les questions sont tirées dans
+// tous les chapitres. Pur (aucun accès au DOM).
+
+const minutes = (h, m) => h * 60 + (m || 0);
+
+/** Durée réelle de l'examen en minutes, lue dans « durée » ou « de 9 h à 10 h 30 » ; null si inconnue. */
+function examMinutes(examen) {
+  const e = examen || {};
+  const d = String(e.duree || "").match(/(\d+)\s*h\s*(\d+)?|(\d+)\s*min/i);
+  if (d) return d[3] ? +d[3] : minutes(+d[1], +(d[2] || 0));
+  for (const c of e.consignes || []) {
+    const r = String(c).match(/de (\d{1,2}) h(?: (\d{2}))? à (\d{1,2}) h(?: (\d{2}))?/);
+    if (r) return minutes(+r[3], +(r[4] || 0)) - minutes(+r[1], +(r[2] || 0));
+  }
+  return null;
+}
+
+/** Format de l'examen d'après le type et les consignes. */
+function examFormat(m) {
+  const e = (m && m.examen) || {};
+  const txt = [e.type || ""].concat(e.consignes || []).join(" ");
+  const f = {
+    dictee: /dictée/i.test(e.type || ""),
+    qcm: /\bQCM\b/i.test(txt),
+    short: /réponses? (très )?courtes|questions en marge/i.test(txt),
+    open: /questions? ouvertes|questions de synthèse/i.test(txt),
+    image: /analyse d'image/i.test(txt),
+    unspecified: false
+  };
+  if (!f.qcm && !f.short && !f.open) { f.qcm = true; f.open = true; f.unspecified = true; }
+  return f;
+}
+
+// Barème indicatif : 1 point par QCM et par réponse courte, 4 points par question ouverte ;
+// temps : 1 min par QCM, 1 min 30 par réponse courte, 8 min par question ouverte.
+const POINTS = { qcm: 1, short: 1, open: 4 };
+const SECONDS = { qcm: 60, short: 90, open: 480 };
+const COUNT = { qcm: 15, short: 8, open: 3 };
+
+/** Tire n éléments en répartissant entre les chapitres (tour à tour, ordre aléatoire). */
+function spread(groups, n, rnd = Math.random) {
+  const shuf = (a) => { const x = a.slice(); for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };
+  const pools = shuf(groups.filter((g) => g.length).map(shuf));
+  const out = [];
+  while (out.length < n && pools.some((p) => p.length)) for (const p of pools) { if (out.length >= n) break; if (p.length) out.push(p.shift()); }
+  return out;
+}
+
+/**
+ * Compose l'examen blanc d'une matière.
+ * @returns {{format: object, parts: {kind: "qcm"|"short"|"open", items: object[]}[], seconds: number, realMinutes: number|null, points: number}}
+ */
+function buildMock(m, rnd = Math.random) {
+  const format = examFormat(m), ch = (m && m.chapitres) || [];
+  const tag = (c) => (x) => Object.assign({ _m: c.titre }, x);
+  const parts = [];
+  if (format.qcm) parts.push({ kind: "qcm", items: spread(ch.map((c) => (c.quiz || []).map(tag(c))), COUNT.qcm, rnd) });
+  if (format.short) parts.push({ kind: "short", items: spread(ch.map((c) => (c.fiches || []).map(tag(c))), COUNT.short, rnd) });
+  if (format.open) parts.push({ kind: "open", items: spread(ch.map((c) => (c.questionsExamen || []).map(tag(c))), COUNT.open, rnd) });
+  const kept = parts.filter((p) => p.items.length);
+  const realMinutes = examMinutes(m && m.examen);
+  const budget = kept.reduce((s, p) => s + p.items.length * SECONDS[p.kind], 0);
+  // Format connu : la durée réelle de l'examen (moins les 40 minutes de l'analyse d'image, non simulée).
+  const real = realMinutes && !format.unspecified ? (realMinutes - (format.image ? 40 : 0)) * 60 : 0;
+  return {
+    format,
+    parts: kept,
+    seconds: real > 0 ? real : budget,
+    realMinutes,
+    points: kept.reduce((s, p) => s + p.items.length * POINTS[p.kind], 0)
+  };
+}
+
+/**
+ * Note sur 20 (arrondie au demi-point).
+ * @param {{kind: string, scores: number[]}[]} results  score de chaque question entre 0 et 1
+ */
+function noteSur20(results) {
+  let got = 0, max = 0;
+  for (const r of results) for (const s of r.scores) { got += Math.max(0, Math.min(1, s)) * POINTS[r.kind]; max += POINTS[r.kind]; }
+  return max ? Math.round((got / max) * 40) / 2 : 0;
+}
+
+return { examMinutes, examFormat, POINTS, spread, buildMock, noteSur20 };
+})();
+
+// ---- src/domain/timeline.js
+const __m38 = (() => {
+
+// Frise chronologique : extrait les tableaux « Date | Événement » des résumés de cours
+// et calcule une clé de tri (année, mois, jour). Pur : aucun accès au DOM.
+
+const MONTHS = ["janvier", "fevrier", "mars", "avril", "mai", "juin", "juillet", "aout", "septembre", "octobre", "novembre", "decembre"];
+const norm = (s) => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+
+/** Clé de tri d'une date en français (« 14 juillet 1789 », « Janvier 1789 », « 1804-1814 »). null si aucune année. */
+function dateKey(s) {
+  const t = norm(s);
+  const y = t.match(/(?:^|[^\d])(-?\d{3,4})(?!\d)/);
+  if (!y) return null;
+  const year = parseInt(y[1], 10);
+  const before = t.slice(0, y.index + (y[0].length - y[1].length));
+  let month = 0, day = 0;
+  MONTHS.forEach((mo, i) => { if (new RegExp("\\b" + mo + "\\b").test(before)) month = i + 1; });
+  const d = before.match(/(?:^|\s)(1er|\d{1,2})\s+[a-z]/);
+  if (d && month) day = d[1] === "1er" ? 1 : parseInt(d[1], 10);
+  return year * 10000 + month * 100 + day;
+}
+
+const yearOf = (key) => Math.floor(key / 10000);
+
+/** Toutes les dates des tableaux « Date | Événement », triées. */
+function extractDates(content, filter) {
+  const out = [], seen = new Set();
+  for (const m of (content && content.matieres) || []) {
+    if (filter && m.id !== filter) continue;
+    for (const c of m.chapitres || []) {
+      const lines = String(c.resume || "").split("\n");
+      let inTable = false;
+      for (const raw of lines) {
+        const l = raw.trim();
+        if (!l.startsWith("|")) { inTable = false; continue; }
+        const cells = l.replace(/^\||\|$/g, "").split("|").map((x) => x.trim());
+        if (cells.length < 2) continue;
+        if (norm(cells[0]) === "date" && /^evenement/.test(norm(cells[1]))) { inTable = true; continue; }
+        if (!inTable || /^-+$/.test(cells[0].replace(/[:\s]/g, ""))) continue;
+        const date = cells[0].replace(/\*+/g, ""), evt = cells[1].replace(/\*+/g, "").replace(/\s+/g, " ").trim();
+        const key = dateKey(date);
+        const id = date + "|" + evt;
+        if (key == null || !evt || seen.has(id)) continue;
+        seen.add(id);
+        out.push({ m, c, date, evt, key });
+      }
+    }
+  }
+  return out.sort((a, b) => a.key - b.key);
+}
+
+/** Tire n éléments aux clés toutes différentes (ordre aléatoire) ; keyOf permet d'exiger des années différentes. */
+function pickDistinct(items, n, rnd = Math.random, keyOf = (x) => x.key) {
+  const pool = items.slice();
+  for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+  const out = [], keys = new Set();
+  for (const x of pool) { const k = keyOf(x); if (keys.has(k)) continue; keys.add(k); out.push(x); if (out.length === n) break; }
+  return out;
+}
+
+/** Trois dates proches (dans le temps, mais d'une autre année) pour servir de mauvaises réponses. */
+function nearbyDates(items, target, n = 3) {
+  const others = items.filter((x) => yearOf(x.key) !== yearOf(target.key));
+  const uniq = [];
+  for (const x of others.sort((a, b) => Math.abs(a.key - target.key) - Math.abs(b.key - target.key))) {
+    if (!uniq.some((u) => u.date === x.date)) uniq.push(x);
+    if (uniq.length === n) break;
+  }
+  return uniq.map((x) => x.date);
+}
+
+return { dateKey, yearOf, extractDates, pickDistinct, nearbyDates };
+})();
+
+// ---- src/ui/views/epreuve.js
+const __m39 = (() => {
+const { cap, examDate, fmtLong, fmtTime } = __m3;
+const { esc, safeColor } = __m0;
+const { ic } = __m7;
+const { inline } = __m26;
+const { DICTEES } = __m35;
+const { buildDictation, compare, groups, isPunct, plain, spoken } = __m36;
+const { recordAnswer } = __m29;
+const { buildMock, noteSur20, POINTS } = __m37;
+const { extractDates } = __m38;
+const { app } = __m6;
+const { bindGrade, gradeHtml } = __m32;
+const { $, $$, toast } = __m9;
+const { ring } = __m10;
+// Entraînement au vrai examen : examen blanc au format réel (#epreuve-<matière>),
+// dictée d'Expression écrite (#dictee) et fiche « dernière heure » (#flash-<matière>).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+const mmss = (s) => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = s % 60; return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(x).padStart(2, "0"); };
+const fmtMin = (n) => (n >= 60 ? Math.floor(n / 60) + " h" + (n % 60 ? " " + String(n % 60).padStart(2, "0") : "") : n + " min");
+const crumbs = (m, label) => '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + (m ? '<a href="#m-' + m.id + '">' + esc(m.nom) + "</a>" + ic("chev", 12) : "") + "<span>" + label + "</span></nav>";
+const seg = (name, label, opts, def) => '<div class="form-row"><div class="fl"><b id="sg-' + name + '">' + label + '</b></div><div class="seg" role="group" aria-labelledby="sg-' + name + '">' +
+  opts.map((o) => '<button type="button" data-' + name + '="' + esc(o[0]) + '" aria-pressed="' + (o[0] === def) + '" class="' + (o[0] === def ? "on" : "") + '">' + esc(o[1]) + "</button>").join("") + "</div></div>";
+const bindSeg = (root, name) => $$("[data-" + name + "]", root).forEach((b) => (b.onclick = () => {
+  $$("[data-" + name + "]", root).forEach((x) => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", String(x === b)); });
+}));
+const segVal = (root, name) => { const b = $("[data-" + name + "].on", root); return b ? b.getAttribute("data-" + name) : null; };
+const noteColor = (n, max) => (n / max >= 0.7 ? "var(--good)" : n / max >= 0.5 ? "var(--accent)" : "var(--warn)");
+
+/* ====================== Examen blanc au format réel ====================== */
+
+const PART = { qcm: "QCM", short: "Réponses courtes", open: "Questions ouvertes" };
+const PART_HINT = { qcm: "une seule bonne réponse, corrigée à la fin", short: "quelques mots ou une phrase", open: "réponds de façon structurée, avec les notions du cours" };
+
+function epreuveView(m) {
+  const html = crumbs(m, "Examen blanc") + '<header class="page-head"><div><div class="eyebrow" style="color:' + safeColor(m.couleur) + '">' + esc(m.nom) + '</div><h1 class="h-large">Examen blanc au format réel</h1><p class="lead">Les mêmes types de questions que ton examen, chronométrés, sans correction avant la fin. Ensuite : ta note sur 20, la correction détaillée et les idées qui te manquaient.</p></div></header><div id="ep-slot"></div>';
+  return { html, bind: () => startScreen($("#ep-slot"), m) };
+}
+
+function startScreen(slot, m) {
+  const mock = buildMock(m), f = mock.format, rec = app.state.plan["blanc|" + m.id];
+  const lines = mock.parts.map((p, i) => "<li><b>Partie " + (i + 1) + " — " + PART[p.kind] + "</b> : " + p.items.length + " question" + (p.items.length > 1 ? "s" : "") + " (" + POINTS[p.kind] + " point" + (POINTS[p.kind] > 1 ? "s" : "") + " chacune) · " + PART_HINT[p.kind] + "</li>").join("");
+  const notes = [];
+  if (f.dictee) notes.push('<div class="banner" style="margin:0 0 14px">' + ic("pen", 18) + '<div><b>Ton examen de janvier est une dictée et un récit de BD.</b> Entraîne-toi d\'abord avec la <a href="#dictee">dictée</a>. L\'examen blanc ci-dessous porte sur la théorie du cours.</div></div>');
+  if (f.unspecified) notes.push('<p class="small muted">Le format de cet examen n\'est pas précisé dans tes documents : cet examen blanc mélange QCM et questions ouvertes.</p>');
+  if (f.image) notes.push('<p class="small muted">L\'analyse d\'image (16 points, environ 40 minutes) n\'est pas simulée ici : entraîne-toi avec la croix d\'analyse et le correctif Nescafé des chapitres Image 5 et Image 6.</p>');
+  if (!mock.parts.length) { slot.innerHTML = '<div class="card empty"><p>Pas encore assez de questions dans cette matière pour un examen blanc.</p></div>'; return; }
+  slot.innerHTML = notes.filter((n) => n.startsWith("<div")).join("") + '<div class="card"><h2 class="h-card">Ton examen blanc</h2><ul class="methode-list" style="margin:10px 0">' + lines + "</ul>" +
+    '<p style="margin:6px 0"><b>Temps : ' + fmtMin(Math.round(mock.seconds / 60)) + "</b>" + (mock.realMinutes ? ' <span class="muted">· durée de l\'examen : ' + fmtMin(mock.realMinutes) + "</span>" : "") + "</p>" +
+    notes.filter((n) => !n.startsWith("<div")).join("") +
+    '<p class="small muted">Conditions d\'examen : cours fermé, téléphone dans une autre pièce. Note indicative : 1 point par QCM et par réponse courte, 4 points par question ouverte, ramenés sur 20.</p>' +
+    (rec ? '<p class="small">Dernière note : <b>' + rec.last + "/20</b> · meilleure : <b>" + rec.best + "/20</b> · " + rec.n + " examen" + (rec.n > 1 ? "s" : "") + " blanc" + (rec.n > 1 ? "s" : "") + "</p>" : "") +
+    '<div class="confirm" style="margin-top:14px"><button class="btn" id="ep-go" type="button">' + ic("play", 16) + 'Commencer</button><a class="btn btn-plain" href="#flash-' + m.id + '">Fiche dernière heure</a></div></div>';
+  $("#ep-go", slot).onclick = () => examScreen(slot, m, mock);
+}
+
+function examScreen(slot, m, mock) {
+  let left = mock.seconds, timer = null, armed = null;
+  const qHtml = (p, pi) => p.items.map((q, i) => {
+    const n = i + 1, id = pi + "-" + i;
+    if (p.kind === "qcm") return '<fieldset class="card ep-q" data-q="' + id + '"><legend class="ep-legend"><span class="qe-num">' + n + "</span>" + inline(q.q) + "</legend>" +
+      q.choix.map((c, j) => '<label class="ep-choice"><input type="radio" name="ep-' + id + '" value="' + j + '"><span class="letter">' + "ABCD"[j] + "</span><span>" + inline(c) + "</span></label>").join("") + "</fieldset>";
+    return '<div class="card ep-q" data-q="' + id + '"><label class="ep-legend" for="ep-t-' + id + '"><span class="qe-num">' + n + "</span>" + inline(q.q) + "</label>" +
+      '<textarea class="recall-text" id="ep-t-' + id + '" rows="' + (p.kind === "open" ? 7 : 2) + '" placeholder="Ta réponse…"></textarea></div>';
+  }).join("");
+  slot.innerHTML = '<div class="ep-bar"><span class="tnum ep-clock" id="ep-clock" role="timer" aria-label="Temps restant">' + ic("timer", 16) + " " + mmss(left) + '</span><span class="small muted tnum" id="ep-count"></span><button class="btn btn-sm" id="ep-submit" type="button">Rendre ma copie</button></div>' +
+    mock.parts.map((p, pi) => '<section class="ep-part"><h2 class="h-sec">Partie ' + (pi + 1) + " — " + PART[p.kind] + ' <span class="small muted">(' + p.items.length + " × " + POINTS[p.kind] + " pt)</span></h2>" + qHtml(p, pi) + "</section>").join("") +
+    '<div class="confirm" style="margin:18px 0"><button class="btn" id="ep-submit2" type="button">Rendre ma copie</button></div>';
+  const total = mock.parts.reduce((s, p) => s + p.items.length, 0);
+  const answered = () => mock.parts.reduce((s, p, pi) => s + p.items.filter((_, i) => p.kind === "qcm" ? !!$('input[name="ep-' + pi + "-" + i + '"]:checked', slot) : !!$("#ep-t-" + pi + "-" + i, slot).value.trim()).length, 0);
+  const count = () => { const el = $("#ep-count", slot); if (el) el.textContent = answered() + " / " + total + " répondues"; };
+  slot.oninput = count; slot.onchange = count; count();
+  const stop = () => { if (timer) clearInterval(timer); timer = null; };
+  const collect = (timeUp) => {
+    stop();
+    const answers = mock.parts.map((p, pi) => p.items.map((_, i) => {
+      if (p.kind === "qcm") { const r = $('input[name="ep-' + pi + "-" + i + '"]:checked', slot); return r ? +r.value : null; }
+      return $("#ep-t-" + pi + "-" + i, slot).value;
+    }));
+    resultScreen(slot, m, mock, answers, timeUp, mock.seconds - left);
+  };
+  timer = setInterval(() => {
+    if (!document.body.contains(slot) || !$("#ep-clock", slot)) { stop(); return; }
+    left--;
+    const el = $("#ep-clock", slot);
+    el.innerHTML = ic("timer", 16) + " " + mmss(left);
+    el.classList.toggle("low", left <= 300);
+    if (left === 300) toast("Plus que 5 minutes");
+    if (left <= 0) collect(true);
+  }, 1000);
+  const submit = (b) => () => {
+    const miss = total - answered();
+    if (miss && armed !== b) {
+      armed = b; b.textContent = "Rendre quand même ? (" + miss + " vide" + (miss > 1 ? "s" : "") + ")";
+      setTimeout(() => { if (document.body.contains(b)) { armed = null; b.textContent = "Rendre ma copie"; } }, 5000);
+      return;
+    }
+    collect(false);
+  };
+  $("#ep-submit", slot).onclick = submit($("#ep-submit", slot));
+  $("#ep-submit2", slot).onclick = submit($("#ep-submit2", slot));
+  window.scrollTo(0, 0);
+}
+
+function resultScreen(slot, m, mock, answers, timeUp, used) {
+  // Scores : QCM exact ; réponses écrites d'après les idées cochées (modifiables).
+  const scores = mock.parts.map((p, pi) => p.items.map((q, i) => (p.kind === "qcm" ? (answers[pi][i] === q.bonne ? 1 : 0) : 0)));
+  mock.parts.forEach((p, pi) => { if (p.kind === "qcm") p.items.forEach((q, i) => recordAnswer(app.state.plan, q, answers[pi][i] === q.bonne)); });
+  app.log(Math.max(1, Math.round(used / 300)));
+  const grades = [];
+  const sections = mock.parts.map((p, pi) => {
+    const body = p.items.map((q, i) => {
+      const n = i + 1;
+      if (p.kind === "qcm") {
+        const a = answers[pi][i], ok = a === q.bonne;
+        return '<div class="card ep-q"><div class="ep-legend"><span class="qe-num">' + n + "</span>" + inline(q.q) + "</div>" +
+          '<p style="margin:6px 0"><b style="color:' + (ok ? "var(--good)" : "var(--bad)") + '">' + (ok ? "Correct" : a == null ? "Sans réponse" : "Incorrect") + "</b>" +
+          (ok ? " : " + inline(q.choix[q.bonne]) : (a != null ? " · ta réponse : " + inline(q.choix[a]) : "") + " · bonne réponse : <b>" + inline(q.choix[q.bonne]) + "</b>") + "</p>" +
+          (!ok && q.explication ? '<p class="small muted" style="margin:0">' + inline(q.explication) + "</p>" : "") + '<p class="small muted" style="margin:4px 0 0">' + esc(q._m || "") + "</p></div>";
+      }
+      const g = gradeHtml(answers[pi][i], q.r);
+      grades.push({ pi, i, key: g.key });
+      return '<div class="card ep-q"><div class="ep-legend"><span class="qe-num">' + n + "</span>" + inline(q.q) + "</div>" +
+        '<div class="ep-cols"><div><div class="eyebrow">Ta réponse</div><div class="recall-written">' + (String(answers[pi][i]).trim() ? esc(answers[pi][i]).replace(/\n/g, "<br>") : '<span class="muted">(rien écrit)</span>') + "</div></div>" +
+        '<div><div class="eyebrow">Réponse modèle (cours)</div><div class="qe-model">' + inline(q.r) + "</div></div></div>" + g.html + '<p class="small muted" style="margin:4px 0 0">' + esc(q._m || "") + "</p></div>";
+    }).join("");
+    return '<section class="ep-part"><h2 class="h-sec">Partie ' + (pi + 1) + " — " + PART[p.kind] + '</h2><div id="ep-ps-' + pi + '" class="small muted" style="margin:-6px 0 10px"></div>' + body + "</section>";
+  }).join("");
+  slot.innerHTML = '<div class="card result" id="ep-head"></div>' + sections +
+    '<div class="confirm" style="margin:18px 0"><button class="btn" id="ep-again" type="button">' + ic("reset", 16) + 'Nouvel examen blanc</button><a class="btn btn-ghost" href="#revision">Mes erreurs</a><a class="btn btn-ghost" href="#m-' + m.id + '">Retour à la matière</a></div>';
+  const rec0 = app.state.plan["blanc|" + m.id] || { best: 0, n: 0 };
+  const update = () => {
+    const note = noteSur20(mock.parts.map((p, pi) => ({ kind: p.kind, scores: scores[pi] })));
+    const msg = note >= 14 ? "Très bien : tu es prêt·e pour ce format." : note >= 10 ? "Réussi : retravaille les questions ratées pour assurer." : "Pas encore : revois les chapitres où tu as perdu des points, puis refais un examen blanc.";
+    $("#ep-head", slot).innerHTML = ring(note / 20, 140, 14, noteColor(note, 20), '<div style="font-size:30px;font-weight:700" id="ep-note">' + String(note).replace(".", ",") + '</div><div class="small muted">/ 20</div>') +
+      '<h3 class="h-sec">' + (timeUp ? "Temps écoulé. " : "") + msg + '</h3><p class="muted" style="margin:0">Temps utilisé : ' + mmss(used) + ". Note indicative ; pour les réponses écrites, vérifie les idées cochées plus bas : la note se met à jour.</p>";
+    mock.parts.forEach((p, pi) => {
+      const got = scores[pi].reduce((s, x) => s + x, 0) * POINTS[p.kind], max = p.items.length * POINTS[p.kind];
+      const el = $("#ep-ps-" + pi, slot); if (el) el.textContent = (Math.round(got * 2) / 2).toString().replace(".", ",") + " / " + max + " points";
+    });
+    app.state.plan["blanc|" + m.id] = { last: note, best: Math.max(rec0.best || 0, note), n: (rec0.n || 0) + 1, at: new Date().toISOString() };
+    app.save();
+  };
+  grades.forEach((g) => bindGrade(slot, g.key, (r) => { scores[g.pi][g.i] = r; if ($("#ep-head", slot).innerHTML) update(); }));
+  update();
+  $("#ep-again", slot).onclick = () => startScreen(slot, m);
+  app.refreshChrome();
+  window.scrollTo(0, 0);
+}
+
+/* ====================== Dictée ====================== */
+
+const THEMES = [...new Set(DICTEES.map((d) => d.theme))];
+
+function dicteeView() {
+  const tts = typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
+  const rec = app.state.plan.dictee;
+  const html = crumbs(null, "Dictée") + '<header class="page-head"><div><div class="eyebrow">Expression écrite</div><h1 class="h-large">Dictée</h1><p class="lead">Le site te dicte des phrases à voix haute, groupe par groupe, ponctuation comprise. Ensuite il corrige ta copie mot à mot avec le barème du cours : −4 par faute, −2 par faute de ponctuation, sur 70.</p></div></header>' +
+    '<div id="dt-slot"><div class="card">' +
+    seg("len", "Longueur", [["60", "Courte · ≈ 60 mots"], ["150", "Moyenne · ≈ 150 mots"], ["270", "Format examen · ≈ 270 mots"]], "150") +
+    seg("theme", "Difficultés", [["", "Tout mélanger"]].concat(THEMES.map((t) => [t, t])), "") +
+    seg("rate", "Vitesse", [["0.8", "Lente"], ["0.95", "Normale"]], "0.8") +
+    (tts ? "" : '<p class="small" style="color:var(--warn)">Ce navigateur ne sait pas lire à voix haute : demande à quelqu\'un de te dicter le texte (bouton ci-dessous).</p>') +
+    '<p class="small muted">Les phrases viennent des corrigés des exercices du CCDMD fournis au cours et du modèle de récit de BD du cours : elles contiennent les pièges de l\'examen (accords du verbe, participes passés, paronymes). À l\'examen, toutes les ressources sont permises sauf le téléphone : après la dictée, vérifie chaque mot dont tu n\'es pas sûr·e à 100 %.</p>' +
+    (rec ? '<p class="small">Dernière dictée : <b>' + rec.last + " fautes</b> sur " + rec.words + " mots · " + rec.n + " dictée" + (rec.n > 1 ? "s" : "") + " faite" + (rec.n > 1 ? "s" : "") + "</p>" : "") +
+    '<div class="confirm" style="margin-top:14px">' + (tts ? '<button class="btn" id="dt-go" type="button">' + ic("play", 16) + "Commencer la dictée</button>" : "") + '<button class="btn btn-plain" id="dt-friend" type="button">Sans voix : un ami me dicte le texte</button></div></div></div>';
+  const bind = () => {
+    const slot = $("#dt-slot");
+    ["len", "theme", "rate"].forEach((n) => bindSeg(slot, n));
+    const make = () => {
+      const theme = segVal(slot, "theme"), pool = theme ? DICTEES.filter((d) => d.theme === theme) : DICTEES;
+      return buildDictation(pool, +segVal(slot, "len"));
+    };
+    const go = $("#dt-go", slot);
+    if (go) go.onclick = () => runDictation(slot, make(), +segVal(slot, "rate"), true);
+    $("#dt-friend", slot).onclick = () => runDictation(slot, make(), 1, false);
+  };
+  return { html, bind };
+}
+
+function runDictation(slot, dict, rate, voice) {
+  const sentences = dict.sentences.map((s) => s.t), full = sentences.join(" ");
+  const seq = [];
+  sentences.forEach((s, si) => {
+    seq.push({ text: plain(s), wait: 600, si, label: "lecture de la phrase" });
+    groups(s).forEach((g, gi, all) => seq.push({ text: spoken(g), wait: 1200 + 1300 * g.filter((t) => !isPunct(t)).length / rate, si, label: "groupe " + (gi + 1) + " / " + all.length }));
+  });
+  seq.push({ text: plain(full), wait: 0, si: sentences.length - 1, label: "relecture complète" });
+  let idx = 0, playing = false, token = 0, wait = null;
+  const synth = voice ? window.speechSynthesis : null;
+  slot.innerHTML = '<div class="card dt-run">' +
+    (voice ? '<div class="dt-status" id="dt-status" role="status">Prêt·e ? Clique sur Lire.</div><div class="confirm"><button class="btn" id="dt-play" type="button">' + ic("play", 16) + 'Lire</button><button class="btn btn-plain" id="dt-repeat" type="button">' + ic("reset", 16) + 'Répéter</button><button class="btn btn-plain" id="dt-next" type="button">Suivant' + ic("chev", 16) + "</button></div>"
+      : '<details class="dt-friend"><summary>Texte à dicter (pour la personne qui dicte)</summary><p>' + esc(full) + "</p></details>") +
+    '<label class="sr-only" for="dt-text">Ta copie</label><textarea class="recall-text dt-text" id="dt-text" rows="10" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" placeholder="Écris ici ce que tu entends…"></textarea>' +
+    '<div class="confirm" style="margin-top:12px"><button class="btn" id="dt-correct" type="button">' + ic("check", 16) + "Corriger ma copie</button></div>" +
+    '<p class="small muted" style="margin:8px 0 0">' + dict.sentences.length + " phrases · " + dict.words + " mots. Tu peux corriger quand tu veux, même avant la fin.</p></div>";
+  const status = (t) => { const el = $("#dt-status", slot); if (el) el.textContent = t; };
+  const setPlay = (on) => { const b = $("#dt-play", slot); if (b) b.innerHTML = ic(on ? "pause" : "play", 16) + (on ? "Pause" : idx ? "Reprendre" : "Lire"); };
+  const halt = () => { token++; if (wait) clearTimeout(wait); wait = null; if (synth) try { synth.cancel(); } catch (e) { /* rien */ } };
+  const play = () => {
+    if (!document.body.contains(slot) || !$("#dt-text", slot)) { halt(); return; }
+    if (idx >= seq.length) { playing = false; setPlay(false); status("Dictée terminée : relis ta copie, vérifie les mots douteux, puis clique sur « Corriger ma copie »."); return; }
+    const it = seq[idx], my = ++token;
+    status("Phrase " + (it.si + 1) + " / " + sentences.length + " · " + it.label);
+    let done = false;
+    const finish = () => {
+      if (done || my !== token) return;
+      done = true;
+      wait = setTimeout(() => { if (my !== token || !playing) return; idx++; play(); }, it.wait);
+    };
+    const u = new SpeechSynthesisUtterance(it.text);
+    u.lang = "fr-FR"; u.rate = rate;
+    const v = (synth.getVoices() || []).find((x) => /^fr(-|_|$)/i.test(x.lang)); if (v) u.voice = v;
+    u.onend = finish;
+    u.onerror = (e) => { if (e && (e.error === "interrupted" || e.error === "canceled")) return; finish(); };
+    synth.speak(u);
+    // Certains navigateurs n'envoient pas « fin de lecture » : on avance quand même.
+    setTimeout(finish, 3000 + (it.text.length * 85) / rate);
+  };
+  if (voice) {
+    $("#dt-play", slot).onclick = () => { if (playing) { playing = false; halt(); setPlay(false); status("En pause."); } else { playing = true; setPlay(true); play(); } };
+    $("#dt-repeat", slot).onclick = () => { halt(); playing = true; setPlay(true); play(); };
+    $("#dt-next", slot).onclick = () => { halt(); idx = Math.min(idx + 1, seq.length); playing = true; setPlay(true); play(); };
+    window.addEventListener("hashchange", halt, { once: true });
+  }
+  $("#dt-correct", slot).onclick = () => { halt(); dictationResult(slot, dict, $("#dt-text", slot).value, rate, voice); };
+  $("#dt-text", slot).focus({ preventScroll: true });
+}
+
+const NO_SPACE_BEFORE = /^[.,…)»]$/;
+function correctedHtml(ops) {
+  let out = "", prev = "";
+  for (const o of ops) {
+    const t = o.want || o.got;
+    const sp = !out || NO_SPACE_BEFORE.test(t) || /'$/.test(prev) || prev === "(" || prev === "«" ? "" : " ";
+    if (o.type === "ok") out += sp + esc(o.got);
+    else if (o.type === "sub") out += sp + '<span class="dt-err"><del>' + esc(o.got) + "</del> <ins>" + esc(o.want) + "</ins></span>";
+    else if (o.type === "miss") out += sp + '<ins class="dt-miss" title="oublié">' + esc(o.want) + "</ins>";
+    else out += sp + '<del class="dt-extra" title="en trop">' + esc(o.got) + "</del>";
+    prev = t;
+  }
+  return out;
+}
+
+function dictationResult(slot, dict, written, rate, voice) {
+  const full = dict.sentences.map((s) => s.t).join(" "), r = compare(full, written);
+  const prev = app.state.plan.dictee || { n: 0 };
+  app.state.plan.dictee = { last: r.fautes, words: dict.words, note: r.note, n: (prev.n || 0) + 1, at: new Date().toISOString() };
+  app.log(Math.max(1, Math.round(dict.words / 50)));
+  const per100 = dict.words ? Math.round((r.fautes / dict.words) * 1000) / 10 : 0;
+  const errs = r.ops.filter((o) => o.type !== "ok");
+  const list = errs.slice(0, 40).map((o) => "<li>" + (o.type === "sub" ? "<del>" + esc(o.got) + "</del> → <b>" + esc(o.want) + "</b>" : o.type === "miss" ? "oublié : <b>" + esc(o.want) + "</b>" : "en trop : <del>" + esc(o.got) + "</del>") + (isPunct(o.want || o.got) ? ' <span class="small muted">(ponctuation)</span>' : "") + "</li>").join("");
+  slot.innerHTML = '<div class="card result">' + ring(r.note / 70, 140, 14, noteColor(r.note, 70), '<div style="font-size:30px;font-weight:700">' + r.note + '</div><div class="small muted">/ 70</div>') +
+    '<h3 class="h-sec">' + (r.fautes === 0 ? "Aucune faute, bravo !" : r.fautes + " faute" + (r.fautes > 1 ? "s" : "") + " · " + r.words + " de mots, " + r.punct + " de ponctuation") + "</h3>" +
+    '<p class="muted" style="margin:0">' + dict.words + " mots, soit " + String(per100).replace(".", ",") + " fautes pour 100 mots. Barème du cours appliqué automatiquement (−4 par faute de mot, −2 par faute de ponctuation) : à l'examen, la dictée fait 250 à 300 mots." + "</p></div>" +
+    '<div class="card"><h2 class="h-card">Ta copie corrigée</h2><p class="small muted">Barré : ce que tu as écrit ; souligné : la bonne graphie.</p><div class="dt-corrected">' + correctedHtml(r.ops) + "</div></div>" +
+    (list ? '<div class="card"><h2 class="h-card">Tes fautes</h2><ul class="methode-list">' + list + "</ul>" + (errs.length > 40 ? '<p class="small muted">… et ' + (errs.length - 40) + " autres.</p>" : "") + "</div>" : "") +
+    '<div class="card"><h2 class="h-card">Les phrases et leur difficulté</h2><ul class="methode-list">' + dict.sentences.map((s) => "<li>" + esc(s.t) + ' <span class="small muted">· ' + esc(s.theme) + "</span></li>").join("") + "</ul></div>" +
+    '<div class="confirm" style="margin:18px 0"><button class="btn" id="dt-new" type="button">' + ic("reset", 16) + 'Nouvelle dictée</button><button class="btn btn-ghost" id="dt-same" type="button">Refaire la même</button><a class="btn btn-ghost" href="#m-ecri">Expression écrite</a></div>';
+  $("#dt-new", slot).onclick = () => app.render();
+  $("#dt-same", slot).onclick = () => runDictation(slot, dict, rate, voice);
+  app.refreshChrome();
+  window.scrollTo(0, 0);
+}
+
+/* ====================== Fiche « dernière heure » ====================== */
+
+function flashView(m) {
+  const ex = examDate(m), e = m.examen || {};
+  const dates = extractDates(app.content, m.id);
+  const chap = (m.chapitres || []).map((c) => {
+    const a = (c.astuces || []).map((x) => '<div class="astuce"><div class="astuce-t">' + inline(x.titre) + '</div><div class="astuce-x">' + inline(x.texte) + "</div></div>").join("");
+    const k = (c.pointsCles || []).map((p) => "<li>" + inline(p) + "</li>").join("");
+    const d = (c.definitions || []).map((x) => "<dt>" + inline(x.terme) + "</dt><dd>" + inline(x.def) + "</dd>").join("");
+    return '<section class="card flash-ch"><h2 class="h-card"><a href="#c-' + m.id + "-" + c.id + '-essentiel">' + inline(c.titre) + "</a></h2>" +
+      (a ? '<div class="astuces-grid" style="margin:10px 0">' + a + "</div>" : "") + (k ? '<ul class="flash-kp">' + k + "</ul>" : "") + (d ? '<dl class="flash-defs">' + d + "</dl>" : "") + "</section>";
+  }).join("");
+  const html = crumbs(m, "Dernière heure") + '<header class="page-head"><div><div class="eyebrow" style="color:' + safeColor(m.couleur) + '">' + esc(m.nom) + '</div><h1 class="h-large">Fiche dernière heure</h1><p class="lead">À relire juste avant l\'examen : les moyens mnémotechniques, les points clés et les définitions de chaque chapitre, sur une seule page.</p></div>' +
+    '<button class="btn btn-plain no-print" id="fl-print" type="button">' + ic("doc", 16) + "Imprimer</button></header>" +
+    '<div class="card flash-exam">' + (ex ? "<b>" + cap(fmtLong(ex)) + " à " + fmtTime(ex) + "</b>" : "<b>Date à confirmer</b>") + (e.type ? " · " + esc(e.type) : "") +
+    ((e.consignes || []).length ? '<ul class="flash-kp" style="margin-top:8px">' + e.consignes.slice(0, 5).map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "") + "</div>" +
+    (dates.length ? '<section class="card flash-ch"><h2 class="h-card">Les dates (' + dates.length + ')</h2><dl class="flash-dates">' + dates.map((d) => "<dt>" + esc(d.date) + "</dt><dd>" + inline(d.evt) + "</dd>").join("") + "</dl></section>" : "") +
+    chap + '<p class="small muted no-print" style="margin:18px 0">Tu bloques sur un point ? Ouvre le chapitre (titre cliquable) et refais son rappel de mémoire.</p>';
+  return { html, bind: () => { const b = $("#fl-print"); if (b) b.onclick = () => window.print(); } };
+}
+
+return { epreuveView, dicteeView, flashView };
+})();
+
 // ---- src/domain/planner.js
-const __m33 = (() => {
+const __m40 = (() => {
 const { addDays, dayKey, daysBetween, examDate, fmtTime, parseDay, startOfDay } = __m3;
 const { chapStats, MASTERED_THRESHOLD } = __m13;
 // Planning automatique, « plan d'attaque ».
@@ -4227,7 +5358,7 @@ return { DAILY_MIN, QUIZ_MIN, RECALL_MIN, CARDS_MIN, buildPlan };
 })();
 
 // ---- src/ui/components/timer.js
-const __m34 = (() => {
+const __m41 = (() => {
 const { pad } = __m3;
 const { ic } = __m7;
 const { app } = __m6;
@@ -4293,17 +5424,17 @@ return { renderTimer };
 })();
 
 // ---- src/ui/views/home.js
-const __m35 = (() => {
+const __m42 = (() => {
 const { cap, daysBetween, dayKey, examDate, fmt, fmtLong, fmtTime, startOfDay } = __m3;
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { lastWeek, streak } = __m4;
 const { gameProfile } = __m24;
-const { buildPlan } = __m33;
+const { buildPlan } = __m40;
 const { overall, subjectProgress } = __m13;
 const { dueCards, orderDue } = __m12;
 const { app } = __m6;
-const { renderTimer } = __m34;
+const { renderTimer } = __m41;
 const { banner, bar, heroColors, ring, sortByExam, statTile, taskRow, tile } = __m10;
 // Tableau de bord.
 
@@ -4415,7 +5546,7 @@ return { homeView };
 })();
 
 // ---- src/ui/views/methode.js
-const __m36 = (() => {
+const __m43 = (() => {
 const { cap, daysBetween, examDate, fmt, fmtTime, startOfDay, addDays } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -4512,9 +5643,9 @@ function methodeView() {
     '<div class="card"><h2 class="h-card" style="margin-bottom:12px">Les pièges à éviter</h2><ul class="methode-list">' + PIEGES.map((p) => "<li>" + esc(p) + "</li>").join("") + "</ul></div>" +
     '<div class="card"><h2 class="h-card" style="margin-bottom:12px">Les 2 derniers jours avant un examen</h2><ul class="methode-list">' +
     "<li><b>J-2 :</b> toutes les fiches de la matière, mélangées ; puis les <a href=\"#revision\">points faibles</a>.</li>" +
-    "<li><b>J-1 :</b> examen blanc en conditions réelles (sans le cours, chronométré), puis relis seulement ce que tu as raté. Pas de nouveau chapitre.</li>" +
+    "<li><b>J-1 :</b> examen blanc au format réel (page de la matière › Examen blanc : chronométré, noté sur 20), puis relis seulement ce que tu as raté. Pas de nouveau chapitre. Pour l'Expression écrite : une <a href=\"#dictee\">dictée</a> au format examen.</li>" +
     "<li><b>La veille au soir :</b> couche-toi tôt. Prépare carte d'étudiant, stylos, salle et heure (page <a href=\"#examens\">Examens</a>). Pas de montre connectée (voir les règles du jour J plus bas).</li>" +
-    "<li><b>Le jour J :</b> lis toutes les questions d'abord, commence par ce que tu sais, garde 5 minutes pour te relire.</li>" +
+    "<li><b>Une heure avant :</b> la fiche « Dernière heure » de la matière (moyens mnémotechniques, points clés, définitions, dates).</li><li><b>Le jour J :</b> lis toutes les questions d'abord, commence par ce que tu sais, garde 5 minutes pour te relire.</li>" +
     "</ul></div></section>" +
     '<section class="section card" id="jour-j"><h2 class="h-sec" style="margin-bottom:6px">' + ic("check", 20) + " Le jour J à l'IHECS : ce que dit le règlement</h2>" +
     '<p class="small muted" style="margin:0 0 12px">Résumé du règlement officiel des examens de l\'IHECS. La forme de chaque examen (questions ouvertes, QCM, oral, travail) est fixée dans la fiche de l\'unité : vérifie-la sur l\'intranet.</p>' +
@@ -4527,7 +5658,7 @@ return { methodeView };
 })();
 
 // ---- src/content/exports.js
-const __m37 = (() => {
+const __m44 = (() => {
 
 // Généré à partir du dossier exports/ (fiches PDF publiées avec le site). Ne pas modifier à la main.
 const EXPORTS = [
@@ -4741,10 +5872,10 @@ return { EXPORTS };
 })();
 
 // ---- src/ui/views/downloads.js
-const __m38 = (() => {
+const __m45 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
-const { EXPORTS } = __m37;
+const { EXPORTS } = __m44;
 const { $$, toast } = __m9;
 const { app } = __m6;
 const { sortByExam } = __m10;
@@ -4810,13 +5941,13 @@ return { SITE_URL, pdfHref, downloadsView, share };
 })();
 
 // ---- src/ui/views/defi.js
-const __m39 = (() => {
+const __m46 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m26;
 const { defiPoints } = __m24;
 const { recordAnswer } = __m29;
-const { SITE_URL, share } = __m38;
+const { SITE_URL, share } = __m45;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m9;
 const { sortByExam } = __m10;
@@ -4968,89 +6099,14 @@ function confetti() {
 return { setDefiPick, defiView, confetti };
 })();
 
-// ---- src/domain/timeline.js
-const __m40 = (() => {
-
-// Frise chronologique : extrait les tableaux « Date | Événement » des résumés de cours
-// et calcule une clé de tri (année, mois, jour). Pur : aucun accès au DOM.
-
-const MONTHS = ["janvier", "fevrier", "mars", "avril", "mai", "juin", "juillet", "aout", "septembre", "octobre", "novembre", "decembre"];
-const norm = (s) => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
-
-/** Clé de tri d'une date en français (« 14 juillet 1789 », « Janvier 1789 », « 1804-1814 »). null si aucune année. */
-function dateKey(s) {
-  const t = norm(s);
-  const y = t.match(/(?:^|[^\d])(-?\d{3,4})(?!\d)/);
-  if (!y) return null;
-  const year = parseInt(y[1], 10);
-  const before = t.slice(0, y.index + (y[0].length - y[1].length));
-  let month = 0, day = 0;
-  MONTHS.forEach((mo, i) => { if (new RegExp("\\b" + mo + "\\b").test(before)) month = i + 1; });
-  const d = before.match(/(?:^|\s)(1er|\d{1,2})\s+[a-z]/);
-  if (d && month) day = d[1] === "1er" ? 1 : parseInt(d[1], 10);
-  return year * 10000 + month * 100 + day;
-}
-
-const yearOf = (key) => Math.floor(key / 10000);
-
-/** Toutes les dates des tableaux « Date | Événement », triées. */
-function extractDates(content, filter) {
-  const out = [], seen = new Set();
-  for (const m of (content && content.matieres) || []) {
-    if (filter && m.id !== filter) continue;
-    for (const c of m.chapitres || []) {
-      const lines = String(c.resume || "").split("\n");
-      let inTable = false;
-      for (const raw of lines) {
-        const l = raw.trim();
-        if (!l.startsWith("|")) { inTable = false; continue; }
-        const cells = l.replace(/^\||\|$/g, "").split("|").map((x) => x.trim());
-        if (cells.length < 2) continue;
-        if (norm(cells[0]) === "date" && /^evenement/.test(norm(cells[1]))) { inTable = true; continue; }
-        if (!inTable || /^-+$/.test(cells[0].replace(/[:\s]/g, ""))) continue;
-        const date = cells[0].replace(/\*+/g, ""), evt = cells[1].replace(/\*+/g, "").replace(/\s+/g, " ").trim();
-        const key = dateKey(date);
-        const id = date + "|" + evt;
-        if (key == null || !evt || seen.has(id)) continue;
-        seen.add(id);
-        out.push({ m, c, date, evt, key });
-      }
-    }
-  }
-  return out.sort((a, b) => a.key - b.key);
-}
-
-/** Tire n éléments aux clés toutes différentes (ordre aléatoire) ; keyOf permet d'exiger des années différentes. */
-function pickDistinct(items, n, rnd = Math.random, keyOf = (x) => x.key) {
-  const pool = items.slice();
-  for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
-  const out = [], keys = new Set();
-  for (const x of pool) { const k = keyOf(x); if (keys.has(k)) continue; keys.add(k); out.push(x); if (out.length === n) break; }
-  return out;
-}
-
-/** Trois dates proches (dans le temps, mais d'une autre année) pour servir de mauvaises réponses. */
-function nearbyDates(items, target, n = 3) {
-  const others = items.filter((x) => yearOf(x.key) !== yearOf(target.key));
-  const uniq = [];
-  for (const x of others.sort((a, b) => Math.abs(a.key - target.key) - Math.abs(b.key - target.key))) {
-    if (!uniq.some((u) => u.date === x.date)) uniq.push(x);
-    if (uniq.length === n) break;
-  }
-  return uniq.map((x) => x.date);
-}
-
-return { dateKey, yearOf, extractDates, pickDistinct, nearbyDates };
-})();
-
 // ---- src/ui/views/frise.js
-const __m41 = (() => {
+const __m47 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
-const { extractDates, nearbyDates, pickDistinct, yearOf } = __m40;
+const { extractDates, nearbyDates, pickDistinct, yearOf } = __m38;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m9;
-const { confetti } = __m39;
+const { confetti } = __m46;
 // Frise des dates : apprendre les dates des tableaux « Date | Événement » du cours.
 // Trois modes : remettre dans l'ordre, retrouver la date, réviser la frise (dates cachées).
 // Seuls les records sont enregistrés (plan["frise|ordre"], plan["frise|date"]).
@@ -5191,7 +6247,7 @@ return { friseView };
 })();
 
 // ---- src/domain/games.js
-const __m42 = (() => {
+const __m48 = (() => {
 
 // Jeux construits uniquement avec les définitions du cours : « Associer » et « Vrai ou faux ».
 // Une affirmation fausse associe un terme à la définition d'un AUTRE terme de la même matière :
@@ -5283,7 +6339,7 @@ return { definitionsOf, pickPairs, makeTrueFalse, suggest };
 })();
 
 // ---- src/domain/ics.js
-const __m43 = (() => {
+const __m49 = (() => {
 const { dayKey } = __m3;
 // Export du planning vers un agenda (fichier .ics, RFC 5545). Fonctions pures.
 // Une séance de révision par jour (heure choisie, durée = somme des tâches) et un
@@ -5365,12 +6421,12 @@ return { icsEscape, icsFold, buildIcs, icsFileName };
 })();
 
 // ---- src/ui/views/study.js
-const __m44 = (() => {
+const __m50 = (() => {
 const { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
-const { buildIcs, icsFileName } = __m43;
-const { buildPlan } = __m33;
+const { buildIcs, icsFileName } = __m49;
+const { buildPlan } = __m40;
 const { subjectProgress } = __m13;
 const { allCards, dueCards, orderDue, weakCards } = __m12;
 const { app } = __m6;
@@ -5430,7 +6486,7 @@ function revisionView() {
 function examsView() {
   const t0 = app.today();
   const list = app.M.filter(examDate).sort((a, b) => examDate(a) - examDate(b));
-  const html = '<header class="page-head"><div><div class="eyebrow">' + esc(app.content.session ? app.content.session.nom : "") + '</div><h1 class="h-large">Examens</h1><p class="lead">Dates, formats, pondérations et consignes de chaque examen.</p></div></header>' + banner() +
+  const html = '<header class="page-head"><div><div class="eyebrow">' + esc(app.content.session ? app.content.session.nom : "") + '</div><h1 class="h-large">Examens</h1><p class="lead">Dates, formats et consignes de chaque examen. Pour chaque matière : un examen blanc au format réel et une fiche dernière heure.</p></div></header>' + banner() +
     (list.length ? "" : '<div class="card empty"><p>Aucune date d\'examen enregistrée pour l\'instant.</p></div>') +
     '<div class="timeline">' + list.map((m) => {
       const ex = examDate(m), n = daysBetween(t0, ex), p = subjectProgress(app.state, m), e = m.examen;
@@ -5439,10 +6495,19 @@ function examsView() {
         '<div style="min-width:0"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">' + dot(m) + '<a class="h-card" style="color:var(--fg)" href="#m-' + m.id + '">' + esc(m.nom) + "</a></div>" +
         '<div class="meta-row"><span>' + ic("exam") + esc(e.type || "") + "</span><span>" + ic("clock") + esc(e.duree || "") + "</span><span>" + ic("pin") + esc(e.lieu || "") + "</span></div>" +
         '<div class="small muted" style="margin-top:6px">Pondération : ' + esc(e.poids || "à préciser") + "</div>" +
+        trainLinks(m) +
         ((e.consignes || []).length ? "<details><summary>Consignes (" + e.consignes.length + ")</summary><ul>" + e.consignes.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></details>" : "") + "</div>" +
         '<div class="er-right">' + chip + '<div style="width:140px;max-width:100%">' + bar(p, m.couleur) + '</div><span class="small muted tnum">Préparé à ' + Math.round(p * 100) + " %</span></div></div>";
     }).join("") + "</div>" + undatedExams();
   return { html };
+}
+
+// Entraînement au format de l'examen : examen blanc, dictée (Expression écrite), fiche dernière heure.
+function trainLinks(m) {
+  const hasQ = (m.chapitres || []).some((c) => (c.quiz || []).length || (c.questionsExamen || []).length);
+  return '<div class="train-links">' + (hasQ ? '<a class="btn btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 14) + "Examen blanc</a>" : "") +
+    (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-sm" href="#dictee">' + ic("pen", 14) + "Dictée</a>" : "") +
+    '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 14) + "Dernière heure</a></div>";
 }
 
 // Matières dont l'examen est décrit mais pas encore daté : affichées à part,
@@ -5458,6 +6523,7 @@ function undatedExams() {
       '<div style="min-width:0"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">' + dot(m) + '<a class="h-card" style="color:var(--fg)" href="#m-' + m.id + '">' + esc(m.nom) + "</a></div>" +
       (meta ? '<div class="meta-row">' + meta + "</div>" : "") +
       (e.poids ? '<div class="small muted" style="margin-top:6px">Pondération : ' + esc(e.poids) + "</div>" : "") +
+      trainLinks(m) +
       ((e.consignes || []).length ? "<details><summary>Consignes (" + e.consignes.length + ")</summary><ul>" + e.consignes.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></details>" : "") + "</div>" +
       '<div class="er-right"><span class="pill pill-neutral">Date à confirmer</span><div style="width:140px;max-width:100%">' + bar(p, m.couleur) + '</div><span class="small muted tnum">Préparé à ' + Math.round(p * 100) + " %</span></div></div>";
   }).join("") + "</div>";
@@ -5502,20 +6568,20 @@ return { setRevMode, revisionView, examsView, planningView };
 })();
 
 // ---- src/ui/views/jeux.js
-const __m45 = (() => {
+const __m51 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m26;
 const { examDate, startOfDay } = __m3;
 const { errorItems } = __m29;
-const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m42;
+const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m48;
 const { dueCards } = __m12;
-const { extractDates } = __m40;
+const { extractDates } = __m38;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m9;
 const { sortByExam } = __m10;
-const { confetti, setDefiPick } = __m39;
-const { setRevMode } = __m44;
+const { confetti, setDefiPick } = __m46;
+const { setRevMode } = __m50;
 // Salle de jeux : tous les jeux de révision au même endroit, plus « Associer » et « Vrai ou faux »
 // (construits avec les définitions du cours) et « Surprends-moi ».
 // Records : plan["assoc|<matière>"] (secondes, plus bas = mieux), plan["vf|<matière>"] (bonnes réponses).
@@ -5558,6 +6624,7 @@ function jeuxView() {
     card("g-assoc", "people", "Associer", PAIRS + " termes ↔ " + PAIRS + " définitions, chrono", rec("assoc") ? "Record " + rec("assoc") + " s" : "", 'href="#associer"') +
     card("g-vf", "check", "Vrai ou faux", VF_N + " définitions : vraies ou échangées ?", rec("vf") ? "Record " + rec("vf") + "/" + VF_N : "", 'href="#vrai-faux"') +
     (nDates ? card("g-frise", "clock", "Frise des dates", nDates + " dates à remettre dans l'ordre", "", 'href="#frise"') : "") +
+    (app.M.some((m) => m.examen && /dictée/i.test(m.examen.type || "")) ? card("g-dictee", "pen", "Dictée", "Le site dicte, puis corrige avec le barème du cours", app.state.plan.dictee ? "Dernière : " + app.state.plan.dictee.last + " faute(s)" : "", 'href="#dictee"') : "") +
     card("g-err", "target", "Carnet d'erreurs", errorItems(app.content, app.state.plan).length + " question(s) ratée(s) à retravailler", "", 'href="#revision" data-err') +
     card("g-cloze", "eye", "Texte à trous", "Les points clés d'un chapitre, mots cachés", "", 'href="' + clozeHref() + '"') +
     "</div>";
@@ -5705,7 +6772,7 @@ return { jeuxView };
 })();
 
 // ---- src/ui/views/settings.js
-const __m46 = (() => {
+const __m52 = (() => {
 const { dayKey, fmtTime } = __m3;
 const { esc } = __m0;
 const { blankState, decodeBackup, encodeBackup, validateBackup } = __m5;
@@ -5946,7 +7013,7 @@ return { settingsView };
 })();
 
 // ---- src/ui/views/import.js
-const __m47 = (() => {
+const __m53 = (() => {
 const { esc } = __m0;
 const { ic, ICON_NAMES } = __m7;
 const { LIMITS, mergePacks, planImport, validatePack } = __m19;
@@ -6063,7 +7130,7 @@ return { importView };
 })();
 
 // ---- src/ui/views/subjects.js
-const __m48 = (() => {
+const __m54 = (() => {
 const { cap, daysBetween, examDate, fmtLong, fmtTime } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -6076,9 +7143,9 @@ const { readStructure, saveStructure } = __m21;
 const { LOCAL_MANIFEST, readLocal, saveLocal } = __m23;
 const { fileAt } = __m2;
 const { banner, bar, ring, statusPill, tile } = __m10;
-const { EXPORTS } = __m37;
-const { pdfHref } = __m38;
-const { extractDates } = __m40;
+const { EXPORTS } = __m44;
+const { pdfHref } = __m45;
+const { extractDates } = __m38;
 // Liste des matières et page d'une matière.
 
 
@@ -6140,7 +7207,7 @@ function subjectView(m) {
   const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + "<span>" + esc(m.nom) + "</span></nav>" +
     '<header class="subject-hero">' + tile(m, true) + '<div class="info"><h1 class="h-large">' + esc(m.nom) + '</h1><div class="meta-row">' + (m.prof ? "<span>" + ic("people") + esc(m.prof) + "</span>" : "") + (m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : "") + (m.quadrimestre ? "<span>" + ic("calendar") + esc(m.quadrimestre) + "</span>" : "") + "</div></div>" +
     ring(p, 96, 10, m.couleur, '<div style="font-size:22px;font-weight:700">' + Math.round(p * 100) + "%</div>") + "</header>" +
-    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#blanc-' + m.id + '">' + ic("exam", 16) + "Examen blanc · " + nQuiz + " questions</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
+    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
     '<div class="grid" style="min-width:0">' + examCard + pdfCard + '<div class="card"><h2 class="h-card">Documents du cours</h2>' + files + "</div></div></div>";
   return { html, bind: () => { bindDocuments(m); bindEdit(m); } };
 }
@@ -6208,7 +7275,7 @@ return { subjectsView, subjectView };
 })();
 
 // ---- src/main.js
-const __m49 = (() => {
+const __m55 = (() => {
 const { esc } = __m0;
 const { parseRoute } = __m1;
 const { permission } = __m2;
@@ -6218,18 +7285,20 @@ const { $, $$ } = __m9;
 const { renderShell } = __m25;
 const { ic } = __m7;
 const { activateCopy, activateDemo, activateReal, hasBuiltin, openLocal, activeWorkspacePref, storedRoot, switchToDemo } = __m23;
-const { chapterView, mockExamView } = __m32;
-const { homeView } = __m35;
-const { methodeView } = __m36;
-const { defiView } = __m39;
-const { friseView } = __m41;
-const { jeuxView } = __m45;
-const { downloadsView } = __m38;
-const { settingsView } = __m46;
-const { importView } = __m47;
-const { examsView, planningView, revisionView } = __m44;
-const { subjectsView, subjectView } = __m48;
+const { chapterView, mockExamView } = __m34;
+const { dicteeView, epreuveView, flashView } = __m39;
+const { homeView } = __m42;
+const { methodeView } = __m43;
+const { defiView } = __m46;
+const { friseView } = __m47;
+const { jeuxView } = __m51;
+const { downloadsView } = __m45;
+const { settingsView } = __m52;
+const { importView } = __m53;
+const { examsView, planningView, revisionView } = __m50;
+const { subjectsView, subjectView } = __m54;
 // Point d'entrée : charge l'espace de travail, l'état, puis gère la navigation.
+
 
 
 
@@ -6296,6 +7365,9 @@ function viewFor(r) {
     case "subject": return r.m ? subjectView(r.m) : notFoundView("m-…");
     case "chapter": return r.c ? chapterView(r.m, r.c, r.t) : notFoundView("chapitre");
     case "blanc": return r.m ? mockExamView(r.m) : notFoundView("examen blanc");
+    case "epreuve": return r.m ? epreuveView(r.m) : notFoundView("examen blanc");
+    case "flash": return r.m ? flashView(r.m) : notFoundView("fiche dernière heure");
+    case "dictee": return dicteeView();
     case "revision": return revisionView();
     case "exams": return examsView();
     case "planning": return planningView();
