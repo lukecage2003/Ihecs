@@ -88,7 +88,7 @@ export function methodeView() {
     '<div class="card"><h2 class="h-card" style="margin-bottom:12px">Les pièges à éviter</h2><ul class="methode-list">' + PIEGES.map((p) => "<li>" + esc(p) + "</li>").join("") + "</ul></div>" +
     '<div class="card"><h2 class="h-card" style="margin-bottom:12px">Les 2 derniers jours avant un examen</h2><ul class="methode-list">' +
     "<li><b>J-2 :</b> toutes les fiches de la matière, mélangées ; puis les <a href=\"#revision\">points faibles</a>.</li>" +
-    "<li><b>J-1 :</b> examen blanc au format réel (page de la matière › Examen blanc : chronométré, noté sur 20), puis relis seulement ce que tu as raté. Pas de nouveau chapitre. Pour l'Expression écrite : une <a href=\"#dictee\">dictée</a> au format examen.</li>" +
+    "<li><b>J-1 :</b> examen blanc au format réel (page de la matière › Examen blanc : chronométré, noté sur 20), puis relis seulement ce que tu as raté. Pas de nouveau chapitre. Pour l'Expression écrite : une <a href=\"#dictee\">dictée</a> au format examen et un <a href=\"#recit-ecri\">récit de BD</a> ; pour le Code : une <a href=\"#analyse-code\">analyse d'image</a> en 40 minutes.</li>" +
     "<li><b>La veille au soir :</b> couche-toi tôt. Prépare carte d'étudiant, stylos, salle et heure (page <a href=\"#examens\">Examens</a>). Pas de montre connectée (voir les règles du jour J plus bas).</li>" +
     "<li><b>Une heure avant :</b> la fiche « Dernière heure » de la matière (moyens mnémotechniques, points clés, définitions, dates).</li><li><b>Le jour J :</b> lis toutes les questions d'abord, commence par ce que tu sais, garde 5 minutes pour te relire.</li>" +
     "</ul></div></section>" +

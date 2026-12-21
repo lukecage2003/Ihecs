@@ -42,7 +42,7 @@ function startScreen(slot, m) {
   const notes = [];
   if (f.dictee) notes.push('<div class="banner" style="margin:0 0 14px">' + ic("pen", 18) + '<div><b>Ton examen de janvier est une dictée et un récit de BD.</b> Entraîne-toi d\'abord avec la <a href="#dictee">dictée</a>. L\'examen blanc ci-dessous porte sur la théorie du cours.</div></div>');
   if (f.unspecified) notes.push('<p class="small muted">Le format de cet examen n\'est pas précisé dans tes documents : cet examen blanc mélange QCM et questions ouvertes.</p>');
-  if (f.image) notes.push('<p class="small muted">L\'analyse d\'image (16 points, environ 40 minutes) n\'est pas simulée ici : entraîne-toi avec la croix d\'analyse et le correctif Nescafé des chapitres Image 5 et Image 6.</p>');
+  if (f.image) notes.push('<p class="small muted">L\'analyse d\'image (16 points, environ 40 minutes) n\'est pas dans cet examen blanc : fais-la dans l\'<a href="#analyse-' + m.id + '">atelier Analyse d\'image</a>.</p>');
   if (!mock.parts.length) { slot.innerHTML = '<div class="card empty"><p>Pas encore assez de questions dans cette matière pour un examen blanc.</p></div>'; return; }
   slot.innerHTML = notes.filter((n) => n.startsWith("<div")).join("") + '<div class="card"><h2 class="h-card">Ton examen blanc</h2><ul class="methode-list" style="margin:10px 0">' + lines + "</ul>" +
     '<p style="margin:6px 0"><b>Temps : ' + fmtMin(Math.round(mock.seconds / 60)) + "</b>" + (mock.realMinutes ? ' <span class="muted">· durée de l\'examen : ' + fmtMin(mock.realMinutes) + "</span>" : "") + "</p>" +

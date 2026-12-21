@@ -11,6 +11,7 @@ import { app } from "../app.js";
 import { mountFlashcards } from "../components/flashcards.js";
 import { mountQuiz } from "../components/quiz.js";
 import { errorItems } from "../../domain/errors.js";
+import { analyseChapter, recitChapter } from "./ateliers.js";
 import { $, $$, shuffle, toast } from "../dom.js";
 import { banner, bar, dot, ring, taskRow } from "../widgets.js";
 
@@ -70,6 +71,8 @@ function trainLinks(m) {
   const hasQ = (m.chapitres || []).some((c) => (c.quiz || []).length || (c.questionsExamen || []).length);
   return '<div class="train-links">' + (hasQ ? '<a class="btn btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 14) + "Examen blanc</a>" : "") +
     (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-sm" href="#dictee">' + ic("pen", 14) + "Dictée</a>" : "") +
+    (recitChapter(m) ? '<a class="btn btn-sm" href="#recit-' + m.id + '">' + ic("pen", 14) + "Récit de BD</a>" : "") +
+    (analyseChapter(m) ? '<a class="btn btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 14) + "Analyse d'image</a>" : "") +
     '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 14) + "Dernière heure</a></div>";
 }
 

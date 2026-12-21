@@ -1,5 +1,19 @@
 # Journal des modifications
 
+## 0.23.0 — Ateliers d'analyse d'image et de récit de BD
+
+### Ajouté
+- **Atelier Analyse d'image** (`#analyse-code`, sur la page Code et la page Examens), pour l'analyse de l'écrit de Code (16 points, environ 40 minutes).
+  - Tu choisis une publicité ou une affiche (photo ou capture d'écran) ; l'image reste sur ton appareil.
+  - Un chrono de 40 minutes et une zone de rédaction par axe de la croix d'analyse du cours : information, description /3, perception /3, significations /10, conclusion.
+  - À la fin : auto-évaluation axe par axe (cases pré-cochées quand tes mots traitent la question), une note estimée sur 16, le vocabulaire du cours que tu as utilisé, puis le corrigé Nescafé du cours pour comparer.
+- **Atelier Récit de BD** (`#recit-ecri`), pour la partie /30 de l'épreuve du 7 janvier.
+  - Les consignes du cours, et une image de planche si tu veux (elle reste sur l'appareil).
+  - Ton schéma en 6 étapes, avec l'exemple du cours en aide.
+  - Pendant l'écriture : compteur de phrases (exactement 6), mots de liaison repérés et alerte en cas de dialogue.
+  - À la fin : vérifications automatiques, les critères fond/forme du cours à cocher et le modèle de texte du cours.
+- La grille, les étapes, les critères et le corrigé sont lus directement dans le texte du cours.
+
 ## 0.22.0 — S'entraîner au vrai examen
 
 ### Ajouté

@@ -11,6 +11,7 @@ import { ic } from "./core/icons.js";
 import { activateCopy, activateDemo, activateReal, hasBuiltin, openLocal, activeWorkspacePref, storedRoot, switchToDemo } from "./ui/workspace.js";
 import { chapterView, mockExamView } from "./ui/views/chapter.js";
 import { dicteeView, epreuveView, flashView } from "./ui/views/epreuve.js";
+import { analyseView, recitView } from "./ui/views/ateliers.js";
 import { homeView } from "./ui/views/home.js";
 import { methodeView } from "./ui/views/methode.js";
 import { defiView } from "./ui/views/defi.js";
@@ -69,6 +70,8 @@ function viewFor(r) {
     case "epreuve": return r.m ? epreuveView(r.m) : notFoundView("examen blanc");
     case "flash": return r.m ? flashView(r.m) : notFoundView("fiche dernière heure");
     case "dictee": return dicteeView();
+    case "analyse": return r.m ? analyseView(r.m) : notFoundView("analyse d'image");
+    case "recit": return r.m ? recitView(r.m) : notFoundView("récit de BD");
     case "revision": return revisionView();
     case "exams": return examsView();
     case "planning": return planningView();

@@ -915,3 +915,11 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
   .card { border: 1px solid #ddd; }
   .astuce { box-shadow: none; border: 1px solid #eee; }
 }
+
+/* ---------- Ateliers : analyse d'image, récit de BD ---------- */
+.atl-pic { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.atl-pic img { display: block; width: 100%; max-height: 70vh; object-fit: contain; border-radius: 12px; margin-top: 6px; background: var(--surface-2); }
+.atl-live { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.atl-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.atl-model { margin: 8px 0 0; padding: 12px 16px; border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 8px; line-height: 1.6; }
+@media print { .atl-pic label, #an-timer, #an-done, #rc-done { display: none !important; } }

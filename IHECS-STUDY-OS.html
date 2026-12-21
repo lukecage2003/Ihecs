@@ -9,7 +9,7 @@
 <meta name="description" content="Tableau de bord de révision : résumés, fiches, quiz, examens et planning.">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-P3A3flyoFOxyZfgLhzEfo2dAfMlb2gd5dq7nRhLwm1U='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-85qT4fF+QdTT1c4fRp++fxukVHdJ/t4SHO7YTZWR2k0='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
 /* Révisions — interface inspirée d'Apple
@@ -930,6 +930,14 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
   .astuce { box-shadow: none; border: 1px solid #eee; }
 }
 
+/* ---------- Ateliers : analyse d'image, récit de BD ---------- */
+.atl-pic { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.atl-pic img { display: block; width: 100%; max-height: 70vh; object-fit: contain; border-radius: 12px; margin-top: 6px; background: var(--surface-2); }
+.atl-live { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.atl-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.atl-model { margin: 8px 0 0; padding: 12px 16px; border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 8px; line-height: 1.6; }
+@media print { .atl-pic label, #an-timer, #an-done, #rc-done { display: none !important; } }
+
 </style>
 </head>
 <body>
@@ -974,7 +982,7 @@ const __m1 = (() => {
 
 // Analyse du hash en route. Pur.
 // Routes : #accueil #matieres #revision #examens #planning #methode #jeux #associer #vrai-faux #defi #frise #telecharger #parametres #importer #dictee
-//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>
+//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>  #analyse-<matiere>  #recit-<matiere>
 
 const CHAPTER_TABS = ["resume", "essentiel", "fiches", "quiz", "examen"];
 const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", jeux: "jeux", associer: "jeux", "vrai-faux": "jeux", defi: "defi", frise: "frise", telecharger: "downloads", dictee: "dictee", parametres: "settings", matieres: "subjects", importer: "import" };
@@ -989,7 +997,7 @@ function parseRoute(hash, content) {
     return { name: "chapter", m, c: m && (m.chapitres || []).find((x) => x.id === mm[2]), t: mm[3], nav: "#m-" + mm[1], tab: "#matieres" };
   }
   if ((mm = h.match(/^blanc-([a-z0-9]+)$/i))) return { name: "blanc", m: M.find((x) => x.id === mm[1]), nav: "#m-" + mm[1], tab: "#matieres" };
-  if ((mm = h.match(/^(epreuve|flash)-([a-z0-9]+)$/i))) return { name: mm[1].toLowerCase(), m: M.find((x) => x.id === mm[2]), nav: "#m-" + mm[2], tab: "#matieres" };
+  if ((mm = h.match(/^(epreuve|flash|analyse|recit)-([a-z0-9]+)$/i))) return { name: mm[1].toLowerCase(), m: M.find((x) => x.id === mm[2]), nav: "#m-" + mm[2], tab: "#matieres" };
   const GROUP = { dictee: "#jeux", defi: "#jeux", frise: "#jeux", associer: "#jeux", "vrai-faux": "#jeux" };
   if (SIMPLE[h]) return { name: SIMPLE[h], nav: GROUP[h] || "#" + h, tab: GROUP[h] || "#" + h };
   return { name: "unknown", id: h };
@@ -5005,7 +5013,7 @@ function startScreen(slot, m) {
   const notes = [];
   if (f.dictee) notes.push('<div class="banner" style="margin:0 0 14px">' + ic("pen", 18) + '<div><b>Ton examen de janvier est une dictée et un récit de BD.</b> Entraîne-toi d\'abord avec la <a href="#dictee">dictée</a>. L\'examen blanc ci-dessous porte sur la théorie du cours.</div></div>');
   if (f.unspecified) notes.push('<p class="small muted">Le format de cet examen n\'est pas précisé dans tes documents : cet examen blanc mélange QCM et questions ouvertes.</p>');
-  if (f.image) notes.push('<p class="small muted">L\'analyse d\'image (16 points, environ 40 minutes) n\'est pas simulée ici : entraîne-toi avec la croix d\'analyse et le correctif Nescafé des chapitres Image 5 et Image 6.</p>');
+  if (f.image) notes.push('<p class="small muted">L\'analyse d\'image (16 points, environ 40 minutes) n\'est pas dans cet examen blanc : fais-la dans l\'<a href="#analyse-' + m.id + '">atelier Analyse d\'image</a>.</p>');
   if (!mock.parts.length) { slot.innerHTML = '<div class="card empty"><p>Pas encore assez de questions dans cette matière pour un examen blanc.</p></div>'; return; }
   slot.innerHTML = notes.filter((n) => n.startsWith("<div")).join("") + '<div class="card"><h2 class="h-card">Ton examen blanc</h2><ul class="methode-list" style="margin:10px 0">' + lines + "</ul>" +
     '<p style="margin:6px 0"><b>Temps : ' + fmtMin(Math.round(mock.seconds / 60)) + "</b>" + (mock.realMinutes ? ' <span class="muted">· durée de l\'examen : ' + fmtMin(mock.realMinutes) + "</span>" : "") + "</p>" +
@@ -5249,8 +5257,264 @@ function flashView(m) {
 return { epreuveView, dicteeView, flashView };
 })();
 
-// ---- src/domain/planner.js
+// ---- src/domain/ateliers.js
 const __m40 = (() => {
+
+// Ateliers d'écriture : analyse d'image (Code) et récit de BD (Expression écrite).
+// La grille, les étapes et les critères sont lus dans le texte du cours. Pur.
+
+// Découpe aux virgules qui ne sont pas entre parenthèses.
+const splitTop = (s) => { const out = []; let depth = 0, cur = ""; for (const ch of String(s || "")) { if (ch === "(") depth++; if (ch === ")") depth = Math.max(0, depth - 1); if (ch === "," && !depth) { out.push(cur); cur = ""; } else cur += ch; } out.push(cur); return out.map((x) => x.trim()).filter(Boolean); };
+const clean = (s) => String(s || "").replace(/\*\*|==/g, "").replace(/\s+/g, " ").trim();
+
+/** Premier chapitre d'une matière dont le titre ou le résumé correspond. */
+function findChapter(m, re) {
+  return ((m && m.chapitres) || []).find((c) => re.test(c.titre || "") || re.test(c.resume || "")) || null;
+}
+
+/** Lignes du premier tableau qui suit un titre (## …) correspondant à `heading`. */
+function tableAfter(resume, heading) {
+  const lines = String(resume || "").split("\n");
+  let i = lines.findIndex((l) => /^#{1,4}\s/.test(l) && heading.test(l));
+  if (i < 0) return [];
+  const rows = [];
+  for (i++; i < lines.length; i++) {
+    const l = lines[i].trim();
+    if (/^#{1,4}\s/.test(l)) break;
+    if (!l.startsWith("|")) { if (rows.length) break; continue; }
+    const cells = l.replace(/^\||\|$/g, "").split("|").map(clean);
+    if (cells.every((c) => /^:?-+:?$/.test(c))) continue;
+    rows.push(cells);
+  }
+  return rows.slice(1); // sans la ligne d'en-tête
+}
+
+/** Section d'un résumé (de son titre au titre suivant de même niveau). */
+function section(resume, heading) {
+  const lines = String(resume || "").split("\n");
+  const i = lines.findIndex((l) => /^##\s/.test(l) && heading.test(l));
+  if (i < 0) return "";
+  const out = [];
+  for (let j = i + 1; j < lines.length && !/^##\s/.test(lines[j]); j++) out.push(lines[j]);
+  return out.join("\n").trim();
+}
+
+// Points de l'analyse d'image d'après la simulation d'examen du cours :
+// description/dénotation /3, perception /3, significations /10 (information et conclusion : sans points propres).
+const AXIS_POINTS = [[/description|dénot/i, 3], [/perception/i, 3], [/signification/i, 10]];
+
+/** Grille d'analyse (croix d'analyse) : axes, questions et points. */
+function analysisGrid(chapter) {
+  return tableAfter(chapter && chapter.resume, /croix d'analyse/i).map(([axe, q]) => {
+    const name = axe.replace(/^\d+\.\s*/, "");
+    const pts = (AXIS_POINTS.find(([re]) => re.test(name)) || [null, 0])[1];
+    return { name, questions: String(q || "").split(/\s*:\s*/).flatMap(splitTop), points: pts };
+  });
+}
+
+/** Étapes du schéma de récit (tableau « La préparation » du cours). */
+function storySteps(chapter) {
+  return tableAfter(chapter && chapter.resume, /préparation|schéma/i).map(([step, ex]) => ({ name: step.replace(/^\d+\.\s*/, ""), example: ex || "" }));
+}
+
+/** Critères de notation (« Fond : a, b… », « Forme : … ») d'une section du cours. */
+function criteria(chapter, heading = /comment c'est noté/i) {
+  const out = [];
+  for (const l of section(chapter && chapter.resume, heading).split("\n")) {
+    const m = clean(l.replace(/^-\s*/, "")).match(/^(Fond|Forme)\s*:\s*(.+)$/i);
+    if (!m) continue;
+    for (const c of splitTop(m[2].replace(/\.$/, ""))) out.push({ group: m[1], text: c });
+  }
+  return out;
+}
+
+/** Phrases d'un texte (terminées par . ! ? ou …). */
+function sentences(text) {
+  return String(text || "").replace(/\s+/g, " ").split(/(?<=[.!?…])\s+/).map((s) => s.trim()).filter((s) => /[A-Za-zÀ-ÿ]/.test(s));
+}
+
+// Repérage indicatif des mots de liaison (outil d'aide, pas une liste du cours).
+const LINKS = ["alors", "ensuite", "puis", "soudain", "tout à coup", "aussitôt", "mais", "cependant", "pourtant", "toutefois", "donc", "ainsi", "finalement", "enfin", "d'abord", "maintenant", "pendant que", "tandis que", "car", "en effet", "c'est pourquoi", "par conséquent", "au même moment", "dès lors", "lorsque", "quand"];
+function connectors(text) {
+  const t = " " + String(text || "").toLowerCase().replace(/[’]/g, "'").replace(/[^a-zà-ÿ' ]+/g, " ") + " ";
+  return LINKS.filter((w) => t.includes(" " + w + " "));
+}
+
+/** Dialogue (guillemets ou tirets de dialogue) : interdit dans le récit de BD. */
+const hasDialogue = (text) => /[«»"“”]|(^|\n)\s*[–—-]\s/.test(String(text || ""));
+
+return { findChapter, tableAfter, section, analysisGrid, storySteps, criteria, sentences, connectors, hasDialogue };
+})();
+
+// ---- src/ui/views/ateliers.js
+const __m41 = (() => {
+const { esc, safeColor } = __m0;
+const { ic } = __m7;
+const { inline, md } = __m26;
+const { analysisGrid, connectors, criteria, findChapter, hasDialogue, section, sentences, storySteps } = __m40;
+const { keywords, normalize } = __m31;
+const { app } = __m6;
+const { $, $$, toast } = __m9;
+const { ring } = __m10;
+// Ateliers d'écriture : analyse d'image (#analyse-<matière>) et récit de BD (#recit-<matière>).
+// La grille, les étapes, les consignes et le corrigé viennent du texte du cours.
+// L'image choisie reste sur l'appareil (adresse locale blob:), rien n'est envoyé.
+
+
+
+
+
+
+
+
+
+
+const crumbs = (m, label) => '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + '<a href="#m-' + m.id + '">' + esc(m.nom) + "</a>" + ic("chev", 12) + "<span>" + label + "</span></nav>";
+const head = (m, title, lead) => crumbs(m, title) + '<header class="page-head"><div><div class="eyebrow" style="color:' + safeColor(m.couleur) + '">' + esc(m.nom) + '</div><h1 class="h-large">' + title + '</h1><p class="lead">' + lead + "</p></div></header>";
+const mmss = (s) => Math.floor(Math.max(0, s) / 60) + ":" + String(Math.max(0, s) % 60).padStart(2, "0");
+
+const analyseChapter = (m) => findChapter(m, /croix d'analyse/i);
+const recitChapter = (m) => findChapter(m, /récit de BD/i);
+
+// Image locale : affichée seulement sur cet appareil.
+const pickerHtml = (id, hint) => '<div class="atl-pic"><label class="btn btn-plain" for="' + id + '">' + ic("camera", 16) + 'Choisir une image</label><input id="' + id + '" type="file" accept="image/*" hidden><span class="small muted">' + hint + '</span><img id="' + id + '-img" alt="Image choisie" hidden></div>';
+function bindPicker(id) {
+  const input = $("#" + id), img = $("#" + id + "-img");
+  if (!input) return;
+  let url = null;
+  input.onchange = () => {
+    const f = input.files && input.files[0];
+    if (!f) return;
+    if (url) URL.revokeObjectURL(url);
+    url = URL.createObjectURL(f);
+    img.src = url; img.hidden = false;
+  };
+  window.addEventListener("hashchange", () => { if (url) URL.revokeObjectURL(url); }, { once: true });
+}
+
+/* ====================== Analyse d'image ====================== */
+
+function analyseView(m) {
+  const c = analyseChapter(m), grid = analysisGrid(c);
+  if (!c || !grid.length) return { html: head(m, "Analyse d'image", "") + '<div class="card empty"><p>Pas de grille d\'analyse dans ce cours.</p></div>' };
+  const total = grid.reduce((s, a) => s + a.points, 0);
+  const html = head(m, "Analyse d'image", "Entraîne-toi à l'analyse de l'examen (" + total + " points, environ 40 minutes) avec la croix d'analyse du cours : d'abord ce qui est présent, puis ce qui est perçu, et seulement ensuite le sens. Demande-toi toujours « pourquoi ? ».") +
+    '<div class="card">' + pickerHtml("an-file", "Une publicité ou une affiche : photo prise avec ton téléphone ou capture d'écran. L'image reste sur ton appareil.") +
+    '<div class="confirm" style="margin-top:12px"><button class="btn btn-plain btn-sm" id="an-timer" type="button">' + ic("timer", 14) + 'Lancer le chrono (40 min)</button><span class="tnum ep-clock" id="an-clock" hidden></span></div></div>' +
+    grid.map((a, i) => '<div class="card ep-q"><label class="ep-legend" for="an-' + i + '"><span class="qe-num">' + (i + 1) + "</span>" + esc(a.name) + (a.points ? ' <span class="small muted">/ ' + a.points + "</span>" : "") + "</label>" +
+      '<details class="small muted" style="margin-bottom:8px"><summary>Les questions de la grille</summary>' + esc(a.questions.join(" · ")) + "</details>" +
+      '<textarea class="recall-text" id="an-' + i + '" rows="' + (a.points >= 10 ? 8 : 4) + '" placeholder="Rédige ici…"></textarea></div>').join("") +
+    '<div class="confirm" style="margin:16px 0"><button class="btn" id="an-done" type="button">' + ic("check", 16) + "J'ai fini : corriger</button></div><div id=\"an-result\"></div>";
+  const bind = () => {
+    bindPicker("an-file");
+    let timer = null, left = 2400;
+    $("#an-timer").onclick = () => {
+      if (timer) return;
+      const el = $("#an-clock"); el.hidden = false; el.textContent = mmss(left);
+      timer = setInterval(() => {
+        if (!document.body.contains(el)) { clearInterval(timer); return; }
+        left--; el.textContent = mmss(left); el.classList.toggle("low", left <= 300);
+        if (left <= 0) { clearInterval(timer); toast("Les 40 minutes sont écoulées"); }
+      }, 1000);
+    };
+    $("#an-done").onclick = () => { if (timer) clearInterval(timer); analyseResult(m, c, grid); };
+  };
+  return { html, bind };
+}
+
+function analyseResult(m, c, grid) {
+  const texts = grid.map((_, i) => $("#an-" + i).value);
+  const all = normalize(texts.join(" "));
+  // Vocabulaire du cours (définitions des chapitres d'image) retrouvé dans l'analyse.
+  const vocab = [...new Map((m.chapitres || []).filter((x) => /image/i.test(x.titre)).flatMap((x) => x.definitions || []).map((d) => [normalize(d.terme).trim(), d.terme])).entries()]
+    .filter(([k]) => k.length >= 4);
+  const used = vocab.filter(([k]) => all.includes(k)).map(([, t]) => t);
+  const rows = grid.map((a, i) => {
+    const have = new Set(keywords(texts[i]));
+    return '<div class="card"><h3 class="h-card">' + esc(a.name) + (a.points ? ' <span class="small muted" data-anpts="' + i + '"></span>' : "") + '</h3><p class="small muted" style="margin:4px 0 8px">Coche ce que ton analyse traite vraiment (cases pré-cochées quand tes mots le mentionnent).</p><div class="recall-list">' +
+      a.questions.map((q, j) => '<label class="recall-item"><input type="checkbox" data-an="' + i + '" data-j="' + j + '"' + (keywords(q).some((k) => have.has(k)) ? " checked" : "") + "><span>" + esc(q) + "</span></label>").join("") + "</div></div>";
+  }).join("");
+  const corrige = section(findChapter(m, /corrigé de l'analyse/i) && findChapter(m, /corrigé de l'analyse/i).resume, /corrigé de l'analyse/i);
+  const out = $("#an-result");
+  out.innerHTML = '<div class="card result" id="an-score"></div>' + rows +
+    '<div class="card"><h3 class="h-card">Vocabulaire du cours</h3><p class="small muted">Termes des chapitres d\'image que tu as utilisés (' + used.length + ") : chaque terme exact rapporte. Souligne-les sur ta copie.</p>" +
+    '<p class="atl-chips">' + (used.length ? used.map((t) => '<span class="pill pill-good">' + esc(t) + "</span>").join(" ") : '<span class="muted">Aucun terme du cours repéré : nomme précisément les figures, les lois et les variables.</span>') + "</p></div>" +
+    (corrige ? '<div class="card"><h3 class="h-card">Le corrigé du cours (Nescafé Spécial Filtre)</h3><p class="small muted">Compare la forme de ton analyse à celle du correctif.</p><div class="prose">' + md(corrige).html + "</div></div>" : "") +
+    '<div class="confirm" style="margin:16px 0"><button class="btn btn-ghost" id="an-again" type="button">' + ic("reset", 16) + 'Nouvelle analyse</button><a class="btn btn-ghost" href="#c-' + m.id + "-" + c.id + '-resume">Relire la croix d\'analyse</a></div>';
+  const max = grid.reduce((s, a) => s + a.points, 0);
+  const update = () => {
+    let got = 0;
+    grid.forEach((a, i) => {
+      const bx = $$('[data-an="' + i + '"]', out), r = bx.length ? bx.filter((b) => b.checked).length / bx.length : 0, p = Math.round(a.points * r * 2) / 2;
+      got += p;
+      const el = $('[data-anpts="' + i + '"]', out); if (el) el.textContent = String(p).replace(".", ",") + " / " + a.points;
+    });
+    $("#an-score", out).innerHTML = ring(got / max, 120, 12, got / max >= 0.6 ? "var(--good)" : "var(--warn)", '<div style="font-size:26px;font-weight:700">' + String(got).replace(".", ",") + '</div><div class="small muted">/ ' + max + "</div>") +
+      '<p class="muted" style="margin:0">Estimation d\'après la grille : le professeur juge surtout l\'<b>argumentation</b> (le « pourquoi ») et la précision du vocabulaire.</p>';
+    return got;
+  };
+  $$("[data-an]", out).forEach((b) => (b.onchange = update));
+  const got = update();
+  const prev = app.state.plan.analyse || { n: 0 };
+  app.state.plan.analyse = { n: (prev.n || 0) + 1, last: got, at: new Date().toISOString() };
+  app.log(3);
+  $("#an-again", out).onclick = () => app.render();
+  out.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+/* ====================== Récit de BD ====================== */
+
+function recitView(m) {
+  const c = recitChapter(m), steps = storySteps(c);
+  if (!c) return { html: head(m, "Récit de BD", "") + '<div class="card empty"><p>Pas de consignes de récit de BD dans ce cours.</p></div>' };
+  const consignes = section(c.resume, /les consignes/i);
+  const html = head(m, "Récit de BD en 6 phrases", "Comme à l'examen : raconte une planche de BD en un texte continu d'exactement 6 phrases. Le site compte tes phrases et repère les mots de liaison pendant que tu écris.") +
+    (consignes ? '<div class="card"><h2 class="h-card">Les consignes du cours</h2><div class="prose">' + md(consignes).html + "</div></div>" : "") +
+    '<div class="card">' + pickerHtml("rc-file", "Une planche de BD (par exemple Calvin & Hobbes) : photo ou capture d'écran. Elle reste sur ton appareil.") + "</div>" +
+    (steps.length ? '<div class="card"><h2 class="h-card">1. Ton schéma en ' + steps.length + ' étapes</h2><p class="small muted">Une idée par étape, en quelques mots (comme dans l\'exemple du cours).</p>' +
+      steps.map((s, i) => '<div class="form-row" style="display:block"><label for="rc-s' + i + '"><b>' + (i + 1) + ". " + esc(s.name) + '</b></label><input class="input" style="width:100%;box-sizing:border-box;margin-top:6px" id="rc-s' + i + '" placeholder="Ex. du cours : ' + esc(s.example) + '"></div>').join("") + "</div>" : "") +
+    '<div class="card"><h2 class="h-card">2. Ton récit</h2><textarea class="recall-text" id="rc-text" rows="9" placeholder="Rédige ton texte en 6 phrases…"></textarea><div class="atl-live" id="rc-live" role="status"></div></div>' +
+    '<div class="confirm" style="margin:16px 0"><button class="btn" id="rc-done" type="button">' + ic("check", 16) + "J'ai fini : vérifier</button></div><div id=\"rc-result\"></div>";
+  const bind = () => {
+    bindPicker("rc-file");
+    const live = () => {
+      const t = $("#rc-text").value, n = sentences(t).length, cx = connectors(t), dlg = hasDialogue(t);
+      $("#rc-live").innerHTML = '<span class="pill ' + (n === 6 ? "pill-good" : n > 6 ? "pill-bad" : "pill-neutral") + '">' + n + " / 6 phrases</span>" +
+        ' <span class="pill ' + (cx.length >= 3 ? "pill-good" : "pill-neutral") + '">' + cx.length + " mot" + (cx.length > 1 ? "s" : "") + " de liaison" + (cx.length ? " : " + esc(cx.join(", ")) : "") + "</span>" +
+        (dlg ? ' <span class="pill pill-bad">Dialogue repéré : raconte sans dialogues</span>' : "");
+    };
+    $("#rc-text").oninput = live; live();
+    $("#rc-done").onclick = () => recitResult(m, c);
+  };
+  return { html, bind };
+}
+
+function recitResult(m, c) {
+  const t = $("#rc-text").value, sents = sentences(t), cx = connectors(t), dlg = hasDialogue(t);
+  const crit = criteria(c);
+  const model = (String(c.resume).split("\n").find((l) => l.startsWith("> ")) || "").slice(2);
+  const checks = [[sents.length === 6, "Exactement 6 phrases (" + sents.length + ")"], [!dlg, "Pas de dialogue"], [cx.length >= 3, "Des mots de liaison pour articuler (" + cx.length + " repérés)"]];
+  const out = $("#rc-result");
+  out.innerHTML = '<div class="card"><h3 class="h-card">Vérifications automatiques</h3><ul class="methode-list">' + checks.map(([ok, x]) => '<li style="color:' + (ok ? "var(--good)" : "var(--bad)") + '">' + (ok ? "✓ " : "✗ ") + esc(x) + "</li>").join("") + "</ul>" +
+    (sents.length ? '<ol class="flash-kp">' + sents.map((s) => "<li>" + esc(s) + "</li>").join("") + "</ol>" : "") + "</div>" +
+    (crit.length ? '<div class="card"><h3 class="h-card">Les critères du cours</h3><p class="small muted">Relis ton texte et coche honnêtement chaque critère respecté. À l\'examen : sur 30, −2 par faute.</p><div class="recall-list">' +
+      crit.map((x, i) => '<label class="recall-item"><input type="checkbox" data-rc="' + i + '"><span><b>' + esc(x.group) + "</b> : " + esc(x.text) + "</span></label>").join("") + '</div><div class="small" id="rc-score" style="margin-top:10px"></div></div>' : "") +
+    (model ? '<div class="card"><h3 class="h-card">Le modèle du cours</h3><blockquote class="atl-model">' + inline(model) + "</blockquote></div>" : "") +
+    '<div class="confirm" style="margin:16px 0"><button class="btn btn-ghost" id="rc-again" type="button">' + ic("reset", 16) + 'Nouveau récit</button><a class="btn btn-ghost" href="#dictee">Dictée</a></div>';
+  const score = () => { const bx = $$("[data-rc]", out), n = bx.filter((b) => b.checked).length, el = $("#rc-score", out); if (el) el.innerHTML = "<b>" + n + " / " + bx.length + "</b> critères respectés"; };
+  $$("[data-rc]", out).forEach((b) => (b.onchange = score)); score();
+  const prev = app.state.plan.recit || { n: 0 };
+  app.state.plan.recit = { n: (prev.n || 0) + 1, last: sents.length, at: new Date().toISOString() };
+  app.log(2);
+  $("#rc-again", out).onclick = () => app.render();
+  out.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+return { analyseChapter, recitChapter, analyseView, recitView };
+})();
+
+// ---- src/domain/planner.js
+const __m42 = (() => {
 const { addDays, dayKey, daysBetween, examDate, fmtTime, parseDay, startOfDay } = __m3;
 const { chapStats, MASTERED_THRESHOLD } = __m13;
 // Planning automatique, « plan d'attaque ».
@@ -5358,7 +5622,7 @@ return { DAILY_MIN, QUIZ_MIN, RECALL_MIN, CARDS_MIN, buildPlan };
 })();
 
 // ---- src/ui/components/timer.js
-const __m41 = (() => {
+const __m43 = (() => {
 const { pad } = __m3;
 const { ic } = __m7;
 const { app } = __m6;
@@ -5424,17 +5688,17 @@ return { renderTimer };
 })();
 
 // ---- src/ui/views/home.js
-const __m42 = (() => {
+const __m44 = (() => {
 const { cap, daysBetween, dayKey, examDate, fmt, fmtLong, fmtTime, startOfDay } = __m3;
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { lastWeek, streak } = __m4;
 const { gameProfile } = __m24;
-const { buildPlan } = __m40;
+const { buildPlan } = __m42;
 const { overall, subjectProgress } = __m13;
 const { dueCards, orderDue } = __m12;
 const { app } = __m6;
-const { renderTimer } = __m41;
+const { renderTimer } = __m43;
 const { banner, bar, heroColors, ring, sortByExam, statTile, taskRow, tile } = __m10;
 // Tableau de bord.
 
@@ -5546,7 +5810,7 @@ return { homeView };
 })();
 
 // ---- src/ui/views/methode.js
-const __m43 = (() => {
+const __m45 = (() => {
 const { cap, daysBetween, examDate, fmt, fmtTime, startOfDay, addDays } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -5643,7 +5907,7 @@ function methodeView() {
     '<div class="card"><h2 class="h-card" style="margin-bottom:12px">Les pièges à éviter</h2><ul class="methode-list">' + PIEGES.map((p) => "<li>" + esc(p) + "</li>").join("") + "</ul></div>" +
     '<div class="card"><h2 class="h-card" style="margin-bottom:12px">Les 2 derniers jours avant un examen</h2><ul class="methode-list">' +
     "<li><b>J-2 :</b> toutes les fiches de la matière, mélangées ; puis les <a href=\"#revision\">points faibles</a>.</li>" +
-    "<li><b>J-1 :</b> examen blanc au format réel (page de la matière › Examen blanc : chronométré, noté sur 20), puis relis seulement ce que tu as raté. Pas de nouveau chapitre. Pour l'Expression écrite : une <a href=\"#dictee\">dictée</a> au format examen.</li>" +
+    "<li><b>J-1 :</b> examen blanc au format réel (page de la matière › Examen blanc : chronométré, noté sur 20), puis relis seulement ce que tu as raté. Pas de nouveau chapitre. Pour l'Expression écrite : une <a href=\"#dictee\">dictée</a> au format examen et un <a href=\"#recit-ecri\">récit de BD</a> ; pour le Code : une <a href=\"#analyse-code\">analyse d'image</a> en 40 minutes.</li>" +
     "<li><b>La veille au soir :</b> couche-toi tôt. Prépare carte d'étudiant, stylos, salle et heure (page <a href=\"#examens\">Examens</a>). Pas de montre connectée (voir les règles du jour J plus bas).</li>" +
     "<li><b>Une heure avant :</b> la fiche « Dernière heure » de la matière (moyens mnémotechniques, points clés, définitions, dates).</li><li><b>Le jour J :</b> lis toutes les questions d'abord, commence par ce que tu sais, garde 5 minutes pour te relire.</li>" +
     "</ul></div></section>" +
@@ -5658,7 +5922,7 @@ return { methodeView };
 })();
 
 // ---- src/content/exports.js
-const __m44 = (() => {
+const __m46 = (() => {
 
 // Généré à partir du dossier exports/ (fiches PDF publiées avec le site). Ne pas modifier à la main.
 const EXPORTS = [
@@ -5872,10 +6136,10 @@ return { EXPORTS };
 })();
 
 // ---- src/ui/views/downloads.js
-const __m45 = (() => {
+const __m47 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
-const { EXPORTS } = __m44;
+const { EXPORTS } = __m46;
 const { $$, toast } = __m9;
 const { app } = __m6;
 const { sortByExam } = __m10;
@@ -5941,13 +6205,13 @@ return { SITE_URL, pdfHref, downloadsView, share };
 })();
 
 // ---- src/ui/views/defi.js
-const __m46 = (() => {
+const __m48 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m26;
 const { defiPoints } = __m24;
 const { recordAnswer } = __m29;
-const { SITE_URL, share } = __m45;
+const { SITE_URL, share } = __m47;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m9;
 const { sortByExam } = __m10;
@@ -6100,13 +6364,13 @@ return { setDefiPick, defiView, confetti };
 })();
 
 // ---- src/ui/views/frise.js
-const __m47 = (() => {
+const __m49 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { extractDates, nearbyDates, pickDistinct, yearOf } = __m38;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m9;
-const { confetti } = __m46;
+const { confetti } = __m48;
 // Frise des dates : apprendre les dates des tableaux « Date | Événement » du cours.
 // Trois modes : remettre dans l'ordre, retrouver la date, réviser la frise (dates cachées).
 // Seuls les records sont enregistrés (plan["frise|ordre"], plan["frise|date"]).
@@ -6247,7 +6511,7 @@ return { friseView };
 })();
 
 // ---- src/domain/games.js
-const __m48 = (() => {
+const __m50 = (() => {
 
 // Jeux construits uniquement avec les définitions du cours : « Associer » et « Vrai ou faux ».
 // Une affirmation fausse associe un terme à la définition d'un AUTRE terme de la même matière :
@@ -6339,7 +6603,7 @@ return { definitionsOf, pickPairs, makeTrueFalse, suggest };
 })();
 
 // ---- src/domain/ics.js
-const __m49 = (() => {
+const __m51 = (() => {
 const { dayKey } = __m3;
 // Export du planning vers un agenda (fichier .ics, RFC 5545). Fonctions pures.
 // Une séance de révision par jour (heure choisie, durée = somme des tâches) et un
@@ -6421,21 +6685,23 @@ return { icsEscape, icsFold, buildIcs, icsFileName };
 })();
 
 // ---- src/ui/views/study.js
-const __m50 = (() => {
+const __m52 = (() => {
 const { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
-const { buildIcs, icsFileName } = __m49;
-const { buildPlan } = __m40;
+const { buildIcs, icsFileName } = __m51;
+const { buildPlan } = __m42;
 const { subjectProgress } = __m13;
 const { allCards, dueCards, orderDue, weakCards } = __m12;
 const { app } = __m6;
 const { mountFlashcards } = __m27;
 const { mountQuiz } = __m30;
 const { errorItems } = __m29;
+const { analyseChapter, recitChapter } = __m41;
 const { $, $$, shuffle, toast } = __m9;
 const { banner, bar, dot, ring, taskRow } = __m10;
 // Révision du jour, examens, planning.
+
 
 
 
@@ -6507,6 +6773,8 @@ function trainLinks(m) {
   const hasQ = (m.chapitres || []).some((c) => (c.quiz || []).length || (c.questionsExamen || []).length);
   return '<div class="train-links">' + (hasQ ? '<a class="btn btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 14) + "Examen blanc</a>" : "") +
     (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-sm" href="#dictee">' + ic("pen", 14) + "Dictée</a>" : "") +
+    (recitChapter(m) ? '<a class="btn btn-sm" href="#recit-' + m.id + '">' + ic("pen", 14) + "Récit de BD</a>" : "") +
+    (analyseChapter(m) ? '<a class="btn btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 14) + "Analyse d'image</a>" : "") +
     '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 14) + "Dernière heure</a></div>";
 }
 
@@ -6568,20 +6836,20 @@ return { setRevMode, revisionView, examsView, planningView };
 })();
 
 // ---- src/ui/views/jeux.js
-const __m51 = (() => {
+const __m53 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m26;
 const { examDate, startOfDay } = __m3;
 const { errorItems } = __m29;
-const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m48;
+const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m50;
 const { dueCards } = __m12;
 const { extractDates } = __m38;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m9;
 const { sortByExam } = __m10;
-const { confetti, setDefiPick } = __m46;
-const { setRevMode } = __m50;
+const { confetti, setDefiPick } = __m48;
+const { setRevMode } = __m52;
 // Salle de jeux : tous les jeux de révision au même endroit, plus « Associer » et « Vrai ou faux »
 // (construits avec les définitions du cours) et « Surprends-moi ».
 // Records : plan["assoc|<matière>"] (secondes, plus bas = mieux), plan["vf|<matière>"] (bonnes réponses).
@@ -6772,7 +7040,7 @@ return { jeuxView };
 })();
 
 // ---- src/ui/views/settings.js
-const __m52 = (() => {
+const __m54 = (() => {
 const { dayKey, fmtTime } = __m3;
 const { esc } = __m0;
 const { blankState, decodeBackup, encodeBackup, validateBackup } = __m5;
@@ -7013,7 +7281,7 @@ return { settingsView };
 })();
 
 // ---- src/ui/views/import.js
-const __m53 = (() => {
+const __m55 = (() => {
 const { esc } = __m0;
 const { ic, ICON_NAMES } = __m7;
 const { LIMITS, mergePacks, planImport, validatePack } = __m19;
@@ -7130,7 +7398,7 @@ return { importView };
 })();
 
 // ---- src/ui/views/subjects.js
-const __m54 = (() => {
+const __m56 = (() => {
 const { cap, daysBetween, examDate, fmtLong, fmtTime } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -7143,10 +7411,12 @@ const { readStructure, saveStructure } = __m21;
 const { LOCAL_MANIFEST, readLocal, saveLocal } = __m23;
 const { fileAt } = __m2;
 const { banner, bar, ring, statusPill, tile } = __m10;
-const { EXPORTS } = __m44;
-const { pdfHref } = __m45;
+const { EXPORTS } = __m46;
+const { pdfHref } = __m47;
+const { analyseChapter, recitChapter } = __m41;
 const { extractDates } = __m38;
 // Liste des matières et page d'une matière.
+
 
 
 
@@ -7207,7 +7477,7 @@ function subjectView(m) {
   const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + "<span>" + esc(m.nom) + "</span></nav>" +
     '<header class="subject-hero">' + tile(m, true) + '<div class="info"><h1 class="h-large">' + esc(m.nom) + '</h1><div class="meta-row">' + (m.prof ? "<span>" + ic("people") + esc(m.prof) + "</span>" : "") + (m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : "") + (m.quadrimestre ? "<span>" + ic("calendar") + esc(m.quadrimestre) + "</span>" : "") + "</div></div>" +
     ring(p, 96, 10, m.couleur, '<div style="font-size:22px;font-weight:700">' + Math.round(p * 100) + "%</div>") + "</header>" +
-    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
+    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + (recitChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#recit-' + m.id + '">' + ic("pen", 16) + "Récit de BD</a>" : "") + (analyseChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 16) + "Analyse d'image</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
     '<div class="grid" style="min-width:0">' + examCard + pdfCard + '<div class="card"><h2 class="h-card">Documents du cours</h2>' + files + "</div></div></div>";
   return { html, bind: () => { bindDocuments(m); bindEdit(m); } };
 }
@@ -7275,7 +7545,7 @@ return { subjectsView, subjectView };
 })();
 
 // ---- src/main.js
-const __m55 = (() => {
+const __m57 = (() => {
 const { esc } = __m0;
 const { parseRoute } = __m1;
 const { permission } = __m2;
@@ -7287,17 +7557,19 @@ const { ic } = __m7;
 const { activateCopy, activateDemo, activateReal, hasBuiltin, openLocal, activeWorkspacePref, storedRoot, switchToDemo } = __m23;
 const { chapterView, mockExamView } = __m34;
 const { dicteeView, epreuveView, flashView } = __m39;
-const { homeView } = __m42;
-const { methodeView } = __m43;
-const { defiView } = __m46;
-const { friseView } = __m47;
-const { jeuxView } = __m51;
-const { downloadsView } = __m45;
-const { settingsView } = __m52;
-const { importView } = __m53;
-const { examsView, planningView, revisionView } = __m50;
-const { subjectsView, subjectView } = __m54;
+const { analyseView, recitView } = __m41;
+const { homeView } = __m44;
+const { methodeView } = __m45;
+const { defiView } = __m48;
+const { friseView } = __m49;
+const { jeuxView } = __m53;
+const { downloadsView } = __m47;
+const { settingsView } = __m54;
+const { importView } = __m55;
+const { examsView, planningView, revisionView } = __m52;
+const { subjectsView, subjectView } = __m56;
 // Point d'entrée : charge l'espace de travail, l'état, puis gère la navigation.
+
 
 
 
@@ -7368,6 +7640,8 @@ function viewFor(r) {
     case "epreuve": return r.m ? epreuveView(r.m) : notFoundView("examen blanc");
     case "flash": return r.m ? flashView(r.m) : notFoundView("fiche dernière heure");
     case "dictee": return dicteeView();
+    case "analyse": return r.m ? analyseView(r.m) : notFoundView("analyse d'image");
+    case "recit": return r.m ? recitView(r.m) : notFoundView("récit de BD");
     case "revision": return revisionView();
     case "exams": return examsView();
     case "planning": return planningView();
