@@ -20,3 +20,14 @@ test("cours intégrés : chaque fichier est valide et l'ensemble s'importe sans 
 test("cours intégrés : aucune adresse e-mail publiée", () => {
   for (const f of files) assert.ok(!/[\w.+-]+@[\w-]+\.[a-z]{2,}/i.test(JSON.stringify(f.pack)), f.name);
 });
+
+// Les infos d'organisation (crédits, barème, échéances, dépôt sur Learn, seuils de dispense)
+// vont dans la carte « Examen » de la matière, jamais dans les fiches, quiz ou questions d'examen.
+test("cours intégrés : pas d'infos d'organisation à réviser", () => {
+  const ADMIN = /\bECTS\b|combien de crédits|Learn\b|date limite|déposer|barème|dispense\b|dispensatoire|pondération|seuil de (réussite|dispense)|quand a lieu l'examen|parties de l'examen|BD d'examen/i;
+  for (const f of files) for (const s of f.pack.subjects) for (const c of s.chapitres) {
+    assert.ok(!/organisation|consignes et échéances|L'épreuve de janvier/i.test(c.titre), s.id + " " + c.id + " : " + c.titre);
+    for (const x of [...(c.fiches || []), ...(c.quiz || []), ...(c.questionsExamen || [])])
+      assert.ok(!ADMIN.test(x.q + " " + (x.r || "") + " " + (x.choix || []).join(" ")), x.id + " : " + x.q);
+  }
+});

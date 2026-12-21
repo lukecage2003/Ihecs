@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "ECOP1126 — Économie politique",
- "createdAt": "2026-11-16T02:09:53.122Z",
+ "createdAt": "2026-12-21T18:00:00.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir des slides d'économie politique (Coralie Muylaert, chapitres 0 à 9) et des lectures obligatoires déposés dans le dossier Drive IHECS STUDY OS. Les slides indiquent l'année 2025-2026, Q2."
@@ -294,11 +294,6 @@
        "id": "card:ecop:c1:020",
        "q": "Classe : pomme, autoroute à péage, climat, armée.",
        "r": "Pomme : bien privé ; autoroute à péage : bien club ; climat : bien commun ; armée : bien public."
-      },
-      {
-       "id": "card:ecop:c1:021",
-       "q": "Quelles sont les trois parties de l'examen écrit ?",
-       "r": "Un QCM, des questions à réponses très courtes (quelques mots) et des questions ouvertes ; durée 1 h 30."
       }
      ],
      "quiz": [

@@ -1,5 +1,14 @@
 # Journal des modifications
 
+## 0.21.1 — Infos d'examen séparées de la matière
+
+### Modifié
+- Les infos d'organisation ne sont plus révisées comme de la matière. Les chapitres « L'UE Code & langages médiatiques : organisation, évaluation, réussite », « La Fabrique d'images : exercices, consignes et échéances », « Code, image et son… : plan et matière » et « L'épreuve de janvier : dictée + récit de BD » sont retirés des chapitres, avec leurs fiches, quiz et questions. Les fiches isolées du même genre (forme et barème de l'écrit d'image, parties de l'examen d'économie, origine des BD d'examen) aussi.
+- Ces infos sont rangées dans la carte **Examen** de la matière (forme de l'écrit d'image et barème, critères du récit de BD, report des points de la dispense, méthode « identifier ses faiblesses », BD tirées de Calvin & Hobbes).
+- La vraie matière de ces chapitres est gardée : « on n'est pas contents » passe dans « Les fautes courantes », « reprise anaphorique » et « connecteur logique » dans « Le récit de BD ».
+- PDF de Code, Expression écrite et Économie régénérés.
+- Un test empêche désormais ce genre d'infos de revenir dans les fiches et les quiz.
+
 ## 0.21.0 — Anglais et Néerlandais retirés, règles du jour J
 
 ### Retiré

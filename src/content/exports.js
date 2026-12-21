@@ -10,7 +10,7 @@ export const EXPORTS = [
   "titre": "Fiche de synthèse",
   "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
   "pages": 4,
-  "ko": 313
+  "ko": 292
  },
  {
   "file": "Cours-complet-code-image-son.pdf",
@@ -21,8 +21,8 @@ export const EXPORTS = [
   "kind": "complet",
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 66,
-  "ko": 1037
+  "pages": 55,
+  "ko": 934
  },
  {
   "file": "Revision-code-image-son.pdf",
@@ -33,8 +33,8 @@ export const EXPORTS = [
   "kind": "revision",
   "titre": "Pages de révision",
   "desc": "Révision ciblée pour l'examen.",
-  "pages": 49,
-  "ko": 970
+  "pages": 43,
+  "ko": 862
  },
  {
   "file": "Fiche-synthese-critique-des-sources.pdf",
@@ -70,7 +70,7 @@ export const EXPORTS = [
   "titre": "Fiche de synthèse",
   "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
   "pages": 3,
-  "ko": 244
+  "ko": 220
  },
  {
   "file": "Cours-complet-expression-ecrite.pdf",
@@ -81,8 +81,8 @@ export const EXPORTS = [
   "kind": "complet",
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 46,
-  "ko": 870
+  "pages": 41,
+  "ko": 810
  },
  {
   "file": "Fiche-synthese-histoire.pdf",
@@ -202,6 +202,6 @@ export const EXPORTS = [
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
   "pages": 52,
-  "ko": 867
+  "ko": 855
  }
 ];
