@@ -9,6 +9,8 @@ import { subjectProgress } from "../../domain/progress.js";
 import { allCards, dueCards, orderDue, weakCards } from "../../domain/srs.js";
 import { app } from "../app.js";
 import { mountFlashcards } from "../components/flashcards.js";
+import { mountQuiz } from "../components/quiz.js";
+import { errorItems } from "../../domain/errors.js";
 import { $, $$, shuffle, toast } from "../dom.js";
 import { banner, bar, dot, ring, taskRow } from "../widgets.js";
 
@@ -17,13 +19,15 @@ let revMode = "jour"; // "jour" : fiches dues · "faibles" : fiches vues mais en
 
 export function revisionView() {
   const t0 = app.today(), cartes = app.state.cartes;
-  const count = (f) => (revMode === "faibles" ? weakCards(app.content, cartes, f) : dueCards(app.content, cartes, t0, f)).length;
+  const count = (f) => revMode === "erreurs" ? errorItems(app.content, app.state.plan, f).length : (revMode === "faibles" ? weakCards(app.content, cartes, f) : dueCards(app.content, cartes, t0, f)).length;
   const btn = (id, label) => '<button type="button" aria-pressed="' + (revFilter === id) + '" class="' + (revFilter === id ? "on" : "") + '" data-filter="' + id + '">' + label + "</button>";
   const mbtn = (id, label) => '<button type="button" aria-pressed="' + (revMode === id) + '" class="' + (revMode === id ? "on" : "") + '" data-mode="' + id + '">' + label + "</button>";
-  const modes = '<div class="seg" role="group" aria-label="Type de révision" style="margin-bottom:12px">' + mbtn("jour", "À réviser aujourd'hui · " + dueCards(app.content, cartes, t0).length) + mbtn("faibles", "Points faibles · " + weakCards(app.content, cartes).length) + "</div>";
+  const modes = '<div class="seg" role="group" aria-label="Type de révision" style="margin-bottom:12px">' + mbtn("jour", "À réviser aujourd'hui · " + dueCards(app.content, cartes, t0).length) + mbtn("faibles", "Points faibles · " + weakCards(app.content, cartes).length) + mbtn("erreurs", "Mes erreurs · " + errorItems(app.content, app.state.plan).length) + "</div>";
   const chips = '<div class="seg" role="group" aria-label="Filtrer par matière" style="margin-bottom:22px">' + btn("", "Toutes · " + count("")) +
     app.M.filter((m) => (m.chapitres || []).length).map((m) => btn(m.id, esc(m.nom.split(" ")[0]) + " · " + count(m.id))).join("") + "</div>";
-  const lead = revMode === "faibles"
+  const lead = revMode === "erreurs"
+    ? "Ton carnet d'erreurs : chaque question ratée dans un quiz, un examen blanc ou le Défi éclair arrive ici, les plus ratées d'abord. Réponds juste et elle sort du carnet. C'est là que tu gagnes le plus de points."
+    : revMode === "faibles"
     ? "Les fiches que tu as notées « À revoir » ou « Difficile » et pas encore consolidées, les plus fragiles d'abord. Tu peux les revoir maintenant, même si elles ne sont pas encore dues."
     : (() => { const o = orderDue(dueCards(app.content, cartes, t0, revFilter), cartes, app.state.lu, t0); return "Les fiches reviennent au bon moment : plus tu les connais, plus elles s'espacent (1, 2, 4, 8, 16 puis 32 jours). Ordre de travail : <b>" + o.revoir + " à revoir</b> d'abord, puis <b>" + o.nouvelles + " nouvelles</b> (celles des chapitres déjà lus, puis celles de l'examen le plus proche). Pas besoin de tout faire en un jour : arrête-toi quand tu sens que tu ne retiens plus."; })();
   const html = '<header class="page-head"><div><div class="eyebrow">Répétition espacée</div><h1 class="h-large">Révision du jour</h1><p class="lead">' + lead + "</p></div></header>" +
@@ -31,7 +35,11 @@ export function revisionView() {
   const bind = () => {
     $$("[data-filter]").forEach((b) => (b.onclick = () => { revFilter = b.dataset.filter; app.render(); }));
     $$("[data-mode]").forEach((b) => (b.onclick = () => { revMode = b.dataset.mode; app.render(); }));
-    if (revMode === "faibles") mountFlashcards($("#fc-slot"), weakCards(app.content, app.state.cartes, revFilter), { emptyText: "Aucun point faible pour l'instant : les fiches notées « À revoir » ou « Difficile » apparaîtront ici." });
+    if (revMode === "erreurs") {
+      const errs = errorItems(app.content, app.state.plan, revFilter).map((e) => Object.assign({ _m: e.m.nom + " · " + e.c.titre }, e.q));
+      if (!errs.length) $("#fc-slot").innerHTML = '<div class="card empty"><div class="icon-tile" style="background:var(--good-soft);color:var(--good)">' + ic("check") + '</div><p>Aucune erreur dans ton carnet' + (revFilter ? " pour cette matière" : "") + '. Fais un quiz ou un <a href="#defi">Défi éclair</a> : les questions ratées apparaîtront ici.</p></div>';
+      else mountQuiz($("#fc-slot"), errs, null, { report: true });
+    } else if (revMode === "faibles") mountFlashcards($("#fc-slot"), weakCards(app.content, app.state.cartes, revFilter), { emptyText: "Aucun point faible pour l'instant : les fiches notées « À revoir » ou « Difficile » apparaîtront ici." });
     else mountFlashcards($("#fc-slot"), orderDue(dueCards(app.content, app.state.cartes, app.today(), revFilter), app.state.cartes, app.state.lu, app.today(), shuffle).list, { allCards: allCards(app.content, revFilter), emptyText: "Aucune fiche à réviser aujourd'hui. Les prochaines reviendront automatiquement." });
   };
   return { html, bind };

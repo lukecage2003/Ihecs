@@ -110,6 +110,16 @@ Autour de Gregory Bateson puis de Paul Watzlawick, des chercheurs californiens �
 5. Les échanges sont **symétriques** (égalité) ou **complémentaires** (différence, ex. professeur et étudiant).
 
 > **À retenir** : Yves Winkin (*La nouvelle communication*, 1981) oppose le modèle **télégraphique** (linéaire, Shannon) au modèle **orchestral** : chacun participe à la communication comme un musicien dans un orchestre, sans chef ni partition visible.
+
+## Repères chronologiques
+
+| Date | Événement |
+|---|---|
+| 1948 | modèle de Lasswell |
+| 1949 | modèle de Shannon et Weaver |
+| 1960 | fonctions du langage de Jakobson |
+| 1967 | axiomes de l'école de Palo Alto |
+| 1981 | *La nouvelle communication* de Winkin |
 `,
           pointsCles: [
             "Deux familles de modèles : linéaires (transmission) et circulaires (interaction).",

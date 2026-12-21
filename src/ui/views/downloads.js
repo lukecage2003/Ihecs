@@ -36,12 +36,13 @@ export function downloadsView() {
   return { html, bind };
 }
 
-async function share(title, url) {
+export async function share(title, url, text) {
   try {
-    if (navigator.share) { await navigator.share({ title, text: title + " (révisions IHECS)", url }); return; }
+    if (navigator.share) { await navigator.share({ title, text: text || title + " (révisions IHECS)", url }); return; }
   } catch (e) { if (e && e.name === "AbortError") return; }
-  try { await navigator.clipboard.writeText(url); toast("Lien copié : colle-le dans ta conversation de classe"); }
-  catch (e) { window.prompt("Copie ce lien :", url); }
+  const full = text ? text + " " + url : url;
+  try { await navigator.clipboard.writeText(full); toast("Lien copié : colle-le dans ta conversation de classe"); }
+  catch (e) { window.prompt("Copie ce lien :", full); }
 }
 
 function bind() {

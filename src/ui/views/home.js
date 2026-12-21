@@ -72,6 +72,7 @@ export function homeView() {
   const quick = '<section class="quick" aria-label="Accès rapides">' +
     '<a class="quick-card q-defi" href="#defi"><span class="quick-ico">' + ic("flame", 22) + '</span><span><b>Défi éclair</b><span class="small">60 s pour battre ton record</span></span>' + ic("chev", 16) + "</a>" +
     '<a class="quick-card q-pdf" href="#telecharger"><span class="quick-ico">' + ic("doc", 22) + '</span><span><b>Fiches PDF</b><span class="small">Télécharger et partager</span></span>' + ic("chev", 16) + "</a>" +
+    '<a class="quick-card q-frise" href="#frise"><span class="quick-ico">' + ic("clock", 22) + '</span><span><b>Frise des dates</b><span class="small">Les dates par cœur, en jouant</span></span>' + ic("chev", 16) + "</a>" +
     '<a class="quick-card q-memo" href="#methode"><span class="quick-ico">' + ic("brain", 22) + '</span><span><b>Mémoriser vite</b><span class="small">Les techniques qui marchent</span></span>' + ic("chev", 16) + "</a></section>";
   const game = '<section class="section card game" aria-labelledby="game-title"><div class="game-top"><div class="game-lvl">' +
     ring(g.ratio, 84, 8, "#ff9f0a", '<div class="game-lvl-n">' + g.level + '</div><div class="small muted">niveau</div>') +

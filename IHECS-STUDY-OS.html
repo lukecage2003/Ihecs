@@ -9,7 +9,7 @@
 <meta name="description" content="Tableau de bord de révision : résumés, fiches, quiz, examens et planning.">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-S8kyIUdh5Y4nqXPcGkYjv79ORGq2+iQfY6cfii6Eb9A='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-SzapyDYcXo7/EMXyW3c45kq662TXtf69YtmgrqbTKj4='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
 /* Révisions — interface inspirée d'Apple
@@ -704,7 +704,7 @@ kbd { font-family: var(--font); font-size: 11px; padding: 1px 6px; border-radius
 .hole.open span { visibility: visible; }
 
 /* Accès rapides du tableau de bord */
-.quick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+.quick { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
 .quick-card { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: var(--r); background: var(--surface); box-shadow: var(--shadow); color: var(--fg); transition: transform 0.15s var(--ease); }
 .quick-card:hover { transform: translateY(-2px); }
 .quick-card > span:nth-child(2) { flex: 1; display: flex; flex-direction: column; min-width: 0; }
@@ -714,6 +714,8 @@ kbd { font-family: var(--font); font-size: 11px; padding: 1px 6px; border-radius
 .q-defi .quick-ico { background: linear-gradient(135deg, #ff9f0a, #ff375f); }
 .q-pdf .quick-ico { background: linear-gradient(135deg, #0a84ff, #5e5ce6); }
 .q-memo .quick-ico { background: linear-gradient(135deg, #30d158, #0a84ff); }
+.q-frise .quick-ico { background: linear-gradient(135deg, #bf5af2, #5e5ce6); }
+@media (max-width: 1180px) and (min-width: 821px) { .quick { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* Niveau, XP, badges */
 .lvl-chip { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; padding: 8px 10px; border-radius: 12px; background: var(--surface-2); color: var(--fg); font-size: 13px; }
@@ -794,7 +796,10 @@ kbd { font-family: var(--font); font-size: 11px; padding: 1px 6px; border-radius
 .dl-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 
 @media (max-width: 820px) {
-  .quick, .defi-rules { grid-template-columns: 1fr; }
+  .quick { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .defi-rules { grid-template-columns: 1fr; }
+  .quick-card { padding: 12px; gap: 10px; }
+  .quick-card > svg { display: none; }
   .quick { gap: 8px; }
   .defi-big { font-size: 52px; }
   .defi-hud { top: calc(env(safe-area-inset-top, 0px) + 68px); gap: 10px; padding: 8px 12px; }
@@ -806,6 +811,34 @@ kbd { font-family: var(--font); font-size: 11px; padding: 1px 6px; border-radius
   .defi-combo.hot, .defi-card.flash-ko { animation: none; }
   .quick-card:hover { transform: none; }
 }
+
+/* ---------- v0.18 : frise des dates ---------- */
+.frise-game { display: flex; flex-direction: column; gap: 14px; }
+.frise-top { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.order-list { display: grid; gap: 8px; }
+.order-it { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--fg); font: inherit; font-size: 16px; cursor: pointer; transition: background 0.15s var(--ease); }
+.order-it:hover:not(:disabled) { background: var(--surface-2); }
+.order-n { width: 30px; height: 30px; border-radius: 50%; flex-shrink: 0; display: grid; place-items: center; font-weight: 700; background: var(--surface-2); border: 2px dashed var(--line-strong); }
+.order-it.picked .order-n { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.order-it.picked { border-color: var(--accent); }
+.order-it.ok { border-color: var(--good); background: var(--good-soft); }
+.order-it.ok .order-n { background: var(--good); border-color: var(--good); }
+.order-it.ko { border-color: var(--bad); background: var(--bad-soft); }
+.order-it.ko .order-n { background: var(--bad); border-color: var(--bad); }
+.order-tx { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.order-d { font-weight: 700; white-space: nowrap; }
+.frise-right { padding: 12px 14px; border-radius: 12px; background: var(--surface-2); }
+.frise-right ol { margin: 6px 0 0; padding-left: 20px; display: grid; gap: 3px; }
+.frise-actions { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
+.frise-cent { font-size: 14px; font-weight: 650; color: var(--fg-2); margin: 18px 0 6px; }
+.frise-list { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 2px solid var(--line-strong); display: grid; gap: 2px; }
+.frise-list li { position: relative; display: flex; gap: 12px; align-items: baseline; padding: 6px 0 6px 6px; flex-wrap: wrap; }
+.frise-dot { position: absolute; left: -21px; top: 13px; width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--surface); }
+.frise-date { min-width: 150px; }
+.frise-hole { min-width: 150px; text-align: left; }
+.frise-evt { flex: 1; min-width: 180px; color: var(--fg-2); }
+@media (max-width: 600px) { .frise-date, .frise-hole { min-width: 0; } }
+@media (max-width: 600px) { .quick-card .small { display: none; } .quick-ico { width: 36px; height: 36px; } }
 
 </style>
 </head>
@@ -850,11 +883,11 @@ return { esc, safeColor };
 const __m1 = (() => {
 
 // Analyse du hash en route. Pur.
-// Routes : #accueil #matieres #revision #examens #planning #methode #defi #telecharger #parametres #importer
+// Routes : #accueil #matieres #revision #examens #planning #methode #defi #frise #telecharger #parametres #importer
 //          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #blanc-<matiere>
 
 const CHAPTER_TABS = ["resume", "essentiel", "fiches", "quiz", "examen"];
-const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", defi: "defi", telecharger: "downloads", parametres: "settings", matieres: "subjects", importer: "import" };
+const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", defi: "defi", frise: "frise", telecharger: "downloads", parametres: "settings", matieres: "subjects", importer: "import" };
 
 function parseRoute(hash, content) {
   const M = (content && content.matieres) || [];
@@ -1680,6 +1713,16 @@ Autour de Gregory Bateson puis de Paul Watzlawick, des chercheurs californiens �
 5. Les échanges sont **symétriques** (égalité) ou **complémentaires** (différence, ex. professeur et étudiant).
 
 > **À retenir** : Yves Winkin (*La nouvelle communication*, 1981) oppose le modèle **télégraphique** (linéaire, Shannon) au modèle **orchestral** : chacun participe à la communication comme un musicien dans un orchestre, sans chef ni partition visible.
+
+## Repères chronologiques
+
+| Date | Événement |
+|---|---|
+| 1948 | modèle de Lasswell |
+| 1949 | modèle de Shannon et Weaver |
+| 1960 | fonctions du langage de Jakobson |
+| 1967 | axiomes de l'école de Palo Alto |
+| 1981 | *La nouvelle communication* de Winkin |
 `,
           pointsCles: [
             "Deux familles de modèles : linéaires (transmission) et circulaires (interaction).",
@@ -3214,7 +3257,8 @@ function gameStats(content, state, today) {
     else if (k.startsWith("defi|") && Number.isFinite(v)) defiBest = Math.max(defiBest, v);
   }
   const days = Object.values(state.journal || {}).filter((v) => v > 0).length;
-  return { lu, mastered, perfect, quizSum, qe, rappels, defiBest, days, streak: streak(state.journal || {}, today), focus: Math.round((state.focus && state.focus.min) || 0) };
+  const friseBest = Number(plan["frise|date"]) || 0;
+  return { lu, mastered, perfect, quizSum, qe, rappels, defiBest, friseBest, days, streak: streak(state.journal || {}, today), focus: Math.round((state.focus && state.focus.min) || 0) };
 }
 
 function xpOf(s) {
@@ -3234,6 +3278,7 @@ const BADGES = [
   { id: "s3", icon: "flame", titre: "En route", desc: "3 jours de suite", ok: (s) => s.streak >= 3 },
   { id: "s7", icon: "flame", titre: "Inarrêtable", desc: "7 jours de suite", ok: (s) => s.streak >= 7 },
   { id: "d200", icon: "timer", titre: "Éclair", desc: "200 points au Défi éclair", ok: (s) => s.defiBest >= 200 },
+  { id: "t8", icon: "clock", titre: "Maître du temps", desc: "8/10 à « Quelle date ? »", ok: (s) => s.friseBest >= 8 },
   { id: "f120", icon: "clock", titre: "Concentré", desc: "2 h de focus au total", ok: (s) => s.focus >= 120 },
 ];
 
@@ -3292,7 +3337,7 @@ function renderShell(route) {
     '<div class="brand"><div class="brand-mark">' + ic("book", 18) + '</div><div><div class="brand-name">Révisions ' + demo + '</div><div class="brand-sub">' + esc(D.ecole || "") + " · " + esc((D.annee || "").split("—")[0].trim()) + "</div></div></div>" +
     levelChip() +
     '<button class="search-btn" id="open-search" type="button">' + ic("search", 16) + "Rechercher<kbd>⌘K</kbd></button>" +
-    '<nav class="nav" aria-label="Principal">' + a("#accueil", "Tableau de bord", "home") + a("#revision", "Révision du jour", "cards", due || "") + a("#examens", "Examens", "exam") + a("#planning", "Planning", "plan") + a("#methode", "Méthode", "target") + a("#defi", "Défi éclair", "flame") + a("#telecharger", "Fiches PDF", "doc") + "</nav>" +
+    '<nav class="nav" aria-label="Principal">' + a("#accueil", "Tableau de bord", "home") + a("#revision", "Révision du jour", "cards", due || "") + a("#examens", "Examens", "exam") + a("#planning", "Planning", "plan") + a("#methode", "Méthode", "target") + a("#defi", "Défi éclair", "flame") + a("#frise", "Frise des dates", "clock") + a("#telecharger", "Fiches PDF", "doc") + "</nav>" +
     '<div class="nav-label" id="nav-subjects">Matières</div><nav class="nav" aria-labelledby="nav-subjects">' +
     app.M.map((m) => '<a href="#m-' + m.id + '"' + cur("#m-" + m.id) + ">" + dot(m) + '<span class="t">' + esc(m.nom) + '</span><span class="badge">' + Math.round(subjectProgress(app.state, m) * 100) + "%</span></a>").join("") +
     "</nav>" +
@@ -3503,18 +3548,59 @@ function quizReport(questions, results) {
 return { quizReport };
 })();
 
-// ---- src/ui/components/quiz.js
+// ---- src/domain/errors.js
 const __m29 = (() => {
+
+// Carnet d'erreurs : chaque question de quiz ratée (quiz, examen blanc, Défi éclair) est notée
+// dans plan["err|<id de la question>"] = nombre d'erreurs ; une bonne réponse l'efface.
+// Seules les questions avec un identifiant stable sont suivies. Pur : aucun accès au DOM.
+
+const errKey = (q) => (q && typeof q.id === "string" && q.id ? "err|" + q.id : null);
+
+/** Met à jour `plan` (modifié sur place) après une réponse. Renvoie true si quelque chose a changé. */
+function recordAnswer(plan, q, good) {
+  const k = errKey(q);
+  if (!k || !plan) return false;
+  if (good) {
+    if (!(k in plan)) return false;
+    Reflect.deleteProperty(plan, k);
+    return true;
+  }
+  plan[k] = (Number(plan[k]) || 0) + 1;
+  return true;
+}
+
+/** Questions du carnet d'erreurs (les plus ratées d'abord), éventuellement filtrées par matière. */
+function errorItems(content, plan, filter) {
+  const out = [];
+  for (const m of (content && content.matieres) || []) {
+    if (filter && m.id !== filter) continue;
+    for (const c of m.chapitres || []) for (const q of c.quiz || []) {
+      const k = errKey(q);
+      const n = k && Number(plan && plan[k]);
+      if (n > 0) out.push({ m, c, q, n });
+    }
+  }
+  return out.sort((a, b) => b.n - a.n);
+}
+
+return { errKey, recordAnswer, errorItems };
+})();
+
+// ---- src/ui/components/quiz.js
+const __m30 = (() => {
 const { esc } = __m0;
 const { ic } = __m7;
 const { inline } = __m26;
 const { quizReport } = __m28;
+const { recordAnswer } = __m29;
 const { app } = __m6;
 const { $, $$, shuffle } = __m9;
 const { bar, ring } = __m10;
 // Quiz à choix unique avec correction expliquée.
 // Options : timeLimit (secondes, chrono pour tout le quiz), report (bilan par chapitre
 // et « refaire les questions ratées »), after (HTML de boutons sous le résultat).
+
 
 
 
@@ -3583,6 +3669,7 @@ function mountQuiz(slot, items, onDone, opts = {}) {
     answered = true;
     const q = qs[i], good = j === q.bonne;
     res[i] = good;
+    recordAnswer(app.state.plan, q, good);
     app.log(1);
     $$(".choice", slot).forEach((b, k) => { b.disabled = true; if (k === q.bonne) b.classList.add("right"); else if (k === j) b.classList.add("wrong"); });
     $("#q-after", slot).innerHTML = '<div class="explain"><b style="color:' + (good ? "var(--good)" : "var(--bad)") + '">' + (good ? "Correct" : "Incorrect") + "</b>" + inline(q.explication || "") + '</div><div style="display:flex;justify-content:flex-end;margin-top:14px"><button class="btn" id="q-next" type="button">' + (i + 1 < qs.length ? "Question suivante" : "Voir le résultat") + ic("chev", 16) + "</button></div>";
@@ -3605,7 +3692,7 @@ return { mountQuiz };
 })();
 
 // ---- src/domain/cloze.js
-const __m30 = (() => {
+const __m31 = (() => {
 
 // Texte à trous : on masque dans un point clé les éléments les plus « mémorisables »
 // (nombres et dates, puis noms propres, puis mots longs). Pur : aucun accès au DOM.
@@ -3655,7 +3742,7 @@ return { plainText, clozeSegments };
 })();
 
 // ---- src/ui/views/chapter.js
-const __m31 = (() => {
+const __m32 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline, md } = __m26;
@@ -3663,8 +3750,8 @@ const { chapKey, chapStats } = __m13;
 const { cardKey } = __m12;
 const { app } = __m6;
 const { mountFlashcards } = __m27;
-const { mountQuiz } = __m29;
-const { clozeSegments } = __m30;
+const { mountQuiz } = __m30;
+const { clozeSegments } = __m31;
 const { $, $$, shuffle, toast } = __m9;
 const { statusPill } = __m10;
 // Chapitre : onglets Résumé, L'essentiel, Fiches, Quiz, Questions d'examen (motif ARIA « tabs »).
@@ -3947,7 +4034,7 @@ return { chapterView, speechChunks, mockExamView };
 })();
 
 // ---- src/domain/planner.js
-const __m32 = (() => {
+const __m33 = (() => {
 const { addDays, dayKey, daysBetween, examDate, fmtTime, parseDay, startOfDay } = __m3;
 const { chapStats, MASTERED_THRESHOLD } = __m13;
 // Planning automatique, « plan d'attaque ».
@@ -4055,7 +4142,7 @@ return { DAILY_MIN, QUIZ_MIN, RECALL_MIN, CARDS_MIN, buildPlan };
 })();
 
 // ---- src/ui/components/timer.js
-const __m33 = (() => {
+const __m34 = (() => {
 const { pad } = __m3;
 const { ic } = __m7;
 const { app } = __m6;
@@ -4121,17 +4208,17 @@ return { renderTimer };
 })();
 
 // ---- src/ui/views/home.js
-const __m34 = (() => {
+const __m35 = (() => {
 const { cap, daysBetween, dayKey, examDate, fmt, fmtLong, fmtTime, startOfDay } = __m3;
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { lastWeek, streak } = __m4;
 const { gameProfile } = __m24;
-const { buildPlan } = __m32;
+const { buildPlan } = __m33;
 const { overall, subjectProgress } = __m13;
 const { dueCards, orderDue } = __m12;
 const { app } = __m6;
-const { renderTimer } = __m33;
+const { renderTimer } = __m34;
 const { banner, bar, heroColors, ring, sortByExam, statTile, taskRow, tile } = __m10;
 // Tableau de bord.
 
@@ -4207,6 +4294,7 @@ function homeView() {
   const quick = '<section class="quick" aria-label="Accès rapides">' +
     '<a class="quick-card q-defi" href="#defi"><span class="quick-ico">' + ic("flame", 22) + '</span><span><b>Défi éclair</b><span class="small">60 s pour battre ton record</span></span>' + ic("chev", 16) + "</a>" +
     '<a class="quick-card q-pdf" href="#telecharger"><span class="quick-ico">' + ic("doc", 22) + '</span><span><b>Fiches PDF</b><span class="small">Télécharger et partager</span></span>' + ic("chev", 16) + "</a>" +
+    '<a class="quick-card q-frise" href="#frise"><span class="quick-ico">' + ic("clock", 22) + '</span><span><b>Frise des dates</b><span class="small">Les dates par cœur, en jouant</span></span>' + ic("chev", 16) + "</a>" +
     '<a class="quick-card q-memo" href="#methode"><span class="quick-ico">' + ic("brain", 22) + '</span><span><b>Mémoriser vite</b><span class="small">Les techniques qui marchent</span></span>' + ic("chev", 16) + "</a></section>";
   const game = '<section class="section card game" aria-labelledby="game-title"><div class="game-top"><div class="game-lvl">' +
     ring(g.ratio, 84, 8, "#ff9f0a", '<div class="game-lvl-n">' + g.level + '</div><div class="small muted">niveau</div>') +
@@ -4242,7 +4330,7 @@ return { homeView };
 })();
 
 // ---- src/ui/views/methode.js
-const __m35 = (() => {
+const __m36 = (() => {
 const { cap, daysBetween, examDate, fmt, fmtTime, startOfDay, addDays } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -4276,7 +4364,9 @@ const MEMO = [
   ["cards", "Découper en blocs (chunking)", "La mémoire immédiate tient environ 4 à 7 éléments. Regroupe : une liste de 66 dates = 11 blocs de 6, par période.", "1989 · 1990 · 1991 : la fin de la guerre froide en un seul bloc."],
   ["mic", "S'enseigner à voix haute", "Explique le chapitre comme à un ami, sans notes (technique Feynman). Ce que tu n'arrives pas à dire, tu ne le sais pas encore.", "utilise « Écouter le résumé », puis redis-le avec tes mots."],
   ["calendar", "Répéter : 1 jour, 3 jours, 7 jours", "Revois une notion le lendemain, puis 3 jours après, puis une semaine après. Chaque rappel réussi fait durer le souvenir plus longtemps.", "c'est ce que fait la Révision du jour avec tes fiches."],
-  ["timer", "Se tester sous pression (en jouant)", "Le Défi éclair et le texte à trous obligent à retrouver l'info vite : c'est de la pratique de récupération, en plus ludique.", "60 secondes, combo ×5 : bats ton record chaque soir."]
+  ["timer", "Se tester sous pression (en jouant)", "Le Défi éclair et le texte à trous obligent à retrouver l'info vite : c'est de la pratique de récupération, en plus ludique.", "60 secondes, combo ×5 : bats ton record chaque soir."],
+  ["clock", "Les dates : frise et ordre", "Place les dates les unes par rapport aux autres plutôt que de les apprendre isolées : on retient mieux une histoire qu'une liste.", "Frise des dates : remets 5 événements dans l'ordre, puis retrouve la date exacte."],
+  ["check", "Le carnet d'erreurs", "Tes erreurs sont tes meilleures fiches : retravaille d'abord ce que tu as raté, jusqu'à ce que ce soit juste.", "Révision › Mes erreurs : chaque question ratée y revient jusqu'à la bonne réponse."]
 ];
 
 const PIEGES = [
@@ -4331,156 +4421,6 @@ function methodeView() {
 }
 
 return { methodeView };
-})();
-
-// ---- src/ui/views/defi.js
-const __m36 = (() => {
-const { esc, safeColor } = __m0;
-const { ic } = __m7;
-const { inline } = __m26;
-const { defiPoints } = __m24;
-const { app } = __m6;
-const { $, $$, shuffle, toast } = __m9;
-const { sortByExam } = __m10;
-// Défi éclair : 60 secondes pour enchaîner un maximum de bonnes réponses (questions des quiz).
-// Série de bonnes réponses = multiplicateur (×1 à ×5) ; une erreur coûte 3 secondes.
-// Seul le record par matière est enregistré (plan["defi|<matière>"]).
-
-
-
-
-
-
-
-
-
-const DURATION = 60;
-const PENALTY = 3;
-let pick = "all";
-
-const poolOf = (key) => app.M.filter((m) => key === "all" || m.id === key).flatMap((m) =>
-  (m.chapitres || []).flatMap((c) => (c.quiz || []).filter((q) => q && Array.isArray(q.choix) && q.choix.length >= 2).map((q) => Object.assign({ _m: m, _c: c }, q))));
-const best = (key) => Number(app.state.plan["defi|" + key]) || 0;
-
-function defiView() {
-  const subs = sortByExam(app.M, app.today()).filter((m) => poolOf(m.id).length);
-  if (pick !== "all" && !subs.some((m) => m.id === pick)) pick = "all";
-  const chip = (key, label, color, n) => '<button type="button" class="defi-chip' + (pick === key ? " on" : "") + '" data-pick="' + esc(key) + '" aria-pressed="' + (pick === key) + '">' +
-    (color ? '<span class="dot" style="background:' + safeColor(color) + '"></span>' : ic("shuffle", 14)) + "<span>" + esc(label) + '</span><span class="defi-chip-n tnum">' + n + " q.</span>" + (best(key) ? '<span class="defi-chip-rec tnum" title="Ton record">' + ic("award", 12) + best(key) + "</span>" : "") + "</button>";
-  const total = poolOf("all").length;
-  const html = '<header class="page-head"><div><div class="eyebrow">Jeu · Mémoire rapide</div><h1 class="h-large">Défi éclair</h1></div></header>' +
-    '<div id="defi-slot"><section class="card defi-intro">' +
-    '<div class="defi-rules"><div class="defi-rule">' + ic("timer", 22) + "<div><b>60 secondes</b><span>Réponds au plus de questions possible.</span></div></div>" +
-    '<div class="defi-rule">' + ic("flame", 22) + "<div><b>Combo jusqu'à ×5</b><span>Chaque série de 3 bonnes réponses augmente le multiplicateur.</span></div></div>" +
-    '<div class="defi-rule">' + ic("reset", 22) + "<div><b>Erreur = −3 s</b><span>Et le combo repart à zéro. Tu verras la bonne réponse.</span></div></div></div>" +
-    (total ? '<h2 class="h-card" style="margin:22px 0 10px">Choisis ta matière</h2><div class="defi-chips" role="group" aria-label="Matière du défi">' + chip("all", "Toutes les matières", "", total) + subs.map((m) => chip(m.id, m.nom, m.couleur, poolOf(m.id).length)).join("") + "</div>" +
-      '<div class="defi-go"><button class="btn btn-lg" id="defi-start" type="button">' + ic("play", 18) + "Lancer le défi</button><span class=\"small muted\">Raccourcis : touches 1 à 4.</span></div>"
-      : '<p class="muted">Aucune question de quiz disponible pour l\'instant.</p>') +
-    "</section></div>";
-  return { html, bind };
-}
-
-function bind() {
-  $$("[data-pick]").forEach((b) => (b.onclick = () => { pick = b.dataset.pick; app.render(); }));
-  const s = $("#defi-start");
-  if (s) s.onclick = () => play($("#defi-slot"), pick);
-}
-
-function play(slot, key) {
-  const pool = shuffle(poolOf(key));
-  let i = 0, score = 0, combo = 0, ok = 0, answered = 0, locked = false, end = Date.now() + DURATION * 1000, over = false;
-  const missed = [];
-  const left = () => Math.max(0, (end - Date.now()) / 1000);
-  slot.innerHTML = '<section class="defi-game"><div class="defi-hud"><div class="defi-time"><div class="defi-time-bar"><i id="defi-bar"></i></div><span class="tnum" id="defi-left" role="timer" aria-label="Secondes restantes">60</span></div>' +
-    '<div class="defi-score"><span class="small muted">Score</span><b class="tnum" id="defi-score">0</b></div><div class="defi-combo" id="defi-combo">×1</div>' +
-    '<button class="btn btn-plain btn-sm" id="defi-stop" type="button">Arrêter</button></div><div id="defi-q" aria-live="polite"></div></section>';
-  const tick = setInterval(() => {
-    if (!document.body.contains(slot) || over) { clearInterval(tick); return; }
-    const l = left();
-    $("#defi-left").textContent = Math.ceil(l);
-    $("#defi-bar").style.width = (l / DURATION) * 100 + "%";
-    $("#defi-bar").classList.toggle("low", l <= 10);
-    if (l <= 0) finish();
-  }, 100);
-  $("#defi-stop").onclick = () => finish();
-
-  function show() {
-    if (over) return;
-    if (!document.body.contains(slot) || !$("#defi-q")) { over = true; clearInterval(tick); return; } // vue quittée
-    if (i >= pool.length) { i = 0; shuffle(pool); }
-    const q = pool[i];
-    locked = false;
-    if (window.scrollY > 0) window.scrollTo({ top: 0 });
-    $("#defi-q").innerHTML = '<div class="card defi-card"><div class="small muted defi-from"><span class="dot" style="background:' + safeColor(q._m.couleur) + '"></span>' + esc(q._m.nom) + " · " + esc(q._c.titre) + '</div><h2 class="quiz-q">' + inline(q.q) + '</h2><div class="choices">' +
-      q.choix.map((c, j) => '<button class="choice" type="button" data-dj="' + j + '"><span class="letter">' + (j + 1) + "</span><span>" + inline(c) + "</span></button>").join("") + "</div></div>";
-    $$("[data-dj]").forEach((b) => (b.onclick = () => answer(+b.dataset.dj)));
-  }
-  function answer(j) {
-    if (locked || over) return;
-    locked = true;
-    const q = pool[i], good = j === q.bonne;
-    answered++;
-    if (good) { ok++; combo++; score += defiPoints(combo - 1); }
-    else { combo = 0; end -= PENALTY * 1000; missed.push(q); }
-    $("#defi-score").textContent = score;
-    const mult = Math.min(5, 1 + Math.floor(combo / 3));
-    const cb = $("#defi-combo");
-    cb.textContent = "×" + mult;
-    cb.classList.toggle("hot", mult >= 3);
-    $$("[data-dj]").forEach((b, k) => { b.disabled = true; if (k === q.bonne) b.classList.add("right"); else if (k === j) b.classList.add("wrong"); });
-    const card = $(".defi-card");
-    if (card) card.classList.add(good ? "flash-ok" : "flash-ko");
-    app.log(1);
-    setTimeout(() => { i++; show(); }, good ? 380 : 1100);
-  }
-  function finish() {
-    if (over) return;
-    over = true;
-    clearInterval(tick);
-    app.keyHandler = null;
-    const prev = best(key), rec = score > prev;
-    if (rec) app.state.plan["defi|" + key] = score;
-    app.save();
-    app.refreshChrome();
-    const acc = answered ? Math.round((ok / answered) * 100) : 0;
-    slot.innerHTML = '<section class="card defi-end"><div class="eyebrow">' + (rec && score ? "Nouveau record !" : "Temps écoulé") + '</div><div class="defi-big tnum">' + score + '</div><div class="muted">points</div>' +
-      '<div class="defi-stats"><div><b class="tnum">' + ok + "/" + answered + '</b><span>bonnes réponses</span></div><div><b class="tnum">' + acc + ' %</b><span>précision</span></div><div><b class="tnum">' + Math.max(prev, score) + "</b><span>record</span></div></div>" +
-      '<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><button class="btn" id="defi-again" type="button">' + ic("reset", 16) + 'Rejouer</button><button class="btn btn-plain" id="defi-back" type="button">Changer de matière</button></div></section>' +
-      (missed.length ? '<section class="card" style="margin-top:16px"><h2 class="h-card">À revoir (' + missed.length + ")</h2><div class=\"defi-missed\">" +
-        missed.map((q) => '<div class="defi-miss"><div class="small muted">' + esc(q._m.nom) + " · " + esc(q._c.titre) + "</div><div><b>" + inline(q.q) + '</b></div><div class="defi-ans">' + ic("check", 14) + inline(q.choix[q.bonne]) + "</div>" + (q.explication ? '<div class="small muted">' + inline(q.explication) + "</div>" : "") + "</div>").join("") + "</div></section>" : "");
-    $("#defi-again").onclick = () => play(slot, key);
-    $("#defi-back").onclick = () => app.render();
-    if (rec && score) { toast("Nouveau record : " + score + " points"); confetti(); }
-  }
-  app.keyHandler = (e) => {
-    if (over || !document.body.contains(slot)) return;
-    const n = parseInt(e.key, 10);
-    if (n >= 1 && n <= 4 && $$("[data-dj]")[n - 1]) { e.preventDefault(); answer(n - 1); }
-  };
-  show();
-}
-
-/** Petite pluie de confettis (désactivée si l'utilisateur préfère moins d'animations). */
-function confetti() {
-  if (typeof window === "undefined" || (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
-  const box = document.createElement("div");
-  box.className = "confetti";
-  box.setAttribute("aria-hidden", "true");
-  const colors = ["#0071e3", "#34c759", "#ff9f0a", "#ff375f", "#bf5af2", "#ffd60a"];
-  for (let k = 0; k < 48; k++) {
-    const p = document.createElement("i");
-    p.style.left = Math.random() * 100 + "%";
-    p.style.background = colors[k % colors.length];
-    p.style.animationDelay = Math.random() * 0.4 + "s";
-    p.style.animationDuration = 1.6 + Math.random() * 1.2 + "s";
-    p.style.transform = "rotate(" + Math.random() * 360 + "deg)";
-    box.appendChild(p);
-  }
-  document.body.appendChild(box);
-  setTimeout(() => box.remove(), 3400);
-}
-
-return { defiView, confetti };
 })();
 
 // ---- src/content/exports.js
@@ -4705,12 +4645,13 @@ function downloadsView() {
   return { html, bind };
 }
 
-async function share(title, url) {
+async function share(title, url, text) {
   try {
-    if (navigator.share) { await navigator.share({ title, text: title + " (révisions IHECS)", url }); return; }
+    if (navigator.share) { await navigator.share({ title, text: text || title + " (révisions IHECS)", url }); return; }
   } catch (e) { if (e && e.name === "AbortError") return; }
-  try { await navigator.clipboard.writeText(url); toast("Lien copié : colle-le dans ta conversation de classe"); }
-  catch (e) { window.prompt("Copie ce lien :", url); }
+  const full = text ? text + " " + url : url;
+  try { await navigator.clipboard.writeText(full); toast("Lien copié : colle-le dans ta conversation de classe"); }
+  catch (e) { window.prompt("Copie ce lien :", full); }
 }
 
 function bind() {
@@ -4718,11 +4659,391 @@ function bind() {
   $$("[data-share-site]").forEach((b) => (b.onclick = () => share("Site de révision IHECS", SITE_URL + "#telecharger")));
 }
 
-return { SITE_URL, pdfHref, downloadsView };
+return { SITE_URL, pdfHref, downloadsView, share };
+})();
+
+// ---- src/ui/views/defi.js
+const __m39 = (() => {
+const { esc, safeColor } = __m0;
+const { ic } = __m7;
+const { inline } = __m26;
+const { defiPoints } = __m24;
+const { recordAnswer } = __m29;
+const { SITE_URL, share } = __m38;
+const { app } = __m6;
+const { $, $$, shuffle, toast } = __m9;
+const { sortByExam } = __m10;
+// Défi éclair : 60 secondes pour enchaîner un maximum de bonnes réponses (questions des quiz).
+// Série de bonnes réponses = multiplicateur (×1 à ×5) ; une erreur coûte 3 secondes.
+// Seul le record par matière est enregistré (plan["defi|<matière>"]).
+
+
+
+
+
+
+
+
+
+
+
+const DURATION = 60;
+const PENALTY = 3;
+let pick = "all";
+
+const poolOf = (key) => app.M.filter((m) => key === "all" || m.id === key).flatMap((m) =>
+  (m.chapitres || []).flatMap((c) => (c.quiz || []).filter((q) => q && Array.isArray(q.choix) && q.choix.length >= 2).map((q) => Object.assign({ _m: m, _c: c }, q))));
+const best = (key) => Number(app.state.plan["defi|" + key]) || 0;
+
+function defiView() {
+  const subs = sortByExam(app.M, app.today()).filter((m) => poolOf(m.id).length);
+  if (pick !== "all" && !subs.some((m) => m.id === pick)) pick = "all";
+  const chip = (key, label, color, n) => '<button type="button" class="defi-chip' + (pick === key ? " on" : "") + '" data-pick="' + esc(key) + '" aria-pressed="' + (pick === key) + '">' +
+    (color ? '<span class="dot" style="background:' + safeColor(color) + '"></span>' : ic("shuffle", 14)) + "<span>" + esc(label) + '</span><span class="defi-chip-n tnum">' + n + " q.</span>" + (best(key) ? '<span class="defi-chip-rec tnum" title="Ton record">' + ic("award", 12) + best(key) + "</span>" : "") + "</button>";
+  const total = poolOf("all").length;
+  const html = '<header class="page-head"><div><div class="eyebrow">Jeu · Mémoire rapide</div><h1 class="h-large">Défi éclair</h1></div></header>' +
+    '<div id="defi-slot"><section class="card defi-intro">' +
+    '<div class="defi-rules"><div class="defi-rule">' + ic("timer", 22) + "<div><b>60 secondes</b><span>Réponds au plus de questions possible.</span></div></div>" +
+    '<div class="defi-rule">' + ic("flame", 22) + "<div><b>Combo jusqu'à ×5</b><span>Chaque série de 3 bonnes réponses augmente le multiplicateur.</span></div></div>" +
+    '<div class="defi-rule">' + ic("reset", 22) + "<div><b>Erreur = −3 s</b><span>Et le combo repart à zéro. Tu verras la bonne réponse.</span></div></div></div>" +
+    (total ? '<h2 class="h-card" style="margin:22px 0 10px">Choisis ta matière</h2><div class="defi-chips" role="group" aria-label="Matière du défi">' + chip("all", "Toutes les matières", "", total) + subs.map((m) => chip(m.id, m.nom, m.couleur, poolOf(m.id).length)).join("") + "</div>" +
+      '<div class="defi-go"><button class="btn btn-lg" id="defi-start" type="button">' + ic("play", 18) + "Lancer le défi</button><span class=\"small muted\">Raccourcis : touches 1 à 4.</span></div>"
+      : '<p class="muted">Aucune question de quiz disponible pour l\'instant.</p>') +
+    "</section></div>";
+  return { html, bind };
+}
+
+function bind() {
+  $$("[data-pick]").forEach((b) => (b.onclick = () => { pick = b.dataset.pick; app.render(); }));
+  const s = $("#defi-start");
+  if (s) s.onclick = () => play($("#defi-slot"), pick);
+}
+
+function play(slot, key) {
+  const pool = shuffle(poolOf(key));
+  let i = 0, score = 0, combo = 0, ok = 0, answered = 0, locked = false, end = Date.now() + DURATION * 1000, over = false;
+  const missed = [];
+  const left = () => Math.max(0, (end - Date.now()) / 1000);
+  slot.innerHTML = '<section class="defi-game"><div class="defi-hud"><div class="defi-time"><div class="defi-time-bar"><i id="defi-bar"></i></div><span class="tnum" id="defi-left" role="timer" aria-label="Secondes restantes">60</span></div>' +
+    '<div class="defi-score"><span class="small muted">Score</span><b class="tnum" id="defi-score">0</b></div><div class="defi-combo" id="defi-combo">×1</div>' +
+    '<button class="btn btn-plain btn-sm" id="defi-stop" type="button">Arrêter</button></div><div id="defi-q" aria-live="polite"></div></section>';
+  const tick = setInterval(() => {
+    if (!document.body.contains(slot) || over) { clearInterval(tick); return; }
+    const l = left();
+    $("#defi-left").textContent = Math.ceil(l);
+    $("#defi-bar").style.width = (l / DURATION) * 100 + "%";
+    $("#defi-bar").classList.toggle("low", l <= 10);
+    if (l <= 0) finish();
+  }, 100);
+  $("#defi-stop").onclick = () => finish();
+
+  function show() {
+    if (over) return;
+    if (!document.body.contains(slot) || !$("#defi-q")) { over = true; clearInterval(tick); return; } // vue quittée
+    if (i >= pool.length) { i = 0; shuffle(pool); }
+    const q = pool[i];
+    locked = false;
+    if (window.scrollY > 0) window.scrollTo({ top: 0 });
+    $("#defi-q").innerHTML = '<div class="card defi-card"><div class="small muted defi-from"><span class="dot" style="background:' + safeColor(q._m.couleur) + '"></span>' + esc(q._m.nom) + " · " + esc(q._c.titre) + '</div><h2 class="quiz-q">' + inline(q.q) + '</h2><div class="choices">' +
+      q.choix.map((c, j) => '<button class="choice" type="button" data-dj="' + j + '"><span class="letter">' + (j + 1) + "</span><span>" + inline(c) + "</span></button>").join("") + "</div></div>";
+    $$("[data-dj]").forEach((b) => (b.onclick = () => answer(+b.dataset.dj)));
+  }
+  function answer(j) {
+    if (locked || over) return;
+    locked = true;
+    const q = pool[i], good = j === q.bonne;
+    answered++;
+    recordAnswer(app.state.plan, q, good);
+    if (good) { ok++; combo++; score += defiPoints(combo - 1); }
+    else { combo = 0; end -= PENALTY * 1000; missed.push(q); }
+    $("#defi-score").textContent = score;
+    const mult = Math.min(5, 1 + Math.floor(combo / 3));
+    const cb = $("#defi-combo");
+    cb.textContent = "×" + mult;
+    cb.classList.toggle("hot", mult >= 3);
+    $$("[data-dj]").forEach((b, k) => { b.disabled = true; if (k === q.bonne) b.classList.add("right"); else if (k === j) b.classList.add("wrong"); });
+    const card = $(".defi-card");
+    if (card) card.classList.add(good ? "flash-ok" : "flash-ko");
+    app.log(1);
+    setTimeout(() => { i++; show(); }, good ? 380 : 1100);
+  }
+  function finish() {
+    if (over) return;
+    over = true;
+    clearInterval(tick);
+    app.keyHandler = null;
+    const prev = best(key), rec = score > prev;
+    if (rec) app.state.plan["defi|" + key] = score;
+    app.save();
+    app.refreshChrome();
+    const acc = answered ? Math.round((ok / answered) * 100) : 0;
+    slot.innerHTML = '<section class="card defi-end"><div class="eyebrow">' + (rec && score ? "Nouveau record !" : "Temps écoulé") + '</div><div class="defi-big tnum">' + score + '</div><div class="muted">points</div>' +
+      '<div class="defi-stats"><div><b class="tnum">' + ok + "/" + answered + '</b><span>bonnes réponses</span></div><div><b class="tnum">' + acc + ' %</b><span>précision</span></div><div><b class="tnum">' + Math.max(prev, score) + "</b><span>record</span></div></div>" +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><button class="btn" id="defi-again" type="button">' + ic("reset", 16) + 'Rejouer</button><button class="btn btn-plain" id="defi-share" type="button">' + ic("people", 16) + 'Défier un ami</button><button class="btn btn-plain" id="defi-back" type="button">Changer de matière</button></div>' +
+      (missed.length ? '<p class="small muted" style="margin:6px 0 0">Tes erreurs sont gardées dans <a href="#revision">Révision › Mes erreurs</a>.</p>' : "") + "</section>" +
+      (missed.length ? '<section class="card" style="margin-top:16px"><h2 class="h-card">À revoir (' + missed.length + ")</h2><div class=\"defi-missed\">" +
+        missed.map((q) => '<div class="defi-miss"><div class="small muted">' + esc(q._m.nom) + " · " + esc(q._c.titre) + "</div><div><b>" + inline(q.q) + '</b></div><div class="defi-ans">' + ic("check", 14) + inline(q.choix[q.bonne]) + "</div>" + (q.explication ? '<div class="small muted">' + inline(q.explication) + "</div>" : "") + "</div>").join("") + "</div></section>" : "");
+    $("#defi-again").onclick = () => play(slot, key);
+    $("#defi-back").onclick = () => app.render();
+    const label = key === "all" ? "toutes matières" : ((app.M.find((m) => m.id === key) || {}).nom || "");
+    $("#defi-share").onclick = () => share("Défi éclair", SITE_URL + "#defi", "J'ai fait " + score + " points au Défi éclair (" + label + ") sur le site de révision IHECS. À toi de me battre !");
+    if (rec && score) { toast("Nouveau record : " + score + " points"); confetti(); }
+  }
+  app.keyHandler = (e) => {
+    if (over || !document.body.contains(slot)) return;
+    const n = parseInt(e.key, 10);
+    if (n >= 1 && n <= 4 && $$("[data-dj]")[n - 1]) { e.preventDefault(); answer(n - 1); }
+  };
+  show();
+}
+
+/** Petite pluie de confettis (désactivée si l'utilisateur préfère moins d'animations). */
+function confetti() {
+  if (typeof window === "undefined" || (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
+  const box = document.createElement("div");
+  box.className = "confetti";
+  box.setAttribute("aria-hidden", "true");
+  const colors = ["#0071e3", "#34c759", "#ff9f0a", "#ff375f", "#bf5af2", "#ffd60a"];
+  for (let k = 0; k < 48; k++) {
+    const p = document.createElement("i");
+    p.style.left = Math.random() * 100 + "%";
+    p.style.background = colors[k % colors.length];
+    p.style.animationDelay = Math.random() * 0.4 + "s";
+    p.style.animationDuration = 1.6 + Math.random() * 1.2 + "s";
+    p.style.transform = "rotate(" + Math.random() * 360 + "deg)";
+    box.appendChild(p);
+  }
+  document.body.appendChild(box);
+  setTimeout(() => box.remove(), 3400);
+}
+
+return { defiView, confetti };
+})();
+
+// ---- src/domain/timeline.js
+const __m40 = (() => {
+
+// Frise chronologique : extrait les tableaux « Date | Événement » des résumés de cours
+// et calcule une clé de tri (année, mois, jour). Pur : aucun accès au DOM.
+
+const MONTHS = ["janvier", "fevrier", "mars", "avril", "mai", "juin", "juillet", "aout", "septembre", "octobre", "novembre", "decembre"];
+const norm = (s) => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+
+/** Clé de tri d'une date en français (« 14 juillet 1789 », « Janvier 1789 », « 1804-1814 »). null si aucune année. */
+function dateKey(s) {
+  const t = norm(s);
+  const y = t.match(/(?:^|[^\d])(-?\d{3,4})(?!\d)/);
+  if (!y) return null;
+  const year = parseInt(y[1], 10);
+  const before = t.slice(0, y.index + (y[0].length - y[1].length));
+  let month = 0, day = 0;
+  MONTHS.forEach((mo, i) => { if (new RegExp("\\b" + mo + "\\b").test(before)) month = i + 1; });
+  const d = before.match(/(?:^|\s)(1er|\d{1,2})\s+[a-z]/);
+  if (d && month) day = d[1] === "1er" ? 1 : parseInt(d[1], 10);
+  return year * 10000 + month * 100 + day;
+}
+
+const yearOf = (key) => Math.floor(key / 10000);
+
+/** Toutes les dates des tableaux « Date | Événement », triées. */
+function extractDates(content, filter) {
+  const out = [], seen = new Set();
+  for (const m of (content && content.matieres) || []) {
+    if (filter && m.id !== filter) continue;
+    for (const c of m.chapitres || []) {
+      const lines = String(c.resume || "").split("\n");
+      let inTable = false;
+      for (const raw of lines) {
+        const l = raw.trim();
+        if (!l.startsWith("|")) { inTable = false; continue; }
+        const cells = l.replace(/^\||\|$/g, "").split("|").map((x) => x.trim());
+        if (cells.length < 2) continue;
+        if (norm(cells[0]) === "date" && /^evenement/.test(norm(cells[1]))) { inTable = true; continue; }
+        if (!inTable || /^-+$/.test(cells[0].replace(/[:\s]/g, ""))) continue;
+        const date = cells[0].replace(/\*+/g, ""), evt = cells[1].replace(/\*+/g, "").replace(/\s+/g, " ").trim();
+        const key = dateKey(date);
+        const id = date + "|" + evt;
+        if (key == null || !evt || seen.has(id)) continue;
+        seen.add(id);
+        out.push({ m, c, date, evt, key });
+      }
+    }
+  }
+  return out.sort((a, b) => a.key - b.key);
+}
+
+/** Tire n éléments aux clés toutes différentes (ordre aléatoire) ; keyOf permet d'exiger des années différentes. */
+function pickDistinct(items, n, rnd = Math.random, keyOf = (x) => x.key) {
+  const pool = items.slice();
+  for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+  const out = [], keys = new Set();
+  for (const x of pool) { const k = keyOf(x); if (keys.has(k)) continue; keys.add(k); out.push(x); if (out.length === n) break; }
+  return out;
+}
+
+/** Trois dates proches (dans le temps, mais d'une autre année) pour servir de mauvaises réponses. */
+function nearbyDates(items, target, n = 3) {
+  const others = items.filter((x) => yearOf(x.key) !== yearOf(target.key));
+  const uniq = [];
+  for (const x of others.sort((a, b) => Math.abs(a.key - target.key) - Math.abs(b.key - target.key))) {
+    if (!uniq.some((u) => u.date === x.date)) uniq.push(x);
+    if (uniq.length === n) break;
+  }
+  return uniq.map((x) => x.date);
+}
+
+return { dateKey, yearOf, extractDates, pickDistinct, nearbyDates };
+})();
+
+// ---- src/ui/views/frise.js
+const __m41 = (() => {
+const { esc, safeColor } = __m0;
+const { ic } = __m7;
+const { extractDates, nearbyDates, pickDistinct, yearOf } = __m40;
+const { app } = __m6;
+const { $, $$, shuffle, toast } = __m9;
+const { confetti } = __m39;
+// Frise des dates : apprendre les dates des tableaux « Date | Événement » du cours.
+// Trois modes : remettre dans l'ordre, retrouver la date, réviser la frise (dates cachées).
+// Seuls les records sont enregistrés (plan["frise|ordre"], plan["frise|date"]).
+
+
+
+
+
+
+
+
+let mode = "ordre";
+const ROUNDS = 10;
+const best = (k) => Number(app.state.plan["frise|" + k]) || 0;
+function saveBest(k, v) {
+  if (v > best(k)) { app.state.plan["frise|" + k] = v; app.save(); toast("Nouveau record : " + v); if (v >= 8) confetti(); return true; }
+  app.save();
+  return false;
+}
+
+function friseView() {
+  const items = extractDates(app.content);
+  const seg = (id, label) => '<button type="button" class="' + (mode === id ? "on" : "") + '" aria-pressed="' + (mode === id) + '" data-fmode="' + id + '">' + label + "</button>";
+  const subj = [...new Set(items.map((x) => x.m))];
+  const html = '<header class="page-head"><div><div class="eyebrow">Jeu · Dates par cœur</div><h1 class="h-large">Frise des dates</h1><p class="lead">' +
+    (items.length ? "<b>" + items.length + " dates</b> tirées des tableaux de ton cours (" + subj.map((m) => esc(m.nom)).join(", ") + "). Place-les dans le temps, retrouve-les, puis révise la frise complète." : "") + "</p></div></header>" +
+    (items.length
+      ? '<div class="seg" role="group" aria-label="Mode" style="margin-bottom:18px">' + seg("ordre", "Remettre en ordre") + seg("date", "Quelle date ?") + seg("frise", "La frise") + "</div><div id=\"frise-slot\"></div>"
+      : '<div class="card empty"><p>Aucun tableau « Date | Événement » dans tes cours pour l\'instant.</p></div>');
+  return { html, bind: () => bind(items) };
+}
+
+function bind(items) {
+  $$("[data-fmode]").forEach((b) => (b.onclick = () => { mode = b.dataset.fmode; app.render(); }));
+  const slot = $("#frise-slot");
+  if (!slot) return;
+  if (mode === "ordre") playOrder(slot, items);
+  else if (mode === "date") playDate(slot, items);
+  else showFrise(slot, items);
+}
+
+const tag = (x) => '<span class="dot" style="background:' + safeColor(x.m.couleur) + '"></span>';
+
+// --- Mode 1 : remettre 5 événements dans l'ordre chronologique (touche-les dans l'ordre).
+function playOrder(slot, items, round = 1, total = 0) {
+  const set = pickDistinct(items, 5, Math.random, (x) => yearOf(x.key));
+  const order = [];
+  const render = (checked) => {
+    const right = set.slice().sort((a, b) => a.key - b.key);
+    slot.innerHTML = '<div class="card frise-game"><div class="frise-top"><span class="small muted">Manche ' + round + " / " + ROUNDS + ' · Score <b class="tnum">' + total + '</b></span><span class="small muted">Record : <b class="tnum">' + best("ordre") + "</b> / " + ROUNDS * 5 + "</span></div>" +
+      '<h2 class="h-card">' + (checked ? "Correction" : "Touche les événements du plus ancien au plus récent") + "</h2>" +
+      '<div class="order-list">' + set.map((x, i) => {
+        const r = order.indexOf(i);
+        const ok = checked && right[r] === x;
+        return '<button type="button" class="order-it' + (r >= 0 ? " picked" : "") + (checked ? (ok ? " ok" : " ko") : "") + '" data-oi="' + i + '"' + (checked ? " disabled" : "") + '><span class="order-n">' + (r >= 0 ? r + 1 : "") + '</span><span class="order-tx">' + esc(x.evt) + "</span>" +
+          (checked ? '<span class="order-d tnum">' + esc(x.date) + "</span>" : "") + "</button>";
+      }).join("") + "</div>" +
+      (checked ? '<div class="frise-right"><div class="eyebrow">Le bon ordre</div><ol>' + right.map((x) => "<li><b class=\"tnum\">" + esc(x.date) + "</b> · " + esc(x.evt) + "</li>").join("") + "</ol></div>" : "") +
+      '<div class="frise-actions">' + (checked ? '<button class="btn" type="button" id="o-next">' + (round < ROUNDS ? "Manche suivante" : "Voir le score") + ic("chev", 16) + "</button>"
+        : '<button class="btn btn-plain" type="button" id="o-undo"' + (order.length ? "" : " disabled") + ">Annuler le dernier</button>") + "</div></div>";
+    if (!checked) {
+      $$("[data-oi]", slot).forEach((b) => (b.onclick = () => {
+        const i = +b.dataset.oi;
+        if (order.includes(i)) return;
+        order.push(i);
+        if (order.length === set.length) {
+          const pts = order.filter((j, r) => right[r] === set[j]).length;
+          total += pts;
+          app.log(1);
+          render(true);
+        } else render(false);
+      }));
+      const u = $("#o-undo", slot);
+      if (u) u.onclick = () => { order.pop(); render(false); };
+    } else {
+      $("#o-next", slot).onclick = () => (round < ROUNDS ? playOrder(slot, items, round + 1, total) : endScreen(slot, "ordre", total, ROUNDS * 5, () => playOrder(slot, items)));
+    }
+  };
+  render(false);
+}
+
+// --- Mode 2 : un événement, quatre dates proches.
+function playDate(slot, items, round = 1, total = 0, missed = []) {
+  const x = pickDistinct(items, 1)[0];
+  const choices = shuffle([x.date, ...nearbyDates(items, x)]);
+  slot.innerHTML = '<div class="card frise-game"><div class="frise-top"><span class="small muted">Question ' + round + " / " + ROUNDS + ' · Score <b class="tnum">' + total + '</b></span><span class="small muted">Record : <b class="tnum">' + best("date") + "</b> / " + ROUNDS + "</span></div>" +
+    '<div class="small muted defi-from">' + tag(x) + esc(x.m.nom) + '</div><h2 class="quiz-q">' + esc(x.evt) + '</h2><div class="choices">' +
+    choices.map((d, j) => '<button class="choice" type="button" data-dd="' + j + '"><span class="letter">' + (j + 1) + "</span><span>" + esc(d) + "</span></button>").join("") + '</div><div id="d-after"></div></div>';
+  let done = false;
+  const answer = (j) => {
+    if (done) return;
+    done = true;
+    const good = choices[j] === x.date;
+    if (good) total++; else missed.push(x);
+    app.log(1);
+    $$("[data-dd]", slot).forEach((b, k) => { b.disabled = true; if (choices[k] === x.date) b.classList.add("right"); else if (k === j) b.classList.add("wrong"); });
+    $("#d-after", slot).innerHTML = '<div class="frise-actions"><button class="btn" type="button" id="d-next">' + (round < ROUNDS ? "Suivante" : "Voir le score") + ic("chev", 16) + "</button></div>";
+    $("#d-next", slot).onclick = () => (round < ROUNDS ? playDate(slot, items, round + 1, total, missed) : endScreen(slot, "date", total, ROUNDS, () => playDate(slot, items), missed));
+    $("#d-next", slot).focus({ preventScroll: true });
+  };
+  $$("[data-dd]", slot).forEach((b) => (b.onclick = () => answer(+b.dataset.dd)));
+  app.keyHandler = (e) => {
+    if (!document.body.contains(slot)) return;
+    const n = parseInt(e.key, 10);
+    if (!done && n >= 1 && n <= choices.length) { e.preventDefault(); answer(n - 1); }
+  };
+}
+
+function endScreen(slot, k, score, max, again, missed = []) {
+  const prev = best(k), rec = saveBest(k, score);
+  slot.innerHTML = '<section class="card defi-end"><div class="eyebrow">' + (rec ? "Nouveau record !" : "Terminé") + '</div><div class="defi-big tnum">' + score + '<span style="font-size:.4em"> / ' + max + '</span></div><div class="muted">' + (score / max >= 0.8 ? "Excellent, tu tiens la chronologie." : score / max >= 0.5 ? "Pas mal : refais une partie demain." : "Révise la frise, puis rejoue.") + "</div>" +
+    '<div class="defi-stats"><div><b class="tnum">' + Math.max(prev, score) + "</b><span>record</span></div></div>" +
+    '<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><button class="btn" type="button" id="f-again">' + ic("reset", 16) + 'Rejouer</button><button class="btn btn-plain" type="button" id="f-frise">Réviser la frise</button></div></section>' +
+    (missed.length ? '<section class="card" style="margin-top:16px"><h2 class="h-card">À revoir</h2><div class="defi-missed">' + missed.map((x) => '<div class="defi-miss"><div><b class="tnum">' + esc(x.date) + "</b> · " + esc(x.evt) + "</div></div>").join("") + "</div></section>" : "");
+  $("#f-again", slot).onclick = again;
+  $("#f-frise", slot).onclick = () => { mode = "frise"; app.render(); };
+}
+
+// --- Mode 3 : la frise complète, regroupée par siècle, dates cachables.
+function showFrise(slot, items) {
+  let hide = false;
+  const render = () => {
+    let cur = null, h = "";
+    for (const x of items) {
+      const s = Math.floor(yearOf(x.key) / 100) + 1;
+      if (s !== cur) { if (cur !== null) h += "</ol>"; cur = s; h += '<h3 class="frise-cent">' + (s === 21 ? "XXIe" : s === 20 ? "XXe" : s === 19 ? "XIXe" : s === 18 ? "XVIIIe" : s + "e") + ' siècle</h3><ol class="frise-list">'; }
+      h += '<li><span class="frise-dot" style="background:' + safeColor(x.m.couleur) + '"></span>' + (hide ? '<button type="button" class="hole frise-hole" data-hole aria-label="Révéler la date"><span>' + esc(x.date) + "</span></button>" : '<b class="frise-date tnum">' + esc(x.date) + "</b>") + '<span class="frise-evt">' + esc(x.evt) + "</span></li>";
+    }
+    if (cur !== null) h += "</ol>";
+    slot.innerHTML = '<div class="card"><div class="kp-head"><h2 class="h-card">' + items.length + ' dates, dans l\'ordre</h2><button class="btn btn-plain btn-sm" type="button" id="f-hide" aria-pressed="' + hide + '">' + ic("eye", 14) + "<span>" + (hide ? "Afficher les dates" : "Cacher les dates") + '</span></button></div><p class="small muted" style="margin:-6px 0 12px">Astuce : apprends par blocs de 5 ou 6, une période à la fois. Cache les dates, dis-les à voix haute, puis clique pour vérifier.</p><div class="frise">' + h + "</div></div>";
+    $("#f-hide", slot).onclick = () => { hide = !hide; render(); };
+    $$("[data-hole]", slot).forEach((b) => (b.onclick = () => b.classList.add("open")));
+  };
+  render();
+}
+
+return { friseView };
 })();
 
 // ---- src/ui/views/settings.js
-const __m39 = (() => {
+const __m42 = (() => {
 const { dayKey, fmtTime } = __m3;
 const { esc } = __m0;
 const { blankState, decodeBackup, encodeBackup, validateBackup } = __m5;
@@ -4926,7 +5247,7 @@ return { settingsView };
 })();
 
 // ---- src/ui/views/import.js
-const __m40 = (() => {
+const __m43 = (() => {
 const { esc } = __m0;
 const { ic, ICON_NAMES } = __m7;
 const { LIMITS, mergePacks, planImport, validatePack } = __m19;
@@ -5043,7 +5364,7 @@ return { importView };
 })();
 
 // ---- src/domain/ics.js
-const __m41 = (() => {
+const __m44 = (() => {
 const { dayKey } = __m3;
 // Export du planning vers un agenda (fichier .ics, RFC 5545). Fonctions pures.
 // Une séance de révision par jour (heure choisie, durée = somme des tâches) et un
@@ -5125,19 +5446,23 @@ return { icsEscape, icsFold, buildIcs, icsFileName };
 })();
 
 // ---- src/ui/views/study.js
-const __m42 = (() => {
+const __m45 = (() => {
 const { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
-const { buildIcs, icsFileName } = __m41;
-const { buildPlan } = __m32;
+const { buildIcs, icsFileName } = __m44;
+const { buildPlan } = __m33;
 const { subjectProgress } = __m13;
 const { allCards, dueCards, orderDue, weakCards } = __m12;
 const { app } = __m6;
 const { mountFlashcards } = __m27;
+const { mountQuiz } = __m30;
+const { errorItems } = __m29;
 const { $, $$, shuffle, toast } = __m9;
 const { banner, bar, dot, ring, taskRow } = __m10;
 // Révision du jour, examens, planning.
+
+
 
 
 
@@ -5156,13 +5481,15 @@ let revMode = "jour"; // "jour" : fiches dues · "faibles" : fiches vues mais en
 
 function revisionView() {
   const t0 = app.today(), cartes = app.state.cartes;
-  const count = (f) => (revMode === "faibles" ? weakCards(app.content, cartes, f) : dueCards(app.content, cartes, t0, f)).length;
+  const count = (f) => revMode === "erreurs" ? errorItems(app.content, app.state.plan, f).length : (revMode === "faibles" ? weakCards(app.content, cartes, f) : dueCards(app.content, cartes, t0, f)).length;
   const btn = (id, label) => '<button type="button" aria-pressed="' + (revFilter === id) + '" class="' + (revFilter === id ? "on" : "") + '" data-filter="' + id + '">' + label + "</button>";
   const mbtn = (id, label) => '<button type="button" aria-pressed="' + (revMode === id) + '" class="' + (revMode === id ? "on" : "") + '" data-mode="' + id + '">' + label + "</button>";
-  const modes = '<div class="seg" role="group" aria-label="Type de révision" style="margin-bottom:12px">' + mbtn("jour", "À réviser aujourd'hui · " + dueCards(app.content, cartes, t0).length) + mbtn("faibles", "Points faibles · " + weakCards(app.content, cartes).length) + "</div>";
+  const modes = '<div class="seg" role="group" aria-label="Type de révision" style="margin-bottom:12px">' + mbtn("jour", "À réviser aujourd'hui · " + dueCards(app.content, cartes, t0).length) + mbtn("faibles", "Points faibles · " + weakCards(app.content, cartes).length) + mbtn("erreurs", "Mes erreurs · " + errorItems(app.content, app.state.plan).length) + "</div>";
   const chips = '<div class="seg" role="group" aria-label="Filtrer par matière" style="margin-bottom:22px">' + btn("", "Toutes · " + count("")) +
     app.M.filter((m) => (m.chapitres || []).length).map((m) => btn(m.id, esc(m.nom.split(" ")[0]) + " · " + count(m.id))).join("") + "</div>";
-  const lead = revMode === "faibles"
+  const lead = revMode === "erreurs"
+    ? "Ton carnet d'erreurs : chaque question ratée dans un quiz, un examen blanc ou le Défi éclair arrive ici, les plus ratées d'abord. Réponds juste et elle sort du carnet. C'est là que tu gagnes le plus de points."
+    : revMode === "faibles"
     ? "Les fiches que tu as notées « À revoir » ou « Difficile » et pas encore consolidées, les plus fragiles d'abord. Tu peux les revoir maintenant, même si elles ne sont pas encore dues."
     : (() => { const o = orderDue(dueCards(app.content, cartes, t0, revFilter), cartes, app.state.lu, t0); return "Les fiches reviennent au bon moment : plus tu les connais, plus elles s'espacent (1, 2, 4, 8, 16 puis 32 jours). Ordre de travail : <b>" + o.revoir + " à revoir</b> d'abord, puis <b>" + o.nouvelles + " nouvelles</b> (celles des chapitres déjà lus, puis celles de l'examen le plus proche). Pas besoin de tout faire en un jour : arrête-toi quand tu sens que tu ne retiens plus."; })();
   const html = '<header class="page-head"><div><div class="eyebrow">Répétition espacée</div><h1 class="h-large">Révision du jour</h1><p class="lead">' + lead + "</p></div></header>" +
@@ -5170,7 +5497,11 @@ function revisionView() {
   const bind = () => {
     $$("[data-filter]").forEach((b) => (b.onclick = () => { revFilter = b.dataset.filter; app.render(); }));
     $$("[data-mode]").forEach((b) => (b.onclick = () => { revMode = b.dataset.mode; app.render(); }));
-    if (revMode === "faibles") mountFlashcards($("#fc-slot"), weakCards(app.content, app.state.cartes, revFilter), { emptyText: "Aucun point faible pour l'instant : les fiches notées « À revoir » ou « Difficile » apparaîtront ici." });
+    if (revMode === "erreurs") {
+      const errs = errorItems(app.content, app.state.plan, revFilter).map((e) => Object.assign({ _m: e.m.nom + " · " + e.c.titre }, e.q));
+      if (!errs.length) $("#fc-slot").innerHTML = '<div class="card empty"><div class="icon-tile" style="background:var(--good-soft);color:var(--good)">' + ic("check") + '</div><p>Aucune erreur dans ton carnet' + (revFilter ? " pour cette matière" : "") + '. Fais un quiz ou un <a href="#defi">Défi éclair</a> : les questions ratées apparaîtront ici.</p></div>';
+      else mountQuiz($("#fc-slot"), errs, null, { report: true });
+    } else if (revMode === "faibles") mountFlashcards($("#fc-slot"), weakCards(app.content, app.state.cartes, revFilter), { emptyText: "Aucun point faible pour l'instant : les fiches notées « À revoir » ou « Difficile » apparaîtront ici." });
     else mountFlashcards($("#fc-slot"), orderDue(dueCards(app.content, app.state.cartes, app.today(), revFilter), app.state.cartes, app.state.lu, app.today(), shuffle).list, { allCards: allCards(app.content, revFilter), emptyText: "Aucune fiche à réviser aujourd'hui. Les prochaines reviendront automatiquement." });
   };
   return { html, bind };
@@ -5251,7 +5582,7 @@ return { revisionView, examsView, planningView };
 })();
 
 // ---- src/ui/views/subjects.js
-const __m43 = (() => {
+const __m46 = (() => {
 const { cap, daysBetween, examDate, fmtLong, fmtTime } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -5266,7 +5597,9 @@ const { fileAt } = __m2;
 const { banner, bar, ring, statusPill, tile } = __m10;
 const { EXPORTS } = __m37;
 const { pdfHref } = __m38;
+const { extractDates } = __m40;
 // Liste des matières et page d'une matière.
+
 
 
 
@@ -5320,11 +5653,13 @@ function subjectView(m) {
   const pdfs = EXPORTS.filter((x) => x.m === m.id);
   const pdfCard = pdfs.length ? '<div class="card" id="pdf-card"><div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h2 class="h-card">Fiches PDF</h2><a class="small" href="#telecharger">Partager</a></div><div class="files">' +
     pdfs.map((x) => '<a class="file" href="' + esc(pdfHref(x.file, typeof location !== "undefined" ? location : null)) + '" download="' + esc(x.file) + '"><span class="ext pdf">pdf</span><span><b style="font-weight:500">' + esc(x.titre) + '</b><br><span class="small muted">' + x.pages + " pages · Télécharger</span></span></a>").join("") + "</div></div>" : "";
+  const nDates = extractDates(app.content, m.id).length;
+  const frise = nDates ? '<a class="btn btn-plain btn-sm" href="#frise">' + ic("clock", 16) + "Frise · " + nDates + " dates</a>" : "";
   const defi = (m.chapitres || []).some((c) => (c.quiz || []).length) ? '<a class="btn btn-plain btn-sm" href="#defi">' + ic("flame", 16) + "Défi éclair</a>" : "";
   const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + "<span>" + esc(m.nom) + "</span></nav>" +
     '<header class="subject-hero">' + tile(m, true) + '<div class="info"><h1 class="h-large">' + esc(m.nom) + '</h1><div class="meta-row">' + (m.prof ? "<span>" + ic("people") + esc(m.prof) + "</span>" : "") + (m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : "") + (m.quadrimestre ? "<span>" + ic("calendar") + esc(m.quadrimestre) + "</span>" : "") + "</div></div>" +
     ring(p, 96, 10, m.couleur, '<div style="font-size:22px;font-weight:700">' + Math.round(p * 100) + "%</div>") + "</header>" +
-    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#blanc-' + m.id + '">' + ic("exam", 16) + "Examen blanc · " + nQuiz + " questions</a>" : "") + defi + "</div>" + chapters + "</div>" +
+    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#blanc-' + m.id + '">' + ic("exam", 16) + "Examen blanc · " + nQuiz + " questions</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
     '<div class="grid" style="min-width:0">' + examCard + pdfCard + '<div class="card"><h2 class="h-card">Documents du cours</h2>' + files + "</div></div></div>";
   return { html, bind: () => { bindDocuments(m); bindEdit(m); } };
 }
@@ -5392,7 +5727,7 @@ return { subjectsView, subjectView };
 })();
 
 // ---- src/main.js
-const __m44 = (() => {
+const __m47 = (() => {
 const { esc } = __m0;
 const { parseRoute } = __m1;
 const { permission } = __m2;
@@ -5402,16 +5737,18 @@ const { $, $$ } = __m9;
 const { renderShell } = __m25;
 const { ic } = __m7;
 const { activateCopy, activateDemo, activateReal, hasBuiltin, openLocal, activeWorkspacePref, storedRoot, switchToDemo } = __m23;
-const { chapterView, mockExamView } = __m31;
-const { homeView } = __m34;
-const { methodeView } = __m35;
-const { defiView } = __m36;
+const { chapterView, mockExamView } = __m32;
+const { homeView } = __m35;
+const { methodeView } = __m36;
+const { defiView } = __m39;
+const { friseView } = __m41;
 const { downloadsView } = __m38;
-const { settingsView } = __m39;
-const { importView } = __m40;
-const { examsView, planningView, revisionView } = __m42;
-const { subjectsView, subjectView } = __m43;
+const { settingsView } = __m42;
+const { importView } = __m43;
+const { examsView, planningView, revisionView } = __m45;
+const { subjectsView, subjectView } = __m46;
 // Point d'entrée : charge l'espace de travail, l'état, puis gère la navigation.
+
 
 
 
@@ -5481,6 +5818,7 @@ function viewFor(r) {
     case "planning": return planningView();
     case "methode": return methodeView();
     case "defi": return defiView();
+    case "frise": return friseView();
     case "downloads": return downloadsView();
     case "settings": return settingsView();
     case "import": return importView();

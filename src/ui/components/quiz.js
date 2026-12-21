@@ -6,6 +6,7 @@ import { esc } from "../../core/html.js";
 import { ic } from "../../core/icons.js";
 import { inline } from "../../core/markdown.js";
 import { quizReport } from "../../domain/quiz-stats.js";
+import { recordAnswer } from "../../domain/errors.js";
 import { app } from "../app.js";
 import { $, $$, shuffle } from "../dom.js";
 import { bar, ring } from "../widgets.js";
@@ -69,6 +70,7 @@ export function mountQuiz(slot, items, onDone, opts = {}) {
     answered = true;
     const q = qs[i], good = j === q.bonne;
     res[i] = good;
+    recordAnswer(app.state.plan, q, good);
     app.log(1);
     $$(".choice", slot).forEach((b, k) => { b.disabled = true; if (k === q.bonne) b.classList.add("right"); else if (k === j) b.classList.add("wrong"); });
     $("#q-after", slot).innerHTML = '<div class="explain"><b style="color:' + (good ? "var(--good)" : "var(--bad)") + '">' + (good ? "Correct" : "Incorrect") + "</b>" + inline(q.explication || "") + '</div><div style="display:flex;justify-content:flex-end;margin-top:14px"><button class="btn" id="q-next" type="button">' + (i + 1 < qs.length ? "Question suivante" : "Voir le résultat") + ic("chev", 16) + "</button></div>";

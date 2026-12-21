@@ -6,6 +6,8 @@ import { esc, safeColor } from "../../core/html.js";
 import { ic } from "../../core/icons.js";
 import { inline } from "../../core/markdown.js";
 import { defiPoints } from "../../domain/gamify.js";
+import { recordAnswer } from "../../domain/errors.js";
+import { SITE_URL, share } from "./downloads.js";
 import { app } from "../app.js";
 import { $, $$, shuffle, toast } from "../dom.js";
 import { sortByExam } from "../widgets.js";
@@ -76,6 +78,7 @@ function play(slot, key) {
     locked = true;
     const q = pool[i], good = j === q.bonne;
     answered++;
+    recordAnswer(app.state.plan, q, good);
     if (good) { ok++; combo++; score += defiPoints(combo - 1); }
     else { combo = 0; end -= PENALTY * 1000; missed.push(q); }
     $("#defi-score").textContent = score;
@@ -101,11 +104,14 @@ function play(slot, key) {
     const acc = answered ? Math.round((ok / answered) * 100) : 0;
     slot.innerHTML = '<section class="card defi-end"><div class="eyebrow">' + (rec && score ? "Nouveau record !" : "Temps écoulé") + '</div><div class="defi-big tnum">' + score + '</div><div class="muted">points</div>' +
       '<div class="defi-stats"><div><b class="tnum">' + ok + "/" + answered + '</b><span>bonnes réponses</span></div><div><b class="tnum">' + acc + ' %</b><span>précision</span></div><div><b class="tnum">' + Math.max(prev, score) + "</b><span>record</span></div></div>" +
-      '<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><button class="btn" id="defi-again" type="button">' + ic("reset", 16) + 'Rejouer</button><button class="btn btn-plain" id="defi-back" type="button">Changer de matière</button></div></section>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><button class="btn" id="defi-again" type="button">' + ic("reset", 16) + 'Rejouer</button><button class="btn btn-plain" id="defi-share" type="button">' + ic("people", 16) + 'Défier un ami</button><button class="btn btn-plain" id="defi-back" type="button">Changer de matière</button></div>' +
+      (missed.length ? '<p class="small muted" style="margin:6px 0 0">Tes erreurs sont gardées dans <a href="#revision">Révision › Mes erreurs</a>.</p>' : "") + "</section>" +
       (missed.length ? '<section class="card" style="margin-top:16px"><h2 class="h-card">À revoir (' + missed.length + ")</h2><div class=\"defi-missed\">" +
         missed.map((q) => '<div class="defi-miss"><div class="small muted">' + esc(q._m.nom) + " · " + esc(q._c.titre) + "</div><div><b>" + inline(q.q) + '</b></div><div class="defi-ans">' + ic("check", 14) + inline(q.choix[q.bonne]) + "</div>" + (q.explication ? '<div class="small muted">' + inline(q.explication) + "</div>" : "") + "</div>").join("") + "</div></section>" : "");
     $("#defi-again").onclick = () => play(slot, key);
     $("#defi-back").onclick = () => app.render();
+    const label = key === "all" ? "toutes matières" : ((app.M.find((m) => m.id === key) || {}).nom || "");
+    $("#defi-share").onclick = () => share("Défi éclair", SITE_URL + "#defi", "J'ai fait " + score + " points au Défi éclair (" + label + ") sur le site de révision IHECS. À toi de me battre !");
     if (rec && score) { toast("Nouveau record : " + score + " points"); confetti(); }
   }
   app.keyHandler = (e) => {

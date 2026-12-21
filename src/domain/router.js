@@ -1,9 +1,9 @@
 // Analyse du hash en route. Pur.
-// Routes : #accueil #matieres #revision #examens #planning #methode #defi #telecharger #parametres #importer
+// Routes : #accueil #matieres #revision #examens #planning #methode #defi #frise #telecharger #parametres #importer
 //          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #blanc-<matiere>
 
 export const CHAPTER_TABS = ["resume", "essentiel", "fiches", "quiz", "examen"];
-const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", defi: "defi", telecharger: "downloads", parametres: "settings", matieres: "subjects", importer: "import" };
+const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", defi: "defi", frise: "frise", telecharger: "downloads", parametres: "settings", matieres: "subjects", importer: "import" };
 
 export function parseRoute(hash, content) {
   const M = (content && content.matieres) || [];

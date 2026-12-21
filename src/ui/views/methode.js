@@ -25,7 +25,9 @@ const MEMO = [
   ["cards", "Découper en blocs (chunking)", "La mémoire immédiate tient environ 4 à 7 éléments. Regroupe : une liste de 66 dates = 11 blocs de 6, par période.", "1989 · 1990 · 1991 : la fin de la guerre froide en un seul bloc."],
   ["mic", "S'enseigner à voix haute", "Explique le chapitre comme à un ami, sans notes (technique Feynman). Ce que tu n'arrives pas à dire, tu ne le sais pas encore.", "utilise « Écouter le résumé », puis redis-le avec tes mots."],
   ["calendar", "Répéter : 1 jour, 3 jours, 7 jours", "Revois une notion le lendemain, puis 3 jours après, puis une semaine après. Chaque rappel réussi fait durer le souvenir plus longtemps.", "c'est ce que fait la Révision du jour avec tes fiches."],
-  ["timer", "Se tester sous pression (en jouant)", "Le Défi éclair et le texte à trous obligent à retrouver l'info vite : c'est de la pratique de récupération, en plus ludique.", "60 secondes, combo ×5 : bats ton record chaque soir."]
+  ["timer", "Se tester sous pression (en jouant)", "Le Défi éclair et le texte à trous obligent à retrouver l'info vite : c'est de la pratique de récupération, en plus ludique.", "60 secondes, combo ×5 : bats ton record chaque soir."],
+  ["clock", "Les dates : frise et ordre", "Place les dates les unes par rapport aux autres plutôt que de les apprendre isolées : on retient mieux une histoire qu'une liste.", "Frise des dates : remets 5 événements dans l'ordre, puis retrouve la date exacte."],
+  ["check", "Le carnet d'erreurs", "Tes erreurs sont tes meilleures fiches : retravaille d'abord ce que tu as raté, jusqu'à ce que ce soit juste.", "Révision › Mes erreurs : chaque question ratée y revient jusqu'à la bonne réponse."]
 ];
 
 const PIEGES = [

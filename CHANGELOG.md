@@ -1,5 +1,13 @@
 # Journal des modifications
 
+## 0.18.0 — Frise des dates, carnet d'erreurs, défier un ami
+
+### Ajouté
+- **Frise des dates** (`#frise`) : les dates des tableaux « Date | Événement » du cours (71 en Histoire, dont les 66 incontournables), en trois modes : remettre 5 événements dans l'ordre, retrouver la date exacte parmi 4 dates proches, et la frise complète par siècle avec dates cachables. Records enregistrés, badge « Maître du temps ».
+- **Carnet d'erreurs** (Révision › Mes erreurs) : chaque question ratée dans un quiz, un examen blanc ou le Défi éclair y est gardée, les plus ratées d'abord ; une bonne réponse la retire.
+- Défi éclair : bouton **« Défier un ami »** (partage du score avec le lien du site).
+- Tableau de bord : accès rapide à la Frise ; page Histoire : bouton « Frise · 71 dates » ; Méthode : deux techniques en plus (frise, carnet d'erreurs).
+
 ## 0.17.0 — Mémoriser vite, Défi éclair, fiches PDF à partager
 
 ### Ajouté

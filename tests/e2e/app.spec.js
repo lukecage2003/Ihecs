@@ -25,7 +25,7 @@ test.afterEach(async ({}, info) => {
   expect(info.external, "requêtes externes").toEqual([]);
 });
 
-const ROUTES = ["accueil", "matieres", "m-socio", "m-anglais", "c-socio-c1-resume", "c-socio-c1-essentiel", "c-socio-c1-fiches", "c-socio-c1-quiz", "c-socio-c1-examen", "blanc-droit", "revision", "examens", "planning", "methode", "defi", "telecharger", "parametres"];
+const ROUTES = ["accueil", "matieres", "m-socio", "m-anglais", "c-socio-c1-resume", "c-socio-c1-essentiel", "c-socio-c1-fiches", "c-socio-c1-quiz", "c-socio-c1-examen", "blanc-droit", "revision", "examens", "planning", "methode", "defi", "frise", "telecharger", "parametres"];
 
 test("toutes les pages s'affichent, sans défilement horizontal", async ({ page }) => {
   for (const r of ROUTES) {
@@ -316,7 +316,35 @@ test("fiches PDF : liens de téléchargement vers le site et partage", async ({ 
 test("tableau de bord : niveau, badges et accès rapides", async ({ page }) => {
   await page.goto(APP + "#accueil");
   await expect(page.locator(".game")).toContainText("XP");
-  await expect(page.locator(".badge-it")).toHaveCount(13);
+  await expect(page.locator(".badge-it")).toHaveCount(14);
   await page.locator(".quick-card.q-defi").click();
   await expect(page).toHaveURL(/#defi$/);
+});
+
+test("frise des dates : remettre dans l'ordre, retrouver la date, réviser la frise", async ({ page }) => {
+  await page.goto(APP + "#frise");
+  await expect(page.getByRole("heading", { name: "Frise des dates" })).toBeVisible();
+  // Mode ordre : 5 événements, on les touche dans l'ordre affiché, puis correction.
+  const its = page.locator("[data-oi]");
+  await expect(its).toHaveCount(5);
+  for (let i = 0; i < 5; i++) await its.nth(i).click();
+  await expect(page.locator(".frise-right li")).toHaveCount(5);
+  await expect(page.locator(".frise-right")).toContainText("1948");
+  // Mode date : 4 choix, la bonne réponse est signalée.
+  await page.getByRole("button", { name: "Quelle date ?" }).click();
+  await expect(page.locator("[data-dd]")).toHaveCount(4);
+  await page.locator("[data-dd]").first().click();
+  await expect(page.locator(".choice.right")).toHaveCount(1);
+  // Frise complète : dates cachées puis révélées.
+  await page.getByRole("button", { name: "La frise" }).click();
+  await expect(page.locator(".frise-list li")).toHaveCount(5);
+  await page.getByRole("button", { name: "Cacher les dates" }).click();
+  await page.locator("[data-hole]").first().click();
+  await expect(page.locator("[data-hole]").first()).toHaveClass(/open/);
+});
+
+test("révision : le carnet d'erreurs vide explique comment il se remplit", async ({ page }) => {
+  await page.goto(APP + "#revision");
+  await page.getByRole("button", { name: /Mes erreurs · 0/ }).click();
+  await expect(page.locator("#fc-slot")).toContainText("Aucune erreur dans ton carnet");
 });

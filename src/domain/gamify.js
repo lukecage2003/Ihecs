@@ -38,7 +38,8 @@ export function gameStats(content, state, today) {
     else if (k.startsWith("defi|") && Number.isFinite(v)) defiBest = Math.max(defiBest, v);
   }
   const days = Object.values(state.journal || {}).filter((v) => v > 0).length;
-  return { lu, mastered, perfect, quizSum, qe, rappels, defiBest, days, streak: streak(state.journal || {}, today), focus: Math.round((state.focus && state.focus.min) || 0) };
+  const friseBest = Number(plan["frise|date"]) || 0;
+  return { lu, mastered, perfect, quizSum, qe, rappels, defiBest, friseBest, days, streak: streak(state.journal || {}, today), focus: Math.round((state.focus && state.focus.min) || 0) };
 }
 
 export function xpOf(s) {
@@ -58,6 +59,7 @@ export const BADGES = [
   { id: "s3", icon: "flame", titre: "En route", desc: "3 jours de suite", ok: (s) => s.streak >= 3 },
   { id: "s7", icon: "flame", titre: "Inarrêtable", desc: "7 jours de suite", ok: (s) => s.streak >= 7 },
   { id: "d200", icon: "timer", titre: "Éclair", desc: "200 points au Défi éclair", ok: (s) => s.defiBest >= 200 },
+  { id: "t8", icon: "clock", titre: "Maître du temps", desc: "8/10 à « Quelle date ? »", ok: (s) => s.friseBest >= 8 },
   { id: "f120", icon: "clock", titre: "Concentré", desc: "2 h de focus au total", ok: (s) => s.focus >= 120 },
 ];
 
