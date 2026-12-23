@@ -106,6 +106,24 @@ test("planning : choisir ses heures par jour recalcule et se garde", async ({ pa
   await expect(page.locator('[data-hours="8"]')).toHaveAttribute("aria-pressed", "true");
 });
 
+test("planning : jour off et « Étudier » coché (date du jour, chapitre lu)", async ({ page }) => {
+  await page.goto(APP + "#planning");
+  const offBtn = page.locator("[data-off]").nth(1);
+  const k = await offBtn.getAttribute("data-off");
+  await offBtn.click();
+  expect((await state(page)).plan["off|" + k]).toBe(true);
+  await expect(page.locator('[data-off="' + k + '"]')).toHaveAttribute("aria-pressed", "true");
+  await page.locator('[data-off="' + k + '"]').click();
+  expect((await state(page)).plan["off|" + k]).toBeUndefined();
+  const study = page.locator('[data-task*="|etude|"]').first();
+  const key = await study.getAttribute("data-task");
+  await study.click();
+  const s = await state(page);
+  expect(s.plan[key]).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  const [m, , c] = key.split("|");
+  expect(s.lu[m + "|" + c]).toBe(true);
+});
+
 test("sauvegarde : export puis import restaure l'état, un code invalide est refusé", async ({ page }) => {
   await page.goto(APP + "#c-socio-c1-resume");
   await page.getByRole("button", { name: "Marquer comme lu" }).click();

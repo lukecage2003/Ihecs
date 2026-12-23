@@ -125,10 +125,19 @@ export function planningView() {
       '<div class="ics-row"><label class="small" for="ics-hour">Heure de début des révisions</label><select class="input" id="ics-hour" style="width:auto">' + [8, 9, 10, 13, 14, 15, 17, 19].map((h) => '<option value="' + h + '"' + (h === 9 ? " selected" : "") + ">" + h + " h</option>").join("") + '</select><button class="btn" id="ics-dl" type="button">' + ic("calendar", 16) + "Télécharger (.ics)</button></div></div>" : "") +
     '<div class="card">' + (plan.length ? plan.map((d) => {
       const isT = d.k === tk;
-      return '<div class="plan-day' + (isT ? " is-today" : "") + '"><div class="pd-date">' + (isT ? "Aujourd'hui" : d.k === tomorrow ? "Demain" : cap(fmt(d.d, { weekday: "long" }))) + "<small>" + fmt(d.d, { day: "numeric", month: "long" }) + "</small>" + (d.min ? '<small class="tnum">≈ ' + fmtDur(d.min) + "</small>" : "") + (d.min > h * 60 + 30 ? '<small class="pill pill-warn">Journée chargée</small>' : "") + '</div><div class="task-list" style="min-width:0">' +
+      return '<div class="plan-day' + (isT ? " is-today" : "") + '"><div class="pd-date">' + (isT ? "Aujourd'hui" : d.k === tomorrow ? "Demain" : cap(fmt(d.d, { weekday: "long" }))) + "<small>" + fmt(d.d, { day: "numeric", month: "long" }) + "</small>" + (d.min ? '<small class="tnum">≈ ' + fmtDur(d.min) + "</small>" : "") + (d.min > h * 60 + 30 ? '<small class="pill pill-warn">Journée chargée</small>' : "") +
+        (d.tasks.some((t) => t.exam) ? "" : '<button type="button" class="btn btn-plain btn-sm pd-off" data-off="' + d.k + '" aria-pressed="' + !!d.off + '">' + (d.off ? "Je travaille ce jour-là" : "Jour off") + "</button>") + '</div><div class="task-list" style="min-width:0">' +
+        (d.off ? '<div class="pd-offnote small muted">Jour off : le travail de ce jour est réparti sur les autres jours.' + (d.tasks.some((t) => !t.exam) ? " Seule la préparation de l\'examen du lendemain reste ici." : "") + "</div>" : "") +
         d.tasks.map((t) => t.exam ? '<div class="exam-flag">' + ic("exam", 18) + esc(t.titre) + '<span style="font-weight:400;margin-left:auto">' + esc(t.sub) + "</span></div>" : taskRow(t)).join("") + "</div></div>";
     }).join("") : '<div class="empty"><p>Aucun examen à venir.</p></div>') + "</div>";
   const bind = () => {
+    $$("[data-off]").forEach((x) => (x.onclick = () => {
+      const k = "off|" + x.dataset.off, on = !app.state.plan[k];
+      if (on) app.state.plan[k] = true; else Reflect.deleteProperty(app.state.plan, k);
+      app.save();
+      app.render();
+      toast(on ? "Jour off : le planning est réparti sur les autres jours" : "Ce jour revient dans le planning");
+    }));
     $$("[data-hours]").forEach((x) => (x.onclick = () => {
       app.state.plan.heures = +x.dataset.hours;
       app.save();

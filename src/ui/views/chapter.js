@@ -6,6 +6,7 @@ import { inline, md } from "../../core/markdown.js";
 import { chapKey, chapStats } from "../../domain/progress.js";
 import { cardKey } from "../../domain/srs.js";
 import { app } from "../app.js";
+import { dayKey } from "../../core/dates.js";
 import { mountFlashcards } from "../components/flashcards.js";
 import { mountQuiz } from "../components/quiz.js";
 import { bindGrade, gradeHtml } from "../components/grade.js";
@@ -121,7 +122,7 @@ function bindChapter(m, c, tab) {
     location.hash = tabEls[j].dataset.go;
   }));
   const mr = $("#mark-read");
-  if (mr) mr.onclick = () => { app.state.lu[k] = true; app.log(2); app.save(); toast("Chapitre marqué comme lu"); app.render(); };
+  if (mr) mr.onclick = () => { app.state.lu[k] = true; const pk = m.id + "|etude|" + c.id; if (!app.state.plan[pk]) app.state.plan[pk] = dayKey(app.today()); app.log(2); app.save(); toast("Chapitre marqué comme lu"); app.render(); };
   if (tab === "essentiel" && $("#recall")) bindRecall(m, c);
   if (tab === "essentiel" && $("#cloze-toggle")) bindCloze(c);
   if (tab === "resume" && $("#tts")) bindSpeech();

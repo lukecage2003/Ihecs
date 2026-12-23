@@ -932,3 +932,5 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 .plan-verdict { margin: 12px 0 0; line-height: 1.5; }
 .plan-verdict.warn { padding: 10px 12px; border-radius: 12px; background: var(--warn-soft); }
 .pd-date .pill { margin-top: 6px; }
+.pd-off { display: block; margin-top: 8px; padding: 4px 10px; font-size: 12px; }
+.pd-offnote { padding: 10px 0; }

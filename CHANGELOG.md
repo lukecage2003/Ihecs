@@ -1,5 +1,20 @@
 # Journal des modifications
 
+## 0.26.0 — Planning : progression réelle, points faibles, jours off
+
+### Corrigé
+- **Un chapitre étudié ne revient plus le lendemain.** Avant, un chapitre ne sortait du planning qu'une fois maîtrisé à 85 % (lu, quiz réussi et fiches acquises), ce qui prend des jours. Il était donc redemandé chaque jour. Maintenant :
+  - cocher « Étudier » (ou « Marquer comme lu ») enregistre la date et marque le chapitre comme lu ;
+  - le lendemain, le chapitre n'est plus à étudier, mais son rappel de mémoire est dû ce jour-là, ainsi que les questions du syllabus si le chapitre en a ;
+  - le jour même, la tâche reste affichée, cochée ;
+  - les anciennes cases cochées sans date comptent comme lues.
+
+### Ajouté
+- **Les deuxièmes passages visent tes points faibles** : un chapitre par passage, du moins maîtrisé au plus solide (quiz et fiches comptent), avec un lien direct vers son essentiel.
+- **Jours off** : un bouton « Jour off » sur chaque journée du planning, sauf les jours d'examen.
+  - Ce jour-là, le planning ne prévoit aucun travail : la lecture, les rappels et les entraînements sont répartis sur les autres jours, et la routine du jour est sautée.
+  - La veille d'un examen, l'examen blanc et la révision des fiches restent prévus.
+
 ## 0.25.0 — Planning optimisé : ordre des examens, heures par jour, triage
 
 ### Modifié

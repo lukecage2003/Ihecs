@@ -12,7 +12,8 @@
 // - chaque jour : fiches en répétition espacée ;
 // - entraînement au format réel de l'examen : dictée, analyse d'image, récit,
 //   questions officielles du syllabus, dates, selon ce que le cours contient ;
-// - J-2 : toutes les fiches ; J-1 : examen blanc au format réel ; jour J : fiche dernière heure.
+// - J-2 : toutes les fiches ; J-1 : examen blanc au format réel ; jour J : fiche dernière heure ;
+// - jours off choisis par l'élève : le travail est réparti sur les autres jours.
 // Fonction pure : la date du jour est fournie par l'appelant.
 
 import { addDays, dayKey, daysBetween, examDate, fmtTime, parseDay, startOfDay } from "../core/dates.js";
@@ -70,7 +71,26 @@ export function buildPlan(content, state, today) {
 function schedule(content, state, today, fast) {
   const t0 = startOfDay(today);
   const days = {};
-  const push = (d, task) => { const k = dayKey(d); (days[k] = days[k] || []).push(task); };
+  // Jours off (state.plan["off|AAAA-MM-JJ"]) : pas de travail ce jour-là, sauf l'examen
+  // et sa préparation immédiate ; le reste est déplacé, la routine quotidienne sautée.
+  const off = new Set(Object.keys((state && state.plan) || {}).filter((k) => /^off\|\d{4}-\d{2}-\d{2}$/.test(k) && state.plan[k]).map((k) => k.slice(4)));
+  const isOff = (d) => off.has(dayKey(d));
+  const KEEP = /\|(exam|flash|blanc|fiches-final)$/;
+  const BEFORE = /\|(analyse|recit)\|/;
+  const DROP = /^srs\||\|(dictee|dates)\|/;
+  const push = (d, task) => {
+    if (isOff(d) && !task.exam && !KEEP.test(task.key)) {
+      if (DROP.test(task.key)) return;
+      // Entraînements : la veille la plus proche ; rappels et questions : le lendemain.
+      const step = BEFORE.test(task.key) ? -1 : 1;
+      let x = d;
+      for (let i = 0; i < 14 && isOff(x); i++) x = addDays(x, step);
+      if (x < t0 || isOff(x)) { x = d; for (let i = 0; i < 14 && isOff(x); i++) x = addDays(x, 1); }
+      if (isOff(x)) return;
+      d = x;
+    }
+    const k = dayKey(d); (days[k] = days[k] || []).push(task);
+  };
   const queues = [];
   const examDays = new Set();
   let lastExam = null;
@@ -89,13 +109,25 @@ function schedule(content, state, today, fast) {
       push(t0, { m, key: m.id + "|ajout", titre: "Ajouter les cours de " + m.nom, sub: "Aucun chapitre enregistré pour cette matière", href: "#m-" + m.id });
       return;
     }
-    const items = ch.filter((c) => chapStats(state, m, c).p < MASTERED_THRESHOLD).map((c) => {
+    const mk = (c) => {
       const quick = fast.has(m.id + "|" + c.id), read = c.duree || DEFAULT_CHAPTER_MIN;
       return { c, quick, read: quick ? Math.round(read / 2) : read, min: (quick ? Math.round(read / 2) : read) + ((c.quiz || []).length ? QUIZ_MIN : 0) };
+    };
+    // Première lecture faite un jour précédent : le chapitre sort de la file
+    // (le rappel du lendemain et les questions du syllabus restent dus).
+    // Faite aujourd'hui : elle reste affichée aujourd'hui, cochée.
+    const todayK = dayKey(t0), readOn = (c) => readDay(state, m, c);
+    const items = ch.filter((c) => chapStats(state, m, c).p < MASTERED_THRESHOLD && !readOn(c)).map(mk);
+    const doneToday = ch.filter((c) => readOn(c) === todayK).map(mk);
+    ch.filter((c) => { const r = readOn(c); return r && r !== todayK; }).forEach((c) => {
+      const r = readOn(c), base = "#c-" + m.id + "-" + c.id + "-", last = addDays(exDay, -2);
+      if (r === dayKey(addDays(t0, -1)) && t0 <= last && !state.plan[m.id + "|rappel|" + c.id]) push(t0, { m, key: m.id + "|rappel|" + c.id, titre: "Rappel de mémoire : " + c.titre, sub: m.nom + " · écris tout ce dont tu te souviens, puis vérifie", href: base + "essentiel", min: RECALL_MIN });
+      const marge = (c.questionsExamen || []).filter((x) => x.marge).length, mkey = m.id + "|marge|" + c.id;
+      if (marge && !state.plan[mkey] && t0 < exDay) push(t0, { m, key: mkey, titre: "Questions du syllabus : " + c.titre, sub: m.nom + " · rédige les " + marge + " question" + (marge > 1 ? "s" : "") + " officielles sans le cours, puis compare", href: base + "examen", min: Math.min(45, 5 * marge) });
     });
     let deadline = addDays(exDay, -3);
     if (deadline < t0) deadline = t0;
-    queues.push({ m, exDay, deadline, items });
+    queues.push({ m, exDay, deadline, items, doneToday });
     const d2 = addDays(exDay, -2), d1 = addDays(exDay, -1);
     if (d2 >= t0) push(d2, { m, key: m.id + "|fiches-final", titre: "Révision de toutes les fiches", sub: m.nom + " · fiches de toute la matière, mélangées", href: "#revision", min: 60 });
     const real = examMinutes(m.examen);
@@ -106,7 +138,7 @@ function schedule(content, state, today, fast) {
   // Budget d'un jour (tout compris, hors routine quotidienne) : moins la veille d'un examen et le jour même.
   // Veille d'un examen : 70 % (examen blanc compris) ; jour d'un examen : 40 %.
   const DAILY = dailyBudget(state), EVE = Math.round(DAILY * 0.7), EXAM_DAY = Math.round(DAILY * 0.4);
-  const capOf = (d) => examDays.has(dayKey(d)) ? EXAM_DAY : examDays.has(dayKey(addDays(d, 1))) ? EVE : DAILY;
+  const capOf = (d) => isOff(d) ? 0 : examDays.has(dayKey(d)) ? EXAM_DAY : examDays.has(dayKey(addDays(d, 1))) ? EVE : DAILY;
   const usedOn = (d) => (days[dayKey(d)] || []).reduce((a, t) => a + (t.exam || ROUTINE.test(t.key) ? 0 : t.min || 0), 0);
   const freeBetween = (from, to) => { let s = 0; for (let d = from; d <= to; d = addDays(d, 1)) s += Math.max(0, capOf(d) - usedOn(d)); return s; };
 
@@ -130,9 +162,16 @@ function schedule(content, state, today, fast) {
     }
   };
 
-  queues.forEach((q) => { q.last = null; q.hard = addDays(q.exDay, -2) < t0 ? t0 : addDays(q.exDay, -2); });
+  queues.forEach((q) => {
+    q.last = null;
+    let h = addDays(q.exDay, -2);
+    while (h > t0 && isOff(h)) h = addDays(h, -1);
+    q.hard = h < t0 ? t0 : h;
+  });
   const late = new Map();
   const take = (d, q) => { const it = q.items.shift(); place(d, q, it); q.last = d; return it.min; };
+  // Chapitres déjà lus aujourd'hui : ils restent dans la journée (et comptent dans son budget).
+  queues.forEach((q) => q.doneToday.forEach((it) => { place(t0, q, it); q.last = t0; }));
   for (let d = t0; queues.some((q) => q.items.length); d = addDays(d, 1)) {
     const cap = capOf(d);
     let used = usedOn(d);
@@ -171,7 +210,13 @@ function schedule(content, state, today, fast) {
     for (const q of ready) {
       const free = capOf(d) - usedOn(d);
       if (free < 30) break;
-      push(d, { m: q.m, key: q.m.id + "|passage2|" + dayKey(d), titre: "Deuxième passage : " + q.m.nom, sub: "Récite un chapitre de mémoire, refais un quiz raté, revois les points faibles", href: "#m-" + q.m.id, min: free >= 45 ? 45 : 30 });
+      // Un chapitre par passage, du moins maîtrisé au plus solide (quiz et fiches comptent).
+      if (!q.weak) q.weak = (q.m.chapitres || []).map((c, i) => ({ c, i, p: chapStats(state, q.m, c).p })).sort((a, b) => a.p - b.p || a.i - b.i);
+      q.n2 = (q.n2 || 0) + 1;
+      const w = q.weak.length ? q.weak[(q.n2 - 1) % q.weak.length].c : null;
+      push(d, w
+        ? { m: q.m, key: q.m.id + "|passage2|" + dayKey(d), titre: "Deuxième passage : " + w.titre, sub: q.m.nom + " · ton chapitre le moins maîtrisé : récite-le de mémoire, refais le quiz, revois les fiches ratées", href: "#c-" + q.m.id + "-" + w.id + "-essentiel", min: free >= 45 ? 45 : 30 }
+        : { m: q.m, key: q.m.id + "|passage2|" + dayKey(d), titre: "Deuxième passage : " + q.m.nom, sub: "Récite un chapitre de mémoire, refais un quiz raté, revois les points faibles", href: "#m-" + q.m.id, min: free >= 45 ? 45 : 30 });
     }
   }
 
@@ -180,13 +225,25 @@ function schedule(content, state, today, fast) {
     for (let d = t0; d < lastExam; d = addDays(d, 1)) {
       const k = dayKey(d);
       const tasks = days[k] || [];
-      if (tasks.some((t) => t.key.endsWith("|fiches-final"))) continue;
+      if (isOff(d) || tasks.some((t) => t.key.endsWith("|fiches-final"))) continue;
       (days[k] = tasks).unshift({ m: ALL, key: "srs|" + k, titre: "Fiches du jour (répétition espacée)", sub: "Toutes matières · d'abord les fiches à revoir, puis les nouvelles", href: "#revision", min: CARDS_MIN, daily: true });
     }
   }
 
-  const plan = Object.keys(days).sort().map((k) => ({ k, d: parseDay(k), tasks: days[k], min: days[k].reduce((a, t) => a + (t.min || 0), 0) }));
+  off.forEach((k) => { if (lastExam && k >= dayKey(t0) && k <= dayKey(lastExam)) days[k] = days[k] || []; });
+  const plan = Object.keys(days).sort().map((k) => ({ k, d: parseDay(k), tasks: days[k], min: days[k].reduce((a, t) => a + (t.min || 0), 0), off: off.has(k) }));
   return { plan, late };
+}
+
+/**
+ * Jour de la première lecture d'un chapitre : la date enregistrée en cochant
+ * « Étudier » (ou « Marquer comme lu »), « avant » si elle est inconnue, sinon null.
+ */
+export function readDay(state, m, c) {
+  const v = state && state.plan && state.plan[m.id + "|etude|" + c.id];
+  if (typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v)) return v;
+  if (v === true || (state && state.lu && state.lu[m.id + "|" + c.id])) return "avant";
+  return null;
 }
 
 /** Entraînements au format réel, selon ce que le cours de la matière contient. */

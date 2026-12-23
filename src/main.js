@@ -4,6 +4,7 @@ import { esc } from "./core/html.js";
 import { parseRoute } from "./domain/router.js";
 import { permission } from "./storage/folder.js";
 import { app } from "./ui/app.js";
+import { dayKey } from "./core/dates.js";
 import { closeSearch, isSearchOpen, openSearch } from "./ui/components/spotlight.js";
 import { $, $$ } from "./ui/dom.js";
 import { renderShell } from "./ui/shell.js";
@@ -118,7 +119,11 @@ function bindCommon() {
   $$("[data-go]", v).forEach((b) => (b.onclick = () => (location.hash = b.dataset.go)));
   $$("[data-task]", v).forEach((b) => (b.onclick = () => {
     const k = b.dataset.task;
-    app.state.plan[k] = !app.state.plan[k];
+    // La date du jour (et non `true`) : le planning sait quand un chapitre a été lu.
+    app.state.plan[k] = app.state.plan[k] ? false : dayKey(app.today());
+    // Cocher « Étudier » marque aussi le chapitre comme lu.
+    const et = /^([^|]+)\|etude\|(.+)$/.exec(k);
+    if (et && app.state.plan[k]) app.state.lu[et[1] + "|" + et[2]] = true;
     app.save();
     b.classList.toggle("on", app.state.plan[k]);
     b.setAttribute("aria-pressed", String(app.state.plan[k]));
