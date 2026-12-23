@@ -4,7 +4,7 @@ import { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } from "../..
 import { esc } from "../../core/html.js";
 import { ic } from "../../core/icons.js";
 import { buildIcs, icsFileName } from "../../domain/ics.js";
-import { buildPlan } from "../../domain/planner.js";
+import { buildPlan, HOURS_CHOICES, hoursOf } from "../../domain/planner.js";
 import { subjectProgress } from "../../domain/progress.js";
 import { allCards, dueCards, orderDue, weakCards } from "../../domain/srs.js";
 import { app } from "../app.js";
@@ -97,22 +97,44 @@ function undatedExams() {
 
 const fmtDur = (n) => (n >= 60 ? Math.floor(n / 60) + " h" + (n % 60 ? " " + String(n % 60).padStart(2, "0") : "") : n + " min");
 
+/** Bilan du planning : chapitres lus en entier ou en lecture de l'essentiel. */
+const planStats = (plan) => {
+  const st = plan.flatMap((d) => d.tasks).filter((t) => /\|etude\|/.test(t.key));
+  return { full: st.filter((t) => !t.quick).length, quick: st.filter((t) => t.quick).length };
+};
+
 export function planningView() {
   const t0 = app.today();
   const plan = buildPlan(app.content, app.state, t0);
   const tk = dayKey(t0), tomorrow = dayKey(addDays(t0, 1));
   const total = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam).length, 0);
   const done = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam && app.state.plan[t.key]).length, 0);
-  const html = '<header class="page-head"><div><div class="eyebrow">Généré automatiquement</div><h1 class="h-large">Planning de révision</h1><p class="lead">Environ 4 h de cours par jour, plusieurs matières mélangées, pour finir chaque matière 3 jours avant son examen. Le lendemain d\'un chapitre : rappel de mémoire. Chaque jour : fiches. J-2 : toutes les fiches ; J-1 : examen blanc. Le planning se recalcule avec ta progression. <a href="#methode">Pourquoi cette méthode ?</a></p></div>' +
+  const h = hoursOf(app.state), ps = planStats(plan), heavy = plan.filter((d) => d.min > h * 60 + 30).length;
+  // Ce que changerait une heure de plus par jour.
+  const more = HOURS_CHOICES.includes(h + 1) && ps.quick ? planStats(buildPlan(app.content, Object.assign({}, app.state, { plan: Object.assign({}, app.state.plan, { heures: h + 1 }) }), t0)) : null;
+  const budget = '<div class="card plan-budget"><div class="recall-head"><div><h2 class="h-card">Mon temps de travail par jour</h2><p class="small muted" style="margin:4px 0 0">Tout compris : cours, quiz, rappels, entraînements et fiches. La veille d\'un examen et le jour même, le planning t\'en demande moins.</p></div></div>' +
+    '<div class="seg" role="group" aria-label="Heures de travail par jour" style="margin-top:12px">' + HOURS_CHOICES.map((x) => '<button type="button" class="seg-btn' + (x === h ? " on" : "") + '" data-hours="' + x + '" aria-pressed="' + (x === h) + '">' + x + " h</button>").join("") + "</div>" +
+    (ps.full + ps.quick ? '<p class="plan-verdict' + (ps.quick ? " warn" : "") + '" id="plan-verdict">' + (ps.quick
+      ? "Avec " + h + " h par jour, il n\'y a pas le temps de tout lire en détail : <b>" + ps.full + " chapitre" + (ps.full > 1 ? "s" : "") + " en entier</b> et <b>" + ps.quick + " en lecture de l\'essentiel</b> (points clés, définitions, astuces et quiz : deux fois plus court)." + (more ? " Avec " + (h + 1) + " h : " + more.full + " chapitres en entier." : "")
+      : "Avec " + h + " h par jour, tous les chapitres (" + ps.full + ") sont lus en entier, avec du temps pour réviser.") +
+      (heavy ? " <b>" + heavy + " journée" + (heavy > 1 ? "s dépassent" : " dépasse") + " quand même " + h + " h</b> : rattrape dès que tu peux, ou choisis plus d\'heures." : "") + "</p>" : "") + "</div>";
+  const html = '<header class="page-head"><div><div class="eyebrow">Généré automatiquement</div><h1 class="h-large">Planning de révision</h1><p class="lead">Les matières passent dans l\'ordre des examens, deux à la fois au plus, pour finir chaque première lecture 3 jours avant l\'examen. Le lendemain d\'un chapitre : rappel de mémoire. Chaque jour : fiches, et les entraînements au format de l\'examen (dictée, analyse d\'image, récit, questions du syllabus, dates). J-2 : toutes les fiches ; J-1 : examen blanc ; jour J : fiche dernière heure. Le planning se recalcule avec ta progression. <a href="#methode">Pourquoi cette méthode ?</a></p></div>' +
     '<div class="card" style="padding:16px 20px;display:flex;align-items:center;gap:14px">' + ring(total ? done / total : 0, 52, 6, "var(--good)", '<span class="small" style="font-weight:600">' + (total ? Math.round((done / total) * 100) : 0) + "%</span>") + '<div><b class="tnum">' + done + " / " + total + '</b><div class="small muted">tâches faites</div></div></div></header>' +
+    (plan.length ? budget : "") +
     (plan.length ? '<div class="card ics-card" id="ics-card"><div class="recall-head"><div><h2 class="h-card">Ajouter le planning à mon agenda</h2><p class="small muted" style="margin:4px 0 0">Un fichier .ics avec une séance de révision par jour (et la liste des tâches) et tes examens, avec rappels. Ouvre-le sur ton téléphone ou importe-le dans Google Agenda, Outlook ou Calendrier. Si ton planning change, télécharge-le à nouveau.</p></div></div>' +
       '<div class="ics-row"><label class="small" for="ics-hour">Heure de début des révisions</label><select class="input" id="ics-hour" style="width:auto">' + [8, 9, 10, 13, 14, 15, 17, 19].map((h) => '<option value="' + h + '"' + (h === 9 ? " selected" : "") + ">" + h + " h</option>").join("") + '</select><button class="btn" id="ics-dl" type="button">' + ic("calendar", 16) + "Télécharger (.ics)</button></div></div>" : "") +
     '<div class="card">' + (plan.length ? plan.map((d) => {
       const isT = d.k === tk;
-      return '<div class="plan-day' + (isT ? " is-today" : "") + '"><div class="pd-date">' + (isT ? "Aujourd'hui" : d.k === tomorrow ? "Demain" : cap(fmt(d.d, { weekday: "long" }))) + "<small>" + fmt(d.d, { day: "numeric", month: "long" }) + "</small>" + (d.min ? '<small class="tnum">≈ ' + fmtDur(d.min) + "</small>" : "") + '</div><div class="task-list" style="min-width:0">' +
+      return '<div class="plan-day' + (isT ? " is-today" : "") + '"><div class="pd-date">' + (isT ? "Aujourd'hui" : d.k === tomorrow ? "Demain" : cap(fmt(d.d, { weekday: "long" }))) + "<small>" + fmt(d.d, { day: "numeric", month: "long" }) + "</small>" + (d.min ? '<small class="tnum">≈ ' + fmtDur(d.min) + "</small>" : "") + (d.min > h * 60 + 30 ? '<small class="pill pill-warn">Journée chargée</small>' : "") + '</div><div class="task-list" style="min-width:0">' +
         d.tasks.map((t) => t.exam ? '<div class="exam-flag">' + ic("exam", 18) + esc(t.titre) + '<span style="font-weight:400;margin-left:auto">' + esc(t.sub) + "</span></div>" : taskRow(t)).join("") + "</div></div>";
     }).join("") : '<div class="empty"><p>Aucun examen à venir.</p></div>') + "</div>";
   const bind = () => {
+    $$("[data-hours]").forEach((x) => (x.onclick = () => {
+      app.state.plan.heures = +x.dataset.hours;
+      app.save();
+      app.render();
+      toast("Planning recalculé pour " + x.dataset.hours + " h par jour");
+    }));
     const b = $("#ics-dl");
     if (!b) return;
     b.onclick = () => {

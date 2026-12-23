@@ -925,3 +925,10 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 .atl-chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .atl-model { margin: 8px 0 0; padding: 12px 16px; border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 8px; line-height: 1.6; }
 @media print { .atl-pic label, #an-timer, #an-done, #rc-done { display: none !important; } }
+
+/* Planning : temps de travail par jour */
+.plan-budget { margin-bottom: 16px; }
+.plan-budget .seg { flex-wrap: wrap; }
+.plan-verdict { margin: 12px 0 0; line-height: 1.5; }
+.plan-verdict.warn { padding: 10px 12px; border-radius: 12px; background: var(--warn-soft); }
+.pd-date .pill { margin-top: 6px; }

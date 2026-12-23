@@ -11,7 +11,7 @@ import { dot } from "../widgets.js";
 const TECHNIQUES = [
   ["Pratique de récupération", "Se forcer à retrouver l'info de mémoire (fiches, quiz, rappel écrit) au lieu de relire. C'est la technique la plus efficace connue.", "Fiches (réponds avant de retourner), Quiz, Rappel de mémoire dans « L'essentiel », Examen blanc."],
   ["Répétition espacée", "Revoir juste avant d'oublier, à intervalles de plus en plus longs. Bien plus efficace que tout réviser en une fois.", "Révision du jour : les fiches reviennent après 1, 2, 4, 8, 16 puis 32 jours."],
-  ["Pratique entrelacée", "Mélanger plusieurs matières ou chapitres dans une même journée. Plus dur sur le moment, mais on retient mieux et on apprend à reconnaître les questions.", "Le planning mélange les matières chaque jour ; les fiches du jour sont mélangées."],
+  ["Pratique entrelacée", "Mélanger plusieurs matières ou chapitres dans une même journée. Plus dur sur le moment, mais on retient mieux et on apprend à reconnaître les questions.", "Le planning mène deux matières de front, chapitre par chapitre ; les fiches du jour sont mélangées."],
   ["Interrogation élaborative", "En lisant, se demander « pourquoi ? » et « comment ça se relie à ce que je sais ? ».", "Lecture du résumé : pose-toi une question à chaque titre."],
   ["Technique Feynman", "Expliquer le chapitre à voix haute, avec des mots simples, comme à un ami. Là où tu bloques, c'est ce que tu ne sais pas encore.", "Après le rappel de mémoire, explique à voix haute les points non cochés."],
   ["Blocs de concentration (Pomodoro)", "25 à 50 minutes de travail sans téléphone, puis 5 à 10 minutes de pause.", "Minuteur Focus du tableau de bord."],
@@ -35,7 +35,7 @@ const PIEGES = [
   "Tout faire la veille : on oublie très vite ce qu'on bourre en une fois. Le planning étale le travail.",
   "Noter « Bien » une fiche à moitié sue : sois honnête, sinon elle ne reviendra pas assez souvent.",
   "Le téléphone à côté : même retourné, il coupe la concentration. Mets-le dans une autre pièce pendant un bloc.",
-  "Travailler une seule matière toute la journée : mélange 2 à 4 matières, comme le planning."
+  "Travailler une seule matière toute la journée : alterne deux matières, comme le planning."
 ];
 
 // Règles officielles des examens (Règlements académiques IHECS 2025-2026, dernière version publiée en ligne).
@@ -67,7 +67,7 @@ export function methodeView() {
     '<div class="card"><h2 class="h-card" style="margin-bottom:14px">La journée type (≈ 5 h)</h2><ol class="methode-steps">' +
     "<li><div><b>30 min · Fiches du jour.</b> Commence par <a href=\"#revision\">Révision du jour</a> : d'abord les fiches à revoir, puis les nouvelles. Réponds dans ta tête ou à voix haute <i>avant</i> de retourner.</div></li>" +
     "<li><div><b>10 min par chapitre d'hier · Rappel de mémoire.</b> Onglet « L'essentiel » &gt; Rappel de mémoire : écris tout ce que tu sais, puis coche ce que tu avais.</div></li>" +
-    "<li><div><b>≈ 4 h · Nouveaux chapitres du planning</b>, en blocs de 25 à 50 min avec pauses. Pour chacun, suis les 6 étapes ci-contre.</div></li>" +
+    "<li><div><b>Le reste de ta journée · Les tâches du planning</b> (choisis tes heures par jour dans le Planning), en blocs de 25 à 50 min avec pauses. Pour chacun, suis les 6 étapes ci-contre.</div></li>" +
     "<li><div><b>Le soir · 10 min.</b> Coche tes tâches du planning. Pas d'écran juste avant de dormir, et 8 h de sommeil.</div></li>" +
     "</ol></div>" +
     '<div class="card"><h2 class="h-card" style="margin-bottom:14px">Un chapitre en 6 étapes</h2><ol class="methode-steps">' +

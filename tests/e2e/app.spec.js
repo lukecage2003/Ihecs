@@ -96,6 +96,16 @@ test("planning : cocher une tâche persiste", async ({ page }) => {
   expect(Object.values((await state(page)).plan).some(Boolean)).toBe(true);
 });
 
+test("planning : choisir ses heures par jour recalcule et se garde", async ({ page }) => {
+  await page.goto(APP + "#planning");
+  await expect(page.locator('[data-hours="6"]')).toHaveAttribute("aria-pressed", "true");
+  await page.locator('[data-hours="8"]').click();
+  await expect(page.locator('[data-hours="8"]')).toHaveAttribute("aria-pressed", "true");
+  expect((await state(page)).plan.heures).toBe(8);
+  await page.reload();
+  await expect(page.locator('[data-hours="8"]')).toHaveAttribute("aria-pressed", "true");
+});
+
 test("sauvegarde : export puis import restaure l'état, un code invalide est refusé", async ({ page }) => {
   await page.goto(APP + "#c-socio-c1-resume");
   await page.getByRole("button", { name: "Marquer comme lu" }).click();

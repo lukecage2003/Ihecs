@@ -1,5 +1,26 @@
 # Journal des modifications
 
+## 0.25.0 — Planning optimisé : ordre des examens, heures par jour, triage
+
+### Modifié
+- **Le planning suit l'ordre des examens.**
+  - Les matières passent par échéance, deux à la fois au plus, chapitre par chapitre. Avant, jusqu'à 6 matières étaient mélangées par jour.
+  - La première lecture finit 3 jours avant l'examen ; une matière en retard peut glisser jusqu'à J-2, jamais après.
+- **La veille d'un examen et le jour même, le planning demande moins de travail.**
+- **La limite du jour compte tout le travail** : cours, quiz, rappels et entraînements. Les deuxièmes passages ne remplissent que le temps restant.
+- **J-1 : examen blanc au format réel** (`#epreuve-…`), et non plus l'ancien QCM blanc.
+
+### Ajouté
+- **Mon temps de travail par jour** (3 à 8 h, 6 h par défaut) dans le Planning. Le planning se recalcule, et un bilan indique combien de chapitres seront lus en entier et ce qu'apporterait une heure de plus.
+- **Triage honnête.** Quand le temps manque, certains chapitres passent en « Lire l'essentiel » (points clés, définitions, astuces et quiz : deux fois plus court). Les chapitres concernés sont répartis entre les matières qui se disputent ce temps. Une journée qui dépasse le budget est marquée « Journée chargée ».
+- **Les entraînements au format de l'examen sont planifiés automatiquement**, selon ce que contient le cours :
+  - la dictée chaque jour jusqu'à l'examen d'expression écrite ;
+  - 3 analyses d'image chronométrées avant le Code ;
+  - 3 récits de BD ;
+  - 10 minutes de dates d'histoire par jour ;
+  - les questions officielles du syllabus de philosophie, chapitre par chapitre ;
+  - la fiche dernière heure le jour de chaque examen.
+
 ## 0.24.0 — Philosophie : les questions officielles du syllabus
 
 ### Ajouté

@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { dayKey } from "../../src/core/dates.js";
 import { addActivity, lastWeek, streak } from "../../src/domain/activity.js";
-import { buildPlan } from "../../src/domain/planner.js";
+import { buildPlan, DAILY_MIN } from "../../src/domain/planner.js";
 import { orderDue } from "../../src/domain/srs.js";
 import { chapStats, overall, subjectProgress } from "../../src/domain/progress.js";
 import { parseRoute } from "../../src/domain/router.js";
@@ -149,7 +149,7 @@ test("planning : charge quotidienne limitée, rappel le lendemain, fiches chaque
   // Les chapitres d'étude d'un jour restent sous la capacité, sauf rattrapage.
   plan.forEach((d) => {
     const study = d.tasks.filter((t) => /\|(etude|quiz)\|/.test(t.key)).reduce((a, t) => a + t.min, 0);
-    assert.ok(study <= 4 * 70 + 1, d.k + " : " + study);
+    assert.ok(study <= DAILY_MIN, d.k + " : " + study);
   });
   // Les deux matières avancent dès les premiers jours (entrelacement).
   const first = new Set(plan.slice(0, 3).flatMap((d) => d.tasks.filter((t) => t.key.includes("|etude|")).map((t) => t.m.id)));
