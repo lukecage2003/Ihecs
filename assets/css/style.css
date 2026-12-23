@@ -983,3 +983,14 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 .seg a { display: inline-block; padding: 6px 14px; border-radius: 7px; font-size: 13px; font-weight: 500; color: var(--fg); white-space: nowrap; text-decoration: none; }
 .seg a.on { background: var(--surface); box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 0 0 .5px var(--line); }
 @media (max-width: 560px) { .aud-item { grid-template-columns: 30px 1fr; } .aud-item .muted { grid-column: 2; } }
+
+/* Entraînement à l'oral */
+.oral-setup { display: grid; gap: 10px; }
+.oral-how { margin: 4px 0 6px; }
+.oral-opts { display: flex; flex-wrap: wrap; gap: 14px 24px; margin-bottom: 4px; }
+.oral-opts .aud-speed { margin-top: 6px; }
+.oral-card { display: grid; gap: 12px; }
+.oral-q { font-size: clamp(19px, 2.6vw, 24px); line-height: 1.35; margin: 4px 0 0; font-weight: 650; overflow-wrap: anywhere; }
+.oral-phase { margin: 0; line-height: 1.5; }
+.oral-model { padding: 14px 16px; border-radius: 14px; background: var(--surface-2); display: grid; gap: 8px; }
+.oral-model .prose { line-height: 1.55; }

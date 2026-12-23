@@ -15,6 +15,7 @@ import { $, $$, shuffle, toast } from "../dom.js";
 import { statusPill } from "../widgets.js";
 import { bindGuide, guideBanner, guideButton } from "../components/guide.js";
 import { audioPlayer, bindAudio, chapterAudio } from "../components/audio.js";
+import { qeKey } from "../../domain/oral.js";
 
 export function chapterView(m, c, tab) {
   const s = chapStats(app.state, m, c);
@@ -199,7 +200,7 @@ function bindSpeech() {
 
 // Questions ouvertes de type examen : écrire, révéler la réponse modèle, s'auto-évaluer.
 // Seul le résultat « maîtrisée » est enregistré (plan["qe|<id>"]) ; le texte écrit ne l'est pas.
-const qeKey = (m, c, q, i) => "qe|" + (q.id || m.id + "|" + c.id + "|" + i);
+// Clé de maîtrise : partagée avec l'entraînement à l'oral (domain/oral.js).
 
 function bindExamQuestions(m, c) {
   const qs = c.questionsExamen || [];

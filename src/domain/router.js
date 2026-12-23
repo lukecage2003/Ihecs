@@ -1,6 +1,6 @@
 // Analyse du hash en route. Pur.
 // Routes : #accueil #matieres #revision #examens #planning #methode #jeux #associer #vrai-faux #defi #frise #telecharger #parametres #importer #dictee
-//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #guide-<matiere>-<chapitre>  #audio-<matiere>[-qr]  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>  #analyse-<matiere>  #recit-<matiere>
+//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #guide-<matiere>-<chapitre>  #audio-<matiere>[-qr]  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>  #analyse-<matiere>  #recit-<matiere>  #oral-<matiere>
 
 export const CHAPTER_TABS = ["resume", "essentiel", "fiches", "quiz", "examen"];
 const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", jeux: "jeux", associer: "jeux", "vrai-faux": "jeux", defi: "defi", frise: "frise", telecharger: "downloads", dictee: "dictee", parametres: "settings", matieres: "subjects", importer: "import" };
@@ -20,7 +20,7 @@ export function parseRoute(hash, content) {
   }
   if ((mm = h.match(/^blanc-([a-z0-9]+)$/i))) return { name: "blanc", m: M.find((x) => x.id === mm[1]), nav: "#m-" + mm[1], tab: "#matieres" };
   if ((mm = h.match(/^audio-([a-z0-9]+)(-qr)?$/i))) return { name: "audio", m: M.find((x) => x.id === mm[1]), kind: mm[2] ? "qr" : "resume", nav: "#m-" + mm[1], tab: "#matieres" };
-  if ((mm = h.match(/^(epreuve|flash|analyse|recit)-([a-z0-9]+)$/i))) return { name: mm[1].toLowerCase(), m: M.find((x) => x.id === mm[2]), nav: "#m-" + mm[2], tab: "#matieres" };
+  if ((mm = h.match(/^(epreuve|flash|analyse|recit|oral)-([a-z0-9]+)$/i))) return { name: mm[1].toLowerCase(), m: M.find((x) => x.id === mm[2]), nav: "#m-" + mm[2], tab: "#matieres" };
   const GROUP = { dictee: "#jeux", defi: "#jeux", frise: "#jeux", associer: "#jeux", "vrai-faux": "#jeux" };
   if (SIMPLE[h]) return { name: SIMPLE[h], nav: GROUP[h] || "#" + h, tab: GROUP[h] || "#" + h };
   return { name: "unknown", id: h };

@@ -69,14 +69,14 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: audio
-          key: audio-m-${{ hashFiles('audio/*.mp3', 'audio/manifest.json') }}
+          key: audio-m-${{ hashFiles('audio/manifest.json') }}
 
       - name: Préparer le site (page + fiches PDF + audios)
         run: |
           mkdir -p _site/exports _site/audio
           cp IHECS-STUDY-OS.html _site/index.html
           cp exports/*.pdf _site/exports/
-          cp audio/*.mp3 audio/manifest.json _site/audio/ 2>/dev/null || echo "Pas d'audio publié."
+          cp -r audio/. _site/audio/ 2>/dev/null || echo "Pas d'audio publié."
           touch _site/.nojekyll
 
       - uses: actions/upload-pages-artifact@v3

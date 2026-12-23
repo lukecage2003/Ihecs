@@ -14,6 +14,7 @@ import { activateCopy, activateDemo, activateReal, hasBuiltin, openLocal, active
 import { chapterView, mockExamView } from "./ui/views/chapter.js";
 import { dicteeView, epreuveView, flashView } from "./ui/views/epreuve.js";
 import { audioView } from "./ui/views/audio.js";
+import { oralView } from "./ui/views/oral.js";
 import { analyseView, recitView } from "./ui/views/ateliers.js";
 import { homeView } from "./ui/views/home.js";
 import { methodeView } from "./ui/views/methode.js";
@@ -76,6 +77,7 @@ function viewFor(r) {
       return { html: "" };
     case "blanc": return r.m ? mockExamView(r.m) : notFoundView("examen blanc");
     case "epreuve": return r.m ? epreuveView(r.m) : notFoundView("examen blanc");
+    case "oral": return r.m ? oralView(r.m) : notFoundView("matière");
     case "audio": return r.m ? audioView(r.m, r.kind) : notFoundView("matière");
     case "flash": return r.m ? flashView(r.m) : notFoundView("fiche dernière heure");
     case "dictee": return dicteeView();

@@ -65,3 +65,28 @@ test("un chapitre modifié n'a pas d'audio (la voix lirait un autre texte)", asy
   await expect(page.locator(".prose")).toBeVisible();
   await expect(page.locator(".aud")).toHaveCount(0);
 });
+
+test("oral : question lue, préparation, réponse chronométrée, réponse modèle, auto-évaluation et bilan", async ({ page }) => {
+  await page.goto(APP + "#m-filo");
+  await page.getByRole("link", { name: "Oral" }).click();
+  await expect(page).toHaveURL(/#oral-filo$/);
+  await page.locator('[data-set="n"][data-v="3"]').click();
+  await expect(page.locator('[data-set="n"][data-v="3"]')).toHaveAttribute("aria-pressed", "true");
+  await page.locator("#oral-go").click();
+  await expect(page.locator(".oral-card")).toContainText("Question 1 / 3");
+  await expect.poll(() => page.evaluate(() => document.querySelector("#oral-audio").getAttribute("src"))).toMatch(/audio\/oral\/filo-c\d+-\d+-q\.mp3$/);
+  for (let i = 0; i < 3; i++) {
+    await page.locator("#oral-talk").click();
+    await expect(page.locator("#oral-clock")).toHaveText(/^[12]:\d\d$/);
+    await page.locator("#oral-notes").fill("Socrate maïeutique doxa Platon");
+    await page.locator("#oral-end").click();
+    await expect(page.locator(".oral-model")).toBeVisible();
+    await page.locator("#oral-hear-r").click();
+    await expect.poll(() => page.evaluate(() => document.querySelector("#oral-audio").getAttribute("src"))).toMatch(/-r\.mp3$/);
+    await page.locator('#oral-rate [data-r="' + (i === 0 ? 2 : 0) + '"]').click();
+  }
+  await expect(page.locator(".oral-card")).toContainText("1 / 3 questions maîtrisées");
+  await expect(page.locator(".oral-card li a")).toHaveCount(2);
+  const n = await page.evaluate(() => { for (const k of Object.keys(localStorage)) { try { const s = JSON.parse(localStorage.getItem(k)); if (s && s.plan) return Object.keys(s.plan).filter((x) => x.startsWith("qe|")).length; } catch (e) { /* autre clé */ } } return -1; });
+  expect(n).toBeGreaterThanOrEqual(1);
+});

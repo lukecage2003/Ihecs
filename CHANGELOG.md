@@ -1,5 +1,19 @@
 # Journal des modifications
 
+## 0.29.0 — Entraînement à l'oral
+
+### Ajouté
+- **Oral** (bouton « Oral » sur la page de chaque matière, `#oral-<matière>`), avec les questions d'examen de la matière :
+  - le site lit la question avec la voix naturelle ;
+  - tu as un temps de préparation (15, 30 ou 60 s) ;
+  - tu réponds à voix haute, chronométré (1, 2 ou 3 min) ;
+  - puis tu lis ou écoutes la réponse modèle du cours et tu t'auto-évalues.
+- Mots-clés facultatifs, à écrire ou à dicter avec le micro du clavier : le site coche les idées de la réponse modèle qu'ils retrouvent.
+- Ordre des questions : d'abord celles qui ne sont pas maîtrisées, celles du syllabus en premier. Une question notée « L'essentiel » compte comme maîtrisée, comme dans l'onglet Examen.
+- Bilan à la fin : les questions à revoir, avec un lien vers leur chapitre.
+- Pas de reconnaissance vocale : celle des navigateurs envoie la voix à des serveurs externes. Rien ne sort de l'appareil.
+- Audios : chaque question d'examen et sa réponse modèle (`audio/oral/`), générés à la publication.
+
 ## 0.28.0 — Les cours en audio, avec une voix naturelle
 
 ### Ajouté

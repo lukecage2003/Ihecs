@@ -28,7 +28,7 @@ const REGLES = [
   ["target", "Teste-toi avant de te sentir prêt", "Lis une partie, ferme, redis ou écris ce que tu sais. C'est l'effort de te souvenir qui fait retenir : relire et surligner donnent l'impression de savoir, sans plus.", "#revision", "Fiches du jour"],
   ["calendar", "Espace : demain, dans 3 jours, dans 7 jours", "Revoir une notion juste avant de l'oublier la fait durer de plus en plus longtemps. Bourrer la veille, c'est oublier la semaine d'après.", "#planning", "Mon planning"],
   ["eye", "Demande-toi « pourquoi ? » et trouve un exemple", "Une notion reliée à une cause, un exemple ou l'actualité tient bien mieux qu'une phrase isolée.", "#matieres", "Mes cours"],
-  ["mic", "Explique à voix haute", "Comme à un ami qui n'y connaît rien, sans notes. Là où tu bloques, c'est ce que tu ne sais pas encore : relis seulement ce passage.", "#revision", "Révision"],
+  ["mic", "Explique à voix haute", "Comme à un ami qui n'y connaît rien, sans notes. Là où tu bloques, c'est ce que tu ne sais pas encore : relis seulement ce passage.", "#matieres", "Entraînement à l'oral (page d'une matière)"],
   ["clock", "Dors 8 heures", "C'est pendant le sommeil que la mémoire se fixe. Une nuit blanche fait perdre une partie de ce que tu as appris dans la journée.", "#planning", "Jours off et heures par jour"]
 ];
 

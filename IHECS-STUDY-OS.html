@@ -9,7 +9,7 @@
 <meta name="description" content="Tableau de bord de révision : résumés, fiches, quiz, examens et planning.">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ZBg2nQlv48FlliWbV+dxGKOneylUbc7YAPFCZvHQVOM='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-QqgOso77tqO12eRdy+cETBHDa7oXtv6PnPUa4rCl/rw='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
 /* Révisions — interface inspirée d'Apple
@@ -998,6 +998,17 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 .seg a.on { background: var(--surface); box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 0 0 .5px var(--line); }
 @media (max-width: 560px) { .aud-item { grid-template-columns: 30px 1fr; } .aud-item .muted { grid-column: 2; } }
 
+/* Entraînement à l'oral */
+.oral-setup { display: grid; gap: 10px; }
+.oral-how { margin: 4px 0 6px; }
+.oral-opts { display: flex; flex-wrap: wrap; gap: 14px 24px; margin-bottom: 4px; }
+.oral-opts .aud-speed { margin-top: 6px; }
+.oral-card { display: grid; gap: 12px; }
+.oral-q { font-size: clamp(19px, 2.6vw, 24px); line-height: 1.35; margin: 4px 0 0; font-weight: 650; overflow-wrap: anywhere; }
+.oral-phase { margin: 0; line-height: 1.5; }
+.oral-model { padding: 14px 16px; border-radius: 14px; background: var(--surface-2); display: grid; gap: 8px; }
+.oral-model .prose { line-height: 1.55; }
+
 </style>
 </head>
 <body>
@@ -1042,7 +1053,7 @@ const __m1 = (() => {
 
 // Analyse du hash en route. Pur.
 // Routes : #accueil #matieres #revision #examens #planning #methode #jeux #associer #vrai-faux #defi #frise #telecharger #parametres #importer #dictee
-//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #guide-<matiere>-<chapitre>  #audio-<matiere>[-qr]  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>  #analyse-<matiere>  #recit-<matiere>
+//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #guide-<matiere>-<chapitre>  #audio-<matiere>[-qr]  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>  #analyse-<matiere>  #recit-<matiere>  #oral-<matiere>
 
 const CHAPTER_TABS = ["resume", "essentiel", "fiches", "quiz", "examen"];
 const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", jeux: "jeux", associer: "jeux", "vrai-faux": "jeux", defi: "defi", frise: "frise", telecharger: "downloads", dictee: "dictee", parametres: "settings", matieres: "subjects", importer: "import" };
@@ -1062,7 +1073,7 @@ function parseRoute(hash, content) {
   }
   if ((mm = h.match(/^blanc-([a-z0-9]+)$/i))) return { name: "blanc", m: M.find((x) => x.id === mm[1]), nav: "#m-" + mm[1], tab: "#matieres" };
   if ((mm = h.match(/^audio-([a-z0-9]+)(-qr)?$/i))) return { name: "audio", m: M.find((x) => x.id === mm[1]), kind: mm[2] ? "qr" : "resume", nav: "#m-" + mm[1], tab: "#matieres" };
-  if ((mm = h.match(/^(epreuve|flash|analyse|recit)-([a-z0-9]+)$/i))) return { name: mm[1].toLowerCase(), m: M.find((x) => x.id === mm[2]), nav: "#m-" + mm[2], tab: "#matieres" };
+  if ((mm = h.match(/^(epreuve|flash|analyse|recit|oral)-([a-z0-9]+)$/i))) return { name: mm[1].toLowerCase(), m: M.find((x) => x.id === mm[2]), nav: "#m-" + mm[2], tab: "#matieres" };
   const GROUP = { dictee: "#jeux", defi: "#jeux", frise: "#jeux", associer: "#jeux", "vrai-faux": "#jeux" };
   if (SIMPLE[h]) return { name: SIMPLE[h], nav: GROUP[h] || "#" + h, tab: GROUP[h] || "#" + h };
   return { name: "unknown", id: h };
@@ -4642,8 +4653,68 @@ function bindAudio(box, meta, onEnded) {
 return { audioBase, chapterAudio, heard, audioPlayer, speedSeg, bindAudio };
 })();
 
-// ---- src/ui/views/chapter.js
+// ---- src/domain/oral.js
 const __m40 = (() => {
+const COURS = __m17.default;
+// Entraînement à l'oral : les questions d'examen d'une matière, posées une à une.
+// Ordre : d'abord les questions pas encore maîtrisées, celles du syllabus en premier.
+
+
+
+/** Clé de maîtrise d'une question d'examen (partagée avec l'onglet Examen du chapitre). */
+const qeKey = (m, c, q, i) => "qe|" + (q.id || m.id + "|" + c.id + "|" + i);
+
+let REF = null;
+function ref(cours) {
+  const map = new Map();
+  for (const f of cours) for (const m of (f.pack && f.pack.subjects) || []) for (const c of m.chapitres || []) {
+    (c.questionsExamen || []).forEach((q, i) => map.set(m.id + "-" + c.id + "-" + i, String(q.q || "") + "\u0000" + String(q.r || "")));
+  }
+  return map;
+}
+
+/** Audios (voix naturelle) de la question et de sa réponse modèle, si le texte est celui du cours intégré. */
+function oralAudio(m, c, q, i, base, cours = COURS) {
+  if (cours === COURS && !REF) REF = ref(COURS);
+  const map = cours === COURS ? REF : ref(cours);
+  const k = m.id + "-" + c.id + "-" + i;
+  if (map.get(k) !== String(q.q || "") + "\u0000" + String(q.r || "")) return null;
+  return { q: base + "oral/" + k + "-q.mp3", r: base + "oral/" + k + "-r.mp3" };
+}
+
+// Mélange déterministe (même tirage pour une même graine).
+function shuffle(a, seed) {
+  let s = seed >>> 0 || 1;
+  const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+
+/**
+ * Série de questions : { m, c, q, i, key, mastered }.
+ * opts : { n, chapters (ids, vide = tous), seed, plan (état des maîtrises) }.
+ */
+function oralDeck(m, opts = {}) {
+  const plan = opts.plan || {};
+  const only = opts.chapters && opts.chapters.length ? new Set(opts.chapters) : null;
+  const all = [];
+  for (const c of m.chapitres || []) {
+    if (only && !only.has(c.id)) continue;
+    (c.questionsExamen || []).forEach((q, i) => { if (q && q.q && q.r) all.push({ m, c, q, i, key: qeKey(m, c, q, i), mastered: !!plan[qeKey(m, c, q, i)] }); });
+  }
+  const mixed = shuffle(all, opts.seed || 1);
+  mixed.sort((a, b) => (a.mastered - b.mastered) || ((b.q.marge ? 1 : 0) - (a.q.marge ? 1 : 0)));
+  return mixed.slice(0, opts.n || 5);
+}
+
+/** Nombre de questions d'oral disponibles dans une matière. */
+const oralCount = (m) => (m.chapitres || []).reduce((s, c) => s + (c.questionsExamen || []).filter((q) => q && q.q && q.r).length, 0);
+
+return { qeKey, oralAudio, oralDeck, oralCount };
+})();
+
+// ---- src/ui/views/chapter.js
+const __m41 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline, md } = __m8;
@@ -4659,7 +4730,9 @@ const { $, $$, shuffle, toast } = __m10;
 const { statusPill } = __m13;
 const { bindGuide, guideBanner, guideButton } = __m11;
 const { audioPlayer, bindAudio, chapterAudio } = __m39;
+const { qeKey } = __m40;
 // Chapitre : onglets Résumé, L'essentiel, Fiches, Quiz, Questions d'examen (motif ARIA « tabs »).
+
 
 
 
@@ -4860,7 +4933,7 @@ function bindSpeech() {
 
 // Questions ouvertes de type examen : écrire, révéler la réponse modèle, s'auto-évaluer.
 // Seul le résultat « maîtrisée » est enregistré (plan["qe|<id>"]) ; le texte écrit ne l'est pas.
-const qeKey = (m, c, q, i) => "qe|" + (q.id || m.id + "|" + c.id + "|" + i);
+// Clé de maîtrise : partagée avec l'entraînement à l'oral (domain/oral.js).
 
 function bindExamQuestions(m, c) {
   const qs = c.questionsExamen || [];
@@ -4956,7 +5029,7 @@ return { chapterView, speechChunks, mockExamView };
 })();
 
 // ---- src/content/dictees.js
-const __m41 = (() => {
+const __m42 = (() => {
 
 // Généré par scripts/dictee_build.py (hors dépôt) : phrases correctes tirées des corrigés
 // des exercices CCDMD fournis au cours d'Expression écrite, et le modèle de récit de BD du cours.
@@ -5323,7 +5396,7 @@ return { DICTEES };
 })();
 
 // ---- src/domain/dictee.js
-const __m42 = (() => {
+const __m43 = (() => {
 
 // Dictée : découpage en groupes de mots à lire, texte à prononcer (ponctuation dite à voix
 // haute), comparaison mot à mot de la copie avec le texte et barème du cours
@@ -5441,7 +5514,7 @@ return { clean, tokens, isPunct, same, compare, groups, spoken, plain, buildDict
 })();
 
 // ---- src/domain/mock.js
-const __m43 = (() => {
+const __m44 = (() => {
 
 // Examen blanc au format réel : les parties (QCM, réponses courtes, questions ouvertes)
 // sont déduites de la carte « Examen » de la matière ; les questions sont tirées dans
@@ -5534,7 +5607,7 @@ return { examMinutes, examFormat, POINTS, spread, buildMock, noteSur20 };
 })();
 
 // ---- src/domain/timeline.js
-const __m44 = (() => {
+const __m45 = (() => {
 
 // Frise chronologique : extrait les tableaux « Date | Événement » des résumés de cours
 // et calcule une clé de tri (année, mois, jour). Pur : aucun accès au DOM.
@@ -5609,16 +5682,16 @@ return { dateKey, yearOf, extractDates, pickDistinct, nearbyDates };
 })();
 
 // ---- src/ui/views/epreuve.js
-const __m45 = (() => {
+const __m46 = (() => {
 const { cap, examDate, fmtLong, fmtTime } = __m3;
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
-const { DICTEES } = __m41;
-const { buildDictation, compare, groups, isPunct, plain, spoken } = __m42;
+const { DICTEES } = __m42;
+const { buildDictation, compare, groups, isPunct, plain, spoken } = __m43;
 const { recordAnswer } = __m31;
-const { buildMock, noteSur20, POINTS } = __m43;
-const { extractDates } = __m44;
+const { buildMock, noteSur20, POINTS } = __m44;
+const { extractDates } = __m45;
 const { app } = __m6;
 const { bindGrade, gradeHtml } = __m34;
 const { $, $$, toast } = __m10;
@@ -5913,7 +5986,7 @@ return { epreuveView, dicteeView, flashView };
 })();
 
 // ---- src/ui/views/audio.js
-const __m46 = (() => {
+const __m47 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { fmtMin, playlist } = __m36;
@@ -5984,8 +6057,183 @@ function bindList(m, list) {
 return { audioView };
 })();
 
+// ---- src/ui/views/oral.js
+const __m48 = (() => {
+const { esc, safeColor } = __m0;
+const { ic } = __m7;
+const { inline } = __m8;
+const { oralAudio, oralCount, oralDeck } = __m40;
+const { app } = __m6;
+const { audioBase } = __m39;
+const { bindGrade, gradeHtml } = __m34;
+const { $, $$, toast } = __m10;
+// Entraînement à l'oral (#oral-<matière>) : la question est lue à voix haute, on prépare,
+// on répond à voix haute en temps limité, puis réponse modèle (lue aussi) et auto-évaluation.
+// Pas de reconnaissance vocale : celle des navigateurs envoie la voix à des serveurs externes.
+
+
+
+
+
+
+
+
+
+
+const KEY = "ihecs-oral";
+const PREP = [15, 30, 60], TALK = [60, 120, 180], NB = [3, 5, 10];
+let O = null, ticker = null;
+
+function settings() {
+  let s = {};
+  try { s = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { s = {}; }
+  return { prep: PREP.includes(s.prep) ? s.prep : 30, talk: TALK.includes(s.talk) ? s.talk : 120, n: NB.includes(s.n) ? s.n : 5 };
+}
+function saveSettings(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { /* sans mémoire des réglages */ } }
+
+const crumbs = (m) => '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + '<a href="#m-' + m.id + '">' + esc(m.nom) + "</a>" + ic("chev", 12) + "<span>Oral</span></nav>";
+const clock = (s) => (s < 0 ? "+" : "") + Math.floor(Math.abs(s) / 60) + ":" + String(Math.abs(s) % 60).padStart(2, "0");
+const seg = (name, vals, cur, fmt) => '<div class="aud-speed" role="group" aria-label="' + name + '">' + vals.map((v) => '<button type="button" data-set="' + name + '" data-v="' + v + '" class="' + (v === cur ? "on" : "") + '" aria-pressed="' + (v === cur) + '">' + fmt(v) + "</button>").join("") + "</div>";
+
+function oralView(m) {
+  if (O && O.mid !== m.id) O = null;
+  const head = crumbs(m) + '<header class="page-head"><div><div class="eyebrow" style="color:' + safeColor(m.couleur) + '">' + esc(m.nom) + '</div><h1 class="h-large">Entraînement à l\'oral</h1><p class="lead">Une question d\'examen lue à voix haute, un temps pour préparer, puis tu réponds <b>à voix haute</b>, chronométré, comme devant le professeur.</p></div></header>';
+  const n = oralCount(m);
+  if (!n) return { html: head + '<div class="card empty"><p>Pas de questions d\'examen dans cette matière.</p></div>' };
+  return { html: head + '<div id="oral-slot"></div><audio id="oral-audio" preload="none" hidden></audio>', bind: () => render(m) };
+}
+
+function render(m) {
+  clearInterval(ticker);
+  const slot = $("#oral-slot");
+  if (!slot) return;
+  if (!O) return setup(m, slot);
+  if (O.idx >= O.deck.length) return done(m, slot);
+  question(m, slot);
+}
+
+function setup(m, slot) {
+  const s = settings();
+  const chs = (m.chapitres || []).filter((c) => (c.questionsExamen || []).length);
+  slot.innerHTML = '<div class="card oral-setup"><h2 class="h-card">Comment ça marche</h2><ol class="methode-steps oral-how">' +
+    "<li><div><b>Écoute la question</b> (voix naturelle), puis <b>prépare</b> ton plan dans ta tête : définition, auteur ou notion du cours, exemple.</div></li>" +
+    "<li><div><b>Réponds à voix haute</b>, en phrases complètes, jusqu'à la fin du chrono. Tu peux noter ou dicter des mots-clés (micro du clavier) : le site cochera les idées retrouvées.</div></li>" +
+    "<li><div><b>Écoute la réponse modèle</b> et note-toi honnêtement. Les questions ratées reviennent en premier la prochaine fois.</div></li></ol>" +
+    '<div class="oral-opts"><div><div class="small muted">Préparation</div>' + seg("prep", PREP, s.prep, (v) => v + " s") + '</div><div><div class="small muted">Temps de parole</div>' + seg("talk", TALK, s.talk, (v) => v / 60 + " min") + '</div><div><div class="small muted">Questions</div>' + seg("n", NB, s.n, String) + "</div></div>" +
+    '<label class="small muted" for="oral-ch">Chapitres</label><select id="oral-ch" class="input"><option value="">Tous les chapitres</option>' + chs.map((c) => '<option value="' + esc(c.id) + '">' + esc(c.titre) + "</option>").join("") + "</select>" +
+    '<button class="btn" type="button" id="oral-go" style="margin-top:14px">' + ic("play", 16) + "Commencer l'oral</button>" +
+    '<p class="small muted" style="margin:12px 0 0">Pourquoi pas de reconnaissance de la voix ? Celle des navigateurs envoie ta voix aux serveurs de Google ou d\'Apple. Ici, rien ne sort de ton appareil : c\'est toi qui juges, avec la réponse modèle du cours.</p></div>';
+  $$("[data-set]", slot).forEach((b) => { b.onclick = () => { const st = settings(); st[b.dataset.set] = Number(b.dataset.v); saveSettings(st); setup(m, slot); }; });
+  $("#oral-go").onclick = () => {
+    const st = settings(), ch = $("#oral-ch").value;
+    window.addEventListener("hashchange", hush, { once: true });
+    O = { mid: m.id, idx: 0, deck: oralDeck(m, { n: st.n, chapters: ch ? [ch] : [], seed: Date.now() % 100000, plan: app.state.plan }), res: [], phase: "prep", at: Date.now() };
+    render(m);
+  };
+}
+
+function hush() {
+  const au = $("#oral-audio");
+  if (au) au.pause();
+  try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) { /* rien */ }
+}
+
+/** Lit un texte : audio de la voix naturelle, sinon synthèse du navigateur. */
+function speak(src, text) {
+  const au = $("#oral-audio");
+  hush();
+  const tts = () => {
+    if (!("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") return;
+    const u = new SpeechSynthesisUtterance(text); u.lang = "fr-FR";
+    try { window.speechSynthesis.speak(u); } catch (e) { /* lecture impossible : le texte reste affiché */ }
+  };
+  if (!au || !src) return tts();
+  au.onerror = tts;
+  au.setAttribute("src", src);
+  au.play().catch(() => { /* lecture bloquée ou hors ligne : onerror bascule si besoin */ });
+}
+
+function question(m, slot) {
+  const it = O.deck[O.idx], s = settings(), a = oralAudio(m, it.c, it.q, it.i, audioBase());
+  const last = O.idx === O.deck.length - 1;
+  const bar = '<div class="guide-bar" aria-hidden="true">' + O.deck.map((x, i) => '<span class="' + (i < O.idx ? "done" : i === O.idx ? "on" : "") + '"></span>').join("") + "</div>";
+  const top = '<div class="guide-top"><span class="eyebrow">Question ' + (O.idx + 1) + " / " + O.deck.length + " · " + esc(it.c.titre) + "</span>" + (O.phase !== "review" ? '<span class="guide-clock tnum" id="oral-clock"></span>' : "") + "</div>" + bar;
+  const qtxt = '<h2 class="oral-q">' + inline(it.q.q) + "</h2>" + (it.q.marge ? '<div class="qe-marge">' + ic("book", 13) + "Question officielle du syllabus · " + esc(String(it.q.marge)) + "</div>" : "");
+  let body = "";
+  if (O.phase === "prep") {
+    body = '<p class="oral-phase"><b>Prépare ta réponse.</b> Dans ta tête : 1. la définition ou l\'idée centrale, 2. l\'auteur ou la notion du cours, 3. un exemple.</p>' +
+      '<div class="guide-actions"><button class="btn" type="button" id="oral-talk">' + ic("mic", 16) + 'Je commence à parler</button><button class="btn btn-plain btn-sm" type="button" id="oral-replay">' + ic("headphones", 14) + "Réécouter la question</button></div>";
+  } else if (O.phase === "talk") {
+    body = '<p class="oral-phase"><b>Parle à voix haute</b>, en phrases complètes, jusqu\'au bout du temps.</p>' +
+      '<label class="small muted" for="oral-notes">Mots-clés (facultatif : écris ou dicte avec le micro du clavier)</label><textarea id="oral-notes" class="recall-text" rows="3" placeholder="Ex. maïeutique, doxa, Ménon…">' + esc(O.notes || "") + "</textarea>" +
+      '<div class="guide-actions"><button class="btn" type="button" id="oral-end">' + ic("check", 16) + "J'ai fini de répondre</button></div>";
+  } else {
+    const g = O.notes ? gradeHtml(O.notes, it.q.r) : null;
+    body = '<div class="oral-model"><div class="eyebrow">Réponse modèle (cours)</div><div class="prose">' + inline(it.q.r) + "</div>" +
+      '<button class="btn btn-plain btn-sm" type="button" id="oral-hear-r">' + ic("headphones", 14) + "Écouter la réponse modèle</button></div>" + (g ? g.html : "") +
+      '<p class="small muted" style="margin:14px 0 8px">Comparé à la réponse modèle, tu avais :</p><div class="guide-actions" id="oral-rate">' +
+      '<button class="btn btn-plain" type="button" data-r="0">Presque rien</button><button class="btn btn-plain" type="button" data-r="1">La moitié des idées</button><button class="btn btn-plain" type="button" data-r="2">L\'essentiel</button></div>';
+    O.grade = g;
+  }
+  slot.innerHTML = '<section class="card oral-card">' + top + qtxt + body + "</section>" +
+    '<div style="margin-top:12px"><button class="btn btn-plain btn-sm" type="button" id="oral-quit">Arrêter l\'oral</button></div>';
+  if (O.grade && O.phase === "review") bindGrade(slot, O.grade.key);
+  $("#oral-quit").onclick = () => { O = null; clearInterval(ticker); hush(); render(m); };
+
+  const phaseTimer = (secs, onZero) => {
+    const el = $("#oral-clock"); let fired = false;
+    const tick = () => {
+      const e = $("#oral-clock");
+      if (!e || !O) { clearInterval(ticker); return; }
+      const left = secs - Math.floor((Date.now() - O.at) / 1000);
+      e.textContent = clock(left); e.classList.toggle("over", left < 0);
+      if (left <= 0 && !fired) { fired = true; if (onZero) onZero(); }
+    };
+    if (el) { tick(); ticker = setInterval(tick, 1000); }
+  };
+  if (O.phase === "prep") {
+    if (!O.spoken) { O.spoken = true; speak(a && a.q, it.q.q); }
+    $("#oral-replay").onclick = () => speak(a && a.q, it.q.q);
+    const go = () => { O.phase = "talk"; O.at = Date.now(); render(m); };
+    $("#oral-talk").onclick = go;
+    phaseTimer(s.prep, go);
+  } else if (O.phase === "talk") {
+    const t = $("#oral-notes");
+    t.oninput = () => { O.notes = t.value; };
+    $("#oral-end").onclick = () => { O.notes = t.value.trim(); O.phase = "review"; render(m); };
+    phaseTimer(s.talk, () => toast("Temps écoulé : termine ta phrase."));
+  } else {
+    $("#oral-hear-r").onclick = () => speak(a && a.r, it.q.r);
+    $$("#oral-rate [data-r]").forEach((b) => {
+      b.onclick = () => {
+        const r = Number(b.dataset.r);
+        if (r === 2) app.state.plan[it.key] = true; else Reflect.deleteProperty(app.state.plan, it.key);
+        app.log(1); app.save();
+        O.res.push({ it, r });
+        O.idx++; O.phase = "prep"; O.at = Date.now(); O.notes = ""; O.spoken = false; O.grade = null;
+        hush();
+        if (!last) toast(r === 2 ? "Bien : question maîtrisée" : "Elle reviendra en premier la prochaine fois");
+        render(m);
+      };
+    });
+  }
+}
+
+function done(m, slot) {
+  const res = O.res, ok = res.filter((x) => x.r === 2).length, mid = res.filter((x) => x.r === 1).length;
+  const redo = res.filter((x) => x.r < 2);
+  slot.innerHTML = '<section class="card oral-card"><div class="eyebrow">Bilan de l\'oral</div><h2 class="h-card" style="margin:6px 0 4px">' + ok + " / " + res.length + " questions maîtrisées</h2>" +
+    '<p class="small muted">' + (mid ? mid + " à moitié. " : "") + (redo.length ? "Relis le passage du cours de chaque question ci-dessous, puis refais l'oral demain : redire de mémoire après un jour, c'est ce qui fixe." : "Bravo. Refais un oral dans quelques jours pour vérifier que ça tient.") + "</p>" +
+    (redo.length ? '<ul class="methode-list">' + redo.map((x) => '<li><a href="#c-' + m.id + "-" + x.it.c.id + '-examen">' + inline(x.it.q.q) + '</a> <span class="small muted">· ' + esc(x.it.c.titre) + "</span></li>").join("") + "</ul>" : "") +
+    '<div class="guide-actions"><button class="btn" type="button" id="oral-again">' + ic("reset", 16) + "Un nouvel oral</button><a class=\"btn btn-plain\" href=\"#m-" + m.id + '">Retour à la matière</a></div></section>';
+  $("#oral-again").onclick = () => { O = null; render(m); };
+}
+
+return { oralView };
+})();
+
 // ---- src/domain/ateliers.js
-const __m47 = (() => {
+const __m49 = (() => {
 
 // Ateliers d'écriture : analyse d'image (Code) et récit de BD (Expression écrite).
 // La grille, les étapes et les critères sont lus dans le texte du cours. Pur.
@@ -6074,11 +6322,11 @@ return { findChapter, tableAfter, section, analysisGrid, storySteps, criteria, s
 })();
 
 // ---- src/ui/views/ateliers.js
-const __m48 = (() => {
+const __m50 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline, md } = __m8;
-const { analysisGrid, connectors, criteria, findChapter, hasDialogue, section, sentences, storySteps } = __m47;
+const { analysisGrid, connectors, criteria, findChapter, hasDialogue, section, sentences, storySteps } = __m49;
 const { keywords, normalize } = __m33;
 const { app } = __m6;
 const { $, $$, toast } = __m10;
@@ -6241,10 +6489,10 @@ return { analyseChapter, recitChapter, analyseView, recitView };
 })();
 
 // ---- src/domain/planner.js
-const __m49 = (() => {
+const __m51 = (() => {
 const { addDays, dayKey, daysBetween, examDate, fmtTime, parseDay, startOfDay } = __m3;
-const { findChapter } = __m47;
-const { examFormat, examMinutes } = __m43;
+const { findChapter } = __m49;
+const { examFormat, examMinutes } = __m44;
 const { chapStats, MASTERED_THRESHOLD } = __m16;
 // Planning automatique, « plan d'attaque ».
 // Méthodes appliquées (voir la page Méthode) :
@@ -6513,7 +6761,7 @@ return { DEFAULT_HOURS, HOURS_CHOICES, ROUTINE_MIN, hoursOf, dailyBudget, DAILY_
 })();
 
 // ---- src/ui/components/timer.js
-const __m50 = (() => {
+const __m52 = (() => {
 const { pad } = __m3;
 const { ic } = __m7;
 const { app } = __m6;
@@ -6579,17 +6827,17 @@ return { renderTimer };
 })();
 
 // ---- src/ui/views/home.js
-const __m51 = (() => {
+const __m53 = (() => {
 const { cap, daysBetween, dayKey, examDate, fmt, fmtLong, fmtTime, startOfDay } = __m3;
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { lastWeek, streak } = __m4;
 const { gameProfile } = __m27;
-const { buildPlan } = __m49;
+const { buildPlan } = __m51;
 const { overall, subjectProgress } = __m16;
 const { dueCards, orderDue } = __m15;
 const { app } = __m6;
-const { renderTimer } = __m50;
+const { renderTimer } = __m52;
 const { banner, bar, heroColors, ring, sortByExam, statTile, taskRow, tile } = __m13;
 // Tableau de bord.
 
@@ -6701,13 +6949,13 @@ return { homeView };
 })();
 
 // ---- src/ui/views/methode.js
-const __m52 = (() => {
+const __m54 = (() => {
 const { cap, daysBetween, examDate, fmt, fmtTime, startOfDay, addDays } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
 const { subjectProgress } = __m16;
-const { examFormat } = __m43;
-const { findChapter } = __m47;
+const { examFormat } = __m44;
+const { findChapter } = __m49;
 const { app } = __m6;
 const { dot } = __m13;
 // Page Méthode : comment tout apprendre en deux semaines, avec des techniques
@@ -6740,7 +6988,7 @@ const REGLES = [
   ["target", "Teste-toi avant de te sentir prêt", "Lis une partie, ferme, redis ou écris ce que tu sais. C'est l'effort de te souvenir qui fait retenir : relire et surligner donnent l'impression de savoir, sans plus.", "#revision", "Fiches du jour"],
   ["calendar", "Espace : demain, dans 3 jours, dans 7 jours", "Revoir une notion juste avant de l'oublier la fait durer de plus en plus longtemps. Bourrer la veille, c'est oublier la semaine d'après.", "#planning", "Mon planning"],
   ["eye", "Demande-toi « pourquoi ? » et trouve un exemple", "Une notion reliée à une cause, un exemple ou l'actualité tient bien mieux qu'une phrase isolée.", "#matieres", "Mes cours"],
-  ["mic", "Explique à voix haute", "Comme à un ami qui n'y connaît rien, sans notes. Là où tu bloques, c'est ce que tu ne sais pas encore : relis seulement ce passage.", "#revision", "Révision"],
+  ["mic", "Explique à voix haute", "Comme à un ami qui n'y connaît rien, sans notes. Là où tu bloques, c'est ce que tu ne sais pas encore : relis seulement ce passage.", "#matieres", "Entraînement à l'oral (page d'une matière)"],
   ["clock", "Dors 8 heures", "C'est pendant le sommeil que la mémoire se fixe. Une nuit blanche fait perdre une partie de ce que tu as appris dans la journée.", "#planning", "Jours off et heures par jour"]
 ];
 
@@ -6864,7 +7112,7 @@ return { methodeView };
 })();
 
 // ---- src/ui/views/defi.js
-const __m53 = (() => {
+const __m55 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
@@ -7023,13 +7271,13 @@ return { setDefiPick, defiView, confetti };
 })();
 
 // ---- src/ui/views/frise.js
-const __m54 = (() => {
+const __m56 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
-const { extractDates, nearbyDates, pickDistinct, yearOf } = __m44;
+const { extractDates, nearbyDates, pickDistinct, yearOf } = __m45;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m10;
-const { confetti } = __m53;
+const { confetti } = __m55;
 // Frise des dates : apprendre les dates des tableaux « Date | Événement » du cours.
 // Trois modes : remettre dans l'ordre, retrouver la date, réviser la frise (dates cachées).
 // Seuls les records sont enregistrés (plan["frise|ordre"], plan["frise|date"]).
@@ -7170,7 +7418,7 @@ return { friseView };
 })();
 
 // ---- src/domain/games.js
-const __m55 = (() => {
+const __m57 = (() => {
 
 // Jeux construits uniquement avec les définitions du cours : « Associer » et « Vrai ou faux ».
 // Une affirmation fausse associe un terme à la définition d'un AUTRE terme de la même matière :
@@ -7262,7 +7510,7 @@ return { definitionsOf, pickPairs, makeTrueFalse, suggest };
 })();
 
 // ---- src/domain/ics.js
-const __m56 = (() => {
+const __m58 = (() => {
 const { dayKey } = __m3;
 // Export du planning vers un agenda (fichier .ics, RFC 5545). Fonctions pures.
 // Une séance de révision par jour (heure choisie, durée = somme des tâches) et un
@@ -7344,19 +7592,19 @@ return { icsEscape, icsFold, buildIcs, icsFileName };
 })();
 
 // ---- src/ui/views/study.js
-const __m57 = (() => {
+const __m59 = (() => {
 const { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
-const { buildIcs, icsFileName } = __m56;
-const { buildPlan, HOURS_CHOICES, hoursOf } = __m49;
+const { buildIcs, icsFileName } = __m58;
+const { buildPlan, HOURS_CHOICES, hoursOf } = __m51;
 const { subjectProgress } = __m16;
 const { allCards, dueCards, orderDue, weakCards } = __m15;
 const { app } = __m6;
 const { mountFlashcards } = __m29;
 const { mountQuiz } = __m32;
 const { errorItems } = __m31;
-const { analyseChapter, recitChapter } = __m48;
+const { analyseChapter, recitChapter } = __m50;
 const { $, $$, shuffle, toast } = __m10;
 const { banner, bar, dot, ring, taskRow } = __m13;
 // Révision du jour, examens, planning.
@@ -7526,20 +7774,20 @@ return { setRevMode, revisionView, examsView, planningView };
 })();
 
 // ---- src/ui/views/jeux.js
-const __m58 = (() => {
+const __m60 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
 const { examDate, startOfDay } = __m3;
 const { errorItems } = __m31;
-const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m55;
+const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m57;
 const { dueCards } = __m15;
-const { extractDates } = __m44;
+const { extractDates } = __m45;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m10;
 const { sortByExam } = __m13;
-const { confetti, setDefiPick } = __m53;
-const { setRevMode } = __m57;
+const { confetti, setDefiPick } = __m55;
+const { setRevMode } = __m59;
 // Salle de jeux : tous les jeux de révision au même endroit, plus « Associer » et « Vrai ou faux »
 // (construits avec les définitions du cours) et « Surprends-moi ».
 // Records : plan["assoc|<matière>"] (secondes, plus bas = mieux), plan["vf|<matière>"] (bonnes réponses).
@@ -7730,7 +7978,7 @@ return { jeuxView };
 })();
 
 // ---- src/ui/views/settings.js
-const __m59 = (() => {
+const __m61 = (() => {
 const { dayKey, fmtTime } = __m3;
 const { esc } = __m0;
 const { blankState, decodeBackup, encodeBackup, validateBackup } = __m5;
@@ -7971,7 +8219,7 @@ return { settingsView };
 })();
 
 // ---- src/ui/views/import.js
-const __m60 = (() => {
+const __m62 = (() => {
 const { esc } = __m0;
 const { ic, ICON_NAMES } = __m7;
 const { LIMITS, mergePacks, planImport, validatePack } = __m22;
@@ -8088,9 +8336,10 @@ return { importView };
 })();
 
 // ---- src/ui/views/subjects.js
-const __m61 = (() => {
+const __m63 = (() => {
 const { cap, daysBetween, examDate, fmtLong, fmtTime } = __m3;
 const { playlist } = __m36;
+const { oralCount } = __m40;
 const { audioBase } = __m39;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -8105,9 +8354,10 @@ const { fileAt } = __m2;
 const { banner, bar, ring, statusPill, tile } = __m13;
 const { EXPORTS } = __m37;
 const { pdfHref } = __m38;
-const { analyseChapter, recitChapter } = __m48;
-const { extractDates } = __m44;
+const { analyseChapter, recitChapter } = __m50;
+const { extractDates } = __m45;
 // Liste des matières et page d'une matière.
+
 
 
 
@@ -8171,7 +8421,7 @@ function subjectView(m) {
   const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + "<span>" + esc(m.nom) + "</span></nav>" +
     '<header class="subject-hero">' + tile(m, true) + '<div class="info"><h1 class="h-large">' + esc(m.nom) + '</h1><div class="meta-row">' + (m.prof ? "<span>" + ic("people") + esc(m.prof) + "</span>" : "") + (m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : "") + (m.quadrimestre ? "<span>" + ic("calendar") + esc(m.quadrimestre) + "</span>" : "") + "</div></div>" +
     ring(p, 96, 10, m.couleur, '<div style="font-size:22px;font-weight:700">' + Math.round(p * 100) + "%</div>") + "</header>" +
-    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + (recitChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#recit-' + m.id + '">' + ic("pen", 16) + "Récit de BD</a>" : "") + (analyseChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 16) + "Analyse d'image</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + (playlist(m, audioBase(), "resume").length ? '<a class="btn btn-plain btn-sm" href="#audio-' + m.id + '">' + ic("headphones", 16) + "Écouter</a>" : "") + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
+    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + (recitChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#recit-' + m.id + '">' + ic("pen", 16) + "Récit de BD</a>" : "") + (analyseChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 16) + "Analyse d'image</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + (oralCount(m) ? '<a class="btn btn-ghost btn-sm" href="#oral-' + m.id + '">' + ic("mic", 16) + "Oral</a>" : "") + (playlist(m, audioBase(), "resume").length ? '<a class="btn btn-plain btn-sm" href="#audio-' + m.id + '">' + ic("headphones", 16) + "Écouter</a>" : "") + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
     '<div class="grid" style="min-width:0">' + examCard + pdfCard + '<div class="card"><h2 class="h-card">Documents du cours</h2>' + files + "</div></div></div>";
   return { html, bind: () => { bindDocuments(m); bindEdit(m); } };
 }
@@ -8239,7 +8489,7 @@ return { subjectsView, subjectView };
 })();
 
 // ---- src/main.js
-const __m62 = (() => {
+const __m64 = (() => {
 const { esc } = __m0;
 const { parseRoute } = __m1;
 const { permission } = __m2;
@@ -8251,21 +8501,23 @@ const { $, $$ } = __m10;
 const { renderShell } = __m28;
 const { ic } = __m7;
 const { activateCopy, activateDemo, activateReal, hasBuiltin, openLocal, activeWorkspacePref, storedRoot, switchToDemo } = __m26;
-const { chapterView, mockExamView } = __m40;
-const { dicteeView, epreuveView, flashView } = __m45;
-const { audioView } = __m46;
-const { analyseView, recitView } = __m48;
-const { homeView } = __m51;
-const { methodeView } = __m52;
-const { defiView } = __m53;
-const { friseView } = __m54;
-const { jeuxView } = __m58;
+const { chapterView, mockExamView } = __m41;
+const { dicteeView, epreuveView, flashView } = __m46;
+const { audioView } = __m47;
+const { oralView } = __m48;
+const { analyseView, recitView } = __m50;
+const { homeView } = __m53;
+const { methodeView } = __m54;
+const { defiView } = __m55;
+const { friseView } = __m56;
+const { jeuxView } = __m60;
 const { downloadsView } = __m38;
-const { settingsView } = __m59;
-const { importView } = __m60;
-const { examsView, planningView, revisionView } = __m57;
-const { subjectsView, subjectView } = __m61;
+const { settingsView } = __m61;
+const { importView } = __m62;
+const { examsView, planningView, revisionView } = __m59;
+const { subjectsView, subjectView } = __m63;
 // Point d'entrée : charge l'espace de travail, l'état, puis gère la navigation.
+
 
 
 
@@ -8343,6 +8595,7 @@ function viewFor(r) {
       return { html: "" };
     case "blanc": return r.m ? mockExamView(r.m) : notFoundView("examen blanc");
     case "epreuve": return r.m ? epreuveView(r.m) : notFoundView("examen blanc");
+    case "oral": return r.m ? oralView(r.m) : notFoundView("matière");
     case "audio": return r.m ? audioView(r.m, r.kind) : notFoundView("matière");
     case "flash": return r.m ? flashView(r.m) : notFoundView("fiche dernière heure");
     case "dictee": return dicteeView();

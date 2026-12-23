@@ -56,7 +56,7 @@ def speakable(t):
     for k, v in FRAC.items():
         t = re.sub(r"(?<![\d/])" + re.escape(k) + r"(?![\d/])", v, t)
     t = re.sub(r"(\d) (?=\d{3}\b)", r"\1", t)                          # 100 000 -> 100000
-    t = re.sub(r"(\d{4}) ?[-–] ?(\d{2,4})\b", r"\1 à \2", t)           # 2025-2026, 1914–1918
+    t = re.sub(r"\b(\d{3,4}) ?[-–] ?(\d{2,4})\b", r"\1 à \2", t)       # 2025-2026, 470-399
     t = re.sub(r"(\d) ?– ?(\d)", r"\1 à \2", t)
     t = re.sub(r"(?<![\w])[−-](?=\d)", "moins ", t)
     t = re.sub(r"(?<![\w])\+(?=\d)", "plus ", t)
@@ -142,6 +142,12 @@ def jobs():
                 q = qr_parts(m, c, 4.0)
                 if q:
                     out.append((key + "-qr", q))
+                # Entraînement à l'oral : chaque question d'examen et sa réponse modèle, séparément.
+                for i, qe in enumerate(c.get("questionsExamen") or []):
+                    qt, rt = speakable(str(qe.get("q", ""))), speakable(str(qe.get("r", "")))
+                    if qt and rt:
+                        out.append(("oral/" + key + "-" + str(i) + "-q", [(qt if re.search(r"[.!?]$", qt) else qt + ".", 0.3)]))
+                        out.append(("oral/" + key + "-" + str(i) + "-r", [("Réponse modèle. " + rt if re.search(r"[.!?]$", rt) else "Réponse modèle. " + rt + ".", 0.3)]))
     return out
 
 
@@ -185,7 +191,7 @@ def main():
         for name, parts in todo:
             print("=== " + name); print("\n".join(p[0] for p in parts))
         return
-    os.makedirs(a.out, exist_ok=True)
+    os.makedirs(os.path.join(a.out, "oral"), exist_ok=True)
     mpath = os.path.join(a.out, "manifest.json")
     man = json.load(open(mpath)) if os.path.exists(mpath) else {}
     sig = lambda parts: hashlib.sha256((VERSION + json.dumps(parts, ensure_ascii=False)).encode()).hexdigest()[:16]
