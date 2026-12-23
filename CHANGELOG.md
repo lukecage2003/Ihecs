@@ -1,5 +1,27 @@
 # Journal des modifications
 
+## 0.27.0 — Mémoriser en partant de zéro : séance guidée et techniques sourcées
+
+### Ajouté
+- **Séance guidée d'un chapitre** : bouton « Séance guidée · N min » dans l'en-tête de chaque chapitre. Les tâches « Étudier » du planning l'ouvrent directement (`#guide-<matière>-<chapitre>`).
+  - Un bandeau avec chronomètre et barre de progression mène d'onglet en onglet, en 6 étapes :
+    1. survol et pré-test : trois questions du quiz avant de lire ;
+    2. lecture active (durée adaptée au chapitre) ;
+    3. rappel de mémoire ;
+    4. quiz ;
+    5. fiches ;
+    6. explication à voix haute.
+  - Les étapes sans contenu sont sautées.
+  - À la fin, le chapitre est marqué comme lu, et le planning prévoit son rappel pour le lendemain.
+- **Page Méthode** :
+  - « Partir de zéro : les 5 règles qui comptent le plus », chacune avec un lien vers l'endroit du site qui l'applique ;
+  - « Ce qu'il faut savoir par cœur, matière par matière », déduit du contenu des cours : les dates d'histoire, les questions du syllabus de philo, l'orthographe, le vocabulaire de l'image, et sinon « définition, auteur, exemple » ;
+  - la séance guidée, avec un bouton qui lance celle du prochain chapitre à lire ;
+  - trois techniques en plus : le pré-test, le réapprentissage successif, et écrire ses inquiétudes 10 minutes avant l'examen ;
+  - une nuance sur les moyens mnémotechniques : utiles pour les listes et les dates, moins pour comprendre ;
+  - les sources : Dunlosky et al. 2013, méta-analyse de 2021, Richland et al. 2009, Dunlosky et al. 2022, Ramirez et Beilock 2011.
+- **Fiche dernière heure** : le conseil « Stressé ? » (écrire ses inquiétudes avant d'entrer).
+
 ## 0.26.0 — Planning : progression réelle, points faibles, jours off
 
 ### Corrigé

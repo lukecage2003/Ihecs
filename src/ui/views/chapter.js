@@ -13,6 +13,7 @@ import { bindGrade, gradeHtml } from "../components/grade.js";
 import { clozeSegments } from "../../domain/cloze.js";
 import { $, $$, shuffle, toast } from "../dom.js";
 import { statusPill } from "../widgets.js";
+import { bindGuide, guideBanner, guideButton } from "../components/guide.js";
 
 export function chapterView(m, c, tab) {
   const s = chapStats(app.state, m, c);
@@ -70,10 +71,11 @@ export function chapterView(m, c, tab) {
     (prev ? '<a class="btn btn-plain" href="#c-' + m.id + "-" + prev.id + '-resume">' + ic("back", 16) + esc(prev.titre) + "</a>" : "<span></span>") +
     (nextC ? '<a class="btn btn-plain" href="#c-' + m.id + "-" + nextC.id + '-resume">' + esc(nextC.titre) + ic("chev", 16) + "</a>" : "") + "</div>";
   const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + '<a href="#m-' + m.id + '">' + esc(m.nom) + "</a>" + ic("chev", 12) + "<span>Chapitre " + (idx + 1) + "</span></nav>" +
-    '<header class="chap-head"><div><div class="eyebrow" style="color:' + safeColor(m.couleur) + '">' + esc(m.nom) + " · Chapitre " + (idx + 1) + '</div><h1 class="h-large">' + esc(c.titre) + '</h1></div><div class="chap-tabs">' + seg + '<div style="display:flex;align-items:center;gap:10px">' + statusPill(s.p) + '<span class="small muted tnum">' + Math.round(s.p * 100) + " %</span></div></div></header>" +
+    '<header class="chap-head"><div><div class="eyebrow" style="color:' + safeColor(m.couleur) + '">' + esc(m.nom) + " · Chapitre " + (idx + 1) + '</div><h1 class="h-large">' + esc(c.titre) + "</h1>" + guideButton(m, c) + '</div><div class="chap-tabs">' + seg + '<div style="display:flex;align-items:center;gap:10px">' + statusPill(s.p) + '<span class="small muted tnum">' + Math.round(s.p * 100) + " %</span></div></div></header>" +
+    guideBanner(m, c, tab) +
     '<div role="tabpanel" id="chap-panel" aria-labelledby="tab-' + tab + '">' + body + "</div>" + nav;
 
-  return { html, bind: () => bindChapter(m, c, tab) };
+  return { html, bind: () => { bindChapter(m, c, tab); bindGuide(m, c); } };
 }
 
 // Points clés, en clair ou en « texte à trous » (chaque trou se révèle d'un clic).

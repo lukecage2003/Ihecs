@@ -5,6 +5,7 @@ import { parseRoute } from "./domain/router.js";
 import { permission } from "./storage/folder.js";
 import { app } from "./ui/app.js";
 import { dayKey } from "./core/dates.js";
+import { startGuide } from "./ui/components/guide.js";
 import { closeSearch, isSearchOpen, openSearch } from "./ui/components/spotlight.js";
 import { $, $$ } from "./ui/dom.js";
 import { renderShell } from "./ui/shell.js";
@@ -67,6 +68,11 @@ function viewFor(r) {
     case "subjects": return subjectsView();
     case "subject": return r.m ? subjectView(r.m) : notFoundView("m-…");
     case "chapter": return r.c ? chapterView(r.m, r.c, r.t) : notFoundView("chapitre");
+    case "guide":
+      // Lien du planning : démarre la séance guidée puis ouvre sa première étape.
+      if (!r.c) return notFoundView("chapitre");
+      setTimeout(() => startGuide(r.m, r.c), 0);
+      return { html: "" };
     case "blanc": return r.m ? mockExamView(r.m) : notFoundView("examen blanc");
     case "epreuve": return r.m ? epreuveView(r.m) : notFoundView("examen blanc");
     case "flash": return r.m ? flashView(r.m) : notFoundView("fiche dernière heure");

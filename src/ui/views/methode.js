@@ -5,6 +5,8 @@ import { cap, daysBetween, examDate, fmt, fmtTime, startOfDay, addDays } from ".
 import { esc } from "../../core/html.js";
 import { ic } from "../../core/icons.js";
 import { subjectProgress } from "../../domain/progress.js";
+import { examFormat } from "../../domain/mock.js";
+import { findChapter } from "../../domain/ateliers.js";
 import { app } from "../app.js";
 import { dot } from "../widgets.js";
 
@@ -15,7 +17,28 @@ const TECHNIQUES = [
   ["Interrogation élaborative", "En lisant, se demander « pourquoi ? » et « comment ça se relie à ce que je sais ? ».", "Lecture du résumé : pose-toi une question à chaque titre."],
   ["Technique Feynman", "Expliquer le chapitre à voix haute, avec des mots simples, comme à un ami. Là où tu bloques, c'est ce que tu ne sais pas encore.", "Après le rappel de mémoire, explique à voix haute les points non cochés."],
   ["Blocs de concentration (Pomodoro)", "25 à 50 minutes de travail sans téléphone, puis 5 à 10 minutes de pause.", "Minuteur Focus du tableau de bord."],
-  ["Sommeil", "La mémoire se consolide pendant le sommeil. Une nuit blanche fait perdre plus qu'elle ne fait gagner.", "Le planning garde les deux derniers jours avant chaque examen pour réviser, pas pour découvrir."]
+  ["Sommeil", "La mémoire se consolide pendant le sommeil. Une nuit blanche fait perdre plus qu'elle ne fait gagner.", "Le planning garde les deux derniers jours avant chaque examen pour réviser, pas pour découvrir."],
+  ["Pré-test", "Essayer de répondre aux questions d'un chapitre avant de le lire. On se trompe, mais on retient ensuite mieux les bonnes réponses que si on avait seulement lu plus longtemps.", "Séance guidée, étape 1 : trois questions du quiz avant la lecture."],
+  ["Réapprentissage successif", "Se tester jusqu'à une bonne réponse, puis recommencer d'autres jours. Trois séances espacées valent bien plus que trois bonnes réponses le même jour.", "Révision du jour : une fiche ratée revient le lendemain, une fiche sue revient de plus en plus tard."],
+  ["Écrire ses inquiétudes avant l'examen", "10 minutes juste avant l'examen pour écrire ce qui te stresse : chez les élèves anxieux, cela a amélioré la note (le stress occupe moins la mémoire).", "Fiche dernière heure et « Le jour J » ci-dessous."]
+];
+
+// Les 5 règles pour partir de zéro, avec l'endroit du site qui les applique.
+const REGLES = [
+  ["target", "Teste-toi avant de te sentir prêt", "Lis une partie, ferme, redis ou écris ce que tu sais. C'est l'effort de te souvenir qui fait retenir : relire et surligner donnent l'impression de savoir, sans plus.", "#revision", "Fiches du jour"],
+  ["calendar", "Espace : demain, dans 3 jours, dans 7 jours", "Revoir une notion juste avant de l'oublier la fait durer de plus en plus longtemps. Bourrer la veille, c'est oublier la semaine d'après.", "#planning", "Mon planning"],
+  ["eye", "Demande-toi « pourquoi ? » et trouve un exemple", "Une notion reliée à une cause, un exemple ou l'actualité tient bien mieux qu'une phrase isolée.", "#matieres", "Mes cours"],
+  ["mic", "Explique à voix haute", "Comme à un ami qui n'y connaît rien, sans notes. Là où tu bloques, c'est ce que tu ne sais pas encore : relis seulement ce passage.", "#revision", "Révision"],
+  ["clock", "Dors 8 heures", "C'est pendant le sommeil que la mémoire se fixe. Une nuit blanche fait perdre une partie de ce que tu as appris dans la journée.", "#planning", "Jours off et heures par jour"]
+];
+
+// Sources des techniques (recherche en psychologie cognitive).
+const SOURCES = [
+  ["Dunlosky et al. (2013), synthèse de 10 techniques : le test de soi et la pratique espacée sont les plus utiles ; relire, surligner et résumer, les moins utiles", "https://www.psychologicalscience.org/news/releases/which-study-strategies-make-the-grade.html"],
+  ["Méta-analyse des 10 techniques (2021, 242 études) : mêmes conclusions", "https://www.doi.org/10.3389/feduc.2021.581216"],
+  ["Richland, Kornell et Kao (2009) : l'effet du pré-test", "https://pubmed.ncbi.nlm.nih.gov/19751074/"],
+  ["Dunlosky, Rawson et al. (2022) : le réapprentissage successif", "https://journals.sagepub.com/doi/full/10.1177/09637214221100484"],
+  ["Ramirez et Beilock (2011, Science) : écrire ses inquiétudes avant un examen", "https://pubmed.ncbi.nlm.nih.gov/21233387/"]
 ];
 
 const MEMO = [
@@ -52,6 +75,18 @@ const JOUR_J = [
   ["Après", "Va à la consultation des copies : c'est fait pour comprendre tes erreurs et en parler avec l'enseignant."]
 ];
 
+/** Ce qu'il faut savoir par cœur dans une matière, d'après son contenu et son format d'examen. */
+function byHeart(m) {
+  const ch = m.chapitres || [], f = examFormat(m);
+  const dates = ch.find((c) => /dates/i.test(c.titre || "") && (c.quiz || []).length >= 20);
+  const marge = ch.flatMap((c) => (c.questionsExamen || []).filter((q) => q.marge).map(() => c));
+  if (dates) return { m, txt: "Les <b>" + dates.quiz.length + " dates</b> : 10 minutes par jour, regroupées par période, racontées comme une histoire (la cause, puis la suite). Puis la compréhension des chapitres pour les questions ouvertes.", href: "#frise", cta: "Frise des dates" };
+  if (marge.length) return { m, txt: "Les <b>" + marge.length + " questions officielles du syllabus</b> : pour chacune, un squelette de 5 mots-clés, récité puis rédigé sans le cours.", href: "#c-" + m.id + "-" + marge[0].id + "-examen", cta: "Première question" };
+  if (f.dictee) return { m, txt: "Les <b>règles d'orthographe et d'accord</b> : une dictée par jour, et note tes fautes. Ce sont toujours les mêmes : ce sont elles qu'il faut travailler.", href: "#dictee", cta: "Faire une dictée" };
+  if (f.image && findChapter(m, /croix d'analyse/i)) return { m, txt: "Le <b>vocabulaire de l'image</b> (iconicité, figures de rhétorique, Gestalt…) : reconnais-le sur de vraies pubs, et entraîne-toi à l'analyse chronométrée.", href: "#analyse-" + m.id, cta: "Analyse d'image" };
+  return { m, txt: "Pour chaque notion : <b>une définition, un auteur, un exemple</b>. C'est ce que demandent les questions ouvertes.", href: "#m-" + m.id, cta: "Le cours" };
+}
+
 export function methodeView() {
   const t0 = app.today();
   const upcoming = app.M.filter((m) => examDate(m) && startOfDay(examDate(m)) >= t0).sort((a, b) => examDate(a) - examDate(b));
@@ -61,25 +96,37 @@ export function methodeView() {
       return "<tr><td>" + dot(m) + ' <a href="#m-' + m.id + '">' + esc(m.nom) + "</a></td><td>" + cap(fmt(ex, { weekday: "short", day: "numeric", month: "short" })) + " · " + fmtTime(ex) + '</td><td class="tnum">' + n + "</td><td>" + (fin >= t0 ? cap(fmt(fin, { weekday: "short", day: "numeric", month: "short" })) : "dès que possible") + '</td><td class="tnum">' + Math.round(subjectProgress(app.state, m) * 100) + " %</td></tr>";
     }).join("") + "</tbody></table></div>" : '<p class="muted">Aucun examen daté à venir.</p>';
 
+  // Séance guidée : le premier chapitre pas encore lu de l'examen le plus proche.
+  let guideLink = null;
+  for (const m of upcoming) {
+    const c = (m.chapitres || []).find((x) => !(app.state.lu && app.state.lu[m.id + "|" + x.id]));
+    if (c) { guideLink = { href: "#guide-" + m.id + "-" + c.id, titre: m.nom + " · " + c.titre }; break; }
+  }
+  const coeur = upcoming.map((m) => byHeart(m)).filter(Boolean);
   const html = '<header class="page-head"><div><div class="eyebrow">Méthode</div><h1 class="h-large">Tout apprendre en deux semaines</h1><p class="lead">Partir de zéro et tout connaître, c\'est possible si tu travailles <b>tous les jours</b> avec les bonnes techniques. Le site fait le planning ; toi, tu suis la journée type et tu te testes au lieu de relire.</p></div></header>' +
+    '<section class="section card" id="regles"><h2 class="h-sec" style="margin-bottom:12px">' + ic("brain", 20) + " Partir de zéro : les 5 règles qui comptent le plus</h2><div class=\"regles\">" +
+    REGLES.map((r, i) => '<div class="regle"><span class="regle-n">' + (i + 1) + '</span><div><b>' + esc(r[1]) + "</b><p>" + esc(r[2]) + '</p><a class="small" href="' + r[3] + '">' + esc(r[4]) + " →</a></div></div>").join("") + "</div></section>" +
+    (coeur.length ? '<section class="section card" id="par-coeur"><h2 class="h-sec" style="margin-bottom:6px">' + ic("target", 20) + " Ce qu'il faut savoir par cœur, matière par matière</h2><p class=\"small muted\" style=\"margin:0 0 12px\">D'après le contenu de tes cours et le format de chaque examen.</p><div class=\"coeur\">" +
+      coeur.map((x) => '<div class="coeur-item">' + dot(x.m) + '<div><b>' + esc(x.m.nom) + "</b><p>" + x.txt + '</p><a class="small" href="' + x.href + '">' + esc(x.cta) + " →</a></div></div>").join("") + "</div></section>" : "") +
     '<section class="section card"><div class="section-head"><h2 class="h-sec">' + ic("calendar", 20) + " Ton calendrier</h2><a href=\"#planning\">Planning jour par jour</a></div>" + cal + "</section>" +
     '<section class="section grid g-2">' +
-    '<div class="card"><h2 class="h-card" style="margin-bottom:14px">La journée type (≈ 5 h)</h2><ol class="methode-steps">' +
+    '<div class="card"><h2 class="h-card" style="margin-bottom:14px">La journée type</h2><ol class="methode-steps">' +
     "<li><div><b>30 min · Fiches du jour.</b> Commence par <a href=\"#revision\">Révision du jour</a> : d'abord les fiches à revoir, puis les nouvelles. Réponds dans ta tête ou à voix haute <i>avant</i> de retourner.</div></li>" +
     "<li><div><b>10 min par chapitre d'hier · Rappel de mémoire.</b> Onglet « L'essentiel » &gt; Rappel de mémoire : écris tout ce que tu sais, puis coche ce que tu avais.</div></li>" +
-    "<li><div><b>Le reste de ta journée · Les tâches du planning</b> (choisis tes heures par jour dans le Planning), en blocs de 25 à 50 min avec pauses. Pour chacun, suis les 6 étapes ci-contre.</div></li>" +
+    "<li><div><b>Le reste de ta journée · Les tâches du planning</b> (choisis tes heures par jour dans le Planning), en blocs de 25 à 50 min avec pauses. Pour chaque chapitre, lance la séance guidée (ci-contre).</div></li>" +
     "<li><div><b>Le soir · 10 min.</b> Coche tes tâches du planning. Pas d'écran juste avant de dormir, et 8 h de sommeil.</div></li>" +
     "</ol></div>" +
-    '<div class="card"><h2 class="h-card" style="margin-bottom:14px">Un chapitre en 6 étapes</h2><ol class="methode-steps">' +
-    "<li><div><b>Survol (5 min).</b> Lis le sommaire et les points clés pour savoir où tu vas.</div></li>" +
-    "<li><div><b>Lecture active du résumé.</b> À chaque titre, pose-toi une question (« pourquoi ? », « quel exemple ? ») et réponds-y.</div></li>" +
-    "<li><div><b>Marque le chapitre comme lu</b>, ferme le résumé.</div></li>" +
-    "<li><div><b>Fiches du chapitre.</b> Réponds avant de retourner, note honnêtement : « À revoir » si tu hésitais.</div></li>" +
-    "<li><div><b>Quiz.</b> Vise 80 % ; lis l'explication de chaque erreur. Sous 80 %, relis la partie concernée.</div></li>" +
-    "<li><div><b>Le lendemain : rappel de mémoire</b> (10 min), puis les fiches reviennent seules dans la Révision du jour.</div></li>" +
+    '<div class="card" id="seance"><h2 class="h-card" style="margin-bottom:14px">Un chapitre en une séance guidée</h2><ol class="methode-steps">' +
+    "<li><div><b>Survol et pré-test (3 min).</b> Les titres seulement, puis trois questions du quiz <i>avant</i> de lire : même faux, ça aide.</div></li>" +
+    "<li><div><b>Lecture active (20 à 35 min).</b> À la fin de chaque partie, regarde ailleurs et redis-la en une phrase. « Pourquoi ? », « quel exemple ? ».</div></li>" +
+    "<li><div><b>Rappel de mémoire (10 min).</b> Écris tout ce que tu sais sans regarder, puis compare avec les points clés.</div></li>" +
+    "<li><div><b>Quiz (7 min).</b> Vise 80 % ; sous 80 %, relis seulement ce que tu as raté.</div></li>" +
+    "<li><div><b>Fiches (5 min).</b> Réponds avant de retourner, note honnêtement.</div></li>" +
+    "<li><div><b>Explique à voix haute (2 min).</b> Sans notes. Le lendemain : rappel de mémoire (dans le planning).</div></li>" +
+    "</ol>" + (guideLink ? '<div class="guide-launch"><a class="btn" href="' + guideLink.href + '">' + ic("play", 16) + 'Lancer une séance guidée</a><span class="small muted">' + esc(guideLink.titre) + "</span></div>" : "") + "</div>" +
     "</ol></div></section>" +
     '<section class="section card" id="memoriser"><div class="section-head"><h2 class="h-sec">' + ic("brain", 20) + " Mémoriser vite et facilement</h2><a href=\"#defi\">Jouer au Défi éclair</a></div>" +
-    '<p class="muted" style="margin:0 0 14px">Des moyens mnémotechniques (« Pour retenir ») sont déjà prêts dans l\'onglet « L\'essentiel » de chaque chapitre. Voici comment en fabriquer toi-même.</p><div class="memo-grid">' +
+    '<p class="muted" style="margin:0 0 14px">Des moyens mnémotechniques (« Pour retenir ») sont déjà prêts dans l\'onglet « L\'essentiel » de chaque chapitre. Voici comment en fabriquer toi-même. Ils servent surtout pour les <b>listes, les noms et les dates</b> ; pour comprendre un chapitre, le test de soi et l\'explication à voix haute marchent mieux.</p><div class="memo-grid">' +
     MEMO.map((t) => '<div class="memo"><div class="memo-ico">' + ic(t[0], 20) + "</div><div><b>" + esc(t[1]) + "</b><p>" + esc(t[2]) + '</p><p class="small muted"><i>Exemple :</i> ' + esc(t[3]) + "</p></div></div>").join("") + "</div></section>" +
     '<section class="section card"><h2 class="h-sec" style="margin-bottom:12px">Les techniques qui marchent</h2><div class="methode-scroll"><table class="methode-table"><thead><tr><th>Technique</th><th>Ce que c\'est</th><th>Dans le site</th></tr></thead><tbody>' +
     TECHNIQUES.map((t) => "<tr><td><b>" + esc(t[0]) + "</b></td><td>" + esc(t[1]) + "</td><td>" + esc(t[2]) + "</td></tr>").join("") +
@@ -90,8 +137,9 @@ export function methodeView() {
     "<li><b>J-2 :</b> toutes les fiches de la matière, mélangées ; puis les <a href=\"#revision\">points faibles</a>.</li>" +
     "<li><b>J-1 :</b> examen blanc au format réel (page de la matière › Examen blanc : chronométré, noté sur 20), puis relis seulement ce que tu as raté. Pas de nouveau chapitre. Pour l'Expression écrite : une <a href=\"#dictee\">dictée</a> au format examen et un <a href=\"#recit-ecri\">récit de BD</a> ; pour le Code : une <a href=\"#analyse-code\">analyse d'image</a> en 40 minutes.</li>" +
     "<li><b>La veille au soir :</b> couche-toi tôt. Prépare carte d'étudiant, stylos, salle et heure (page <a href=\"#examens\">Examens</a>). Pas de montre connectée (voir les règles du jour J plus bas).</li>" +
-    "<li><b>Une heure avant :</b> la fiche « Dernière heure » de la matière (moyens mnémotechniques, points clés, définitions, dates).</li><li><b>Le jour J :</b> lis toutes les questions d'abord, commence par ce que tu sais, garde 5 minutes pour te relire.</li>" +
+    "<li><b>Une heure avant :</b> la fiche « Dernière heure » de la matière (moyens mnémotechniques, points clés, définitions, dates).</li><li><b>10 minutes avant, si tu stresses :</b> écris sur une feuille ce qui t\'inquiète pour cet examen. Ça libère la mémoire de travail.</li><li><b>Le jour J :</b> lis toutes les questions d'abord, commence par ce que tu sais, garde 5 minutes pour te relire.</li>" +
     "</ul></div></section>" +
+    '<section class="section card" id="sources"><h2 class="h-card" style="margin-bottom:10px">Les sources</h2><ul class="methode-list small">' + SOURCES.map((x) => '<li><a href="' + x[1] + '" target="_blank" rel="noopener">' + esc(x[0]) + "</a></li>").join("") + "</ul></section>" +
     '<section class="section card" id="jour-j"><h2 class="h-sec" style="margin-bottom:6px">' + ic("check", 20) + " Le jour J à l'IHECS : ce que dit le règlement</h2>" +
     '<p class="small muted" style="margin:0 0 12px">Résumé du règlement officiel des examens de l\'IHECS. La forme de chaque examen (questions ouvertes, QCM, oral, travail) est fixée dans la fiche de l\'unité : vérifie-la sur l\'intranet.</p>' +
     '<dl class="kv">' + JOUR_J.map((r) => "<dt>" + esc(r[0]) + "</dt><dd>" + esc(r[1]) + "</dd>").join("") + "</dl>" +

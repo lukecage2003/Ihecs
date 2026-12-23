@@ -149,7 +149,7 @@ function schedule(content, state, today, fast) {
     const m = q.m, c = it.c, base = "#c-" + m.id + "-" + c.id + "-";
     push(d, it.quick
       ? { m, key: m.id + "|etude|" + c.id, titre: "Lire l'essentiel : " + c.titre, sub: m.nom + " · faute de temps : points clés, définitions et astuces, puis le quiz", href: base + "essentiel", min: it.read, quick: true }
-      : { m, key: m.id + "|etude|" + c.id, titre: "Étudier : " + c.titre, sub: m.nom + " · lis le résumé en te posant des questions, puis les fiches", href: base + "resume", min: it.read });
+      : { m, key: m.id + "|etude|" + c.id, titre: "Étudier : " + c.titre, sub: m.nom + " · séance guidée : pré-test, lecture active, rappel, quiz, fiches", href: "#guide-" + m.id + "-" + c.id, min: it.read });
     if ((c.quiz || []).length) push(d, { m, key: m.id + "|quiz|" + c.id, titre: "Quiz : " + c.titre, sub: m.nom + " · vise 80 % ou plus", href: base + "quiz", min: QUIZ_MIN });
     const next = addDays(d, 1), last = addDays(q.exDay, -2);
     if (next <= last) push(next, { m, key: m.id + "|rappel|" + c.id, titre: "Rappel de mémoire : " + c.titre, sub: m.nom + " · écris tout ce dont tu te souviens, puis vérifie", href: base + "essentiel", min: RECALL_MIN });

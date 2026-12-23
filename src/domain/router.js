@@ -1,6 +1,6 @@
 // Analyse du hash en route. Pur.
 // Routes : #accueil #matieres #revision #examens #planning #methode #jeux #associer #vrai-faux #defi #frise #telecharger #parametres #importer #dictee
-//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>  #analyse-<matiere>  #recit-<matiere>
+//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #guide-<matiere>-<chapitre>  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>  #analyse-<matiere>  #recit-<matiere>
 
 export const CHAPTER_TABS = ["resume", "essentiel", "fiches", "quiz", "examen"];
 const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", jeux: "jeux", associer: "jeux", "vrai-faux": "jeux", defi: "defi", frise: "frise", telecharger: "downloads", dictee: "dictee", parametres: "settings", matieres: "subjects", importer: "import" };
@@ -13,6 +13,10 @@ export function parseRoute(hash, content) {
   if ((mm = h.match(/^c-([a-z0-9]+)-([a-z0-9]+)-(resume|essentiel|fiches|quiz|examen)$/i))) {
     const m = M.find((x) => x.id === mm[1]);
     return { name: "chapter", m, c: m && (m.chapitres || []).find((x) => x.id === mm[2]), t: mm[3], nav: "#m-" + mm[1], tab: "#matieres" };
+  }
+  if ((mm = h.match(/^guide-([a-z0-9]+)-([a-z0-9]+)$/i))) {
+    const m = M.find((x) => x.id === mm[1]);
+    return { name: "guide", m, c: m && (m.chapitres || []).find((x) => x.id === mm[2]), nav: "#m-" + mm[1], tab: "#matieres" };
   }
   if ((mm = h.match(/^blanc-([a-z0-9]+)$/i))) return { name: "blanc", m: M.find((x) => x.id === mm[1]), nav: "#m-" + mm[1], tab: "#matieres" };
   if ((mm = h.match(/^(epreuve|flash|analyse|recit)-([a-z0-9]+)$/i))) return { name: mm[1].toLowerCase(), m: M.find((x) => x.id === mm[2]), nav: "#m-" + mm[2], tab: "#matieres" };

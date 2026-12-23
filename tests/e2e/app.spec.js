@@ -124,6 +124,39 @@ test("planning : jour off et « Étudier » coché (date du jour, chapitre lu)",
   expect(s.lu[m + "|" + c]).toBe(true);
 });
 
+test("séance guidée : étapes, chronomètre, fin = chapitre lu et date enregistrée", async ({ page }) => {
+  await page.goto(APP + "#guide-socio-c1");
+  await expect(page.locator("#guide")).toBeVisible();
+  await expect(page).toHaveURL(/#c-socio-c1-resume$/);
+  await expect(page.locator("#guide")).toContainText("étape 1");
+  await expect(page.locator("#guide-clock")).toHaveText(/^0[0-3]:\d\d$/);
+  let n = 0;
+  while (await page.locator("#guide-next").innerText().then((t) => !/Terminer/.test(t))) {
+    await page.locator("#guide-next").click();
+    n++;
+    await expect(page.locator("#guide")).toContainText("étape " + (n + 1));
+    expect(n).toBeLessThan(8);
+  }
+  await page.locator("#guide-next").click();
+  await expect(page.locator("#guide")).toHaveCount(0);
+  const s = await state(page);
+  expect(s.lu["socio|c1"]).toBe(true);
+  expect(s.plan["socio|etude|c1"]).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  // Le bouton d'entrée revient dans l'en-tête ; « Arrêter » ferme la séance.
+  await page.locator("#guide-start").click();
+  await expect(page.locator("#guide")).toBeVisible();
+  await page.locator("#guide-stop").click();
+  await expect(page.locator("#guide")).toHaveCount(0);
+});
+
+test("méthode : les 5 règles, la séance guidée et les sources", async ({ page }) => {
+  await page.goto(APP + "#methode");
+  await expect(page.locator(".regle")).toHaveCount(5);
+  await expect(page.locator("#sources a")).toHaveCount(5);
+  await expect(page.locator("#seance")).toContainText("pré-test");
+  await expect(page.locator("#seance a.btn")).toHaveAttribute("href", /^#guide-/);
+});
+
 test("sauvegarde : export puis import restaure l'état, un code invalide est refusé", async ({ page }) => {
   await page.goto(APP + "#c-socio-c1-resume");
   await page.getByRole("button", { name: "Marquer comme lu" }).click();

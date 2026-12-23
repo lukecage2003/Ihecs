@@ -279,6 +279,7 @@ export function flashView(m) {
     '<div class="card flash-exam">' + (ex ? "<b>" + cap(fmtLong(ex)) + " à " + fmtTime(ex) + "</b>" : "<b>Date à confirmer</b>") + (e.type ? " · " + esc(e.type) : "") +
     ((e.consignes || []).length ? '<ul class="flash-kp" style="margin-top:8px">' + e.consignes.slice(0, 5).map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "") + "</div>" +
     (dates.length ? '<section class="card flash-ch"><h2 class="h-card">Les dates (' + dates.length + ')</h2><dl class="flash-dates">' + dates.map((d) => "<dt>" + esc(d.date) + "</dt><dd>" + inline(d.evt) + "</dd>").join("") + "</dl></section>" : "") +
-    chap + '<p class="small muted no-print" style="margin:18px 0">Tu bloques sur un point ? Ouvre le chapitre (titre cliquable) et refais son rappel de mémoire.</p>';
+    chap + '<p class="small muted no-print" style="margin:18px 0">Tu bloques sur un point ? Ouvre le chapitre (titre cliquable) et refais son rappel de mémoire.</p>' +
+    '<div class="card-flat no-print flash-stress"><b>Stressé ?</b> 10 minutes avant d\'entrer, écris sur une feuille ce qui t\'inquiète pour cet examen. Chez les élèves anxieux, ça a amélioré la note : le stress occupe moins la mémoire. <a href="#methode">Voir la page Méthode</a></div>';
   return { html, bind: () => { const b = $("#fl-print"); if (b) b.onclick = () => window.print(); } };
 }
