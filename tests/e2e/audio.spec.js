@@ -97,3 +97,45 @@ test("matière : « Prêt pour l'examen ? » avec la prochaine action", async ({
   await expect(page.locator("#ready .ready-item")).toHaveCount(5);
   await expect(page.locator("#ready .ready-next")).toHaveAttribute("href", /^#guide-filo-c/);
 });
+
+// Voix du téléphone simulée : enregistre ce qui est dit et termine aussitôt chaque phrase.
+const FAKE_TTS = () => {
+  const said = [];
+  window.__said = said;
+  const voices = [{ name: "Amélie (améliorée)", lang: "fr-FR", voiceURI: "amelie" }, { name: "Thomas", lang: "fr-FR", voiceURI: "thomas" }];
+  window.SpeechSynthesisUtterance = function (t) { this.text = t; };
+  const synth = { getVoices: () => voices, speak: (u) => { said.push({ text: u.text, voice: u.voice && u.voice.voiceURI, rate: u.rate }); setTimeout(() => u.onend && u.onend(), 5); }, cancel() {}, pause() {}, resume() {}, onvoiceschanged: null };
+  Object.defineProperty(window, "speechSynthesis", { value: synth, configurable: true });
+};
+
+test("voix du téléphone : choix mémorisé, lecture du résumé, voix choisie", async ({ page }) => {
+  await page.addInitScript(FAKE_TTS);
+  await page.goto(APP + "#c-filo-c1-resume");
+  await page.locator('.aud [data-voice="telephone"]').click();
+  await expect(page.locator(".aud audio")).toBeHidden();
+  await expect(page.locator(".tts-panel")).toBeVisible();
+  await expect(page.locator("[data-tts-voice] option")).toHaveCount(2);
+  await page.locator("[data-tts-voice]").selectOption("thomas");
+  await page.locator('[data-tts="play"]').click();
+  await expect.poll(() => page.evaluate(() => window.__said.length), { timeout: 15000 }).toBeGreaterThan(5);
+  const said = await page.evaluate(() => window.__said);
+  expect(said[0].text + " " + said[1].text).toBe("Philosophie. Socrate, Platon et Aristote.");
+  expect(said[0].voice).toBe("thomas");
+  expect(said.some((x) => /\*\*|==/.test(x.text))).toBe(false);
+  await page.locator('[data-tts="stop"]').click();
+  await page.reload();
+  await expect(page.locator(".tts-panel")).toBeVisible();
+  await page.locator('.aud [data-sleep="30"]').click();
+  await expect(page.locator('.aud [data-sleep="30"]')).toHaveAttribute("aria-pressed", "true");
+});
+
+test("voix du téléphone : questions-réponses enchaînées sur la page Écouter", async ({ page }) => {
+  test.setTimeout(120000); // les silences pour répondre sont réels (≈ 3 s par question à vitesse 2)
+  await page.addInitScript(FAKE_TTS);
+  await page.addInitScript(() => localStorage.setItem("ihecs-audio", JSON.stringify({ voice: "telephone", rate: 2 })));
+  await page.goto(APP + "#audio-hist-qr");
+  await page.locator(".aud-item").nth(0).click();
+  await expect.poll(() => page.evaluate(() => window.__said.some((x) => /^Question 1\./.test(x.text))), { timeout: 15000 }).toBe(true);
+  await expect.poll(() => page.evaluate(() => window.__said.filter((x) => /Questions-réponses/.test(x.text)).length), { timeout: 60000 }).toBeGreaterThan(1);
+  await expect(page.locator(".aud-item").nth(1)).toHaveClass(/on/);
+});

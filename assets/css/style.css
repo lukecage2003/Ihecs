@@ -1008,3 +1008,11 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 /* Le soir, avant de dormir */
 .soir { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; border: 1px solid var(--line); }
 .soir-ico { flex-shrink: 0; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: #5e5ce6; color: #fff; }
+
+/* Voix : naturelle ou téléphone ; arrêt automatique */
+.aud-voice, .aud-sleep { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.aud-voice button { border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 600; min-height: 32px; }
+.aud-voice button.on { background: var(--fg); border-color: var(--fg); color: var(--surface); }
+.tts-panel { display: grid; gap: 8px; padding: 10px 12px; border-radius: 12px; background: var(--surface-2); }
+.tts-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.tts-panel select { width: 100%; margin-top: 4px; }

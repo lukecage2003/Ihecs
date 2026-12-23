@@ -10,7 +10,7 @@ export const EXPORTS = [
   "titre": "Cahier d'entraînement à l'examen",
   "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
   "pages": 25,
-  "ko": 524
+  "ko": 482
  },
  {
   "file": "Fiche-synthese-code-image-son.pdf",
@@ -49,6 +49,18 @@ export const EXPORTS = [
   "ko": 862
  },
  {
+  "file": "Entrainement-examen-critique-des-sources.pdf",
+  "m": "crit",
+  "nom": "Critique des sources",
+  "couleur": "#64d2ff",
+  "icone": "eye",
+  "kind": "examen",
+  "titre": "Cahier d'entraînement à l'examen",
+  "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
+  "pages": 18,
+  "ko": 392
+ },
+ {
   "file": "Fiche-synthese-critique-des-sources.pdf",
   "m": "crit",
   "nom": "Critique des sources",
@@ -71,6 +83,18 @@ export const EXPORTS = [
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
   "pages": 29,
   "ko": 689
+ },
+ {
+  "file": "Entrainement-examen-expression-ecrite.pdf",
+  "m": "ecri",
+  "nom": "Expression écrite 1",
+  "couleur": "#ac8e68",
+  "icone": "pen",
+  "kind": "examen",
+  "titre": "Cahier d'entraînement à l'examen",
+  "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
+  "pages": 23,
+  "ko": 435
  },
  {
   "file": "Fiche-synthese-expression-ecrite.pdf",
@@ -105,8 +129,8 @@ export const EXPORTS = [
   "kind": "examen",
   "titre": "Cahier d'entraînement à l'examen",
   "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
-  "pages": 30,
-  "ko": 560
+  "pages": 29,
+  "ko": 515
  },
  {
   "file": "Fiche-synthese-histoire.pdf",
@@ -133,6 +157,18 @@ export const EXPORTS = [
   "ko": 1091
  },
  {
+  "file": "Entrainement-examen-medias.pdf",
+  "m": "medi",
+  "nom": "Médias",
+  "couleur": "#ff9f0a",
+  "icone": "globe",
+  "kind": "examen",
+  "titre": "Cahier d'entraînement à l'examen",
+  "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
+  "pages": 26,
+  "ko": 517
+ },
+ {
   "file": "Fiche-synthese-medias.pdf",
   "m": "medi",
   "nom": "Médias",
@@ -155,6 +191,18 @@ export const EXPORTS = [
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
   "pages": 91,
   "ko": 1310
+ },
+ {
+  "file": "Entrainement-examen-narration.pdf",
+  "m": "nara",
+  "nom": "Narration",
+  "couleur": "#ff375f",
+  "icone": "pen",
+  "kind": "examen",
+  "titre": "Cahier d'entraînement à l'examen",
+  "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
+  "pages": 20,
+  "ko": 417
  },
  {
   "file": "Fiche-synthese-narration.pdf",
@@ -181,6 +229,18 @@ export const EXPORTS = [
   "ko": 824
  },
  {
+  "file": "Entrainement-examen-philosophie.pdf",
+  "m": "filo",
+  "nom": "Philosophie",
+  "couleur": "#5e5ce6",
+  "icone": "brain",
+  "kind": "examen",
+  "titre": "Cahier d'entraînement à l'examen",
+  "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
+  "pages": 38,
+  "ko": 527
+ },
+ {
   "file": "Fiche-synthese-philosophie.pdf",
   "m": "filo",
   "nom": "Philosophie",
@@ -203,6 +263,18 @@ export const EXPORTS = [
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
   "pages": 67,
   "ko": 1073
+ },
+ {
+  "file": "Entrainement-examen-economie.pdf",
+  "m": "ecop",
+  "nom": "Économie politique",
+  "couleur": "#30d158",
+  "icone": "chart",
+  "kind": "examen",
+  "titre": "Cahier d'entraînement à l'examen",
+  "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
+  "pages": 25,
+  "ko": 477
  },
  {
   "file": "Fiche-synthese-economie.pdf",

@@ -16,6 +16,7 @@ import { statusPill } from "../widgets.js";
 import { bindGuide, guideBanner, guideButton } from "../components/guide.js";
 import { audioPlayer, bindAudio, chapterAudio } from "../components/audio.js";
 import { qeKey } from "../../domain/oral.js";
+import { qrSegments, resumeSegments } from "../../domain/speech.js";
 
 export function chapterView(m, c, tab) {
   const s = chapStats(app.state, m, c);
@@ -132,7 +133,7 @@ function bindChapter(m, c, tab) {
   if (tab === "essentiel" && $("#recall")) bindRecall(m, c);
   if (tab === "essentiel" && $("#cloze-toggle")) bindCloze(c);
   if (tab === "resume" && $("#tts")) bindSpeech();
-  if ($(".aud")) bindAudio($(".aud"), { title: c.titre, artist: m.nom });
+  if ($(".aud")) bindAudio($(".aud"), { title: c.titre, artist: m.nom }, null, () => (tab === "fiches" ? qrSegments(m, c) : resumeSegments(m, c)));
   if (tab === "examen") bindExamQuestions(m, c);
   if (tab === "fiches") {
     const cards = (c.fiches || []).map((f, i) => ({ m, c, f, k: cardKey(m, c, i, f) }));

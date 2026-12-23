@@ -9,7 +9,7 @@
 <meta name="description" content="Tableau de bord de révision : résumés, fiches, quiz, examens et planning.">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-+LzDclkohoXdFyvJpev1LWiHvC8wkiELgZq96b8BJaU='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-WR+iRn0HRU2Z3wICd/1Tesbj59LSjCxWT2cwArMrULI='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
 /* Révisions — interface inspirée d'Apple
@@ -1022,6 +1022,14 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 /* Le soir, avant de dormir */
 .soir { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; border: 1px solid var(--line); }
 .soir-ico { flex-shrink: 0; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: #5e5ce6; color: #fff; }
+
+/* Voix : naturelle ou téléphone ; arrêt automatique */
+.aud-voice, .aud-sleep { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.aud-voice button { border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 600; min-height: 32px; }
+.aud-voice button.on { background: var(--fg); border-color: var(--fg); color: var(--surface); }
+.tts-panel { display: grid; gap: 8px; padding: 10px 12px; border-radius: 12px; background: var(--surface-2); }
+.tts-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.tts-panel select { width: 100%; margin-top: 4px; }
 
 </style>
 </head>
@@ -4329,7 +4337,7 @@ const EXPORTS = [
   "titre": "Cahier d'entraînement à l'examen",
   "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
   "pages": 25,
-  "ko": 524
+  "ko": 482
  },
  {
   "file": "Fiche-synthese-code-image-son.pdf",
@@ -4368,6 +4376,18 @@ const EXPORTS = [
   "ko": 862
  },
  {
+  "file": "Entrainement-examen-critique-des-sources.pdf",
+  "m": "crit",
+  "nom": "Critique des sources",
+  "couleur": "#64d2ff",
+  "icone": "eye",
+  "kind": "examen",
+  "titre": "Cahier d'entraînement à l'examen",
+  "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
+  "pages": 18,
+  "ko": 392
+ },
+ {
   "file": "Fiche-synthese-critique-des-sources.pdf",
   "m": "crit",
   "nom": "Critique des sources",
@@ -4390,6 +4410,18 @@ const EXPORTS = [
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
   "pages": 29,
   "ko": 689
+ },
+ {
+  "file": "Entrainement-examen-expression-ecrite.pdf",
+  "m": "ecri",
+  "nom": "Expression écrite 1",
+  "couleur": "#ac8e68",
+  "icone": "pen",
+  "kind": "examen",
+  "titre": "Cahier d'entraînement à l'examen",
+  "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
+  "pages": 23,
+  "ko": 435
  },
  {
   "file": "Fiche-synthese-expression-ecrite.pdf",
@@ -4424,8 +4456,8 @@ const EXPORTS = [
   "kind": "examen",
   "titre": "Cahier d'entraînement à l'examen",
   "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
-  "pages": 30,
-  "ko": 560
+  "pages": 29,
+  "ko": 515
  },
  {
   "file": "Fiche-synthese-histoire.pdf",
@@ -4452,6 +4484,18 @@ const EXPORTS = [
   "ko": 1091
  },
  {
+  "file": "Entrainement-examen-medias.pdf",
+  "m": "medi",
+  "nom": "Médias",
+  "couleur": "#ff9f0a",
+  "icone": "globe",
+  "kind": "examen",
+  "titre": "Cahier d'entraînement à l'examen",
+  "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
+  "pages": 26,
+  "ko": 517
+ },
+ {
   "file": "Fiche-synthese-medias.pdf",
   "m": "medi",
   "nom": "Médias",
@@ -4474,6 +4518,18 @@ const EXPORTS = [
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
   "pages": 91,
   "ko": 1310
+ },
+ {
+  "file": "Entrainement-examen-narration.pdf",
+  "m": "nara",
+  "nom": "Narration",
+  "couleur": "#ff375f",
+  "icone": "pen",
+  "kind": "examen",
+  "titre": "Cahier d'entraînement à l'examen",
+  "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
+  "pages": 20,
+  "ko": 417
  },
  {
   "file": "Fiche-synthese-narration.pdf",
@@ -4500,6 +4556,18 @@ const EXPORTS = [
   "ko": 824
  },
  {
+  "file": "Entrainement-examen-philosophie.pdf",
+  "m": "filo",
+  "nom": "Philosophie",
+  "couleur": "#5e5ce6",
+  "icone": "brain",
+  "kind": "examen",
+  "titre": "Cahier d'entraînement à l'examen",
+  "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
+  "pages": 38,
+  "ko": 527
+ },
+ {
   "file": "Fiche-synthese-philosophie.pdf",
   "m": "filo",
   "nom": "Philosophie",
@@ -4522,6 +4590,18 @@ const EXPORTS = [
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
   "pages": 67,
   "ko": 1073
+ },
+ {
+  "file": "Entrainement-examen-economie.pdf",
+  "m": "ecop",
+  "nom": "Économie politique",
+  "couleur": "#30d158",
+  "icone": "chart",
+  "kind": "examen",
+  "titre": "Cahier d'entraînement à l'examen",
+  "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
+  "pages": 25,
+  "ko": 477
  },
  {
   "file": "Fiche-synthese-economie.pdf",
@@ -4655,10 +4735,79 @@ const heard = (src) => !!(prefs().done || {})[fileOf(src)];
 /** Lecteur intégré (onglet Résumé ou Fiches). */
 function audioPlayer(a, label, hint, href) {
   if (!a) return "";
-  return '<div class="aud card-flat" data-aud="' + esc(a.src) + '"><div class="aud-head">' + ic("headphones", 18) + '<div class="aud-txt"><b>' + esc(label) + '</b><span class="small muted">' + fmtMin(a.min) + " · voix naturelle" + (hint ? " · " + (href ? '<a href="' + esc(href) + '">' + esc(hint) + "</a>" : esc(hint)) : "") + "</span></div></div>" +
-    '<audio preload="none" controls src="' + esc(a.src) + '"></audio>' + speedSeg() +
+  return '<div class="aud card-flat" data-aud="' + esc(a.src) + '"><div class="aud-head">' + ic("headphones", 18) + '<div class="aud-txt"><b>' + esc(label) + '</b><span class="small muted">' + fmtMin(a.min) + (hint ? " · " + (href ? '<a href="' + esc(href) + '">' + esc(hint) + "</a>" : esc(hint)) : "") + "</span></div></div>" +
+    voiceSeg() + '<audio preload="none" controls src="' + esc(a.src) + '"></audio>' + ttsPanel() + speedSeg() + sleepSeg() +
     '<p class="small aud-err" hidden>Audio indisponible pour l\'instant : il faut être connecté à Internet (les audios sont sur le site en ligne).</p></div>';
 }
+
+const ttsOk = () => typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
+const usePhone = () => ttsOk() && prefs().voice === "telephone";
+
+/** Choix de la voix : fichiers (voix naturelle) ou voix du téléphone. */
+function voiceSeg() {
+  if (!ttsOk()) return "";
+  const ph = usePhone();
+  return '<div class="aud-voice" role="group" aria-label="Voix"><span class="small muted">Voix :</span><button type="button" data-voice="naturelle" class="' + (ph ? "" : "on") + '" aria-pressed="' + !ph + '">Naturelle</button><button type="button" data-voice="telephone" class="' + (ph ? "on" : "") + '" aria-pressed="' + ph + '">Mon téléphone</button></div>';
+}
+
+/** Commandes de la voix du téléphone (masquées si on utilise les fichiers). */
+function ttsPanel() {
+  if (!ttsOk()) return "";
+  return '<div class="tts-panel" hidden><div class="tts-row"><button type="button" class="btn btn-sm" data-tts="play">' + ic("play", 14) + '<span>Lire</span></button><button type="button" class="btn btn-plain btn-sm" data-tts="stop">' + ic("reset", 14) + 'Arrêter</button><span class="small muted tnum" data-tts-pos></span></div>' +
+    '<label class="small muted">Voix du téléphone <select class="input" data-tts-voice></select></label>' +
+    '<p class="small muted" style="margin:0">La plus belle voix dépend de ton téléphone : sur iPhone, Réglages › Accessibilité › Contenu énoncé › Voix › Français, télécharge une voix « améliorée » ou « premium » ; sur Android, Paramètres › Synthèse vocale, voix Google en français. Avec cette voix, la lecture peut s\'arrêter quand l\'écran se verrouille.</p></div>';
+}
+
+/** Arrêt automatique (pour écouter au lit). */
+function sleepSeg() {
+  return '<div class="aud-speed aud-sleep" role="group" aria-label="Arrêt automatique"><span class="small muted">Arrêt auto :</span>' + [0, 15, 30, 45].map((n) => '<button type="button" data-sleep="' + n + '" class="' + (n === 0 ? "on" : "") + '" aria-pressed="' + (n === 0) + '">' + (n ? n + " min" : "Non") + "</button>").join("") + "</div>";
+}
+
+// ---- Voix du téléphone : lecture segment par segment, avec les silences des questions-réponses.
+const T = { segs: [], i: 0, playing: false, wait: null, onEnd: null, onPos: null };
+function frVoices() { return (window.speechSynthesis.getVoices() || []).filter((v) => /^fr(-|_|$)/i.test(v.lang)); }
+function pickVoice() {
+  const vs = frVoices(), want = prefs().voiceURI;
+  return vs.find((v) => v.voiceURI === want) || vs.find((v) => /premium|enhanced|améliorée|neural|natural|google/i.test(v.name)) || vs.find((v) => /fr-FR/i.test(v.lang)) || vs[0] || null;
+}
+function chunks(t) {
+  const out = [];
+  for (const s of t.split(/(?<=[.!?;:])\s+/)) {
+    if (s.length <= 220) { if (s) out.push(s); continue; }
+    let cur = "";
+    for (const w of s.split(" ")) { if ((cur + " " + w).length > 220 && cur) { out.push(cur); cur = w; } else cur = cur ? cur + " " + w : w; }
+    if (cur) out.push(cur);
+  }
+  return out;
+}
+function ttsStop() {
+  T.playing = false; clearTimeout(T.wait);
+  try { window.speechSynthesis.cancel(); } catch (e) { /* rien */ }
+}
+function ttsNext() {
+  if (!T.playing) return;
+  if (T.i >= T.segs.length) { T.playing = false; T.i = 0; if (T.onPos) T.onPos(); if (T.onEnd) T.onEnd(); return; }
+  if (T.onPos) T.onPos();
+  const seg = T.segs[T.i], parts = chunks(seg.text), rate = prefs().rate || 1, v = pickVoice();
+  let k = 0;
+  const say = () => {
+    if (!T.playing) return;
+    if (k >= parts.length) { T.i++; T.wait = setTimeout(ttsNext, (seg.pause || 0) * 1000 / Math.min(rate, 1.5)); return; }
+    const u = new SpeechSynthesisUtterance(parts[k++]);
+    u.lang = (v && v.lang) || "fr-FR"; if (v) u.voice = v; u.rate = rate;
+    u.onend = say;
+    u.onerror = (e) => { if (e && (e.error === "interrupted" || e.error === "canceled")) return; say(); };
+    window.speechSynthesis.speak(u);
+  };
+  say();
+}
+
+/** Arrête tout ce qui est en lecture (fichiers et voix du téléphone). */
+function stopAll() {
+  document.querySelectorAll("audio").forEach((x) => x.pause());
+  ttsStop();
+}
+let sleepTimer = null;
 
 function speedSeg() {
   const r = prefs().rate || 1;
@@ -4669,10 +4818,19 @@ function speedSeg() {
  * Branche un lecteur : vitesse mémorisée, reprise de la position, fin d'écoute enregistrée.
  * meta : { title, artist } pour l'écran verrouillé ; onEnded : enchaînement (liste de lecture).
  */
-function bindAudio(box, meta, onEnded) {
+function bindAudio(box, meta, onEnded, segs) {
   if (!box) return null;
   const au = box.querySelector("audio"), err = box.querySelector(".aud-err");
   if (!au) return null;
+  bindVoice(box, au, meta, onEnded, segs);
+  box.querySelectorAll("[data-sleep]").forEach((b) => {
+    b.onclick = () => {
+      const n = Number(b.dataset.sleep);
+      clearTimeout(sleepTimer);
+      if (n) sleepTimer = setTimeout(() => { stopAll(); box.querySelectorAll("[data-sleep]").forEach((x) => { x.classList.toggle("on", x.dataset.sleep === "0"); x.setAttribute("aria-pressed", String(x.dataset.sleep === "0")); }); }, n * 60000);
+      box.querySelectorAll("[data-sleep]").forEach((x) => { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); });
+    };
+  });
   const p0 = prefs();
   au.playbackRate = p0.rate || 1;
   box.querySelectorAll("[data-rate]").forEach((b) => {
@@ -4708,11 +4866,47 @@ function bindAudio(box, meta, onEnded) {
     if (onEnded) onEnded();
   });
   au.addEventListener("error", () => { if (err && au.getAttribute("src")) err.hidden = false; });
-  window.addEventListener("hashchange", () => au.pause(), { once: true });
+  window.addEventListener("hashchange", () => { au.pause(); ttsStop(); clearTimeout(sleepTimer); }, { once: true });
   return au;
 }
 
-return { audioBase, chapterAudio, heard, audioPlayer, speedSeg, bindAudio };
+function bindVoice(box, au, meta, onEnded, segs) {
+  const panel = box.querySelector(".tts-panel");
+  if (!panel || !segs) { const vs = box.querySelector(".aud-voice"); if (vs) vs.hidden = true; return; }
+  const play = panel.querySelector('[data-tts="play"]'), pos = panel.querySelector("[data-tts-pos]"), sel = panel.querySelector("[data-tts-voice]");
+  const show = () => {
+    const ph = usePhone();
+    au.hidden = ph; panel.hidden = !ph;
+    box.querySelectorAll("[data-voice]").forEach((b) => { const on = (b.dataset.voice === "telephone") === ph; b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); });
+  };
+  const fill = () => {
+    const vs = frVoices(), cur = pickVoice();
+    sel.innerHTML = vs.length ? vs.map((v) => '<option value="' + esc(v.voiceURI) + '"' + (cur && v.voiceURI === cur.voiceURI ? " selected" : "") + ">" + esc(v.name) + "</option>").join("") : "<option>Aucune voix française installée</option>";
+  };
+  fill();
+  window.speechSynthesis.onvoiceschanged = fill;
+  sel.onchange = () => { const p = prefs(); p.voiceURI = sel.value; setPrefs(p); if (T.playing) { ttsStop(); T.playing = true; ttsNext(); } };
+  const label = () => { play.innerHTML = ic(T.playing ? "pause" : "play", 14) + "<span>" + (T.playing ? "Pause" : T.i ? "Reprendre" : "Lire") + "</span>"; pos.textContent = T.segs.length && (T.playing || T.i) ? "partie " + Math.min(T.i + 1, T.segs.length) + " / " + T.segs.length : ""; };
+  box.querySelectorAll("[data-voice]").forEach((b) => {
+    b.onclick = () => { const p = prefs(); p.voice = b.dataset.voice; setPrefs(p); au.pause(); ttsStop(); T.i = 0; show(); label(); };
+  });
+  play.onclick = () => {
+    if (T.playing) { ttsStop(); label(); return; }
+    au.pause();
+    if (T.box !== box || !T.segs.length) { T.segs = segs(); T.i = 0; T.box = box; }
+    T.onPos = label;
+    T.onEnd = () => { label(); if (onEnded) onEnded(); };
+    T.playing = true; label(); ttsNext();
+  };
+  panel.querySelector('[data-tts="stop"]').onclick = () => { ttsStop(); T.i = 0; label(); };
+  // Enchaînement (liste de lecture) : le lecteur repart sur le nouveau chapitre.
+  box.ttsRestart = () => { T.segs = segs(); T.i = 0; T.box = box; T.onPos = label; T.onEnd = () => { label(); if (onEnded) onEnded(); }; T.playing = true; label(); ttsNext(); };
+  box.ttsReset = () => { ttsStop(); T.segs = []; T.i = 0; label(); };
+  show(); label();
+}
+const phoneVoice = usePhone;
+
+return { audioBase, chapterAudio, heard, audioPlayer, ttsOk, voiceSeg, ttsPanel, sleepSeg, ttsStop, stopAll, speedSeg, bindAudio, phoneVoice };
 })();
 
 // ---- src/domain/oral.js
@@ -4775,8 +4969,79 @@ const oralCount = (m) => (m.chapitres || []).reduce((s, c) => s + (c.questionsEx
 return { qeKey, oralAudio, oralDeck, oralCount };
 })();
 
-// ---- src/ui/views/chapter.js
+// ---- src/domain/speech.js
 const __m41 = (() => {
+
+// Texte à lire par la voix du téléphone (synthèse du navigateur) : même préparation que
+// scripts/audio.py pour les fichiers audio, en plus simple. Pur.
+
+const ORD = ["", "premier", "deuxième", "troisième", "quatrième", "cinquième", "sixième", "septième", "huitième", "neuvième", "dixième",
+  "onzième", "douzième", "treizième", "quatorzième", "quinzième", "seizième", "dix-septième", "dix-huitième", "dix-neuvième", "vingtième", "vingt-et-unième"];
+const ROM = { I: 1, V: 5, X: 10 };
+function roman(s) {
+  let n = 0, prev = 0;
+  for (const ch of s.split("").reverse()) { const v = ROM[ch]; n = v < prev ? n - v : n + v; prev = Math.max(prev, v); }
+  return n;
+}
+const ordinal = (n, fem) => (n === 1 ? (fem ? "première" : "premier") : ORD[n] || n + "e");
+
+/** Markdown du cours -> texte à dire (sans symboles, abréviations développées). */
+function speakable(t) {
+  let s = String(t || "").replace(/\u00a0|\u202f/g, " ");
+  s = s.replace(/```[\s\S]*?```/g, " ").replace(/`([^`]*)`/g, (_, x) => x.replace(/[^\wÀ-ÿ]+/g, " "));
+  s = s.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*\*|==|__|\*/g, "").replace(/^\s*>\s?/gm, "").replace(/^\s*[-•]\s+/gm, "");
+  s = s.replace(/\b(av|apr)\.\s*J\.-C\./g, (_, a) => (a === "av" ? "avant" : "après") + " Jésus-Christ").replace(/J\.-C\./g, "Jésus-Christ");
+  s = s.replace(/\b([IVX]+)(e|ème|er|re)\b/g, (_, r, e) => ordinal(roman(r), e === "re"));
+  s = s.replace(/\b(\d{1,2})(e|ème)\b/g, (_, n) => ordinal(+n)).replace(/\b1er\b/g, "premier").replace(/\b1re\b/g, "première");
+  s = s.replace(/(\d) (?=\d{3}\b)/g, "$1").replace(/\b(\d{3,4}) ?[-–] ?(\d{2,4})\b/g, "$1 à $2").replace(/(\d) ?– ?(\d)/g, "$1 à $2");
+  s = s.replace(/(^|[^\w])[−-](?=\d)/g, "$1moins ").replace(/(^|[^\w])\+(?=\d)/g, "$1plus ");
+  s = s.replace(/‰/g, " pour mille").replace(/%/g, " pour cent").replace(/€/g, " euros").replace(/\$/g, " dollars");
+  s = s.replace(/<=/g, " inférieur ou égal à ").replace(/>=/g, " supérieur ou égal à ").replace(/=/g, " égale ").replace(/ \+ /g, " plus ").replace(/ \/ /g, " sur ");
+  const rep = { "→": ", puis ", "⇒": ", donc ", "↔": " et ", "←": ", à cause de ", "↑": " en hausse", "↓": " en baisse", "≈": " environ ", "~": " environ ",
+    "≠": ", à ne pas confondre avec, ", "≤": " au plus ", "≥": " au moins ", "×": " fois ", "&": " et ", "·": ", ", "—": ", ", "|": ", ", "«": "", "»": "", "[": "", "]": "", "{": "", "}": "", "#": "", "_": " " };
+  s = s.replace(/[→⇒↔←↑↓≈~≠≤≥×&·—|«»[\]{}#_]/g, (c) => rep[c]);
+  s = s.replace(/\bex\./g, "par exemple").replace(/\bart\./g, "article").replace(/\bcf\./g, "voir").replace(/\bvs\b/g, "contre").replace(/(\w)\/(\w)/g, "$1 ou $2");
+  return s.replace(/[ \t]+/g, " ").replace(/ +([,.;:!?])/g, "$1").replace(/,\s*,/g, ",").trim();
+}
+
+const end = (t) => (/[.!?:;]$/.test(t) ? t : t + ".");
+
+/** Résumé d'un chapitre en segments [{ text, pause }] (pause en secondes). */
+function resumeSegments(m, c) {
+  const out = [{ text: speakable(m.nom) + ". " + speakable(c.titre) + ".", pause: 0.8 }];
+  for (const line of String(c.resume || "").split("\n")) {
+    const s = line.trim();
+    if (!s) continue;
+    if (s.startsWith("|")) {
+      const cells = s.replace(/^\||\|$/g, "").split("|").map((x) => x.trim()).filter(Boolean);
+      if (cells.every((x) => /^:?-{2,}:?$/.test(x))) continue;
+      out.push({ text: end(speakable(cells.join(" : "))), pause: 0.4 });
+      continue;
+    }
+    const h = s.match(/^#{1,6}\s+(.*)/);
+    if (h) out.push({ text: end(speakable(h[1]).replace(/[.:]$/, "")), pause: 0.7 });
+    else { const t = speakable(s); if (t) out.push({ text: end(t), pause: 0.4 }); }
+  }
+  return out.filter((x) => /\w/.test(x.text));
+}
+
+/** Fiches d'un chapitre en questions-réponses, avec un silence pour répondre. */
+function qrSegments(m, c, pause = 4) {
+  const f = (c.fiches || []).filter((x) => x && x.q && x.r);
+  if (!f.length) return [];
+  const out = [{ text: speakable(m.nom) + ". " + speakable(c.titre) + ". Questions-réponses : réponds pendant le silence.", pause: 1 }];
+  f.forEach((x, i) => {
+    out.push({ text: "Question " + (i + 1) + ". " + speakable(x.q), pause });
+    out.push({ text: end(speakable(x.r)), pause: 1.2 });
+  });
+  return out;
+}
+
+return { speakable, resumeSegments, qrSegments };
+})();
+
+// ---- src/ui/views/chapter.js
+const __m42 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline, md } = __m8;
@@ -4793,7 +5058,9 @@ const { statusPill } = __m13;
 const { bindGuide, guideBanner, guideButton } = __m11;
 const { audioPlayer, bindAudio, chapterAudio } = __m39;
 const { qeKey } = __m40;
+const { qrSegments, resumeSegments } = __m41;
 // Chapitre : onglets Résumé, L'essentiel, Fiches, Quiz, Questions d'examen (motif ARIA « tabs »).
+
 
 
 
@@ -4927,7 +5194,7 @@ function bindChapter(m, c, tab) {
   if (tab === "essentiel" && $("#recall")) bindRecall(m, c);
   if (tab === "essentiel" && $("#cloze-toggle")) bindCloze(c);
   if (tab === "resume" && $("#tts")) bindSpeech();
-  if ($(".aud")) bindAudio($(".aud"), { title: c.titre, artist: m.nom });
+  if ($(".aud")) bindAudio($(".aud"), { title: c.titre, artist: m.nom }, null, () => (tab === "fiches" ? qrSegments(m, c) : resumeSegments(m, c)));
   if (tab === "examen") bindExamQuestions(m, c);
   if (tab === "fiches") {
     const cards = (c.fiches || []).map((f, i) => ({ m, c, f, k: cardKey(m, c, i, f) }));
@@ -5091,7 +5358,7 @@ return { chapterView, speechChunks, mockExamView };
 })();
 
 // ---- src/content/dictees.js
-const __m42 = (() => {
+const __m43 = (() => {
 
 // Généré par scripts/dictee_build.py (hors dépôt) : phrases correctes tirées des corrigés
 // des exercices CCDMD fournis au cours d'Expression écrite, et le modèle de récit de BD du cours.
@@ -5458,7 +5725,7 @@ return { DICTEES };
 })();
 
 // ---- src/domain/dictee.js
-const __m43 = (() => {
+const __m44 = (() => {
 
 // Dictée : découpage en groupes de mots à lire, texte à prononcer (ponctuation dite à voix
 // haute), comparaison mot à mot de la copie avec le texte et barème du cours
@@ -5576,7 +5843,7 @@ return { clean, tokens, isPunct, same, compare, groups, spoken, plain, buildDict
 })();
 
 // ---- src/domain/mock.js
-const __m44 = (() => {
+const __m45 = (() => {
 
 // Examen blanc au format réel : les parties (QCM, réponses courtes, questions ouvertes)
 // sont déduites de la carte « Examen » de la matière ; les questions sont tirées dans
@@ -5669,7 +5936,7 @@ return { examMinutes, examFormat, POINTS, spread, buildMock, noteSur20 };
 })();
 
 // ---- src/domain/timeline.js
-const __m45 = (() => {
+const __m46 = (() => {
 
 // Frise chronologique : extrait les tableaux « Date | Événement » des résumés de cours
 // et calcule une clé de tri (année, mois, jour). Pur : aucun accès au DOM.
@@ -5744,16 +6011,16 @@ return { dateKey, yearOf, extractDates, pickDistinct, nearbyDates };
 })();
 
 // ---- src/ui/views/epreuve.js
-const __m46 = (() => {
+const __m47 = (() => {
 const { cap, examDate, fmtLong, fmtTime } = __m3;
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
-const { DICTEES } = __m42;
-const { buildDictation, compare, groups, isPunct, plain, spoken } = __m43;
+const { DICTEES } = __m43;
+const { buildDictation, compare, groups, isPunct, plain, spoken } = __m44;
 const { recordAnswer } = __m31;
-const { buildMock, noteSur20, POINTS } = __m44;
-const { extractDates } = __m45;
+const { buildMock, noteSur20, POINTS } = __m45;
+const { extractDates } = __m46;
 const { app } = __m6;
 const { bindGrade, gradeHtml } = __m34;
 const { $, $$, toast } = __m10;
@@ -6048,14 +6315,16 @@ return { epreuveView, dicteeView, flashView };
 })();
 
 // ---- src/ui/views/audio.js
-const __m47 = (() => {
+const __m48 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { fmtMin, playlist } = __m36;
-const { audioBase, bindAudio, heard, speedSeg } = __m39;
+const { audioBase, bindAudio, heard, phoneVoice, sleepSeg, speedSeg, ttsPanel, voiceSeg } = __m39;
+const { qrSegments, resumeSegments } = __m41;
 const { $, $$ } = __m10;
 // Page « Écouter » d'une matière (#audio-<matière>, #audio-<matière>-qr) : tous les chapitres
 // en audio, à la suite, comme un podcast. Les questions-réponses laissent un silence pour répondre.
+
 
 
 
@@ -6080,17 +6349,17 @@ function audioView(m, kind) {
     (list.length
       ? ''+
         '<section class="card aud-now" id="aud-now"><div class="aud-head">' + ic("headphones", 20) + '<div class="aud-txt"><span class="eyebrow">En cours</span><b id="aud-title">' + esc(list[0].c.titre) + '</b><span class="small muted">' + list.length + " chapitres · " + fmtMin(total) + " au total</span></div></div>" +
-        '<div class="aud" data-aud><audio id="aud-el" preload="none" controls src="' + esc(list[0].a.src) + '"></audio>' + speedSeg() +
+        '<div class="aud" data-aud>' + voiceSeg() + '<audio id="aud-el" preload="none" controls src="' + esc(list[0].a.src) + '"></audio>' + ttsPanel() + speedSeg() + sleepSeg() +
         '<p class="small aud-err" hidden>Audio indisponible pour l\'instant : il faut être connecté à Internet (les audios sont sur le site en ligne).</p></div>' +
         '<label class="aud-auto small"><input type="checkbox" id="aud-auto" checked> Enchaîner le chapitre suivant</label></section>' +
         '<p class="card-flat aud-how small">' + how + "</p>" +
         '<ol class="aud-list" id="aud-list">' + list.map((x, i) => '<li><button type="button" class="aud-item' + (i === 0 ? " on" : "") + '" data-i="' + i + '"><span class="aud-n">' + (heard(x.a.src) ? ic("check", 14) : i + 1) + '</span><span class="aud-t">' + esc(x.c.titre) + '</span><span class="small muted tnum">' + fmtMin(x.a.min) + (x.a.n ? " · " + x.a.n + " questions" : "") + "</span></button></li>").join("") + "</ol>" +
         '<p class="small muted" style="margin:16px 0">Voix de synthèse neuronale (Piper, voix « siwis », licence CC-BY 4.0), lisant exactement le texte de tes résumés et de tes fiches. Les noms anglais peuvent être mal prononcés.</p>'
       : '<div class="card empty"><p>Pas encore d\'audio pour ' + (kind === "qr" ? "les questions-réponses de " : "") + "cette matière.</p></div>");
-  return { html, bind: () => bindList(m, list) };
+  return { html, bind: () => bindList(m, list, kind) };
 }
 
-function bindList(m, list) {
+function bindList(m, list, kind) {
   const box = $("#aud-now .aud");
   if (!box) return;
   let cur = 0;
@@ -6102,14 +6371,16 @@ function bindList(m, list) {
     $("#aud-title").textContent = list[i].c.titre;
     meta.title = list[i].c.titre;
     $$("#aud-list .aud-item").forEach((b, j) => b.classList.toggle("on", j === i));
+    if (phoneVoice()) { if (play) box.ttsRestart(); else box.ttsReset(); return; }
     if (play) au.play().catch(() => { /* lecture bloquée par le navigateur : l'élève appuie sur lecture */ });
   };
   const meta = { title: list[0].c.titre, artist: m.nom };
+  const segs = () => (kind === "qr" ? qrSegments(m, list[cur].c) : resumeSegments(m, list[cur].c));
   bindAudio(box, meta, () => {
     const n = $$("#aud-list .aud-n")[cur];
     if (n) n.innerHTML = ic("check", 14);
     if ($("#aud-auto").checked && cur + 1 < list.length) pick(cur + 1, true);
-  });
+  }, segs);
   // Reprendre au premier chapitre pas encore écouté jusqu'au bout.
   const first = list.findIndex((x) => !heard(x.a.src));
   if (first > 0) pick(first, false);
@@ -6120,7 +6391,7 @@ return { audioView };
 })();
 
 // ---- src/ui/views/oral.js
-const __m48 = (() => {
+const __m49 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
@@ -6295,7 +6566,7 @@ return { oralView };
 })();
 
 // ---- src/domain/ateliers.js
-const __m49 = (() => {
+const __m50 = (() => {
 
 // Ateliers d'écriture : analyse d'image (Code) et récit de BD (Expression écrite).
 // La grille, les étapes et les critères sont lus dans le texte du cours. Pur.
@@ -6384,11 +6655,11 @@ return { findChapter, tableAfter, section, analysisGrid, storySteps, criteria, s
 })();
 
 // ---- src/ui/views/ateliers.js
-const __m50 = (() => {
+const __m51 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline, md } = __m8;
-const { analysisGrid, connectors, criteria, findChapter, hasDialogue, section, sentences, storySteps } = __m49;
+const { analysisGrid, connectors, criteria, findChapter, hasDialogue, section, sentences, storySteps } = __m50;
 const { keywords, normalize } = __m33;
 const { app } = __m6;
 const { $, $$, toast } = __m10;
@@ -6551,11 +6822,11 @@ return { analyseChapter, recitChapter, analyseView, recitView };
 })();
 
 // ---- src/domain/planner.js
-const __m51 = (() => {
+const __m52 = (() => {
 const { addDays, dayKey, daysBetween, examDate, fmtTime, parseDay, startOfDay } = __m3;
-const { findChapter } = __m49;
+const { findChapter } = __m50;
 const { oralCount } = __m40;
-const { examFormat, examMinutes } = __m44;
+const { examFormat, examMinutes } = __m45;
 const { chapStats, MASTERED_THRESHOLD } = __m16;
 // Planning automatique, « plan d'attaque ».
 // Méthodes appliquées (voir la page Méthode) :
@@ -6827,7 +7098,7 @@ return { DEFAULT_HOURS, HOURS_CHOICES, ROUTINE_MIN, hoursOf, dailyBudget, DAILY_
 })();
 
 // ---- src/domain/ics.js
-const __m52 = (() => {
+const __m53 = (() => {
 const { dayKey } = __m3;
 // Export du planning vers un agenda (fichier .ics, RFC 5545). Fonctions pures.
 // Une séance de révision par jour (heure choisie, durée = somme des tâches) et un
@@ -6909,19 +7180,19 @@ return { icsEscape, icsFold, buildIcs, icsFileName };
 })();
 
 // ---- src/ui/views/study.js
-const __m53 = (() => {
+const __m54 = (() => {
 const { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
-const { buildIcs, icsFileName } = __m52;
-const { buildPlan, HOURS_CHOICES, hoursOf } = __m51;
+const { buildIcs, icsFileName } = __m53;
+const { buildPlan, HOURS_CHOICES, hoursOf } = __m52;
 const { subjectProgress } = __m16;
 const { allCards, dueCards, orderDue, weakCards } = __m15;
 const { app } = __m6;
 const { mountFlashcards } = __m29;
 const { mountQuiz } = __m32;
 const { errorItems } = __m31;
-const { analyseChapter, recitChapter } = __m50;
+const { analyseChapter, recitChapter } = __m51;
 const { $, $$, shuffle, toast } = __m10;
 const { banner, bar, dot, ring, taskRow } = __m13;
 // Révision du jour, examens, planning.
@@ -7091,7 +7362,7 @@ return { setRevMode, revisionView, examsView, planningView };
 })();
 
 // ---- src/ui/components/timer.js
-const __m54 = (() => {
+const __m55 = (() => {
 const { pad } = __m3;
 const { ic } = __m7;
 const { app } = __m6;
@@ -7157,18 +7428,18 @@ return { renderTimer };
 })();
 
 // ---- src/ui/views/home.js
-const __m55 = (() => {
+const __m56 = (() => {
 const { cap, daysBetween, dayKey, examDate, fmt, fmtLong, fmtTime, startOfDay } = __m3;
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { lastWeek, streak } = __m4;
 const { gameProfile } = __m27;
-const { buildPlan } = __m51;
+const { buildPlan } = __m52;
 const { overall, subjectProgress } = __m16;
 const { dueCards, orderDue, weakCards } = __m15;
-const { setRevMode } = __m53;
+const { setRevMode } = __m54;
 const { app } = __m6;
-const { renderTimer } = __m54;
+const { renderTimer } = __m55;
 const { banner, bar, heroColors, ring, sortByExam, statTile, taskRow, tile } = __m13;
 // Tableau de bord.
 
@@ -7285,13 +7556,13 @@ return { homeView };
 })();
 
 // ---- src/ui/views/methode.js
-const __m56 = (() => {
+const __m57 = (() => {
 const { cap, daysBetween, examDate, fmt, fmtTime, startOfDay, addDays } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
 const { subjectProgress } = __m16;
-const { examFormat } = __m44;
-const { findChapter } = __m49;
+const { examFormat } = __m45;
+const { findChapter } = __m50;
 const { app } = __m6;
 const { dot } = __m13;
 // Page Méthode : comment tout apprendre en deux semaines, avec des techniques
@@ -7454,7 +7725,7 @@ return { methodeView };
 })();
 
 // ---- src/ui/views/defi.js
-const __m57 = (() => {
+const __m58 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
@@ -7613,13 +7884,13 @@ return { setDefiPick, defiView, confetti };
 })();
 
 // ---- src/ui/views/frise.js
-const __m58 = (() => {
+const __m59 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
-const { extractDates, nearbyDates, pickDistinct, yearOf } = __m45;
+const { extractDates, nearbyDates, pickDistinct, yearOf } = __m46;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m10;
-const { confetti } = __m57;
+const { confetti } = __m58;
 // Frise des dates : apprendre les dates des tableaux « Date | Événement » du cours.
 // Trois modes : remettre dans l'ordre, retrouver la date, réviser la frise (dates cachées).
 // Seuls les records sont enregistrés (plan["frise|ordre"], plan["frise|date"]).
@@ -7760,7 +8031,7 @@ return { friseView };
 })();
 
 // ---- src/domain/games.js
-const __m59 = (() => {
+const __m60 = (() => {
 
 // Jeux construits uniquement avec les définitions du cours : « Associer » et « Vrai ou faux ».
 // Une affirmation fausse associe un terme à la définition d'un AUTRE terme de la même matière :
@@ -7852,20 +8123,20 @@ return { definitionsOf, pickPairs, makeTrueFalse, suggest };
 })();
 
 // ---- src/ui/views/jeux.js
-const __m60 = (() => {
+const __m61 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
 const { examDate, startOfDay } = __m3;
 const { errorItems } = __m31;
-const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m59;
+const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m60;
 const { dueCards } = __m15;
-const { extractDates } = __m45;
+const { extractDates } = __m46;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m10;
 const { sortByExam } = __m13;
-const { confetti, setDefiPick } = __m57;
-const { setRevMode } = __m53;
+const { confetti, setDefiPick } = __m58;
+const { setRevMode } = __m54;
 // Salle de jeux : tous les jeux de révision au même endroit, plus « Associer » et « Vrai ou faux »
 // (construits avec les définitions du cours) et « Surprends-moi ».
 // Records : plan["assoc|<matière>"] (secondes, plus bas = mieux), plan["vf|<matière>"] (bonnes réponses).
@@ -8056,7 +8327,7 @@ return { jeuxView };
 })();
 
 // ---- src/ui/views/settings.js
-const __m61 = (() => {
+const __m62 = (() => {
 const { dayKey, fmtTime } = __m3;
 const { esc } = __m0;
 const { blankState, decodeBackup, encodeBackup, validateBackup } = __m5;
@@ -8297,7 +8568,7 @@ return { settingsView };
 })();
 
 // ---- src/ui/views/import.js
-const __m62 = (() => {
+const __m63 = (() => {
 const { esc } = __m0;
 const { ic, ICON_NAMES } = __m7;
 const { LIMITS, mergePacks, planImport, validatePack } = __m22;
@@ -8414,7 +8685,7 @@ return { importView };
 })();
 
 // ---- src/domain/readiness.js
-const __m63 = (() => {
+const __m64 = (() => {
 const { chapStats } = __m16;
 const { qeKey } = __m40;
 // « Prêt pour l'examen ? » : critères mesurés sur la progression réelle, et la prochaine action.
@@ -8466,11 +8737,11 @@ return { SEUILS, readiness };
 })();
 
 // ---- src/ui/views/subjects.js
-const __m64 = (() => {
+const __m65 = (() => {
 const { cap, daysBetween, examDate, fmtLong, fmtTime } = __m3;
 const { playlist } = __m36;
 const { oralCount } = __m40;
-const { readiness } = __m63;
+const { readiness } = __m64;
 const { audioBase } = __m39;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -8485,8 +8756,8 @@ const { fileAt } = __m2;
 const { banner, bar, ring, statusPill, tile } = __m13;
 const { EXPORTS } = __m37;
 const { pdfHref } = __m38;
-const { analyseChapter, recitChapter } = __m50;
-const { extractDates } = __m45;
+const { analyseChapter, recitChapter } = __m51;
+const { extractDates } = __m46;
 // Liste des matières et page d'une matière.
 
 
@@ -8638,7 +8909,7 @@ return { subjectsView, subjectView };
 })();
 
 // ---- src/main.js
-const __m65 = (() => {
+const __m66 = (() => {
 const { esc } = __m0;
 const { parseRoute } = __m1;
 const { permission } = __m2;
@@ -8650,21 +8921,21 @@ const { $, $$ } = __m10;
 const { renderShell } = __m28;
 const { ic } = __m7;
 const { activateCopy, activateDemo, activateReal, hasBuiltin, openLocal, activeWorkspacePref, storedRoot, switchToDemo } = __m26;
-const { chapterView, mockExamView } = __m41;
-const { dicteeView, epreuveView, flashView } = __m46;
-const { audioView } = __m47;
-const { oralView } = __m48;
-const { analyseView, recitView } = __m50;
-const { homeView } = __m55;
-const { methodeView } = __m56;
-const { defiView } = __m57;
-const { friseView } = __m58;
-const { jeuxView } = __m60;
+const { chapterView, mockExamView } = __m42;
+const { dicteeView, epreuveView, flashView } = __m47;
+const { audioView } = __m48;
+const { oralView } = __m49;
+const { analyseView, recitView } = __m51;
+const { homeView } = __m56;
+const { methodeView } = __m57;
+const { defiView } = __m58;
+const { friseView } = __m59;
+const { jeuxView } = __m61;
 const { downloadsView } = __m38;
-const { settingsView } = __m61;
-const { importView } = __m62;
-const { examsView, planningView, revisionView } = __m53;
-const { subjectsView, subjectView } = __m64;
+const { settingsView } = __m62;
+const { importView } = __m63;
+const { examsView, planningView, revisionView } = __m54;
+const { subjectsView, subjectView } = __m65;
 // Point d'entrée : charge l'espace de travail, l'état, puis gère la navigation.
 
 

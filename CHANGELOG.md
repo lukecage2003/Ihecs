@@ -1,5 +1,21 @@
 # Journal des modifications
 
+## 0.33.0 — Voix du téléphone, arrêt automatique, cahiers d'entraînement pour tous les examens
+
+### Ajouté
+- **Choix de la voix** dans tous les lecteurs audio : « Naturelle » (fichiers audio) ou « Mon téléphone » (synthèse vocale du téléphone).
+  - Avec la voix du téléphone, on choisit parmi les voix françaises installées, et le choix est mémorisé.
+  - Les vitesses s'appliquent aux deux voix, et les questions-réponses gardent leurs silences pour répondre.
+  - Sur la page Écouter, les chapitres s'enchaînent aussi avec cette voix.
+  - Le lecteur explique comment installer une voix « améliorée » sur iPhone ou une voix Google sur Android.
+  - Le texte lu est préparé comme pour les fichiers audio (`src/domain/speech.js`).
+- **Arrêt automatique** (15, 30 ou 45 min) dans les lecteurs, pour écouter au lit.
+- **Cahiers d'entraînement à l'examen pour toutes les matières** : Expression écrite, Philosophie, Médias, Critique des sources, Économie politique, Narration (en plus de Code et Histoire, régénérés). Chaque cahier suit le format de l'examen quand le cours le donne :
+  - Expression écrite : deux dictées blanches à faire lire (phrases des corrigés du cours) et un récit de BD guidé en 6 étapes ;
+  - Philosophie : questions officielles du syllabus et questions de synthèse ;
+  - Économie politique : QCM, réponses très courtes et questions ouvertes.
+- Quand le cours ne précise pas la forme de l'examen (Médias, Critique des sources, Narration), le cahier le dit et propose QCM et questions ouvertes.
+
 ## 0.32.0 — Cahiers d'entraînement pour les deux premiers examens
 
 ### Ajouté
