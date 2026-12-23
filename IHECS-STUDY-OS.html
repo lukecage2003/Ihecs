@@ -9,7 +9,7 @@
 <meta name="description" content="Tableau de bord de révision : résumés, fiches, quiz, examens et planning.">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-QqgOso77tqO12eRdy+cETBHDa7oXtv6PnPUa4rCl/rw='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-e7yEbIgLoGsh9RGllK15bDnqfZMr7yUvwiBdwwsp5js='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
 /* Révisions — interface inspirée d'Apple
@@ -1008,6 +1008,16 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 .oral-phase { margin: 0; line-height: 1.5; }
 .oral-model { padding: 14px 16px; border-radius: 14px; background: var(--surface-2); display: grid; gap: 8px; }
 .oral-model .prose { line-height: 1.55; }
+
+/* Prêt pour l'examen ? */
+.ready { margin-bottom: 20px; }
+.ready-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+.ready-grid { display: grid; gap: 12px 24px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.ready-row { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; margin-bottom: 6px; }
+.ready-row span { display: inline-flex; gap: 6px; align-items: center; min-width: 0; }
+.ready-item.ok .ready-row span { color: var(--good); }
+.ready-item.ok .bar > i { background: var(--good); }
+.ready-next { margin-top: 14px; max-width: 100%; white-space: normal; text-align: left; height: auto; min-height: 44px; }
 
 </style>
 </head>
@@ -6492,6 +6502,7 @@ return { analyseChapter, recitChapter, analyseView, recitView };
 const __m51 = (() => {
 const { addDays, dayKey, daysBetween, examDate, fmtTime, parseDay, startOfDay } = __m3;
 const { findChapter } = __m49;
+const { oralCount } = __m40;
 const { examFormat, examMinutes } = __m44;
 const { chapStats, MASTERED_THRESHOLD } = __m16;
 // Planning automatique, « plan d'attaque ».
@@ -6511,6 +6522,7 @@ const { chapStats, MASTERED_THRESHOLD } = __m16;
 // - J-2 : toutes les fiches ; J-1 : examen blanc au format réel ; jour J : fiche dernière heure ;
 // - jours off choisis par l'élève : le travail est réparti sur les autres jours.
 // Fonction pure : la date du jour est fournie par l'appelant.
+
 
 
 
@@ -6752,6 +6764,8 @@ function practice(m, ch, t0, exDay, push) {
   // Analyse d'image et récit de BD : trois entraînements complets avant l'examen.
   if (f.image && findChapter(m, /croix d'analyse/i)) [8, 5, 2].forEach((n) => { if (at(n) >= t0) push(at(n), { m, key: m.id + "|analyse|" + n, titre: "Analyse d'image chronométrée", sub: m.nom + " · une vraie publicité, 40 minutes, croix d'analyse du cours", href: "#analyse-" + m.id, min: 40 }); });
   if (/récit/i.test((m.examen && m.examen.type) || "") && findChapter(m, /récit de BD/i)) [6, 4, 2].forEach((n) => { if (at(n) >= t0) push(at(n), { m, key: m.id + "|recit|" + n, titre: "Récit de BD en 6 phrases", sub: m.nom + " · une planche, exactement 6 phrases, puis les critères du cours", href: "#recit-" + m.id, min: 30 }); });
+  // Oral : redire de mémoire 5 questions d'examen, à J-4 et J-2 (sauf examen de dictée).
+  if (!f.dictee && oralCount(m) >= 5) [4, 2].forEach((n) => { if (at(n) >= t0) push(at(n), { m, key: m.id + "|oral|" + n, titre: "Oral : 5 questions d'examen", sub: m.nom + " · la question est lue, tu réponds à voix haute, puis réponse modèle", href: "#oral-" + m.id, min: 20 }); });
   // Liste de dates à connaître : dix minutes par jour jusqu'à l'examen.
   const dates = ch.find((c) => /dates/i.test(c.titre || "") && (c.quiz || []).length >= 20);
   if (dates) each((d) => push(d, { m, key: m.id + "|dates|" + dayKey(d), titre: "10 minutes de dates", sub: m.nom + " · quiz des dates à connaître, jusqu'à les avoir toutes", href: "#c-" + m.id + "-" + dates.id + "-quiz", min: 10 }));
@@ -8335,11 +8349,64 @@ function bindImport() {
 return { importView };
 })();
 
-// ---- src/ui/views/subjects.js
+// ---- src/domain/readiness.js
 const __m63 = (() => {
+const { chapStats } = __m16;
+const { qeKey } = __m40;
+// « Prêt pour l'examen ? » : critères mesurés sur la progression réelle, et la prochaine action.
+// Les seuils sont des repères de travail, pas une prédiction de note.
+
+
+
+
+const SEUILS = { quiz: 0.8, quizPart: 0.9, fiches: 0.8, qe: 0.7, blanc: 12 };
+
+function readiness(state, m) {
+  const ch = m.chapitres || [];
+  const plan = (state && state.plan) || {};
+  const stats = ch.map((c) => ({ c, s: chapStats(state, m, c) }));
+  const out = [];
+  const unread = stats.filter((x) => !x.s.lu);
+  out.push({ id: "lu", label: "Chapitres étudiés", done: ch.length - unread.length, total: ch.length, ok: !unread.length,
+    next: unread.length ? { label: "Étudier « " + unread[0].c.titre + " » en séance guidée", href: "#guide-" + m.id + "-" + unread[0].c.id } : null });
+  const wq = stats.filter((x) => (x.c.quiz || []).length);
+  if (wq.length) {
+    const good = wq.filter((x) => (x.s.quizBest || 0) >= SEUILS.quiz);
+    const weak = wq.filter((x) => (x.s.quizBest || 0) < SEUILS.quiz).sort((a, b) => (a.s.quizBest || 0) - (b.s.quizBest || 0));
+    out.push({ id: "quiz", label: "Quiz réussis à 80 %", done: good.length, total: wq.length, ok: good.length >= Math.ceil(wq.length * SEUILS.quizPart),
+      next: weak.length ? { label: "Refaire le quiz « " + weak[0].c.titre + " »", href: "#c-" + m.id + "-" + weak[0].c.id + "-quiz" } : null });
+  }
+  const tf = stats.reduce((a, x) => a + x.s.total, 0);
+  if (tf) {
+    const mf = stats.reduce((a, x) => a + x.s.mastered, 0);
+    out.push({ id: "fiches", label: "Fiches sues", done: mf, total: tf, ok: mf / tf >= SEUILS.fiches, next: { label: "Faire les fiches du jour", href: "#revision" } });
+  }
+  const qs = ch.flatMap((c) => (c.questionsExamen || []).map((q, i) => qeKey(m, c, q, i)));
+  if (qs.length) {
+    const ok = qs.filter((k) => plan[k]).length;
+    out.push({ id: "qe", label: "Questions d'examen maîtrisées", done: ok, total: qs.length, ok: ok / qs.length >= SEUILS.qe, next: { label: "Un oral de 5 questions", href: "#oral-" + m.id } });
+  }
+  if (wq.length) {
+    const rec = plan["blanc|" + m.id];
+    const best = rec && typeof rec.best === "number" ? rec.best : null;
+    out.push({ id: "blanc", label: "Examen blanc (meilleure note)", done: best, total: 20, ok: best !== null && best >= SEUILS.blanc, note: true,
+      next: { label: "Passer l'examen blanc chronométré", href: "#epreuve-" + m.id } });
+  }
+  const nOk = out.filter((x) => x.ok).length;
+  const verdict = nOk === out.length ? "pret" : nOk * 2 >= out.length ? "presque" : "pas";
+  const first = out.find((x) => !x.ok && x.next);
+  return { criteria: out, verdict, next: first ? first.next : null };
+}
+
+return { SEUILS, readiness };
+})();
+
+// ---- src/ui/views/subjects.js
+const __m64 = (() => {
 const { cap, daysBetween, examDate, fmtLong, fmtTime } = __m3;
 const { playlist } = __m36;
 const { oralCount } = __m40;
+const { readiness } = __m63;
 const { audioBase } = __m39;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -8378,10 +8445,27 @@ const { extractDates } = __m45;
 
 
 
+
 function subjectsView() {
   const html = banner() + '<header class="page-head"><div><div class="eyebrow">' + esc(app.content.annee || "") + '</div><h1 class="h-large">Matières</h1></div></header><div class="list">' +
     app.M.map((m) => { const p = subjectProgress(app.state, m); return '<a class="row" href="#m-' + m.id + '">' + tile(m) + '<div class="rx"><div class="rt">' + esc(m.nom) + '</div><div class="rs">' + (m.chapitres || []).length + " chapitres" + (m.credits ? " · " + m.credits + " ECTS" : "") + '</div></div><div class="rbar">' + bar(p, m.couleur) + '</div><span class="tnum small muted">' + Math.round(p * 100) + '%</span><span class="chev">' + ic("chev", 16) + "</span></a>"; }).join("") + "</div>";
   return { html };
+}
+
+const VERDICT = { pret: ["pill-good", "Prêt"], presque: ["pill-warn", "Presque"], pas: ["pill-bad", "Pas encore"] };
+
+/** « Prêt pour l'examen ? » : ce qui est fait, ce qui manque, et la prochaine action. */
+function readyCard(m, days) {
+  if (!(m.chapitres || []).length || (days !== null && days < 0)) return "";
+  const r = readiness(app.state, m), v = VERDICT[r.verdict];
+  return '<section class="card ready" id="ready"><div class="ready-head"><h2 class="h-card">Prêt pour l\'examen ?</h2><span class="pill ' + v[0] + '">' + v[1] + "</span></div>" +
+    '<div class="ready-grid">' + r.criteria.map((x) => {
+      const pct = x.note ? (x.done || 0) / 20 : x.total ? x.done / x.total : 0;
+      const val = x.note ? (x.done === null ? "pas fait" : String(x.done).replace(".", ",") + " / 20") : x.done + " / " + x.total;
+      return '<div class="ready-item' + (x.ok ? " ok" : "") + '"><div class="ready-row"><span>' + (x.ok ? ic("check", 14) : "") + esc(x.label) + '</span><b class="tnum">' + val + '</b></div><div class="bar"><i style="width:' + Math.round(Math.min(1, pct) * 100) + '%"></i></div></div>';
+    }).join("") + "</div>" +
+    (r.next ? '<a class="btn ready-next" href="' + esc(r.next.href) + '">' + ic("play", 16) + "Prochaine action : " + esc(r.next.label) + "</a>" : '<p class="small" style="margin:12px 0 0"><b>Tous les repères sont atteints.</b> Garde le rythme : fiches du jour, un oral, et l\'examen blanc la veille.</p>') +
+    '<p class="small muted" style="margin:10px 0 0">Repères : tous les chapitres étudiés, 90 % des quiz à 80 %, 80 % des fiches sues, 70 % des questions d\'examen maîtrisées, 12/20 à l\'examen blanc. Ce sont des objectifs de travail, pas une prédiction de note.</p></section>';
 }
 
 function subjectView(m) {
@@ -8421,6 +8505,7 @@ function subjectView(m) {
   const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + "<span>" + esc(m.nom) + "</span></nav>" +
     '<header class="subject-hero">' + tile(m, true) + '<div class="info"><h1 class="h-large">' + esc(m.nom) + '</h1><div class="meta-row">' + (m.prof ? "<span>" + ic("people") + esc(m.prof) + "</span>" : "") + (m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : "") + (m.quadrimestre ? "<span>" + ic("calendar") + esc(m.quadrimestre) + "</span>" : "") + "</div></div>" +
     ring(p, 96, 10, m.couleur, '<div style="font-size:22px;font-weight:700">' + Math.round(p * 100) + "%</div>") + "</header>" +
+    readyCard(m, n) +
     '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + (recitChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#recit-' + m.id + '">' + ic("pen", 16) + "Récit de BD</a>" : "") + (analyseChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 16) + "Analyse d'image</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + (oralCount(m) ? '<a class="btn btn-ghost btn-sm" href="#oral-' + m.id + '">' + ic("mic", 16) + "Oral</a>" : "") + (playlist(m, audioBase(), "resume").length ? '<a class="btn btn-plain btn-sm" href="#audio-' + m.id + '">' + ic("headphones", 16) + "Écouter</a>" : "") + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
     '<div class="grid" style="min-width:0">' + examCard + pdfCard + '<div class="card"><h2 class="h-card">Documents du cours</h2>' + files + "</div></div></div>";
   return { html, bind: () => { bindDocuments(m); bindEdit(m); } };
@@ -8489,7 +8574,7 @@ return { subjectsView, subjectView };
 })();
 
 // ---- src/main.js
-const __m64 = (() => {
+const __m65 = (() => {
 const { esc } = __m0;
 const { parseRoute } = __m1;
 const { permission } = __m2;
@@ -8515,7 +8600,7 @@ const { downloadsView } = __m38;
 const { settingsView } = __m61;
 const { importView } = __m62;
 const { examsView, planningView, revisionView } = __m59;
-const { subjectsView, subjectView } = __m63;
+const { subjectsView, subjectView } = __m64;
 // Point d'entrée : charge l'espace de travail, l'état, puis gère la navigation.
 
 

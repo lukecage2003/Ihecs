@@ -994,3 +994,13 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 .oral-phase { margin: 0; line-height: 1.5; }
 .oral-model { padding: 14px 16px; border-radius: 14px; background: var(--surface-2); display: grid; gap: 8px; }
 .oral-model .prose { line-height: 1.55; }
+
+/* Prêt pour l'examen ? */
+.ready { margin-bottom: 20px; }
+.ready-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+.ready-grid { display: grid; gap: 12px 24px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.ready-row { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; margin-bottom: 6px; }
+.ready-row span { display: inline-flex; gap: 6px; align-items: center; min-width: 0; }
+.ready-item.ok .ready-row span { color: var(--good); }
+.ready-item.ok .bar > i { background: var(--good); }
+.ready-next { margin-top: 14px; max-width: 100%; white-space: normal; text-align: left; height: auto; min-height: 44px; }

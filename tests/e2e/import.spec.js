@@ -82,7 +82,7 @@ test("import complet : aperçu, écriture, archive, sauvegarde, cours visibles",
   await page.evaluate(() => { location.hash = "#accueil"; });
   await expect(page.locator(".subject-card", { hasText: "Sociologie de la communication (exemple)" })).toBeVisible();
   await page.evaluate(() => { location.hash = "#m-exsocio"; });
-  await expect(page.getByText("Les modèles de la communication")).toBeVisible();
+  await expect(page.locator(".list .rt", { hasText: "Les modèles de la communication" })).toBeVisible();
 });
 
 test("réimport : matières déjà présentes ignorées, bouton désactivé", async ({ page }) => {

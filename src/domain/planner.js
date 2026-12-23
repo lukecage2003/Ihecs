@@ -18,6 +18,7 @@
 
 import { addDays, dayKey, daysBetween, examDate, fmtTime, parseDay, startOfDay } from "../core/dates.js";
 import { findChapter } from "./ateliers.js";
+import { oralCount } from "./oral.js";
 import { examFormat, examMinutes } from "./mock.js";
 import { chapStats, MASTERED_THRESHOLD } from "./progress.js";
 
@@ -256,6 +257,8 @@ function practice(m, ch, t0, exDay, push) {
   // Analyse d'image et récit de BD : trois entraînements complets avant l'examen.
   if (f.image && findChapter(m, /croix d'analyse/i)) [8, 5, 2].forEach((n) => { if (at(n) >= t0) push(at(n), { m, key: m.id + "|analyse|" + n, titre: "Analyse d'image chronométrée", sub: m.nom + " · une vraie publicité, 40 minutes, croix d'analyse du cours", href: "#analyse-" + m.id, min: 40 }); });
   if (/récit/i.test((m.examen && m.examen.type) || "") && findChapter(m, /récit de BD/i)) [6, 4, 2].forEach((n) => { if (at(n) >= t0) push(at(n), { m, key: m.id + "|recit|" + n, titre: "Récit de BD en 6 phrases", sub: m.nom + " · une planche, exactement 6 phrases, puis les critères du cours", href: "#recit-" + m.id, min: 30 }); });
+  // Oral : redire de mémoire 5 questions d'examen, à J-4 et J-2 (sauf examen de dictée).
+  if (!f.dictee && oralCount(m) >= 5) [4, 2].forEach((n) => { if (at(n) >= t0) push(at(n), { m, key: m.id + "|oral|" + n, titre: "Oral : 5 questions d'examen", sub: m.nom + " · la question est lue, tu réponds à voix haute, puis réponse modèle", href: "#oral-" + m.id, min: 20 }); });
   // Liste de dates à connaître : dix minutes par jour jusqu'à l'examen.
   const dates = ch.find((c) => /dates/i.test(c.titre || "") && (c.quiz || []).length >= 20);
   if (dates) each((d) => push(d, { m, key: m.id + "|dates|" + dayKey(d), titre: "10 minutes de dates", sub: m.nom + " · quiz des dates à connaître, jusqu'à les avoir toutes", href: "#c-" + m.id + "-" + dates.id + "-quiz", min: 10 }));

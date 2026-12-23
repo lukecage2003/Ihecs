@@ -90,3 +90,10 @@ test("oral : question lue, préparation, réponse chronométrée, réponse modè
   const n = await page.evaluate(() => { for (const k of Object.keys(localStorage)) { try { const s = JSON.parse(localStorage.getItem(k)); if (s && s.plan) return Object.keys(s.plan).filter((x) => x.startsWith("qe|")).length; } catch (e) { /* autre clé */ } } return -1; });
   expect(n).toBeGreaterThanOrEqual(1);
 });
+
+test("matière : « Prêt pour l'examen ? » avec la prochaine action", async ({ page }) => {
+  await page.goto(APP + "#m-filo");
+  await expect(page.locator("#ready")).toContainText("Prêt pour l'examen ?");
+  await expect(page.locator("#ready .ready-item")).toHaveCount(5);
+  await expect(page.locator("#ready .ready-next")).toHaveAttribute("href", /^#guide-filo-c/);
+});

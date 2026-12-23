@@ -3,6 +3,7 @@
 import { cap, daysBetween, examDate, fmtLong, fmtTime } from "../../core/dates.js";
 import { playlist } from "../../domain/audio.js";
 import { oralCount } from "../../domain/oral.js";
+import { readiness } from "../../domain/readiness.js";
 import { audioBase } from "../components/audio.js";
 import { esc } from "../../core/html.js";
 import { ic } from "../../core/icons.js";
@@ -24,6 +25,22 @@ export function subjectsView() {
   const html = banner() + '<header class="page-head"><div><div class="eyebrow">' + esc(app.content.annee || "") + '</div><h1 class="h-large">Matières</h1></div></header><div class="list">' +
     app.M.map((m) => { const p = subjectProgress(app.state, m); return '<a class="row" href="#m-' + m.id + '">' + tile(m) + '<div class="rx"><div class="rt">' + esc(m.nom) + '</div><div class="rs">' + (m.chapitres || []).length + " chapitres" + (m.credits ? " · " + m.credits + " ECTS" : "") + '</div></div><div class="rbar">' + bar(p, m.couleur) + '</div><span class="tnum small muted">' + Math.round(p * 100) + '%</span><span class="chev">' + ic("chev", 16) + "</span></a>"; }).join("") + "</div>";
   return { html };
+}
+
+const VERDICT = { pret: ["pill-good", "Prêt"], presque: ["pill-warn", "Presque"], pas: ["pill-bad", "Pas encore"] };
+
+/** « Prêt pour l'examen ? » : ce qui est fait, ce qui manque, et la prochaine action. */
+function readyCard(m, days) {
+  if (!(m.chapitres || []).length || (days !== null && days < 0)) return "";
+  const r = readiness(app.state, m), v = VERDICT[r.verdict];
+  return '<section class="card ready" id="ready"><div class="ready-head"><h2 class="h-card">Prêt pour l\'examen ?</h2><span class="pill ' + v[0] + '">' + v[1] + "</span></div>" +
+    '<div class="ready-grid">' + r.criteria.map((x) => {
+      const pct = x.note ? (x.done || 0) / 20 : x.total ? x.done / x.total : 0;
+      const val = x.note ? (x.done === null ? "pas fait" : String(x.done).replace(".", ",") + " / 20") : x.done + " / " + x.total;
+      return '<div class="ready-item' + (x.ok ? " ok" : "") + '"><div class="ready-row"><span>' + (x.ok ? ic("check", 14) : "") + esc(x.label) + '</span><b class="tnum">' + val + '</b></div><div class="bar"><i style="width:' + Math.round(Math.min(1, pct) * 100) + '%"></i></div></div>';
+    }).join("") + "</div>" +
+    (r.next ? '<a class="btn ready-next" href="' + esc(r.next.href) + '">' + ic("play", 16) + "Prochaine action : " + esc(r.next.label) + "</a>" : '<p class="small" style="margin:12px 0 0"><b>Tous les repères sont atteints.</b> Garde le rythme : fiches du jour, un oral, et l\'examen blanc la veille.</p>') +
+    '<p class="small muted" style="margin:10px 0 0">Repères : tous les chapitres étudiés, 90 % des quiz à 80 %, 80 % des fiches sues, 70 % des questions d\'examen maîtrisées, 12/20 à l\'examen blanc. Ce sont des objectifs de travail, pas une prédiction de note.</p></section>';
 }
 
 export function subjectView(m) {
@@ -63,6 +80,7 @@ export function subjectView(m) {
   const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + "<span>" + esc(m.nom) + "</span></nav>" +
     '<header class="subject-hero">' + tile(m, true) + '<div class="info"><h1 class="h-large">' + esc(m.nom) + '</h1><div class="meta-row">' + (m.prof ? "<span>" + ic("people") + esc(m.prof) + "</span>" : "") + (m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : "") + (m.quadrimestre ? "<span>" + ic("calendar") + esc(m.quadrimestre) + "</span>" : "") + "</div></div>" +
     ring(p, 96, 10, m.couleur, '<div style="font-size:22px;font-weight:700">' + Math.round(p * 100) + "%</div>") + "</header>" +
+    readyCard(m, n) +
     '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + (recitChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#recit-' + m.id + '">' + ic("pen", 16) + "Récit de BD</a>" : "") + (analyseChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 16) + "Analyse d'image</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + (oralCount(m) ? '<a class="btn btn-ghost btn-sm" href="#oral-' + m.id + '">' + ic("mic", 16) + "Oral</a>" : "") + (playlist(m, audioBase(), "resume").length ? '<a class="btn btn-plain btn-sm" href="#audio-' + m.id + '">' + ic("headphones", 16) + "Écouter</a>" : "") + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
     '<div class="grid" style="min-width:0">' + examCard + pdfCard + '<div class="card"><h2 class="h-card">Documents du cours</h2>' + files + "</div></div></div>";
   return { html, bind: () => { bindDocuments(m); bindEdit(m); } };

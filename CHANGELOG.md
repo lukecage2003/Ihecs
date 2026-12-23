@@ -1,5 +1,18 @@
 # Journal des modifications
 
+## 0.30.0 — « Prêt pour l'examen ? » et oral dans le planning
+
+### Ajouté
+- **« Prêt pour l'examen ? »** en haut de la page de chaque matière. Le bilan mesure cinq repères sur ta progression réelle :
+  - tous les chapitres étudiés ;
+  - 90 % des quiz réussis à 80 % ;
+  - 80 % des fiches sues ;
+  - 70 % des questions d'examen maîtrisées ;
+  - au moins 12/20 à l'examen blanc.
+- Il affiche un verdict (Prêt, Presque, Pas encore) et un bouton vers la **prochaine action** : le chapitre à étudier, le quiz le plus faible, les fiches du jour, un oral ou l'examen blanc.
+- Ces repères sont des objectifs de travail, pas une prédiction de note.
+- **Planning** : séances « Oral : 5 questions d'examen » (20 min) à J-4 et J-2 pour les matières à questions d'examen (sauf l'examen de dictée).
+
 ## 0.29.0 — Entraînement à l'oral
 
 ### Ajouté
