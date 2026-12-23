@@ -1,6 +1,8 @@
 # Publication du site sur GitHub Pages : https://lukecage2003.github.io/Ihecs/
-# Publie le fichier autonome IHECS-STUDY-OS.html (code + cours intégrés) et les
-# fiches PDF du dossier exports/ (téléchargeables et partageables depuis le site).
+# Publie le fichier autonome IHECS-STUDY-OS.html (code + cours intégrés), les
+# fiches PDF du dossier exports/ (téléchargeables et partageables depuis le site)
+# et les audios des cours (voix Piper « siwis », générés ici par scripts/audio.py ;
+# un cache évite de régénérer les chapitres qui n'ont pas changé).
 # Les données personnelles (progression) restent dans le dossier Google Drive de
 # l'utilisateur et ne passent jamais par GitHub.
 name: Pages
@@ -22,7 +24,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 150
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -38,11 +40,43 @@ jobs:
       - name: Vérifier que le fichier publié correspond au code source
         run: node scripts/build.mjs --check
 
-      - name: Préparer le site (page + fiches PDF)
+      - name: Récupérer les audios déjà générés
+        id: audio-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: audio
+          key: audio-m-none
+          restore-keys: audio-m-
+
+      - name: Générer les audios des cours (voix neuronale Piper)
+        # Sans audio, le site est publié quand même (les lecteurs affichent « indisponible »).
+        continue-on-error: true
+        timeout-minutes: 120
         run: |
-          mkdir -p _site/exports
+          sudo apt-get install -y -q ffmpeg > /dev/null
+          python3 -m venv /tmp/tts && /tmp/tts/bin/pip install -q piper-tts==1.9.2
+          mkdir -p /tmp/voice && cd /tmp/voice
+          V=https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium
+          curl -sfL -o v.onnx "$V/fr_FR-siwis-medium.onnx"
+          curl -sfL -o v.onnx.json "$V/fr_FR-siwis-medium.onnx.json"
+          echo "b1d946fd68d0347155fa59bce0a018924abbef3c1561181db45ca463d83963ef  v.onnx" | sha256sum -c -
+          echo "3b3efdbcdcae930c40d8255527170ec5c87bf05e510b67f53d75fd028df40f43  v.onnx.json" | sha256sum -c -
+          cd "$GITHUB_WORKSPACE" && /tmp/tts/bin/python scripts/audio.py --voice /tmp/voice/v.onnx --out audio
+
+      - name: Garder les audios pour la prochaine publication
+        if: always() && hashFiles('audio/manifest.json') != ''
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: audio
+          key: audio-m-${{ hashFiles('audio/*.mp3', 'audio/manifest.json') }}
+
+      - name: Préparer le site (page + fiches PDF + audios)
+        run: |
+          mkdir -p _site/exports _site/audio
           cp IHECS-STUDY-OS.html _site/index.html
           cp exports/*.pdf _site/exports/
+          cp audio/*.mp3 audio/manifest.json _site/audio/ 2>/dev/null || echo "Pas d'audio publié."
           touch _site/.nojekyll
 
       - uses: actions/upload-pages-artifact@v3

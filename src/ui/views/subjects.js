@@ -1,6 +1,8 @@
 // Liste des matières et page d'une matière.
 
 import { cap, daysBetween, examDate, fmtLong, fmtTime } from "../../core/dates.js";
+import { playlist } from "../../domain/audio.js";
+import { audioBase } from "../components/audio.js";
 import { esc } from "../../core/html.js";
 import { ic } from "../../core/icons.js";
 import { chapStats, MASTERED_THRESHOLD, subjectProgress } from "../../domain/progress.js";
@@ -60,7 +62,7 @@ export function subjectView(m) {
   const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + "<span>" + esc(m.nom) + "</span></nav>" +
     '<header class="subject-hero">' + tile(m, true) + '<div class="info"><h1 class="h-large">' + esc(m.nom) + '</h1><div class="meta-row">' + (m.prof ? "<span>" + ic("people") + esc(m.prof) + "</span>" : "") + (m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : "") + (m.quadrimestre ? "<span>" + ic("calendar") + esc(m.quadrimestre) + "</span>" : "") + "</div></div>" +
     ring(p, 96, 10, m.couleur, '<div style="font-size:22px;font-weight:700">' + Math.round(p * 100) + "%</div>") + "</header>" +
-    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + (recitChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#recit-' + m.id + '">' + ic("pen", 16) + "Récit de BD</a>" : "") + (analyseChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 16) + "Analyse d'image</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
+    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + (recitChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#recit-' + m.id + '">' + ic("pen", 16) + "Récit de BD</a>" : "") + (analyseChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 16) + "Analyse d'image</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + (playlist(m, audioBase(), "resume").length ? '<a class="btn btn-plain btn-sm" href="#audio-' + m.id + '">' + ic("headphones", 16) + "Écouter</a>" : "") + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
     '<div class="grid" style="min-width:0">' + examCard + pdfCard + '<div class="card"><h2 class="h-card">Documents du cours</h2>' + files + "</div></div></div>";
   return { html, bind: () => { bindDocuments(m); bindEdit(m); } };
 }

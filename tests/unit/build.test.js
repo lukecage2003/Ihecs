@@ -32,6 +32,8 @@ test("fichier autonome : déterministe, CSP par empreinte, aucune ressource exte
   const hash = createHash("sha256").update(script, "utf8").digest("base64");
   assert.ok(a.includes("script-src 'sha256-" + hash + "'"), "la CSP autorise exactement ce script");
   assert.ok(a.includes("connect-src 'none'"));
+  // Seuls les audios des cours (site en ligne) peuvent être chargés, et uniquement comme médias.
+  assert.ok(a.includes("media-src 'self' https://lukecage2003.github.io;"));
   assert.ok(!/<(script|link)[^>]+(src|href)=/.test(a), "aucun script ou feuille externe");
   assert.ok(!/url\("(?!data:)/.test(a), "polices intégrées");
   assert.equal((a.match(/<script>/g) || []).length, 1);

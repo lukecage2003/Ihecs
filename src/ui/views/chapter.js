@@ -14,6 +14,7 @@ import { clozeSegments } from "../../domain/cloze.js";
 import { $, $$, shuffle, toast } from "../dom.js";
 import { statusPill } from "../widgets.js";
 import { bindGuide, guideBanner, guideButton } from "../components/guide.js";
+import { audioPlayer, bindAudio, chapterAudio } from "../components/audio.js";
 
 export function chapterView(m, c, tab) {
   const s = chapStats(app.state, m, c);
@@ -31,8 +32,10 @@ export function chapterView(m, c, tab) {
   let body = "";
   if (tab === "resume") {
     const r = md(c.resume);
-    const tts = typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
+    const aud = chapterAudio(m, c).resume;
+    const tts = !aud && typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
     body = '<div class="reader"><article class="card" style="padding:clamp(22px,4vw,44px);min-width:0">' +
+      audioPlayer(aud, "Écouter le résumé", "tous les chapitres à la suite", "#audio-" + m.id) +
       (tts ? '<div class="tts" id="tts"><button class="btn btn-plain btn-sm" id="tts-play" type="button" aria-pressed="false">' + ic("play", 14) + '<span>Écouter le résumé</span></button><button class="btn btn-plain btn-sm" id="tts-stop" type="button" hidden>' + ic("reset", 14) + "Arrêter</button></div>" : "") +
       '<div class="prose" id="prose">' + r.html + "</div>" +
       '<div class="card-flat read-done"><div><b>' + (s.lu ? "Chapitre lu" : "Tu as fini de lire ?") + '</b><div class="small muted">' + (s.lu ? "Passe aux fiches pour mémoriser." : "Marque-le comme lu pour suivre ta progression.") + "</div></div>" +
@@ -50,7 +53,7 @@ export function chapterView(m, c, tab) {
     body = '<div class="grid" style="gap:16px">' + recall + astuces + '<div class="card" id="essentiel-points"><div class="kp-head"><h2 class="h-card">Points clés</h2>' + (nk ? '<button class="btn btn-plain btn-sm" id="cloze-toggle" type="button" aria-pressed="false">' + ic("eye", 14) + "<span>Texte à trous</span></button>" : "") + '</div><div class="cloze-bar" id="cloze-bar" role="status" hidden></div><div class="keypoints" id="keypoints">' + keypointsHtml(c, false) + "</div></div>" +
       ((c.definitions || []).length ? '<div class="card" id="essentiel-defs"><h2 class="h-card" style="margin-bottom:16px">Définitions</h2><dl class="defs">' + c.definitions.map((d) => '<div class="def"><dt>' + esc(d.terme) + "</dt><dd>" + inline(d.def) + "</dd></div>").join("") + "</dl></div>" : "") + "</div>";
   } else if (tab === "fiches") {
-    body = '<div id="fc-slot"></div>';
+    body = audioPlayer(chapterAudio(m, c).qr, "Questions-réponses en audio", "réponds pendant le silence", "#audio-" + m.id + "-qr") + '<div id="fc-slot"></div>';
   } else if (tab === "examen") {
     const qs = c.questionsExamen || [];
     body = qs.length ? '<div class="grid" style="gap:16px"><div class="card-flat qe-intro"><b>Questions de type examen.</b> <span class="muted">Réponds par écrit sans regarder le cours, puis affiche la réponse modèle (tirée du cours) : le site coche les idées que tu as retrouvées, à toi de vérifier. Ce que tu écris n\'est pas enregistré.</span></div>' +
@@ -128,6 +131,7 @@ function bindChapter(m, c, tab) {
   if (tab === "essentiel" && $("#recall")) bindRecall(m, c);
   if (tab === "essentiel" && $("#cloze-toggle")) bindCloze(c);
   if (tab === "resume" && $("#tts")) bindSpeech();
+  if ($(".aud")) bindAudio($(".aud"), { title: c.titre, artist: m.nom });
   if (tab === "examen") bindExamQuestions(m, c);
   if (tab === "fiches") {
     const cards = (c.fiches || []).map((f, i) => ({ m, c, f, k: cardKey(m, c, i, f) }));

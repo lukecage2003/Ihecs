@@ -99,7 +99,7 @@ export function coursModule() {
 export function buildHtml() {
   const js = bundle().replace(/<\/(script)/gi, "<\\/$1");
   const hash = createHash("sha256").update(js, "utf8").digest("base64");
-  const csp = "default-src 'none'; script-src 'sha256-" + hash + "'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'";
+  const csp = "default-src 'none'; script-src 'sha256-" + hash + "'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'";
   let html = readFileSync(resolve(ROOT, "index.html"), "utf8");
   const replaceOnce = (re, val, what) => { if (!re.test(html)) throw new Error("Gabarit index.html : " + what + " introuvable"); html = html.replace(re, () => val); };
   replaceOnce(/<meta http-equiv="Content-Security-Policy" content="[^"]*">/, '<meta http-equiv="Content-Security-Policy" content="' + csp + '">', "CSP");

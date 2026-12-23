@@ -1,5 +1,27 @@
 # Journal des modifications
 
+## 0.28.0 — Les cours en audio, avec une voix naturelle
+
+### Ajouté
+- **Audios des cours**, lus par une voix neuronale française (Piper, voix « siwis », licence CC-BY 4.0) :
+  - le **résumé lu** de chaque chapitre (onglet Résumé), qui remplace la voix robotique du navigateur ;
+  - les **questions-réponses** de chaque chapitre (onglet Fiches) : la question, un silence pour répondre à voix haute, puis la réponse.
+  - Le lecteur propose 4 vitesses (1×, 1,25×, 1,5×, 2×), garde la vitesse choisie, reprend là où on s'était arrêté et s'affiche sur l'écran verrouillé du téléphone.
+- **Page « Écouter »** de chaque matière (`#audio-<matière>`, bouton sur la page de la matière) :
+  - tous les chapitres à la suite, comme un podcast, avec enchaînement automatique ;
+  - deux onglets : « Le cours lu » et « Questions-réponses » ;
+  - les chapitres écoutés jusqu'au bout sont cochés, et la lecture reprend au premier chapitre pas encore écouté.
+- Méthode : l'audio ajouté à la journée type (les questions-réponses plutôt que le cours lu).
+
+### Technique
+- `scripts/audio.py` prépare le texte pour la voix : il retire le Markdown, lit les tableaux ligne par ligne, et développe :
+  - les siècles en chiffres romains ;
+  - « av. J.-C. », les pourcentages, les monnaies, les flèches et les symboles ;
+  - les fractions et les abréviations.
+- Les audios sont générés à la publication (workflow Pages), avec un cache : seuls les chapitres modifiés sont refaits. Ils ne sont pas versionnés dans le dépôt.
+- Un audio n'est proposé que si le chapitre est identique au cours intégré : sinon la voix lirait un autre texte.
+- CSP : `media-src` n'autorise que le site lui-même (pour l'audio).
+
 ## 0.27.0 — Mémoriser en partant de zéro : séance guidée et techniques sourcées
 
 ### Ajouté

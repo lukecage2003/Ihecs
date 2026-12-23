@@ -114,6 +114,7 @@ export function methodeView() {
     "<li><div><b>30 min · Fiches du jour.</b> Commence par <a href=\"#revision\">Révision du jour</a> : d'abord les fiches à revoir, puis les nouvelles. Réponds dans ta tête ou à voix haute <i>avant</i> de retourner.</div></li>" +
     "<li><div><b>10 min par chapitre d'hier · Rappel de mémoire.</b> Onglet « L'essentiel » &gt; Rappel de mémoire : écris tout ce que tu sais, puis coche ce que tu avais.</div></li>" +
     "<li><div><b>Le reste de ta journée · Les tâches du planning</b> (choisis tes heures par jour dans le Planning), en blocs de 25 à 50 min avec pauses. Pour chaque chapitre, lance la séance guidée (ci-contre).</div></li>" +
+    "<li><div><b>Dans les transports · audio.</b> Page d'une matière › Écouter : les <b>questions-réponses</b> (tu réponds pendant le silence) valent mieux que le cours lu, qui sert surtout à découvrir.</div></li>" +
     "<li><div><b>Le soir · 10 min.</b> Coche tes tâches du planning. Pas d'écran juste avant de dormir, et 8 h de sommeil.</div></li>" +
     "</ol></div>" +
     '<div class="card" id="seance"><h2 class="h-card" style="margin-bottom:14px">Un chapitre en une séance guidée</h2><ol class="methode-steps">' +

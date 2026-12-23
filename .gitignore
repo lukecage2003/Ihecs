@@ -10,3 +10,4 @@ blob-report/
 *.pem
 credentials*.json
 token*.json
+audio/

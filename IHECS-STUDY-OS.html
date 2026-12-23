@@ -9,7 +9,7 @@
 <meta name="description" content="Tableau de bord de révision : résumés, fiches, quiz, examens et planning.">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Oi9p5Trw6Zik9MKhHNNoWQMhHEnovn4t/uRfAtu4H20='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ZBg2nQlv48FlliWbV+dxGKOneylUbc7YAPFCZvHQVOM='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
 /* Révisions — interface inspirée d'Apple
@@ -976,6 +976,28 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 .guide-launch { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 14px; min-width: 0; }
 .guide-launch .small { min-width: 0; overflow-wrap: anywhere; }
 
+/* Audio des cours */
+.aud { display: grid; gap: 10px; margin-bottom: 18px; min-width: 0; }
+.aud-head { display: flex; gap: 12px; align-items: center; color: var(--accent); }
+.aud-txt { display: flex; flex-direction: column; min-width: 0; color: var(--fg); }
+.aud audio { width: 100%; height: 44px; }
+.aud-speed { display: flex; gap: 6px; flex-wrap: wrap; }
+.aud-speed button { border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 600; min-height: 32px; }
+.aud-speed button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.aud-err { color: var(--warn); margin: 0; }
+.aud-how { margin: 14px 0; line-height: 1.5; }
+.aud-now { margin: 14px 0; }
+.aud-now .aud { margin: 12px 0 8px; }
+.aud-auto { display: flex; align-items: center; gap: 8px; }
+.aud-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.aud-item { width: 100%; display: grid; grid-template-columns: 30px 1fr auto; gap: 10px; align-items: center; text-align: left; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); }
+.aud-item.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+.aud-n { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-2); font-size: 13px; font-weight: 700; color: var(--fg-2); }
+.aud-t { min-width: 0; overflow-wrap: anywhere; font-weight: 500; }
+.seg a { display: inline-block; padding: 6px 14px; border-radius: 7px; font-size: 13px; font-weight: 500; color: var(--fg); white-space: nowrap; text-decoration: none; }
+.seg a.on { background: var(--surface); box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 0 0 .5px var(--line); }
+@media (max-width: 560px) { .aud-item { grid-template-columns: 30px 1fr; } .aud-item .muted { grid-column: 2; } }
+
 </style>
 </head>
 <body>
@@ -1020,7 +1042,7 @@ const __m1 = (() => {
 
 // Analyse du hash en route. Pur.
 // Routes : #accueil #matieres #revision #examens #planning #methode #jeux #associer #vrai-faux #defi #frise #telecharger #parametres #importer #dictee
-//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #guide-<matiere>-<chapitre>  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>  #analyse-<matiere>  #recit-<matiere>
+//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #guide-<matiere>-<chapitre>  #audio-<matiere>[-qr]  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>  #analyse-<matiere>  #recit-<matiere>
 
 const CHAPTER_TABS = ["resume", "essentiel", "fiches", "quiz", "examen"];
 const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", jeux: "jeux", associer: "jeux", "vrai-faux": "jeux", defi: "defi", frise: "frise", telecharger: "downloads", dictee: "dictee", parametres: "settings", matieres: "subjects", importer: "import" };
@@ -1039,6 +1061,7 @@ function parseRoute(hash, content) {
     return { name: "guide", m, c: m && (m.chapitres || []).find((x) => x.id === mm[2]), nav: "#m-" + mm[1], tab: "#matieres" };
   }
   if ((mm = h.match(/^blanc-([a-z0-9]+)$/i))) return { name: "blanc", m: M.find((x) => x.id === mm[1]), nav: "#m-" + mm[1], tab: "#matieres" };
+  if ((mm = h.match(/^audio-([a-z0-9]+)(-qr)?$/i))) return { name: "audio", m: M.find((x) => x.id === mm[1]), kind: mm[2] ? "qr" : "resume", nav: "#m-" + mm[1], tab: "#matieres" };
   if ((mm = h.match(/^(epreuve|flash|analyse|recit)-([a-z0-9]+)$/i))) return { name: mm[1].toLowerCase(), m: M.find((x) => x.id === mm[2]), nav: "#m-" + mm[2], tab: "#matieres" };
   const GROUP = { dictee: "#jeux", defi: "#jeux", frise: "#jeux", associer: "#jeux", "vrai-faux": "#jeux" };
   if (SIMPLE[h]) return { name: SIMPLE[h], nav: GROUP[h] || "#" + h, tab: GROUP[h] || "#" + h };
@@ -1376,6 +1399,7 @@ const P = {
   target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
   timer: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9.5 2.5h5"/>',
   play: '<path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/>',
+  headphones: '<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="1.6"/><rect x="16.5" y="14" width="4.5" height="7" rx="1.6"/>',
   pause: '<path d="M7 4.5h3.5v15H7zM13.5 4.5H17v15h-3.5z" fill="currentColor"/>',
   reset: '<path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1M3.5 3.5v5h5"/>',
   doc: '<path d="M6 2.5h8l4.5 4.5V21a.5.5 0 0 1-.5.5H6a.5.5 0 0 1-.5-.5V3a.5.5 0 0 1 .5-.5z"/><path d="M14 2.5V7h4.5M9 12h6M9 16h6"/>',
@@ -4182,8 +4206,444 @@ function clozeSegments(text, max = 3) {
 return { plainText, clozeSegments };
 })();
 
-// ---- src/ui/views/chapter.js
+// ---- src/domain/audio.js
 const __m36 = (() => {
+const COURS = __m17.default;
+// Audios des cours (voix neuronale, générés à la publication par scripts/audio.py).
+// Un audio n'est proposé que si le chapitre est identique au cours intégré : sinon la voix
+// lirait un texte différent de celui affiché.
+
+
+
+const WPM = 150;        // débit mesuré de la voix (mots par minute)
+const QR_PAUSE = 5.4;   // secondes de silence et d'enchaînement par question
+
+let INDEX = null;
+const sigFiches = (f) => JSON.stringify((f || []).map((x) => [String(x.q || ""), String(x.r || "")]));
+
+function index(cours) {
+  const map = new Map();
+  for (const file of cours) for (const m of (file.pack && file.pack.subjects) || []) for (const c of m.chapitres || []) {
+    map.set(m.id + "-" + c.id, { resume: c.resume || "", fiches: sigFiches(c.fiches) });
+  }
+  return map;
+}
+
+const words = (t) => (String(t || "").match(/[\wÀ-ÿ'’]+/g) || []).length;
+
+/**
+ * Audios disponibles pour un chapitre : { resume, qr } (null si absent).
+ * base : adresse du dossier audio (« audio/ » sur le site en ligne).
+ */
+function audioFor(m, c, base, cours = COURS) {
+  if (!m || !c) return { resume: null, qr: null };
+  if (cours === COURS) { INDEX = INDEX || index(COURS); }
+  const idx = cours === COURS ? INDEX : index(cours);
+  const ref = idx.get(m.id + "-" + c.id);
+  if (!ref) return { resume: null, qr: null };
+  const key = m.id + "-" + c.id;
+  const fiches = (c.fiches || []).filter((f) => f && f.q && f.r);
+  const resume = c.resume && c.resume === ref.resume
+    ? { kind: "resume", src: base + key + "-resume.mp3", min: Math.max(1, Math.round(words(c.resume) / WPM)), titre: c.titre }
+    : null;
+  const qr = fiches.length && sigFiches(c.fiches) === ref.fiches
+    ? { kind: "qr", src: base + key + "-qr.mp3", n: fiches.length, min: Math.max(1, Math.round(fiches.reduce((s, f) => s + words(f.q) + words(f.r), 0) / WPM + fiches.length * QR_PAUSE / 60)), titre: c.titre }
+    : null;
+  return { resume, qr };
+}
+
+/** Liste de lecture d'une matière : résumés, ou questions-réponses, dans l'ordre des chapitres. */
+function playlist(m, base, kind, cours = COURS) {
+  return (m.chapitres || []).map((c) => ({ c, a: audioFor(m, c, base, cours)[kind] })).filter((x) => x.a);
+}
+
+/** Format « 1 h 05 » / « 12 min ». */
+function fmtMin(n) {
+  return n >= 60 ? Math.floor(n / 60) + " h " + String(n % 60).padStart(2, "0") : n + " min";
+}
+
+return { audioFor, playlist, fmtMin };
+})();
+
+// ---- src/content/exports.js
+const __m37 = (() => {
+
+// Généré à partir du dossier exports/ (fiches PDF publiées avec le site). Ne pas modifier à la main.
+const EXPORTS = [
+ {
+  "file": "Fiche-synthese-code-image-son.pdf",
+  "m": "code",
+  "nom": "Code, image et son",
+  "couleur": "#ffd60a",
+  "icone": "camera",
+  "kind": "synthese",
+  "titre": "Fiche de synthèse",
+  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
+  "pages": 4,
+  "ko": 292
+ },
+ {
+  "file": "Cours-complet-code-image-son.pdf",
+  "m": "code",
+  "nom": "Code, image et son",
+  "couleur": "#ffd60a",
+  "icone": "camera",
+  "kind": "complet",
+  "titre": "Cours complet",
+  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
+  "pages": 55,
+  "ko": 934
+ },
+ {
+  "file": "Revision-code-image-son.pdf",
+  "m": "code",
+  "nom": "Code, image et son",
+  "couleur": "#ffd60a",
+  "icone": "camera",
+  "kind": "revision",
+  "titre": "Pages de révision",
+  "desc": "Révision ciblée pour l'examen.",
+  "pages": 43,
+  "ko": 862
+ },
+ {
+  "file": "Fiche-synthese-critique-des-sources.pdf",
+  "m": "crit",
+  "nom": "Critique des sources",
+  "couleur": "#64d2ff",
+  "icone": "eye",
+  "kind": "synthese",
+  "titre": "Fiche de synthèse",
+  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
+  "pages": 2,
+  "ko": 218
+ },
+ {
+  "file": "Cours-complet-critique-des-sources.pdf",
+  "m": "crit",
+  "nom": "Critique des sources",
+  "couleur": "#64d2ff",
+  "icone": "eye",
+  "kind": "complet",
+  "titre": "Cours complet",
+  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
+  "pages": 29,
+  "ko": 689
+ },
+ {
+  "file": "Fiche-synthese-expression-ecrite.pdf",
+  "m": "ecri",
+  "nom": "Expression écrite 1",
+  "couleur": "#ac8e68",
+  "icone": "pen",
+  "kind": "synthese",
+  "titre": "Fiche de synthèse",
+  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
+  "pages": 3,
+  "ko": 220
+ },
+ {
+  "file": "Cours-complet-expression-ecrite.pdf",
+  "m": "ecri",
+  "nom": "Expression écrite 1",
+  "couleur": "#ac8e68",
+  "icone": "pen",
+  "kind": "complet",
+  "titre": "Cours complet",
+  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
+  "pages": 41,
+  "ko": 810
+ },
+ {
+  "file": "Fiche-synthese-histoire.pdf",
+  "m": "hist",
+  "nom": "Histoire",
+  "couleur": "#bf5af2",
+  "icone": "book",
+  "kind": "synthese",
+  "titre": "Fiche de synthèse",
+  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
+  "pages": 5,
+  "ko": 302
+ },
+ {
+  "file": "Cours-complet-histoire.pdf",
+  "m": "hist",
+  "nom": "Histoire",
+  "couleur": "#bf5af2",
+  "icone": "book",
+  "kind": "complet",
+  "titre": "Cours complet",
+  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
+  "pages": 71,
+  "ko": 1091
+ },
+ {
+  "file": "Fiche-synthese-medias.pdf",
+  "m": "medi",
+  "nom": "Médias",
+  "couleur": "#ff9f0a",
+  "icone": "globe",
+  "kind": "synthese",
+  "titre": "Fiche de synthèse",
+  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
+  "pages": 6,
+  "ko": 339
+ },
+ {
+  "file": "Cours-complet-medias.pdf",
+  "m": "medi",
+  "nom": "Médias",
+  "couleur": "#ff9f0a",
+  "icone": "globe",
+  "kind": "complet",
+  "titre": "Cours complet",
+  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
+  "pages": 91,
+  "ko": 1310
+ },
+ {
+  "file": "Fiche-synthese-narration.pdf",
+  "m": "nara",
+  "nom": "Narration",
+  "couleur": "#ff375f",
+  "icone": "pen",
+  "kind": "synthese",
+  "titre": "Fiche de synthèse",
+  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
+  "pages": 4,
+  "ko": 248
+ },
+ {
+  "file": "Cours-complet-narration.pdf",
+  "m": "nara",
+  "nom": "Narration",
+  "couleur": "#ff375f",
+  "icone": "pen",
+  "kind": "complet",
+  "titre": "Cours complet",
+  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
+  "pages": 47,
+  "ko": 824
+ },
+ {
+  "file": "Fiche-synthese-philosophie.pdf",
+  "m": "filo",
+  "nom": "Philosophie",
+  "couleur": "#5e5ce6",
+  "icone": "brain",
+  "kind": "synthese",
+  "titre": "Fiche de synthèse",
+  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
+  "pages": 4,
+  "ko": 276
+ },
+ {
+  "file": "Cours-complet-philosophie.pdf",
+  "m": "filo",
+  "nom": "Philosophie",
+  "couleur": "#5e5ce6",
+  "icone": "brain",
+  "kind": "complet",
+  "titre": "Cours complet",
+  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
+  "pages": 67,
+  "ko": 1073
+ },
+ {
+  "file": "Fiche-synthese-economie.pdf",
+  "m": "ecop",
+  "nom": "Économie politique",
+  "couleur": "#30d158",
+  "icone": "chart",
+  "kind": "synthese",
+  "titre": "Fiche de synthèse",
+  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
+  "pages": 4,
+  "ko": 293
+ },
+ {
+  "file": "Cours-complet-economie.pdf",
+  "m": "ecop",
+  "nom": "Économie politique",
+  "couleur": "#30d158",
+  "icone": "chart",
+  "kind": "complet",
+  "titre": "Cours complet",
+  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
+  "pages": 52,
+  "ko": 855
+ }
+];
+
+return { EXPORTS };
+})();
+
+// ---- src/ui/views/downloads.js
+const __m38 = (() => {
+const { esc, safeColor } = __m0;
+const { ic } = __m7;
+const { EXPORTS } = __m37;
+const { $$, toast } = __m10;
+const { app } = __m6;
+const { sortByExam } = __m13;
+// Fiches PDF : télécharger, ouvrir ou partager (lien) les fiches publiées avec le site.
+// Les PDF sont publics (dossier exports/ du site), comme les cours intégrés.
+
+
+
+
+
+
+
+
+const SITE_URL = "https://lukecage2003.github.io/Ihecs/";
+
+/** Adresse d'un PDF : relative si le site est servi en ligne, absolue sinon (fichier ouvert localement). */
+function pdfHref(file, loc) {
+  const online = loc && /^https?:$/.test(loc.protocol);
+  return (online ? "" : SITE_URL) + "exports/" + encodeURIComponent(file);
+}
+
+const KIND_ICON = { synthese: "doc", complet: "book", revision: "target" };
+
+function downloadsView() {
+  const groups = [];
+  for (const x of EXPORTS) {
+    let g = groups.find((y) => y.m === x.m);
+    if (!g) groups.push((g = { m: x.m, nom: x.nom, couleur: x.couleur, icone: x.icone, items: [] }));
+    g.items.push(x);
+  }
+  // Matières dans l'ordre des examens (le plus proche d'abord), puis les autres.
+  const order = sortByExam(app.M, app.today()).map((m) => m.id);
+  const rank = (id) => (order.indexOf(id) < 0 ? 999 : order.indexOf(id));
+  groups.sort((a, b) => rank(a.m) - rank(b.m));
+  const loc = typeof location !== "undefined" ? location : null;
+  const card = (x) => {
+    const href = pdfHref(x.file, loc);
+    return '<div class="dl-item' + (x.kind === "synthese" ? " is-main" : "") + '"><div class="dl-ico">' + ic(KIND_ICON[x.kind] || "doc", 20) + '</div><div class="dl-tx"><div class="dl-t">' + esc(x.titre) + (x.kind === "synthese" ? ' <span class="pill pill-good">À partager</span>' : "") + '</div><div class="small muted">' + esc(x.desc) + '</div><div class="small muted tnum">PDF · ' + x.pages + " page" + (x.pages > 1 ? "s" : "") + " · " + (x.ko >= 1024 ? (x.ko / 1024).toFixed(1).replace(".", ",") + " Mo" : x.ko + " Ko") + "</div></div>" +
+      '<div class="dl-actions"><a class="btn btn-sm" href="' + esc(href) + '" download="' + esc(x.file) + '" data-dl="' + esc(x.file) + '">' + ic("doc", 14) + 'Télécharger</a><a class="btn btn-plain btn-sm" href="' + esc(href) + '" target="_blank" rel="noopener">' + ic("eye", 14) + 'Ouvrir</a><button class="btn btn-plain btn-sm" type="button" data-share="' + esc(x.file) + '" data-title="' + esc(x.titre + " · " + x.nom) + '">' + ic("people", 14) + "Partager</button></div></div>";
+  };
+  const html = '<header class="page-head"><div><div class="eyebrow">À télécharger et à partager</div><h1 class="h-large">Fiches PDF</h1><p class="lead">Les meilleures fiches de chaque matière, prêtes à imprimer ou à envoyer à ta classe. Commence par la <b>fiche de synthèse</b> (quelques pages), garde le <b>cours complet</b> pour apprendre en détail.</p></div></header>' +
+    '<div class="card-flat dl-note">' + ic("info", 16) + '<span>Ces PDF sont publics, comme le site : tout le monde peut les ouvrir avec le lien. Ils contiennent uniquement le contenu des cours, jamais ta progression. <button class="linkish" type="button" data-share-site>Partager le lien du site</button></span></div>' +
+    (groups.length ? groups.map((g) => '<section class="section card dl-group"><div class="dl-head"><div class="icon-tile" style="background:' + safeColor(g.couleur) + '">' + ic(g.icone) + '</div><h2 class="h-sec">' + esc(g.nom) + '</h2></div><div class="dl-list">' + g.items.map(card).join("") + "</div></section>").join("")
+      : '<div class="card empty"><p>Aucune fiche PDF publiée pour l\'instant.</p></div>');
+  return { html, bind };
+}
+
+async function share(title, url, text) {
+  try {
+    if (navigator.share) { await navigator.share({ title, text: text || title + " (révisions IHECS)", url }); return; }
+  } catch (e) { if (e && e.name === "AbortError") return; }
+  const full = text ? text + " " + url : url;
+  try { await navigator.clipboard.writeText(full); toast("Lien copié : colle-le dans ta conversation de classe"); }
+  catch (e) { window.prompt("Copie ce lien :", full); }
+}
+
+function bind() {
+  $$("[data-share]").forEach((b) => (b.onclick = () => share(b.dataset.title, SITE_URL + "exports/" + encodeURIComponent(b.dataset.share))));
+  $$("[data-share-site]").forEach((b) => (b.onclick = () => share("Site de révision IHECS", SITE_URL + "#telecharger")));
+}
+
+return { SITE_URL, pdfHref, downloadsView, share };
+})();
+
+// ---- src/ui/components/audio.js
+const __m39 = (() => {
+const { esc } = __m0;
+const { ic } = __m7;
+const { audioFor, fmtMin } = __m36;
+const { SITE_URL } = __m38;
+// Lecteur audio des cours (voix naturelle) : vitesse, reprise là où on s'était arrêté,
+// commandes de l'écran verrouillé (Media Session). Les fichiers sont sur le site en ligne.
+
+
+
+
+
+
+const KEY = "ihecs-audio";
+const RATES = [1, 1.25, 1.5, 2];
+
+/** Dossier des audios : celui du site si on y est, sinon le site en ligne (copie hors ligne). */
+const audioBase = () => (typeof location !== "undefined" && /^https?:$/.test(location.protocol) ? "audio/" : SITE_URL + "audio/");
+const chapterAudio = (m, c) => audioFor(m, c, audioBase());
+
+function prefs() {
+  try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; }
+}
+function setPrefs(p) {
+  try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) { /* stockage plein ou interdit : on continue sans */ }
+}
+const fileOf = (src) => src.split("/").pop();
+/** Fichiers écoutés jusqu'au bout. */
+const heard = (src) => !!(prefs().done || {})[fileOf(src)];
+
+/** Lecteur intégré (onglet Résumé ou Fiches). */
+function audioPlayer(a, label, hint, href) {
+  if (!a) return "";
+  return '<div class="aud card-flat" data-aud="' + esc(a.src) + '"><div class="aud-head">' + ic("headphones", 18) + '<div class="aud-txt"><b>' + esc(label) + '</b><span class="small muted">' + fmtMin(a.min) + " · voix naturelle" + (hint ? " · " + (href ? '<a href="' + esc(href) + '">' + esc(hint) + "</a>" : esc(hint)) : "") + "</span></div></div>" +
+    '<audio preload="none" controls src="' + esc(a.src) + '"></audio>' + speedSeg() +
+    '<p class="small aud-err" hidden>Audio indisponible pour l\'instant : il faut être connecté à Internet (les audios sont sur le site en ligne).</p></div>';
+}
+
+function speedSeg() {
+  const r = prefs().rate || 1;
+  return '<div class="aud-speed" role="group" aria-label="Vitesse de lecture">' + RATES.map((x) => '<button type="button" class="chip' + (x === r ? " on" : "") + '" data-rate="' + x + '" aria-pressed="' + (x === r) + '">' + String(x).replace(".", ",") + "×</button>").join("") + "</div>";
+}
+
+/**
+ * Branche un lecteur : vitesse mémorisée, reprise de la position, fin d'écoute enregistrée.
+ * meta : { title, artist } pour l'écran verrouillé ; onEnded : enchaînement (liste de lecture).
+ */
+function bindAudio(box, meta, onEnded) {
+  if (!box) return null;
+  const au = box.querySelector("audio"), err = box.querySelector(".aud-err");
+  if (!au) return null;
+  const p0 = prefs();
+  au.playbackRate = p0.rate || 1;
+  box.querySelectorAll("[data-rate]").forEach((b) => {
+    b.onclick = () => {
+      const r = Number(b.dataset.rate);
+      au.playbackRate = r;
+      const p = prefs(); p.rate = r; setPrefs(p);
+      box.querySelectorAll("[data-rate]").forEach((x) => { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); });
+    };
+  });
+  let last = 0;
+  const name = () => fileOf(au.getAttribute("src") || "");
+  au.addEventListener("loadedmetadata", () => {
+    const t = (prefs().pos || {})[name()];
+    if (t && t < au.duration - 5) au.currentTime = t;
+    au.playbackRate = prefs().rate || 1;
+  });
+  au.addEventListener("timeupdate", () => {
+    if (Math.abs(au.currentTime - last) < 5) return;
+    last = au.currentTime;
+    const p = prefs(); p.pos = p.pos || {}; p.pos[name()] = Math.floor(au.currentTime); setPrefs(p);
+  });
+  au.addEventListener("play", () => {
+    if (err) err.hidden = true;
+    // Un seul audio à la fois.
+    document.querySelectorAll("audio").forEach((x) => { if (x !== au) x.pause(); });
+    if ("mediaSession" in navigator && typeof MediaMetadata !== "undefined") {
+      try { navigator.mediaSession.metadata = new MediaMetadata({ title: meta.title, artist: meta.artist, album: "IHECS Study OS" }); } catch (e) { /* non pris en charge */ }
+    }
+  });
+  au.addEventListener("ended", () => {
+    const p = prefs(); p.pos = p.pos || {}; Reflect.deleteProperty(p.pos, name()); p.done = p.done || {}; p.done[name()] = 1; setPrefs(p);
+    if (onEnded) onEnded();
+  });
+  au.addEventListener("error", () => { if (err && au.getAttribute("src")) err.hidden = false; });
+  window.addEventListener("hashchange", () => au.pause(), { once: true });
+  return au;
+}
+
+return { audioBase, chapterAudio, heard, audioPlayer, speedSeg, bindAudio };
+})();
+
+// ---- src/ui/views/chapter.js
+const __m40 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline, md } = __m8;
@@ -4198,7 +4658,9 @@ const { clozeSegments } = __m35;
 const { $, $$, shuffle, toast } = __m10;
 const { statusPill } = __m13;
 const { bindGuide, guideBanner, guideButton } = __m11;
+const { audioPlayer, bindAudio, chapterAudio } = __m39;
 // Chapitre : onglets Résumé, L'essentiel, Fiches, Quiz, Questions d'examen (motif ARIA « tabs »).
+
 
 
 
@@ -4231,8 +4693,10 @@ function chapterView(m, c, tab) {
   let body = "";
   if (tab === "resume") {
     const r = md(c.resume);
-    const tts = typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
+    const aud = chapterAudio(m, c).resume;
+    const tts = !aud && typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
     body = '<div class="reader"><article class="card" style="padding:clamp(22px,4vw,44px);min-width:0">' +
+      audioPlayer(aud, "Écouter le résumé", "tous les chapitres à la suite", "#audio-" + m.id) +
       (tts ? '<div class="tts" id="tts"><button class="btn btn-plain btn-sm" id="tts-play" type="button" aria-pressed="false">' + ic("play", 14) + '<span>Écouter le résumé</span></button><button class="btn btn-plain btn-sm" id="tts-stop" type="button" hidden>' + ic("reset", 14) + "Arrêter</button></div>" : "") +
       '<div class="prose" id="prose">' + r.html + "</div>" +
       '<div class="card-flat read-done"><div><b>' + (s.lu ? "Chapitre lu" : "Tu as fini de lire ?") + '</b><div class="small muted">' + (s.lu ? "Passe aux fiches pour mémoriser." : "Marque-le comme lu pour suivre ta progression.") + "</div></div>" +
@@ -4250,7 +4714,7 @@ function chapterView(m, c, tab) {
     body = '<div class="grid" style="gap:16px">' + recall + astuces + '<div class="card" id="essentiel-points"><div class="kp-head"><h2 class="h-card">Points clés</h2>' + (nk ? '<button class="btn btn-plain btn-sm" id="cloze-toggle" type="button" aria-pressed="false">' + ic("eye", 14) + "<span>Texte à trous</span></button>" : "") + '</div><div class="cloze-bar" id="cloze-bar" role="status" hidden></div><div class="keypoints" id="keypoints">' + keypointsHtml(c, false) + "</div></div>" +
       ((c.definitions || []).length ? '<div class="card" id="essentiel-defs"><h2 class="h-card" style="margin-bottom:16px">Définitions</h2><dl class="defs">' + c.definitions.map((d) => '<div class="def"><dt>' + esc(d.terme) + "</dt><dd>" + inline(d.def) + "</dd></div>").join("") + "</dl></div>" : "") + "</div>";
   } else if (tab === "fiches") {
-    body = '<div id="fc-slot"></div>';
+    body = audioPlayer(chapterAudio(m, c).qr, "Questions-réponses en audio", "réponds pendant le silence", "#audio-" + m.id + "-qr") + '<div id="fc-slot"></div>';
   } else if (tab === "examen") {
     const qs = c.questionsExamen || [];
     body = qs.length ? '<div class="grid" style="gap:16px"><div class="card-flat qe-intro"><b>Questions de type examen.</b> <span class="muted">Réponds par écrit sans regarder le cours, puis affiche la réponse modèle (tirée du cours) : le site coche les idées que tu as retrouvées, à toi de vérifier. Ce que tu écris n\'est pas enregistré.</span></div>' +
@@ -4328,6 +4792,7 @@ function bindChapter(m, c, tab) {
   if (tab === "essentiel" && $("#recall")) bindRecall(m, c);
   if (tab === "essentiel" && $("#cloze-toggle")) bindCloze(c);
   if (tab === "resume" && $("#tts")) bindSpeech();
+  if ($(".aud")) bindAudio($(".aud"), { title: c.titre, artist: m.nom });
   if (tab === "examen") bindExamQuestions(m, c);
   if (tab === "fiches") {
     const cards = (c.fiches || []).map((f, i) => ({ m, c, f, k: cardKey(m, c, i, f) }));
@@ -4491,7 +4956,7 @@ return { chapterView, speechChunks, mockExamView };
 })();
 
 // ---- src/content/dictees.js
-const __m37 = (() => {
+const __m41 = (() => {
 
 // Généré par scripts/dictee_build.py (hors dépôt) : phrases correctes tirées des corrigés
 // des exercices CCDMD fournis au cours d'Expression écrite, et le modèle de récit de BD du cours.
@@ -4858,7 +5323,7 @@ return { DICTEES };
 })();
 
 // ---- src/domain/dictee.js
-const __m38 = (() => {
+const __m42 = (() => {
 
 // Dictée : découpage en groupes de mots à lire, texte à prononcer (ponctuation dite à voix
 // haute), comparaison mot à mot de la copie avec le texte et barème du cours
@@ -4976,7 +5441,7 @@ return { clean, tokens, isPunct, same, compare, groups, spoken, plain, buildDict
 })();
 
 // ---- src/domain/mock.js
-const __m39 = (() => {
+const __m43 = (() => {
 
 // Examen blanc au format réel : les parties (QCM, réponses courtes, questions ouvertes)
 // sont déduites de la carte « Examen » de la matière ; les questions sont tirées dans
@@ -5069,7 +5534,7 @@ return { examMinutes, examFormat, POINTS, spread, buildMock, noteSur20 };
 })();
 
 // ---- src/domain/timeline.js
-const __m40 = (() => {
+const __m44 = (() => {
 
 // Frise chronologique : extrait les tableaux « Date | Événement » des résumés de cours
 // et calcule une clé de tri (année, mois, jour). Pur : aucun accès au DOM.
@@ -5144,16 +5609,16 @@ return { dateKey, yearOf, extractDates, pickDistinct, nearbyDates };
 })();
 
 // ---- src/ui/views/epreuve.js
-const __m41 = (() => {
+const __m45 = (() => {
 const { cap, examDate, fmtLong, fmtTime } = __m3;
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
-const { DICTEES } = __m37;
-const { buildDictation, compare, groups, isPunct, plain, spoken } = __m38;
+const { DICTEES } = __m41;
+const { buildDictation, compare, groups, isPunct, plain, spoken } = __m42;
 const { recordAnswer } = __m31;
-const { buildMock, noteSur20, POINTS } = __m39;
-const { extractDates } = __m40;
+const { buildMock, noteSur20, POINTS } = __m43;
+const { extractDates } = __m44;
 const { app } = __m6;
 const { bindGrade, gradeHtml } = __m34;
 const { $, $$, toast } = __m10;
@@ -5447,8 +5912,80 @@ function flashView(m) {
 return { epreuveView, dicteeView, flashView };
 })();
 
+// ---- src/ui/views/audio.js
+const __m46 = (() => {
+const { esc, safeColor } = __m0;
+const { ic } = __m7;
+const { fmtMin, playlist } = __m36;
+const { audioBase, bindAudio, heard, speedSeg } = __m39;
+const { $, $$ } = __m10;
+// Page « Écouter » d'une matière (#audio-<matière>, #audio-<matière>-qr) : tous les chapitres
+// en audio, à la suite, comme un podcast. Les questions-réponses laissent un silence pour répondre.
+
+
+
+
+
+
+
+const crumbs = (m) => '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + '<a href="#m-' + m.id + '">' + esc(m.nom) + "</a>" + ic("chev", 12) + "<span>Écouter</span></nav>";
+
+function audioView(m, kind) {
+  const list = playlist(m, audioBase(), kind);
+  const other = kind === "qr" ? "resume" : "qr";
+  const nOther = playlist(m, audioBase(), other).length;
+  const total = list.reduce((s, x) => s + x.a.min, 0);
+  const tabs = '<div class="seg" role="tablist" aria-label="Type d\'audio">' +
+    [["resume", "Le cours lu"], ["qr", "Questions-réponses"]].map((t) => '<a role="tab" class="' + (t[0] === kind ? "on" : "") + '" aria-selected="' + (t[0] === kind) + '" href="#audio-' + m.id + (t[0] === "qr" ? "-qr" : "") + '">' + t[1] + "</a>").join("") + "</div>";
+  const how = kind === "qr"
+    ? "<b>Le plus efficace en audio.</b> Après chaque question, réponds à voix haute pendant le silence, puis écoute la réponse : c'est du test de soi, comme les fiches, mais dans le bus ou en marchant."
+    : "<b>Pour découvrir un chapitre ou réviser en marchant.</b> Écouter, c'est comme relire : ça aide à se familiariser, mais ça ne suffit pas pour retenir. Après un chapitre, fais ses questions-réponses ou son rappel de mémoire.";
+  const html = crumbs(m) + '<header class="page-head"><div><div class="eyebrow" style="color:' + safeColor(m.couleur) + '">' + esc(m.nom) + '</div><h1 class="h-large">Écouter le cours</h1><p class="lead">Tous les chapitres lus par une voix naturelle, à la suite. Le site retient où tu t\'es arrêté.</p></div></header>' +
+    (list.length || nOther ? tabs : "") +
+    (list.length
+      ? ''+
+        '<section class="card aud-now" id="aud-now"><div class="aud-head">' + ic("headphones", 20) + '<div class="aud-txt"><span class="eyebrow">En cours</span><b id="aud-title">' + esc(list[0].c.titre) + '</b><span class="small muted">' + list.length + " chapitres · " + fmtMin(total) + " au total</span></div></div>" +
+        '<div class="aud" data-aud><audio id="aud-el" preload="none" controls src="' + esc(list[0].a.src) + '"></audio>' + speedSeg() +
+        '<p class="small aud-err" hidden>Audio indisponible pour l\'instant : il faut être connecté à Internet (les audios sont sur le site en ligne).</p></div>' +
+        '<label class="aud-auto small"><input type="checkbox" id="aud-auto" checked> Enchaîner le chapitre suivant</label></section>' +
+        '<p class="card-flat aud-how small">' + how + "</p>" +
+        '<ol class="aud-list" id="aud-list">' + list.map((x, i) => '<li><button type="button" class="aud-item' + (i === 0 ? " on" : "") + '" data-i="' + i + '"><span class="aud-n">' + (heard(x.a.src) ? ic("check", 14) : i + 1) + '</span><span class="aud-t">' + esc(x.c.titre) + '</span><span class="small muted tnum">' + fmtMin(x.a.min) + (x.a.n ? " · " + x.a.n + " questions" : "") + "</span></button></li>").join("") + "</ol>" +
+        '<p class="small muted" style="margin:16px 0">Voix de synthèse neuronale (Piper, voix « siwis », licence CC-BY 4.0), lisant exactement le texte de tes résumés et de tes fiches. Les noms anglais peuvent être mal prononcés.</p>'
+      : '<div class="card empty"><p>Pas encore d\'audio pour ' + (kind === "qr" ? "les questions-réponses de " : "") + "cette matière.</p></div>");
+  return { html, bind: () => bindList(m, list) };
+}
+
+function bindList(m, list) {
+  const box = $("#aud-now .aud");
+  if (!box) return;
+  let cur = 0;
+  const au = $("#aud-el");
+  const pick = (i, play) => {
+    cur = i;
+    au.setAttribute("src", list[i].a.src);
+    au.load();
+    $("#aud-title").textContent = list[i].c.titre;
+    meta.title = list[i].c.titre;
+    $$("#aud-list .aud-item").forEach((b, j) => b.classList.toggle("on", j === i));
+    if (play) au.play().catch(() => { /* lecture bloquée par le navigateur : l'élève appuie sur lecture */ });
+  };
+  const meta = { title: list[0].c.titre, artist: m.nom };
+  bindAudio(box, meta, () => {
+    const n = $$("#aud-list .aud-n")[cur];
+    if (n) n.innerHTML = ic("check", 14);
+    if ($("#aud-auto").checked && cur + 1 < list.length) pick(cur + 1, true);
+  });
+  // Reprendre au premier chapitre pas encore écouté jusqu'au bout.
+  const first = list.findIndex((x) => !heard(x.a.src));
+  if (first > 0) pick(first, false);
+  $$("#aud-list .aud-item").forEach((b) => { b.onclick = () => pick(Number(b.dataset.i), true); });
+}
+
+return { audioView };
+})();
+
 // ---- src/domain/ateliers.js
-const __m42 = (() => {
+const __m47 = (() => {
 
 // Ateliers d'écriture : analyse d'image (Code) et récit de BD (Expression écrite).
 // La grille, les étapes et les critères sont lus dans le texte du cours. Pur.
@@ -5537,11 +6074,11 @@ return { findChapter, tableAfter, section, analysisGrid, storySteps, criteria, s
 })();
 
 // ---- src/ui/views/ateliers.js
-const __m43 = (() => {
+const __m48 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline, md } = __m8;
-const { analysisGrid, connectors, criteria, findChapter, hasDialogue, section, sentences, storySteps } = __m42;
+const { analysisGrid, connectors, criteria, findChapter, hasDialogue, section, sentences, storySteps } = __m47;
 const { keywords, normalize } = __m33;
 const { app } = __m6;
 const { $, $$, toast } = __m10;
@@ -5704,10 +6241,10 @@ return { analyseChapter, recitChapter, analyseView, recitView };
 })();
 
 // ---- src/domain/planner.js
-const __m44 = (() => {
+const __m49 = (() => {
 const { addDays, dayKey, daysBetween, examDate, fmtTime, parseDay, startOfDay } = __m3;
-const { findChapter } = __m42;
-const { examFormat, examMinutes } = __m39;
+const { findChapter } = __m47;
+const { examFormat, examMinutes } = __m43;
 const { chapStats, MASTERED_THRESHOLD } = __m16;
 // Planning automatique, « plan d'attaque ».
 // Méthodes appliquées (voir la page Méthode) :
@@ -5976,7 +6513,7 @@ return { DEFAULT_HOURS, HOURS_CHOICES, ROUTINE_MIN, hoursOf, dailyBudget, DAILY_
 })();
 
 // ---- src/ui/components/timer.js
-const __m45 = (() => {
+const __m50 = (() => {
 const { pad } = __m3;
 const { ic } = __m7;
 const { app } = __m6;
@@ -6042,17 +6579,17 @@ return { renderTimer };
 })();
 
 // ---- src/ui/views/home.js
-const __m46 = (() => {
+const __m51 = (() => {
 const { cap, daysBetween, dayKey, examDate, fmt, fmtLong, fmtTime, startOfDay } = __m3;
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { lastWeek, streak } = __m4;
 const { gameProfile } = __m27;
-const { buildPlan } = __m44;
+const { buildPlan } = __m49;
 const { overall, subjectProgress } = __m16;
 const { dueCards, orderDue } = __m15;
 const { app } = __m6;
-const { renderTimer } = __m45;
+const { renderTimer } = __m50;
 const { banner, bar, heroColors, ring, sortByExam, statTile, taskRow, tile } = __m13;
 // Tableau de bord.
 
@@ -6164,13 +6701,13 @@ return { homeView };
 })();
 
 // ---- src/ui/views/methode.js
-const __m47 = (() => {
+const __m52 = (() => {
 const { cap, daysBetween, examDate, fmt, fmtTime, startOfDay, addDays } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
 const { subjectProgress } = __m16;
-const { examFormat } = __m39;
-const { findChapter } = __m42;
+const { examFormat } = __m43;
+const { findChapter } = __m47;
 const { app } = __m6;
 const { dot } = __m13;
 // Page Méthode : comment tout apprendre en deux semaines, avec des techniques
@@ -6289,6 +6826,7 @@ function methodeView() {
     "<li><div><b>30 min · Fiches du jour.</b> Commence par <a href=\"#revision\">Révision du jour</a> : d'abord les fiches à revoir, puis les nouvelles. Réponds dans ta tête ou à voix haute <i>avant</i> de retourner.</div></li>" +
     "<li><div><b>10 min par chapitre d'hier · Rappel de mémoire.</b> Onglet « L'essentiel » &gt; Rappel de mémoire : écris tout ce que tu sais, puis coche ce que tu avais.</div></li>" +
     "<li><div><b>Le reste de ta journée · Les tâches du planning</b> (choisis tes heures par jour dans le Planning), en blocs de 25 à 50 min avec pauses. Pour chaque chapitre, lance la séance guidée (ci-contre).</div></li>" +
+    "<li><div><b>Dans les transports · audio.</b> Page d'une matière › Écouter : les <b>questions-réponses</b> (tu réponds pendant le silence) valent mieux que le cours lu, qui sert surtout à découvrir.</div></li>" +
     "<li><div><b>Le soir · 10 min.</b> Coche tes tâches du planning. Pas d'écran juste avant de dormir, et 8 h de sommeil.</div></li>" +
     "</ol></div>" +
     '<div class="card" id="seance"><h2 class="h-card" style="margin-bottom:14px">Un chapitre en une séance guidée</h2><ol class="methode-steps">' +
@@ -6325,297 +6863,14 @@ function methodeView() {
 return { methodeView };
 })();
 
-// ---- src/content/exports.js
-const __m48 = (() => {
-
-// Généré à partir du dossier exports/ (fiches PDF publiées avec le site). Ne pas modifier à la main.
-const EXPORTS = [
- {
-  "file": "Fiche-synthese-code-image-son.pdf",
-  "m": "code",
-  "nom": "Code, image et son",
-  "couleur": "#ffd60a",
-  "icone": "camera",
-  "kind": "synthese",
-  "titre": "Fiche de synthèse",
-  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
-  "pages": 4,
-  "ko": 292
- },
- {
-  "file": "Cours-complet-code-image-son.pdf",
-  "m": "code",
-  "nom": "Code, image et son",
-  "couleur": "#ffd60a",
-  "icone": "camera",
-  "kind": "complet",
-  "titre": "Cours complet",
-  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 55,
-  "ko": 934
- },
- {
-  "file": "Revision-code-image-son.pdf",
-  "m": "code",
-  "nom": "Code, image et son",
-  "couleur": "#ffd60a",
-  "icone": "camera",
-  "kind": "revision",
-  "titre": "Pages de révision",
-  "desc": "Révision ciblée pour l'examen.",
-  "pages": 43,
-  "ko": 862
- },
- {
-  "file": "Fiche-synthese-critique-des-sources.pdf",
-  "m": "crit",
-  "nom": "Critique des sources",
-  "couleur": "#64d2ff",
-  "icone": "eye",
-  "kind": "synthese",
-  "titre": "Fiche de synthèse",
-  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
-  "pages": 2,
-  "ko": 218
- },
- {
-  "file": "Cours-complet-critique-des-sources.pdf",
-  "m": "crit",
-  "nom": "Critique des sources",
-  "couleur": "#64d2ff",
-  "icone": "eye",
-  "kind": "complet",
-  "titre": "Cours complet",
-  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 29,
-  "ko": 689
- },
- {
-  "file": "Fiche-synthese-expression-ecrite.pdf",
-  "m": "ecri",
-  "nom": "Expression écrite 1",
-  "couleur": "#ac8e68",
-  "icone": "pen",
-  "kind": "synthese",
-  "titre": "Fiche de synthèse",
-  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
-  "pages": 3,
-  "ko": 220
- },
- {
-  "file": "Cours-complet-expression-ecrite.pdf",
-  "m": "ecri",
-  "nom": "Expression écrite 1",
-  "couleur": "#ac8e68",
-  "icone": "pen",
-  "kind": "complet",
-  "titre": "Cours complet",
-  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 41,
-  "ko": 810
- },
- {
-  "file": "Fiche-synthese-histoire.pdf",
-  "m": "hist",
-  "nom": "Histoire",
-  "couleur": "#bf5af2",
-  "icone": "book",
-  "kind": "synthese",
-  "titre": "Fiche de synthèse",
-  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
-  "pages": 5,
-  "ko": 302
- },
- {
-  "file": "Cours-complet-histoire.pdf",
-  "m": "hist",
-  "nom": "Histoire",
-  "couleur": "#bf5af2",
-  "icone": "book",
-  "kind": "complet",
-  "titre": "Cours complet",
-  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 71,
-  "ko": 1091
- },
- {
-  "file": "Fiche-synthese-medias.pdf",
-  "m": "medi",
-  "nom": "Médias",
-  "couleur": "#ff9f0a",
-  "icone": "globe",
-  "kind": "synthese",
-  "titre": "Fiche de synthèse",
-  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
-  "pages": 6,
-  "ko": 339
- },
- {
-  "file": "Cours-complet-medias.pdf",
-  "m": "medi",
-  "nom": "Médias",
-  "couleur": "#ff9f0a",
-  "icone": "globe",
-  "kind": "complet",
-  "titre": "Cours complet",
-  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 91,
-  "ko": 1310
- },
- {
-  "file": "Fiche-synthese-narration.pdf",
-  "m": "nara",
-  "nom": "Narration",
-  "couleur": "#ff375f",
-  "icone": "pen",
-  "kind": "synthese",
-  "titre": "Fiche de synthèse",
-  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
-  "pages": 4,
-  "ko": 248
- },
- {
-  "file": "Cours-complet-narration.pdf",
-  "m": "nara",
-  "nom": "Narration",
-  "couleur": "#ff375f",
-  "icone": "pen",
-  "kind": "complet",
-  "titre": "Cours complet",
-  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 47,
-  "ko": 824
- },
- {
-  "file": "Fiche-synthese-philosophie.pdf",
-  "m": "filo",
-  "nom": "Philosophie",
-  "couleur": "#5e5ce6",
-  "icone": "brain",
-  "kind": "synthese",
-  "titre": "Fiche de synthèse",
-  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
-  "pages": 4,
-  "ko": 276
- },
- {
-  "file": "Cours-complet-philosophie.pdf",
-  "m": "filo",
-  "nom": "Philosophie",
-  "couleur": "#5e5ce6",
-  "icone": "brain",
-  "kind": "complet",
-  "titre": "Cours complet",
-  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 67,
-  "ko": 1073
- },
- {
-  "file": "Fiche-synthese-economie.pdf",
-  "m": "ecop",
-  "nom": "Économie politique",
-  "couleur": "#30d158",
-  "icone": "chart",
-  "kind": "synthese",
-  "titre": "Fiche de synthèse",
-  "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
-  "pages": 4,
-  "ko": 293
- },
- {
-  "file": "Cours-complet-economie.pdf",
-  "m": "ecop",
-  "nom": "Économie politique",
-  "couleur": "#30d158",
-  "icone": "chart",
-  "kind": "complet",
-  "titre": "Cours complet",
-  "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 52,
-  "ko": 855
- }
-];
-
-return { EXPORTS };
-})();
-
-// ---- src/ui/views/downloads.js
-const __m49 = (() => {
-const { esc, safeColor } = __m0;
-const { ic } = __m7;
-const { EXPORTS } = __m48;
-const { $$, toast } = __m10;
-const { app } = __m6;
-const { sortByExam } = __m13;
-// Fiches PDF : télécharger, ouvrir ou partager (lien) les fiches publiées avec le site.
-// Les PDF sont publics (dossier exports/ du site), comme les cours intégrés.
-
-
-
-
-
-
-
-
-const SITE_URL = "https://lukecage2003.github.io/Ihecs/";
-
-/** Adresse d'un PDF : relative si le site est servi en ligne, absolue sinon (fichier ouvert localement). */
-function pdfHref(file, loc) {
-  const online = loc && /^https?:$/.test(loc.protocol);
-  return (online ? "" : SITE_URL) + "exports/" + encodeURIComponent(file);
-}
-
-const KIND_ICON = { synthese: "doc", complet: "book", revision: "target" };
-
-function downloadsView() {
-  const groups = [];
-  for (const x of EXPORTS) {
-    let g = groups.find((y) => y.m === x.m);
-    if (!g) groups.push((g = { m: x.m, nom: x.nom, couleur: x.couleur, icone: x.icone, items: [] }));
-    g.items.push(x);
-  }
-  // Matières dans l'ordre des examens (le plus proche d'abord), puis les autres.
-  const order = sortByExam(app.M, app.today()).map((m) => m.id);
-  const rank = (id) => (order.indexOf(id) < 0 ? 999 : order.indexOf(id));
-  groups.sort((a, b) => rank(a.m) - rank(b.m));
-  const loc = typeof location !== "undefined" ? location : null;
-  const card = (x) => {
-    const href = pdfHref(x.file, loc);
-    return '<div class="dl-item' + (x.kind === "synthese" ? " is-main" : "") + '"><div class="dl-ico">' + ic(KIND_ICON[x.kind] || "doc", 20) + '</div><div class="dl-tx"><div class="dl-t">' + esc(x.titre) + (x.kind === "synthese" ? ' <span class="pill pill-good">À partager</span>' : "") + '</div><div class="small muted">' + esc(x.desc) + '</div><div class="small muted tnum">PDF · ' + x.pages + " page" + (x.pages > 1 ? "s" : "") + " · " + (x.ko >= 1024 ? (x.ko / 1024).toFixed(1).replace(".", ",") + " Mo" : x.ko + " Ko") + "</div></div>" +
-      '<div class="dl-actions"><a class="btn btn-sm" href="' + esc(href) + '" download="' + esc(x.file) + '" data-dl="' + esc(x.file) + '">' + ic("doc", 14) + 'Télécharger</a><a class="btn btn-plain btn-sm" href="' + esc(href) + '" target="_blank" rel="noopener">' + ic("eye", 14) + 'Ouvrir</a><button class="btn btn-plain btn-sm" type="button" data-share="' + esc(x.file) + '" data-title="' + esc(x.titre + " · " + x.nom) + '">' + ic("people", 14) + "Partager</button></div></div>";
-  };
-  const html = '<header class="page-head"><div><div class="eyebrow">À télécharger et à partager</div><h1 class="h-large">Fiches PDF</h1><p class="lead">Les meilleures fiches de chaque matière, prêtes à imprimer ou à envoyer à ta classe. Commence par la <b>fiche de synthèse</b> (quelques pages), garde le <b>cours complet</b> pour apprendre en détail.</p></div></header>' +
-    '<div class="card-flat dl-note">' + ic("info", 16) + '<span>Ces PDF sont publics, comme le site : tout le monde peut les ouvrir avec le lien. Ils contiennent uniquement le contenu des cours, jamais ta progression. <button class="linkish" type="button" data-share-site>Partager le lien du site</button></span></div>' +
-    (groups.length ? groups.map((g) => '<section class="section card dl-group"><div class="dl-head"><div class="icon-tile" style="background:' + safeColor(g.couleur) + '">' + ic(g.icone) + '</div><h2 class="h-sec">' + esc(g.nom) + '</h2></div><div class="dl-list">' + g.items.map(card).join("") + "</div></section>").join("")
-      : '<div class="card empty"><p>Aucune fiche PDF publiée pour l\'instant.</p></div>');
-  return { html, bind };
-}
-
-async function share(title, url, text) {
-  try {
-    if (navigator.share) { await navigator.share({ title, text: text || title + " (révisions IHECS)", url }); return; }
-  } catch (e) { if (e && e.name === "AbortError") return; }
-  const full = text ? text + " " + url : url;
-  try { await navigator.clipboard.writeText(full); toast("Lien copié : colle-le dans ta conversation de classe"); }
-  catch (e) { window.prompt("Copie ce lien :", full); }
-}
-
-function bind() {
-  $$("[data-share]").forEach((b) => (b.onclick = () => share(b.dataset.title, SITE_URL + "exports/" + encodeURIComponent(b.dataset.share))));
-  $$("[data-share-site]").forEach((b) => (b.onclick = () => share("Site de révision IHECS", SITE_URL + "#telecharger")));
-}
-
-return { SITE_URL, pdfHref, downloadsView, share };
-})();
-
 // ---- src/ui/views/defi.js
-const __m50 = (() => {
+const __m53 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
 const { defiPoints } = __m27;
 const { recordAnswer } = __m31;
-const { SITE_URL, share } = __m49;
+const { SITE_URL, share } = __m38;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m10;
 const { sortByExam } = __m13;
@@ -6768,13 +7023,13 @@ return { setDefiPick, defiView, confetti };
 })();
 
 // ---- src/ui/views/frise.js
-const __m51 = (() => {
+const __m54 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
-const { extractDates, nearbyDates, pickDistinct, yearOf } = __m40;
+const { extractDates, nearbyDates, pickDistinct, yearOf } = __m44;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m10;
-const { confetti } = __m50;
+const { confetti } = __m53;
 // Frise des dates : apprendre les dates des tableaux « Date | Événement » du cours.
 // Trois modes : remettre dans l'ordre, retrouver la date, réviser la frise (dates cachées).
 // Seuls les records sont enregistrés (plan["frise|ordre"], plan["frise|date"]).
@@ -6915,7 +7170,7 @@ return { friseView };
 })();
 
 // ---- src/domain/games.js
-const __m52 = (() => {
+const __m55 = (() => {
 
 // Jeux construits uniquement avec les définitions du cours : « Associer » et « Vrai ou faux ».
 // Une affirmation fausse associe un terme à la définition d'un AUTRE terme de la même matière :
@@ -7007,7 +7262,7 @@ return { definitionsOf, pickPairs, makeTrueFalse, suggest };
 })();
 
 // ---- src/domain/ics.js
-const __m53 = (() => {
+const __m56 = (() => {
 const { dayKey } = __m3;
 // Export du planning vers un agenda (fichier .ics, RFC 5545). Fonctions pures.
 // Une séance de révision par jour (heure choisie, durée = somme des tâches) et un
@@ -7089,19 +7344,19 @@ return { icsEscape, icsFold, buildIcs, icsFileName };
 })();
 
 // ---- src/ui/views/study.js
-const __m54 = (() => {
+const __m57 = (() => {
 const { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
-const { buildIcs, icsFileName } = __m53;
-const { buildPlan, HOURS_CHOICES, hoursOf } = __m44;
+const { buildIcs, icsFileName } = __m56;
+const { buildPlan, HOURS_CHOICES, hoursOf } = __m49;
 const { subjectProgress } = __m16;
 const { allCards, dueCards, orderDue, weakCards } = __m15;
 const { app } = __m6;
 const { mountFlashcards } = __m29;
 const { mountQuiz } = __m32;
 const { errorItems } = __m31;
-const { analyseChapter, recitChapter } = __m43;
+const { analyseChapter, recitChapter } = __m48;
 const { $, $$, shuffle, toast } = __m10;
 const { banner, bar, dot, ring, taskRow } = __m13;
 // Révision du jour, examens, planning.
@@ -7271,20 +7526,20 @@ return { setRevMode, revisionView, examsView, planningView };
 })();
 
 // ---- src/ui/views/jeux.js
-const __m55 = (() => {
+const __m58 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
 const { examDate, startOfDay } = __m3;
 const { errorItems } = __m31;
-const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m52;
+const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m55;
 const { dueCards } = __m15;
-const { extractDates } = __m40;
+const { extractDates } = __m44;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m10;
 const { sortByExam } = __m13;
-const { confetti, setDefiPick } = __m50;
-const { setRevMode } = __m54;
+const { confetti, setDefiPick } = __m53;
+const { setRevMode } = __m57;
 // Salle de jeux : tous les jeux de révision au même endroit, plus « Associer » et « Vrai ou faux »
 // (construits avec les définitions du cours) et « Surprends-moi ».
 // Records : plan["assoc|<matière>"] (secondes, plus bas = mieux), plan["vf|<matière>"] (bonnes réponses).
@@ -7475,7 +7730,7 @@ return { jeuxView };
 })();
 
 // ---- src/ui/views/settings.js
-const __m56 = (() => {
+const __m59 = (() => {
 const { dayKey, fmtTime } = __m3;
 const { esc } = __m0;
 const { blankState, decodeBackup, encodeBackup, validateBackup } = __m5;
@@ -7716,7 +7971,7 @@ return { settingsView };
 })();
 
 // ---- src/ui/views/import.js
-const __m57 = (() => {
+const __m60 = (() => {
 const { esc } = __m0;
 const { ic, ICON_NAMES } = __m7;
 const { LIMITS, mergePacks, planImport, validatePack } = __m22;
@@ -7833,8 +8088,10 @@ return { importView };
 })();
 
 // ---- src/ui/views/subjects.js
-const __m58 = (() => {
+const __m61 = (() => {
 const { cap, daysBetween, examDate, fmtLong, fmtTime } = __m3;
+const { playlist } = __m36;
+const { audioBase } = __m39;
 const { esc } = __m0;
 const { ic } = __m7;
 const { chapStats, MASTERED_THRESHOLD, subjectProgress } = __m16;
@@ -7846,11 +8103,13 @@ const { readStructure, saveStructure } = __m24;
 const { LOCAL_MANIFEST, readLocal, saveLocal } = __m26;
 const { fileAt } = __m2;
 const { banner, bar, ring, statusPill, tile } = __m13;
-const { EXPORTS } = __m48;
-const { pdfHref } = __m49;
-const { analyseChapter, recitChapter } = __m43;
-const { extractDates } = __m40;
+const { EXPORTS } = __m37;
+const { pdfHref } = __m38;
+const { analyseChapter, recitChapter } = __m48;
+const { extractDates } = __m44;
 // Liste des matières et page d'une matière.
+
+
 
 
 
@@ -7912,7 +8171,7 @@ function subjectView(m) {
   const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + "<span>" + esc(m.nom) + "</span></nav>" +
     '<header class="subject-hero">' + tile(m, true) + '<div class="info"><h1 class="h-large">' + esc(m.nom) + '</h1><div class="meta-row">' + (m.prof ? "<span>" + ic("people") + esc(m.prof) + "</span>" : "") + (m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : "") + (m.quadrimestre ? "<span>" + ic("calendar") + esc(m.quadrimestre) + "</span>" : "") + "</div></div>" +
     ring(p, 96, 10, m.couleur, '<div style="font-size:22px;font-weight:700">' + Math.round(p * 100) + "%</div>") + "</header>" +
-    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + (recitChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#recit-' + m.id + '">' + ic("pen", 16) + "Récit de BD</a>" : "") + (analyseChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 16) + "Analyse d'image</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
+    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + (recitChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#recit-' + m.id + '">' + ic("pen", 16) + "Récit de BD</a>" : "") + (analyseChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 16) + "Analyse d'image</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + (playlist(m, audioBase(), "resume").length ? '<a class="btn btn-plain btn-sm" href="#audio-' + m.id + '">' + ic("headphones", 16) + "Écouter</a>" : "") + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
     '<div class="grid" style="min-width:0">' + examCard + pdfCard + '<div class="card"><h2 class="h-card">Documents du cours</h2>' + files + "</div></div></div>";
   return { html, bind: () => { bindDocuments(m); bindEdit(m); } };
 }
@@ -7980,7 +8239,7 @@ return { subjectsView, subjectView };
 })();
 
 // ---- src/main.js
-const __m59 = (() => {
+const __m62 = (() => {
 const { esc } = __m0;
 const { parseRoute } = __m1;
 const { permission } = __m2;
@@ -7992,20 +8251,22 @@ const { $, $$ } = __m10;
 const { renderShell } = __m28;
 const { ic } = __m7;
 const { activateCopy, activateDemo, activateReal, hasBuiltin, openLocal, activeWorkspacePref, storedRoot, switchToDemo } = __m26;
-const { chapterView, mockExamView } = __m36;
-const { dicteeView, epreuveView, flashView } = __m41;
-const { analyseView, recitView } = __m43;
-const { homeView } = __m46;
-const { methodeView } = __m47;
-const { defiView } = __m50;
-const { friseView } = __m51;
-const { jeuxView } = __m55;
-const { downloadsView } = __m49;
-const { settingsView } = __m56;
-const { importView } = __m57;
-const { examsView, planningView, revisionView } = __m54;
-const { subjectsView, subjectView } = __m58;
+const { chapterView, mockExamView } = __m40;
+const { dicteeView, epreuveView, flashView } = __m45;
+const { audioView } = __m46;
+const { analyseView, recitView } = __m48;
+const { homeView } = __m51;
+const { methodeView } = __m52;
+const { defiView } = __m53;
+const { friseView } = __m54;
+const { jeuxView } = __m58;
+const { downloadsView } = __m38;
+const { settingsView } = __m59;
+const { importView } = __m60;
+const { examsView, planningView, revisionView } = __m57;
+const { subjectsView, subjectView } = __m61;
 // Point d'entrée : charge l'espace de travail, l'état, puis gère la navigation.
+
 
 
 
@@ -8082,6 +8343,7 @@ function viewFor(r) {
       return { html: "" };
     case "blanc": return r.m ? mockExamView(r.m) : notFoundView("examen blanc");
     case "epreuve": return r.m ? epreuveView(r.m) : notFoundView("examen blanc");
+    case "audio": return r.m ? audioView(r.m, r.kind) : notFoundView("matière");
     case "flash": return r.m ? flashView(r.m) : notFoundView("fiche dernière heure");
     case "dictee": return dicteeView();
     case "analyse": return r.m ? analyseView(r.m) : notFoundView("analyse d'image");
