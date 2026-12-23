@@ -9,7 +9,7 @@
 <meta name="description" content="Tableau de bord de révision : résumés, fiches, quiz, examens et planning.">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-e7yEbIgLoGsh9RGllK15bDnqfZMr7yUvwiBdwwsp5js='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Vxs9LaxOE0d085oj7ymXmNgc+POHflwzdxIOUYbkw9o='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
 /* Révisions — interface inspirée d'Apple
@@ -1019,6 +1019,10 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 .ready-item.ok .bar > i { background: var(--good); }
 .ready-next { margin-top: 14px; max-width: 100%; white-space: normal; text-align: left; height: auto; min-height: 44px; }
 
+/* Le soir, avant de dormir */
+.soir { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; border: 1px solid var(--line); }
+.soir-ico { flex-shrink: 0; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: #5e5ce6; color: #fff; }
+
 </style>
 </head>
 <body>
@@ -1863,7 +1867,7 @@ return { isSearchOpen, resetSearchIndex, openSearch, closeSearch };
 
 // ---- src/domain/srs.js
 const __m15 = (() => {
-const { addDays, dayKey } = __m3;
+const { addDays, dayKey, daysBetween, startOfDay } = __m3;
 // Répétition espacée — système de Leitner (comportement actuel, inchangé).
 // Le remplacement par FSRS est prévu à une phase ultérieure.
 // Fonctions pures : la date du jour est fournie par l'appelant.
@@ -1882,27 +1886,48 @@ const cardKey = (m, c, i, f) => (f && f.id ? f.id : m.id + "|" + c.id + "|" + i)
 
 const cardState = (cartes, k) => (cartes && cartes[k]) || { box: 0, due: null };
 
-const isDue = (cartes, k, today) => { const s = cardState(cartes, k); return !s.due || s.due <= dayKey(today); };
+const isDue = (cartes, k, today, exam) => {
+  const s = cardState(cartes, k);
+  if (!s.due || s.due <= dayKey(today)) return true;
+  // Fiche programmée après l'examen (ancien espacement) : elle revient la veille.
+  if (exam && s.due >= dayKey(exam)) { const left = daysBetween(startOfDay(today), startOfDay(exam)); return left >= 0 && left <= 1; }
+  return false;
+};
 
 /**
  * Nouvel état d'une fiche après une note.
  * 1 = à revoir (boîte 0, aujourd'hui) · 2 = difficile (boîte ≥ 1, demain)
  * 3 = bien (boîte + 1) · 4 = facile (boîte + 2)
  */
-function rate(prev, r, today) {
+/**
+ * Espacement calé sur l'examen (Cepeda et al., 2008 : l'écart idéal entre deux révisions
+ * vaut environ 20 à 40 % du temps qui reste avant l'épreuve). Une fiche sue ne revient
+ * jamais après l'examen : au plus tard la veille, et au plus tôt dans un quart du temps restant.
+ */
+function examCap(delay, today, exam) {
+  if (!exam || delay <= 1) return delay;
+  const left = daysBetween(startOfDay(today), startOfDay(exam));
+  if (left <= 1) return delay;
+  return Math.max(1, Math.min(delay, Math.round(left * 0.25) || 1, left - 1));
+}
+
+function rate(prev, r, today, exam) {
   const s = { box: prev ? prev.box : 0, due: prev ? prev.due : null };
   if (r === 1) s.box = 0;
   else if (r === 2) s.box = Math.max(1, s.box);
   else if (r === 3) s.box = Math.min(MAX_BOX, s.box + 1);
   else if (r === 4) s.box = Math.min(MAX_BOX, s.box + 2);
   else throw new RangeError("Note invalide : " + r);
-  const delay = r === 1 ? 0 : r === 2 ? 1 : INTERVALS[s.box];
+  const delay = r === 1 ? 0 : r === 2 ? 1 : examCap(INTERVALS[s.box], today, exam);
   s.due = dayKey(addDays(today, delay));
   return s;
 }
 
 /** Délai affiché sur le bouton de note (3 ou 4), en jours. */
-const nextDelay = (prev, r) => INTERVALS[Math.min(MAX_BOX, (prev ? prev.box : 0) + (r === 3 ? 1 : 2))];
+const nextDelay = (prev, r, today, exam) => {
+  const d = INTERVALS[Math.min(MAX_BOX, (prev ? prev.box : 0) + (r === 3 ? 1 : 2))];
+  return today ? examCap(d, today, exam) : d;
+};
 
 function allCards(content, filter) {
   const out = [];
@@ -1913,7 +1938,8 @@ function allCards(content, filter) {
   return out;
 }
 
-const dueCards = (content, cartes, today, filter) => allCards(content, filter).filter((x) => isDue(cartes, x.k, today));
+const examOf = (m) => (m && m.examen && m.examen.date ? new Date(m.examen.date) : null);
+const dueCards = (content, cartes, today, filter) => allCards(content, filter).filter((x) => isDue(cartes, x.k, today, examOf(x.m)));
 
 /**
  * Points faibles : fiches déjà révisées mais encore fragiles (boîte 0 ou 1),
@@ -1952,7 +1978,7 @@ function orderDue(items, cartes, lu, today, mix = (a) => a) {
   return { list: [...mix(seen), ...byExam(read), ...byExam(rest)], revoir: seen.length, nouvelles: read.length + rest.length };
 }
 
-return { INTERVALS, MAX_BOX, MASTERED_BOX, cardKey, cardState, isDue, rate, nextDelay, allCards, dueCards, weakCards, orderDue };
+return { INTERVALS, MAX_BOX, MASTERED_BOX, cardKey, cardState, isDue, examCap, rate, nextDelay, allCards, dueCards, weakCards, orderDue };
 })();
 
 // ---- src/domain/progress.js
@@ -3806,6 +3832,7 @@ return { renderShell };
 
 // ---- src/ui/components/flashcards.js
 const __m29 = (() => {
+const { examDate } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
@@ -3823,11 +3850,12 @@ const { dot, ring } = __m13;
 
 
 
+
 function mountFlashcards(slot, cards, opts = {}) {
   let queue = cards.slice();
   let i = 0, flipped = false, seen = 0;
   const counts = { 1: 0, 2: 0, 3: 0, 4: 0 };
-  const label = (k, r) => { const d = nextDelay(cardState(app.state.cartes, k), r); return d === 1 ? "1 jour" : d + " jours"; };
+  const label = (x, r) => { const d = nextDelay(cardState(app.state.cartes, x.k), r, app.today(), examDate(x.m)); return d === 1 ? "1 jour" : d + " jours"; };
 
   function render() {
     if (!queue.length) {
@@ -3848,7 +3876,7 @@ function mountFlashcards(slot, cards, opts = {}) {
       '<div class="qbar" aria-hidden="true">' + queue.map((_, j) => "<i" + (j < i ? ' class="ok"' : j === i ? ' class="cur"' : "") + "></i>").join("") + "</div>" +
       '<div class="fc" id="fc" tabindex="0" role="button" aria-label="Retourner la fiche" aria-pressed="false"><div class="fc-inner"><div class="fc-face"><span class="fc-tag">Question</span><div class="fc-q">' + inline(x.f.q) + '</div><div class="fc-hint">Clique ou appuie sur Espace pour voir la réponse</div></div>' +
       '<div class="fc-face fc-back" aria-live="polite"><span class="fc-tag">Réponse</span><div class="fc-a">' + inline(x.f.r) + "</div></div></div></div>" +
-      '<div class="rate" id="rate" hidden><button class="r1" type="button" data-r="1">À revoir<small>aujourd\'hui</small></button><button class="r2" type="button" data-r="2">Difficile<small>demain</small></button><button class="r3" type="button" data-r="3">Bien<small>' + label(x.k, 3) + '</small></button><button class="r4" type="button" data-r="4">Facile<small>' + label(x.k, 4) + "</small></button></div>" +
+      '<div class="rate" id="rate" hidden><button class="r1" type="button" data-r="1">À revoir<small>aujourd\'hui</small></button><button class="r2" type="button" data-r="2">Difficile<small>demain</small></button><button class="r3" type="button" data-r="3">Bien<small>' + label(x, 3) + '</small></button><button class="r4" type="button" data-r="4">Facile<small>' + label(x, 4) + "</small></button></div>" +
       '<div class="kbd-hint"><kbd>Espace</kbd> retourner · <kbd>1</kbd>–<kbd>4</kbd> noter</div></div>';
     $("#fc", slot).onclick = flip;
     $$("#rate button", slot).forEach((b) => (b.onclick = () => rate(+b.dataset.r)));
@@ -3864,7 +3892,7 @@ function mountFlashcards(slot, cards, opts = {}) {
     if (!flipped) return;
     const x = queue[i];
     const before = cardState(app.state.cartes, x.k);
-    const after = rateCard(before, r, app.today());
+    const after = rateCard(before, r, app.today(), examDate(x.m));
     app.state.cartes[x.k] = after;
     if (app.recordReview) app.recordReview({ cardId: x.k, rating: r, before, after });
     app.log(1);
@@ -6774,8 +6802,272 @@ function practice(m, ch, t0, exDay, push) {
 return { DEFAULT_HOURS, HOURS_CHOICES, ROUTINE_MIN, hoursOf, dailyBudget, DAILY_MIN, QUIZ_MIN, RECALL_MIN, CARDS_MIN, MAX_SUBJECTS, buildPlan, readDay };
 })();
 
-// ---- src/ui/components/timer.js
+// ---- src/domain/ics.js
 const __m52 = (() => {
+const { dayKey } = __m3;
+// Export du planning vers un agenda (fichier .ics, RFC 5545). Fonctions pures.
+// Une séance de révision par jour (heure choisie, durée = somme des tâches) et un
+// événement par examen. Les séances sont en heure « flottante » : elles s'affichent
+// à l'heure choisie dans le fuseau de l'appareil qui importe le fichier.
+
+
+
+const pad = (n) => String(n).padStart(2, "0");
+
+/** Échappe un texte pour une propriété iCalendar. */
+function icsEscape(s) {
+  return String(s == null ? "" : s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
+}
+
+/** Replie une ligne à 75 octets (UTF-8), sans couper un caractère. */
+function icsFold(line) {
+  const enc = new TextEncoder();
+  if (enc.encode(line).length <= 75) return line;
+  const out = [];
+  let cur = "", size = 0, limit = 75;
+  for (const ch of line) {
+    const b = enc.encode(ch).length;
+    if (size + b > limit) { out.push(cur); cur = ""; size = 0; limit = 74; }
+    cur += ch; size += b;
+  }
+  out.push(cur);
+  return out.join("\r\n ");
+}
+
+const utcStamp = (d) => d.getUTCFullYear() + pad(d.getUTCMonth() + 1) + pad(d.getUTCDate()) + "T" + pad(d.getUTCHours()) + pad(d.getUTCMinutes()) + pad(d.getUTCSeconds()) + "Z";
+const floating = (k, h, m) => k.replace(/-/g, "") + "T" + pad(h) + pad(m) + "00";
+
+/**
+ * @param {Array<{k:string,d:Date,tasks:object[],min:number}>} plan  résultat de buildPlan
+ * @param {{hour?:number, now?:Date, url?:string}} opts
+ * @returns {string} contenu du fichier .ics
+ */
+function buildIcs(plan, opts = {}) {
+  const hour = Number.isInteger(opts.hour) && opts.hour >= 0 && opts.hour <= 23 ? opts.hour : 9;
+  const now = opts.now || new Date();
+  const url = opts.url || "";
+  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//IHECS STUDY OS//Planning//FR", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Révisions IHECS"];
+  const alarm = (desc, before) => ["BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + icsEscape(desc), "TRIGGER:-" + before, "END:VALARM"];
+  for (const day of plan || []) {
+    const work = (day.tasks || []).filter((t) => !t.exam);
+    for (const t of (day.tasks || []).filter((x) => x.exam)) {
+      const ex = t.m && t.m.examen && t.m.examen.date ? new Date(t.m.examen.date) : null;
+      if (!ex || Number.isNaN(ex.getTime())) continue;
+      const end = new Date(ex.getTime() + 60 * 60000);
+      const cons = (t.m.examen.consignes || [])[0] || "";
+      L.push("BEGIN:VEVENT", "UID:exam-" + t.m.id + "-" + day.k + "@ihecs-study-os", "DTSTAMP:" + utcStamp(now),
+        "DTSTART:" + utcStamp(ex), "DTEND:" + utcStamp(end), "SUMMARY:" + icsEscape(t.titre),
+        "DESCRIPTION:" + icsEscape(cons + (cons ? "\n" : "") + "Heure de fin : voir l'horaire d'examens."));
+      L.push(...alarm("Examen demain : " + t.m.nom, "PT15H"), "END:VEVENT");
+    }
+    if (!work.length) continue;
+    const min = Math.max(30, Math.round(day.min || work.reduce((a, t) => a + (t.min || 0), 0)) || 30);
+    const endMin = hour * 60 + min;
+    const endDay = endMin >= 24 * 60 ? null : endMin;
+    const lines = work.map((t) => "• " + t.titre + (t.min ? " (" + t.min + " min)" : "") + (t.sub ? " — " + t.sub : ""));
+    const h = Math.floor(min / 60), mm = min % 60;
+    const dur = (h ? h + " h" + (mm ? " " + pad(mm) : "") : mm + " min");
+    L.push("BEGIN:VEVENT", "UID:revision-" + day.k + "@ihecs-study-os", "DTSTAMP:" + utcStamp(now),
+      "DTSTART:" + floating(day.k, hour, 0),
+      endDay === null ? "DURATION:PT" + min + "M" : "DTEND:" + floating(day.k, Math.floor(endDay / 60), endDay % 60),
+      "SUMMARY:" + icsEscape("Révisions (≈ " + dur + ", " + work.length + " tâche" + (work.length > 1 ? "s" : "") + ")"),
+      "DESCRIPTION:" + icsEscape(lines.join("\n") + (url ? "\n\nOuvrir le site : " + url : "") + "\nFais des pauses : 25 min de travail, 5 min de pause."));
+    if (url) L.push("URL:" + url);
+    L.push(...alarm("Révisions dans 10 minutes", "PT10M"), "END:VEVENT");
+  }
+  L.push("END:VCALENDAR");
+  return L.map(icsFold).join("\r\n") + "\r\n";
+}
+
+const icsFileName = (today) => "revisions-ihecs-" + dayKey(today) + ".ics";
+
+return { icsEscape, icsFold, buildIcs, icsFileName };
+})();
+
+// ---- src/ui/views/study.js
+const __m53 = (() => {
+const { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } = __m3;
+const { esc } = __m0;
+const { ic } = __m7;
+const { buildIcs, icsFileName } = __m52;
+const { buildPlan, HOURS_CHOICES, hoursOf } = __m51;
+const { subjectProgress } = __m16;
+const { allCards, dueCards, orderDue, weakCards } = __m15;
+const { app } = __m6;
+const { mountFlashcards } = __m29;
+const { mountQuiz } = __m32;
+const { errorItems } = __m31;
+const { analyseChapter, recitChapter } = __m50;
+const { $, $$, shuffle, toast } = __m10;
+const { banner, bar, dot, ring, taskRow } = __m13;
+// Révision du jour, examens, planning.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+let revFilter = "";
+let revMode = "jour"; // "jour" : fiches dues · "faibles" : fiches vues mais encore fragiles · "erreurs" : carnet d'erreurs
+const setRevMode = (m) => { revMode = m; };
+
+function revisionView() {
+  const t0 = app.today(), cartes = app.state.cartes;
+  const count = (f) => revMode === "erreurs" ? errorItems(app.content, app.state.plan, f).length : (revMode === "faibles" ? weakCards(app.content, cartes, f) : dueCards(app.content, cartes, t0, f)).length;
+  const btn = (id, label) => '<button type="button" aria-pressed="' + (revFilter === id) + '" class="' + (revFilter === id ? "on" : "") + '" data-filter="' + id + '">' + label + "</button>";
+  const mbtn = (id, label) => '<button type="button" aria-pressed="' + (revMode === id) + '" class="' + (revMode === id ? "on" : "") + '" data-mode="' + id + '">' + label + "</button>";
+  const modes = '<div class="seg" role="group" aria-label="Type de révision" style="margin-bottom:12px">' + mbtn("jour", "À réviser aujourd'hui · " + dueCards(app.content, cartes, t0).length) + mbtn("faibles", "Points faibles · " + weakCards(app.content, cartes).length) + mbtn("erreurs", "Mes erreurs · " + errorItems(app.content, app.state.plan).length) + "</div>";
+  const chips = '<div class="seg" role="group" aria-label="Filtrer par matière" style="margin-bottom:22px">' + btn("", "Toutes · " + count("")) +
+    app.M.filter((m) => (m.chapitres || []).length).map((m) => btn(m.id, esc(m.nom.split(" ")[0]) + " · " + count(m.id))).join("") + "</div>";
+  const lead = revMode === "erreurs"
+    ? "Ton carnet d'erreurs : chaque question ratée dans un quiz, un examen blanc ou le Défi éclair arrive ici, les plus ratées d'abord. Réponds juste et elle sort du carnet. C'est là que tu gagnes le plus de points."
+    : revMode === "faibles"
+    ? "Les fiches que tu as notées « À revoir » ou « Difficile » et pas encore consolidées, les plus fragiles d'abord. Tu peux les revoir maintenant, même si elles ne sont pas encore dues."
+    : (() => { const o = orderDue(dueCards(app.content, cartes, t0, revFilter), cartes, app.state.lu, t0); return "Les fiches reviennent au bon moment : plus tu les connais, plus elles s'espacent (1, 2, 4, 8, 16 puis 32 jours), mais jamais au-delà de ton examen : à l'approche de l'épreuve, l'écart se réduit et chaque fiche repasse au plus tard la veille. Ordre de travail : <b>" + o.revoir + " à revoir</b> d'abord, puis <b>" + o.nouvelles + " nouvelles</b> (celles des chapitres déjà lus, puis celles de l'examen le plus proche). Pas besoin de tout faire en un jour : arrête-toi quand tu sens que tu ne retiens plus."; })();
+  const html = '<header class="page-head"><div><div class="eyebrow">Répétition espacée</div><h1 class="h-large">Révision du jour</h1><p class="lead">' + lead + "</p></div></header>" +
+    modes + chips + '<div id="fc-slot"></div>';
+  const bind = () => {
+    $$("[data-filter]").forEach((b) => (b.onclick = () => { revFilter = b.dataset.filter; app.render(); }));
+    $$("[data-mode]").forEach((b) => (b.onclick = () => { revMode = b.dataset.mode; app.render(); }));
+    if (revMode === "erreurs") {
+      const errs = errorItems(app.content, app.state.plan, revFilter).map((e) => Object.assign({ _m: e.m.nom + " · " + e.c.titre }, e.q));
+      if (!errs.length) $("#fc-slot").innerHTML = '<div class="card empty"><div class="icon-tile" style="background:var(--good-soft);color:var(--good)">' + ic("check") + '</div><p>Aucune erreur dans ton carnet' + (revFilter ? " pour cette matière" : "") + '. Fais un quiz ou un <a href="#defi">Défi éclair</a> : les questions ratées apparaîtront ici.</p></div>';
+      else mountQuiz($("#fc-slot"), errs, null, { report: true });
+    } else if (revMode === "faibles") mountFlashcards($("#fc-slot"), weakCards(app.content, app.state.cartes, revFilter), { emptyText: "Aucun point faible pour l'instant : les fiches notées « À revoir » ou « Difficile » apparaîtront ici." });
+    else mountFlashcards($("#fc-slot"), orderDue(dueCards(app.content, app.state.cartes, app.today(), revFilter), app.state.cartes, app.state.lu, app.today(), shuffle).list, { allCards: allCards(app.content, revFilter), emptyText: "Aucune fiche à réviser aujourd'hui. Les prochaines reviendront automatiquement." });
+  };
+  return { html, bind };
+}
+
+function examsView() {
+  const t0 = app.today();
+  const list = app.M.filter(examDate).sort((a, b) => examDate(a) - examDate(b));
+  const html = '<header class="page-head"><div><div class="eyebrow">' + esc(app.content.session ? app.content.session.nom : "") + '</div><h1 class="h-large">Examens</h1><p class="lead">Dates, formats et consignes de chaque examen. Pour chaque matière : un examen blanc au format réel et une fiche dernière heure.</p></div></header>' + banner() +
+    (list.length ? "" : '<div class="card empty"><p>Aucune date d\'examen enregistrée pour l\'instant.</p></div>') +
+    '<div class="timeline">' + list.map((m) => {
+      const ex = examDate(m), n = daysBetween(t0, ex), p = subjectProgress(app.state, m), e = m.examen;
+      const chip = n < 0 ? '<span class="pill pill-neutral">Passé</span>' : n === 0 ? '<span class="pill pill-bad">Aujourd\'hui</span>' : '<span class="pill ' + (n <= 7 ? "pill-bad" : n <= 21 ? "pill-warn" : "pill-neutral") + '">Dans ' + n + " jour" + (n > 1 ? "s" : "") + "</span>";
+      return '<div class="card exam-row' + (n < 0 ? " past" : "") + '"><div class="datebox"><div class="m">' + fmt(ex, { month: "short" }) + '</div><div class="d">' + ex.getDate() + '</div><div class="w">' + fmt(ex, { weekday: "short" }) + " " + fmtTime(ex) + "</div></div>" +
+        '<div style="min-width:0"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">' + dot(m) + '<a class="h-card" style="color:var(--fg)" href="#m-' + m.id + '">' + esc(m.nom) + "</a></div>" +
+        '<div class="meta-row"><span>' + ic("exam") + esc(e.type || "") + "</span><span>" + ic("clock") + esc(e.duree || "") + "</span><span>" + ic("pin") + esc(e.lieu || "") + "</span></div>" +
+        '<div class="small muted" style="margin-top:6px">Pondération : ' + esc(e.poids || "à préciser") + "</div>" +
+        trainLinks(m) +
+        ((e.consignes || []).length ? "<details><summary>Consignes (" + e.consignes.length + ")</summary><ul>" + e.consignes.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></details>" : "") + "</div>" +
+        '<div class="er-right">' + chip + '<div style="width:140px;max-width:100%">' + bar(p, m.couleur) + '</div><span class="small muted tnum">Préparé à ' + Math.round(p * 100) + " %</span></div></div>";
+    }).join("") + "</div>" + undatedExams();
+  return { html };
+}
+
+// Entraînement au format de l'examen : examen blanc, dictée (Expression écrite), fiche dernière heure.
+function trainLinks(m) {
+  const hasQ = (m.chapitres || []).some((c) => (c.quiz || []).length || (c.questionsExamen || []).length);
+  return '<div class="train-links">' + (hasQ ? '<a class="btn btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 14) + "Examen blanc</a>" : "") +
+    (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-sm" href="#dictee">' + ic("pen", 14) + "Dictée</a>" : "") +
+    (recitChapter(m) ? '<a class="btn btn-sm" href="#recit-' + m.id + '">' + ic("pen", 14) + "Récit de BD</a>" : "") +
+    (analyseChapter(m) ? '<a class="btn btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 14) + "Analyse d'image</a>" : "") +
+    '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 14) + "Dernière heure</a></div>";
+}
+
+// Matières dont l'examen est décrit mais pas encore daté : affichées à part,
+// pour que leur format, leurs crédits et leurs consignes restent visibles.
+function undatedExams() {
+  const has = (e) => e && (e.type || e.duree || e.poids || e.lieu || (e.consignes || []).length);
+  const list = app.M.filter((m) => !examDate(m) && has(m.examen));
+  if (!list.length) return "";
+  return '<h2 class="h-sec" style="margin:32px 0 12px">Date à confirmer</h2><div class="timeline">' + list.map((m) => {
+    const e = m.examen, p = subjectProgress(app.state, m);
+    const meta = [e.type ? "<span>" + ic("exam") + esc(e.type) + "</span>" : "", e.duree ? "<span>" + ic("clock") + esc(e.duree) + "</span>" : "", e.lieu ? "<span>" + ic("pin") + esc(e.lieu) + "</span>" : "", m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : ""].join("");
+    return '<div class="card exam-row"><div class="datebox"><div class="m">date</div><div class="d">?</div><div class="w">' + esc(m.quadrimestre || "") + "</div></div>" +
+      '<div style="min-width:0"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">' + dot(m) + '<a class="h-card" style="color:var(--fg)" href="#m-' + m.id + '">' + esc(m.nom) + "</a></div>" +
+      (meta ? '<div class="meta-row">' + meta + "</div>" : "") +
+      (e.poids ? '<div class="small muted" style="margin-top:6px">Pondération : ' + esc(e.poids) + "</div>" : "") +
+      trainLinks(m) +
+      ((e.consignes || []).length ? "<details><summary>Consignes (" + e.consignes.length + ")</summary><ul>" + e.consignes.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></details>" : "") + "</div>" +
+      '<div class="er-right"><span class="pill pill-neutral">Date à confirmer</span><div style="width:140px;max-width:100%">' + bar(p, m.couleur) + '</div><span class="small muted tnum">Préparé à ' + Math.round(p * 100) + " %</span></div></div>";
+  }).join("") + "</div>";
+}
+
+const fmtDur = (n) => (n >= 60 ? Math.floor(n / 60) + " h" + (n % 60 ? " " + String(n % 60).padStart(2, "0") : "") : n + " min");
+
+/** Bilan du planning : chapitres lus en entier ou en lecture de l'essentiel. */
+const planStats = (plan) => {
+  const st = plan.flatMap((d) => d.tasks).filter((t) => /\|etude\|/.test(t.key));
+  return { full: st.filter((t) => !t.quick).length, quick: st.filter((t) => t.quick).length };
+};
+
+function planningView() {
+  const t0 = app.today();
+  const plan = buildPlan(app.content, app.state, t0);
+  const tk = dayKey(t0), tomorrow = dayKey(addDays(t0, 1));
+  const total = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam).length, 0);
+  const done = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam && app.state.plan[t.key]).length, 0);
+  const h = hoursOf(app.state), ps = planStats(plan), heavy = plan.filter((d) => d.min > h * 60 + 30).length;
+  // Ce que changerait une heure de plus par jour.
+  const more = HOURS_CHOICES.includes(h + 1) && ps.quick ? planStats(buildPlan(app.content, Object.assign({}, app.state, { plan: Object.assign({}, app.state.plan, { heures: h + 1 }) }), t0)) : null;
+  const budget = '<div class="card plan-budget"><div class="recall-head"><div><h2 class="h-card">Mon temps de travail par jour</h2><p class="small muted" style="margin:4px 0 0">Tout compris : cours, quiz, rappels, entraînements et fiches. La veille d\'un examen et le jour même, le planning t\'en demande moins.</p></div></div>' +
+    '<div class="seg" role="group" aria-label="Heures de travail par jour" style="margin-top:12px">' + HOURS_CHOICES.map((x) => '<button type="button" class="seg-btn' + (x === h ? " on" : "") + '" data-hours="' + x + '" aria-pressed="' + (x === h) + '">' + x + " h</button>").join("") + "</div>" +
+    (ps.full + ps.quick ? '<p class="plan-verdict' + (ps.quick ? " warn" : "") + '" id="plan-verdict">' + (ps.quick
+      ? "Avec " + h + " h par jour, il n\'y a pas le temps de tout lire en détail : <b>" + ps.full + " chapitre" + (ps.full > 1 ? "s" : "") + " en entier</b> et <b>" + ps.quick + " en lecture de l\'essentiel</b> (points clés, définitions, astuces et quiz : deux fois plus court)." + (more ? " Avec " + (h + 1) + " h : " + more.full + " chapitres en entier." : "")
+      : "Avec " + h + " h par jour, tous les chapitres (" + ps.full + ") sont lus en entier, avec du temps pour réviser.") +
+      (heavy ? " <b>" + heavy + " journée" + (heavy > 1 ? "s dépassent" : " dépasse") + " quand même " + h + " h</b> : rattrape dès que tu peux, ou choisis plus d\'heures." : "") + "</p>" : "") + "</div>";
+  const html = '<header class="page-head"><div><div class="eyebrow">Généré automatiquement</div><h1 class="h-large">Planning de révision</h1><p class="lead">Les matières passent dans l\'ordre des examens, deux à la fois au plus, pour finir chaque première lecture 3 jours avant l\'examen. Le lendemain d\'un chapitre : rappel de mémoire. Chaque jour : fiches, et les entraînements au format de l\'examen (dictée, analyse d\'image, récit, questions du syllabus, dates). J-2 : toutes les fiches ; J-1 : examen blanc ; jour J : fiche dernière heure. Le planning se recalcule avec ta progression. <a href="#methode">Pourquoi cette méthode ?</a></p></div>' +
+    '<div class="card" style="padding:16px 20px;display:flex;align-items:center;gap:14px">' + ring(total ? done / total : 0, 52, 6, "var(--good)", '<span class="small" style="font-weight:600">' + (total ? Math.round((done / total) * 100) : 0) + "%</span>") + '<div><b class="tnum">' + done + " / " + total + '</b><div class="small muted">tâches faites</div></div></div></header>' +
+    (plan.length ? budget : "") +
+    (plan.length ? '<div class="card ics-card" id="ics-card"><div class="recall-head"><div><h2 class="h-card">Ajouter le planning à mon agenda</h2><p class="small muted" style="margin:4px 0 0">Un fichier .ics avec une séance de révision par jour (et la liste des tâches) et tes examens, avec rappels. Ouvre-le sur ton téléphone ou importe-le dans Google Agenda, Outlook ou Calendrier. Si ton planning change, télécharge-le à nouveau.</p></div></div>' +
+      '<div class="ics-row"><label class="small" for="ics-hour">Heure de début des révisions</label><select class="input" id="ics-hour" style="width:auto">' + [8, 9, 10, 13, 14, 15, 17, 19].map((h) => '<option value="' + h + '"' + (h === 9 ? " selected" : "") + ">" + h + " h</option>").join("") + '</select><button class="btn" id="ics-dl" type="button">' + ic("calendar", 16) + "Télécharger (.ics)</button></div></div>" : "") +
+    '<div class="card">' + (plan.length ? plan.map((d) => {
+      const isT = d.k === tk;
+      return '<div class="plan-day' + (isT ? " is-today" : "") + '"><div class="pd-date">' + (isT ? "Aujourd'hui" : d.k === tomorrow ? "Demain" : cap(fmt(d.d, { weekday: "long" }))) + "<small>" + fmt(d.d, { day: "numeric", month: "long" }) + "</small>" + (d.min ? '<small class="tnum">≈ ' + fmtDur(d.min) + "</small>" : "") + (d.min > h * 60 + 30 ? '<small class="pill pill-warn">Journée chargée</small>' : "") +
+        (d.tasks.some((t) => t.exam) ? "" : '<button type="button" class="btn btn-plain btn-sm pd-off" data-off="' + d.k + '" aria-pressed="' + !!d.off + '">' + (d.off ? "Je travaille ce jour-là" : "Jour off") + "</button>") + '</div><div class="task-list" style="min-width:0">' +
+        (d.off ? '<div class="pd-offnote small muted">Jour off : le travail de ce jour est réparti sur les autres jours.' + (d.tasks.some((t) => !t.exam) ? " Seule la préparation de l\'examen du lendemain reste ici." : "") + "</div>" : "") +
+        d.tasks.map((t) => t.exam ? '<div class="exam-flag">' + ic("exam", 18) + esc(t.titre) + '<span style="font-weight:400;margin-left:auto">' + esc(t.sub) + "</span></div>" : taskRow(t)).join("") + "</div></div>";
+    }).join("") : '<div class="empty"><p>Aucun examen à venir.</p></div>') + "</div>";
+  const bind = () => {
+    $$("[data-off]").forEach((x) => (x.onclick = () => {
+      const k = "off|" + x.dataset.off, on = !app.state.plan[k];
+      if (on) app.state.plan[k] = true; else Reflect.deleteProperty(app.state.plan, k);
+      app.save();
+      app.render();
+      toast(on ? "Jour off : le planning est réparti sur les autres jours" : "Ce jour revient dans le planning");
+    }));
+    $$("[data-hours]").forEach((x) => (x.onclick = () => {
+      app.state.plan.heures = +x.dataset.hours;
+      app.save();
+      app.render();
+      toast("Planning recalculé pour " + x.dataset.hours + " h par jour");
+    }));
+    const b = $("#ics-dl");
+    if (!b) return;
+    b.onclick = () => {
+      try {
+        const url = /^https?:/.test(location.protocol) ? location.origin + location.pathname : "";
+        const txt = buildIcs(plan, { hour: parseInt($("#ics-hour").value, 10), now: new Date(), url });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([txt], { type: "text/calendar;charset=utf-8" }));
+        a.download = icsFileName(t0);
+        document.body.appendChild(a); a.click(); a.remove();
+        toast("Fichier d'agenda téléchargé : ouvre-le pour l'ajouter");
+      } catch (e) { toast("Téléchargement impossible ici."); }
+    };
+  };
+  return { html, bind };
+}
+
+return { setRevMode, revisionView, examsView, planningView };
+})();
+
+// ---- src/ui/components/timer.js
+const __m54 = (() => {
 const { pad } = __m3;
 const { ic } = __m7;
 const { app } = __m6;
@@ -6841,7 +7133,7 @@ return { renderTimer };
 })();
 
 // ---- src/ui/views/home.js
-const __m53 = (() => {
+const __m55 = (() => {
 const { cap, daysBetween, dayKey, examDate, fmt, fmtLong, fmtTime, startOfDay } = __m3;
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
@@ -6849,11 +7141,13 @@ const { lastWeek, streak } = __m4;
 const { gameProfile } = __m27;
 const { buildPlan } = __m51;
 const { overall, subjectProgress } = __m16;
-const { dueCards, orderDue } = __m15;
+const { dueCards, orderDue, weakCards } = __m15;
+const { setRevMode } = __m53;
 const { app } = __m6;
-const { renderTimer } = __m52;
+const { renderTimer } = __m54;
 const { banner, bar, heroColors, ring, sortByExam, statTile, taskRow, tile } = __m13;
 // Tableau de bord.
+
 
 
 
@@ -6922,6 +7216,10 @@ function homeView() {
       '<div class="mission-foot"><a href="#planning">' + (todo.length > 5 ? "+ " + (todo.length - 5) + " autres tâches · " : "") + 'Tout le planning</a><span class="mission-links"><a href="#jeux">Lassé ? Change de format</a><a href="#methode">Comment travailler ?</a></span></div>'
       : '<p class="muted" style="margin:8px 0 0">Bravo. Si tu as encore de l\'énergie : <a href="#revision">tes points faibles</a>, puis repos.</p>') + "</section>";
 
+  // Le soir : revoir les fiches fragiles juste avant de dormir (Mazza et al., 2016).
+  const nWeak = hour >= 19 ? weakCards(app.content, st.cartes).length : 0;
+  const soir = nWeak ? '<section class="card soir" id="soir"><div class="soir-ico">' + ic("clock", 20) + '</div><div><div class="eyebrow">Avant de dormir · 10 min</div><p style="margin:4px 0 8px">Revois tes <b>' + nWeak + " fiche" + (nWeak > 1 ? "s" : "") + " fragile" + (nWeak > 1 ? "s" : "") + "</b>, puis dors : le sommeil fixe ce que tu viens de revoir. Demain matin, elles reviennent dans les fiches du jour.</p>" +
+    '<a class="btn btn-sm" href="#revision" data-soir>' + ic("cards", 14) + "Mes points faibles</a></div></section>" : "";
   const g = gameProfile(app.content, st, t0);
   const got = g.badges.filter((b) => b.got).length;
   const quick = '<section class="quick" aria-label="Accès rapides">' +
@@ -6940,7 +7238,7 @@ function homeView() {
     : "";
   const html = banner() +
     '<header class="page-head"><div><div class="eyebrow">' + cap(fmtLong(app.now())) + '</div><h1 class="h-large">' + hello + "</h1></div></header>" + emptyReal +
-    mission + quick + '<section class="hero">' + hero +
+    mission + soir + quick + '<section class="hero">' + hero +
     '<div class="card overall"><div class="h-card">Progression globale</div><div class="overall-top">' + ring(o.p, 132, 14, "var(--accent)", '<div style="font-size:30px;font-weight:700;letter-spacing:-.03em">' + Math.round(o.p * 100) + '%</div><div class="small muted">global</div>') +
     '<div class="legend"><div><i style="background:var(--accent)"></i>' + o.lu + "/" + o.chapters + ' chapitres lus</div><div><i style="background:var(--good)"></i>' + o.mast + "/" + o.cards + ' fiches maîtrisées</div><div><i style="background:var(--warn)"></i>' + o.done + "/" + o.chapters + " chapitres maîtrisés</div></div></div>" +
     '<a class="btn btn-ghost" href="#revision">' + ic("cards", 16) + (due ? "Réviser mes fiches" : "Toutes les fiches sont à jour") + "</a></div></section>" +
@@ -6956,14 +7254,14 @@ function homeView() {
     '<div class="card" style="grid-column:span 2;min-width:0"><div class="section-head" style="margin-bottom:0"><h2 class="h-card">Activité des 7 derniers jours</h2><span class="small muted">Fiches et questions travaillées</span></div>' + weekHtml + "</div>" +
     '<div class="card"><h2 class="h-card">Focus</h2><p class="small muted" style="margin:4px 0 14px">25 minutes sans téléphone, puis 5 minutes de pause.</p><div id="focus-slot"></div></div>' +
     "</section>";
-  return { html, bind: renderTimer };
+  return { html, bind: () => { const a = document.querySelector("[data-soir]"); if (a) a.onclick = () => setRevMode("faibles"); renderTimer(); } };
 }
 
 return { homeView };
 })();
 
 // ---- src/ui/views/methode.js
-const __m54 = (() => {
+const __m56 = (() => {
 const { cap, daysBetween, examDate, fmt, fmtTime, startOfDay, addDays } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -6994,6 +7292,9 @@ const TECHNIQUES = [
   ["Sommeil", "La mémoire se consolide pendant le sommeil. Une nuit blanche fait perdre plus qu'elle ne fait gagner.", "Le planning garde les deux derniers jours avant chaque examen pour réviser, pas pour découvrir."],
   ["Pré-test", "Essayer de répondre aux questions d'un chapitre avant de le lire. On se trompe, mais on retient ensuite mieux les bonnes réponses que si on avait seulement lu plus longtemps.", "Séance guidée, étape 1 : trois questions du quiz avant la lecture."],
   ["Réapprentissage successif", "Se tester jusqu'à une bonne réponse, puis recommencer d'autres jours. Trois séances espacées valent bien plus que trois bonnes réponses le même jour.", "Révision du jour : une fiche ratée revient le lendemain, une fiche sue revient de plus en plus tard."],
+  ["Espacer selon la date d'examen", "L'écart idéal entre deux révisions dépend du temps qui reste : environ un quart à un tiers du délai avant l'épreuve. Avec 12 jours, revoir une notion tous les 3 à 4 jours vaut mieux que tous les jours ou une seule fois.", "Les fiches s'espacent, mais jamais au-delà de ton examen : chaque fiche repasse au plus tard la veille."],
+  ["Revoir le soir, dormir, revoir le matin", "Revoir ce qui est fragile juste avant de dormir, puis le reprendre le lendemain : on oublie beaucoup moins, et le réapprentissage du matin est plus rapide.", "Accueil, le soir : « Avant de dormir · 10 min » (tes points faibles). Le matin : les fiches du jour."],
+  ["Mélanger, mais pas tout", "Alterner des notions proches qu'on confond (deux théories, deux auteurs) aide à les distinguer. Pour une liste de mots ou la première lecture d'un texte, mieux vaut un chapitre à la fois.", "Fiches à revoir et QCM blanc mélangés ; les nouvelles fiches et la séance guidée gardent l'ordre du chapitre."],
   ["Écrire ses inquiétudes avant l'examen", "10 minutes juste avant l'examen pour écrire ce qui te stresse : chez les élèves anxieux, cela a amélioré la note (le stress occupe moins la mémoire).", "Fiche dernière heure et « Le jour J » ci-dessous."]
 ];
 
@@ -7012,7 +7313,10 @@ const SOURCES = [
   ["Méta-analyse des 10 techniques (2021, 242 études) : mêmes conclusions", "https://www.doi.org/10.3389/feduc.2021.581216"],
   ["Richland, Kornell et Kao (2009) : l'effet du pré-test", "https://pubmed.ncbi.nlm.nih.gov/19751074/"],
   ["Dunlosky, Rawson et al. (2022) : le réapprentissage successif", "https://journals.sagepub.com/doi/full/10.1177/09637214221100484"],
-  ["Ramirez et Beilock (2011, Science) : écrire ses inquiétudes avant un examen", "https://pubmed.ncbi.nlm.nih.gov/21233387/"]
+  ["Ramirez et Beilock (2011, Science) : écrire ses inquiétudes avant un examen", "https://pubmed.ncbi.nlm.nih.gov/21233387/"],
+  ["Cepeda et al. (2008) : l'écart idéal entre deux révisions dépend du délai avant l'examen", "https://pubmed.ncbi.nlm.nih.gov/19076480/"],
+  ["Mazza et al. (2016) : le sommeil entre deux séances fait réapprendre plus vite et oublier moins", "https://www.psychologicalscience.org/news/releases/sleep-makes-relearning-faster-and-longer-lasting.html"],
+  ["Brunmair et Richter (2019), méta-analyse : mélanger aide pour les notions proches, pas pour les listes de mots ni les textes", "https://pubmed.ncbi.nlm.nih.gov/31556629/"]
 ];
 
 const MEMO = [
@@ -7089,7 +7393,7 @@ function methodeView() {
     "<li><div><b>10 min par chapitre d'hier · Rappel de mémoire.</b> Onglet « L'essentiel » &gt; Rappel de mémoire : écris tout ce que tu sais, puis coche ce que tu avais.</div></li>" +
     "<li><div><b>Le reste de ta journée · Les tâches du planning</b> (choisis tes heures par jour dans le Planning), en blocs de 25 à 50 min avec pauses. Pour chaque chapitre, lance la séance guidée (ci-contre).</div></li>" +
     "<li><div><b>Dans les transports · audio.</b> Page d'une matière › Écouter : les <b>questions-réponses</b> (tu réponds pendant le silence) valent mieux que le cours lu, qui sert surtout à découvrir.</div></li>" +
-    "<li><div><b>Le soir · 10 min.</b> Coche tes tâches du planning. Pas d'écran juste avant de dormir, et 8 h de sommeil.</div></li>" +
+    "<li><div><b>Le soir · 15 min.</b> Coche tes tâches du planning, puis <b>10 min de points faibles juste avant de dormir</b> (fiches sur papier ou écran en mode nuit), et 8 h de sommeil. Le matin, commence par les fiches du jour.</div></li>" +
     "</ol></div>" +
     '<div class="card" id="seance"><h2 class="h-card" style="margin-bottom:14px">Un chapitre en une séance guidée</h2><ol class="methode-steps">' +
     "<li><div><b>Survol et pré-test (3 min).</b> Les titres seulement, puis trois questions du quiz <i>avant</i> de lire : même faux, ça aide.</div></li>" +
@@ -7126,7 +7430,7 @@ return { methodeView };
 })();
 
 // ---- src/ui/views/defi.js
-const __m55 = (() => {
+const __m57 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
@@ -7285,13 +7589,13 @@ return { setDefiPick, defiView, confetti };
 })();
 
 // ---- src/ui/views/frise.js
-const __m56 = (() => {
+const __m58 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { extractDates, nearbyDates, pickDistinct, yearOf } = __m45;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m10;
-const { confetti } = __m55;
+const { confetti } = __m57;
 // Frise des dates : apprendre les dates des tableaux « Date | Événement » du cours.
 // Trois modes : remettre dans l'ordre, retrouver la date, réviser la frise (dates cachées).
 // Seuls les records sont enregistrés (plan["frise|ordre"], plan["frise|date"]).
@@ -7432,7 +7736,7 @@ return { friseView };
 })();
 
 // ---- src/domain/games.js
-const __m57 = (() => {
+const __m59 = (() => {
 
 // Jeux construits uniquement avec les définitions du cours : « Associer » et « Vrai ou faux ».
 // Une affirmation fausse associe un terme à la définition d'un AUTRE terme de la même matière :
@@ -7523,270 +7827,6 @@ function suggest({ errors = 0, due = 0, nextExam = null, hasDates = false, hasDe
 return { definitionsOf, pickPairs, makeTrueFalse, suggest };
 })();
 
-// ---- src/domain/ics.js
-const __m58 = (() => {
-const { dayKey } = __m3;
-// Export du planning vers un agenda (fichier .ics, RFC 5545). Fonctions pures.
-// Une séance de révision par jour (heure choisie, durée = somme des tâches) et un
-// événement par examen. Les séances sont en heure « flottante » : elles s'affichent
-// à l'heure choisie dans le fuseau de l'appareil qui importe le fichier.
-
-
-
-const pad = (n) => String(n).padStart(2, "0");
-
-/** Échappe un texte pour une propriété iCalendar. */
-function icsEscape(s) {
-  return String(s == null ? "" : s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
-}
-
-/** Replie une ligne à 75 octets (UTF-8), sans couper un caractère. */
-function icsFold(line) {
-  const enc = new TextEncoder();
-  if (enc.encode(line).length <= 75) return line;
-  const out = [];
-  let cur = "", size = 0, limit = 75;
-  for (const ch of line) {
-    const b = enc.encode(ch).length;
-    if (size + b > limit) { out.push(cur); cur = ""; size = 0; limit = 74; }
-    cur += ch; size += b;
-  }
-  out.push(cur);
-  return out.join("\r\n ");
-}
-
-const utcStamp = (d) => d.getUTCFullYear() + pad(d.getUTCMonth() + 1) + pad(d.getUTCDate()) + "T" + pad(d.getUTCHours()) + pad(d.getUTCMinutes()) + pad(d.getUTCSeconds()) + "Z";
-const floating = (k, h, m) => k.replace(/-/g, "") + "T" + pad(h) + pad(m) + "00";
-
-/**
- * @param {Array<{k:string,d:Date,tasks:object[],min:number}>} plan  résultat de buildPlan
- * @param {{hour?:number, now?:Date, url?:string}} opts
- * @returns {string} contenu du fichier .ics
- */
-function buildIcs(plan, opts = {}) {
-  const hour = Number.isInteger(opts.hour) && opts.hour >= 0 && opts.hour <= 23 ? opts.hour : 9;
-  const now = opts.now || new Date();
-  const url = opts.url || "";
-  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//IHECS STUDY OS//Planning//FR", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Révisions IHECS"];
-  const alarm = (desc, before) => ["BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + icsEscape(desc), "TRIGGER:-" + before, "END:VALARM"];
-  for (const day of plan || []) {
-    const work = (day.tasks || []).filter((t) => !t.exam);
-    for (const t of (day.tasks || []).filter((x) => x.exam)) {
-      const ex = t.m && t.m.examen && t.m.examen.date ? new Date(t.m.examen.date) : null;
-      if (!ex || Number.isNaN(ex.getTime())) continue;
-      const end = new Date(ex.getTime() + 60 * 60000);
-      const cons = (t.m.examen.consignes || [])[0] || "";
-      L.push("BEGIN:VEVENT", "UID:exam-" + t.m.id + "-" + day.k + "@ihecs-study-os", "DTSTAMP:" + utcStamp(now),
-        "DTSTART:" + utcStamp(ex), "DTEND:" + utcStamp(end), "SUMMARY:" + icsEscape(t.titre),
-        "DESCRIPTION:" + icsEscape(cons + (cons ? "\n" : "") + "Heure de fin : voir l'horaire d'examens."));
-      L.push(...alarm("Examen demain : " + t.m.nom, "PT15H"), "END:VEVENT");
-    }
-    if (!work.length) continue;
-    const min = Math.max(30, Math.round(day.min || work.reduce((a, t) => a + (t.min || 0), 0)) || 30);
-    const endMin = hour * 60 + min;
-    const endDay = endMin >= 24 * 60 ? null : endMin;
-    const lines = work.map((t) => "• " + t.titre + (t.min ? " (" + t.min + " min)" : "") + (t.sub ? " — " + t.sub : ""));
-    const h = Math.floor(min / 60), mm = min % 60;
-    const dur = (h ? h + " h" + (mm ? " " + pad(mm) : "") : mm + " min");
-    L.push("BEGIN:VEVENT", "UID:revision-" + day.k + "@ihecs-study-os", "DTSTAMP:" + utcStamp(now),
-      "DTSTART:" + floating(day.k, hour, 0),
-      endDay === null ? "DURATION:PT" + min + "M" : "DTEND:" + floating(day.k, Math.floor(endDay / 60), endDay % 60),
-      "SUMMARY:" + icsEscape("Révisions (≈ " + dur + ", " + work.length + " tâche" + (work.length > 1 ? "s" : "") + ")"),
-      "DESCRIPTION:" + icsEscape(lines.join("\n") + (url ? "\n\nOuvrir le site : " + url : "") + "\nFais des pauses : 25 min de travail, 5 min de pause."));
-    if (url) L.push("URL:" + url);
-    L.push(...alarm("Révisions dans 10 minutes", "PT10M"), "END:VEVENT");
-  }
-  L.push("END:VCALENDAR");
-  return L.map(icsFold).join("\r\n") + "\r\n";
-}
-
-const icsFileName = (today) => "revisions-ihecs-" + dayKey(today) + ".ics";
-
-return { icsEscape, icsFold, buildIcs, icsFileName };
-})();
-
-// ---- src/ui/views/study.js
-const __m59 = (() => {
-const { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } = __m3;
-const { esc } = __m0;
-const { ic } = __m7;
-const { buildIcs, icsFileName } = __m58;
-const { buildPlan, HOURS_CHOICES, hoursOf } = __m51;
-const { subjectProgress } = __m16;
-const { allCards, dueCards, orderDue, weakCards } = __m15;
-const { app } = __m6;
-const { mountFlashcards } = __m29;
-const { mountQuiz } = __m32;
-const { errorItems } = __m31;
-const { analyseChapter, recitChapter } = __m50;
-const { $, $$, shuffle, toast } = __m10;
-const { banner, bar, dot, ring, taskRow } = __m13;
-// Révision du jour, examens, planning.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-let revFilter = "";
-let revMode = "jour"; // "jour" : fiches dues · "faibles" : fiches vues mais encore fragiles · "erreurs" : carnet d'erreurs
-const setRevMode = (m) => { revMode = m; };
-
-function revisionView() {
-  const t0 = app.today(), cartes = app.state.cartes;
-  const count = (f) => revMode === "erreurs" ? errorItems(app.content, app.state.plan, f).length : (revMode === "faibles" ? weakCards(app.content, cartes, f) : dueCards(app.content, cartes, t0, f)).length;
-  const btn = (id, label) => '<button type="button" aria-pressed="' + (revFilter === id) + '" class="' + (revFilter === id ? "on" : "") + '" data-filter="' + id + '">' + label + "</button>";
-  const mbtn = (id, label) => '<button type="button" aria-pressed="' + (revMode === id) + '" class="' + (revMode === id ? "on" : "") + '" data-mode="' + id + '">' + label + "</button>";
-  const modes = '<div class="seg" role="group" aria-label="Type de révision" style="margin-bottom:12px">' + mbtn("jour", "À réviser aujourd'hui · " + dueCards(app.content, cartes, t0).length) + mbtn("faibles", "Points faibles · " + weakCards(app.content, cartes).length) + mbtn("erreurs", "Mes erreurs · " + errorItems(app.content, app.state.plan).length) + "</div>";
-  const chips = '<div class="seg" role="group" aria-label="Filtrer par matière" style="margin-bottom:22px">' + btn("", "Toutes · " + count("")) +
-    app.M.filter((m) => (m.chapitres || []).length).map((m) => btn(m.id, esc(m.nom.split(" ")[0]) + " · " + count(m.id))).join("") + "</div>";
-  const lead = revMode === "erreurs"
-    ? "Ton carnet d'erreurs : chaque question ratée dans un quiz, un examen blanc ou le Défi éclair arrive ici, les plus ratées d'abord. Réponds juste et elle sort du carnet. C'est là que tu gagnes le plus de points."
-    : revMode === "faibles"
-    ? "Les fiches que tu as notées « À revoir » ou « Difficile » et pas encore consolidées, les plus fragiles d'abord. Tu peux les revoir maintenant, même si elles ne sont pas encore dues."
-    : (() => { const o = orderDue(dueCards(app.content, cartes, t0, revFilter), cartes, app.state.lu, t0); return "Les fiches reviennent au bon moment : plus tu les connais, plus elles s'espacent (1, 2, 4, 8, 16 puis 32 jours). Ordre de travail : <b>" + o.revoir + " à revoir</b> d'abord, puis <b>" + o.nouvelles + " nouvelles</b> (celles des chapitres déjà lus, puis celles de l'examen le plus proche). Pas besoin de tout faire en un jour : arrête-toi quand tu sens que tu ne retiens plus."; })();
-  const html = '<header class="page-head"><div><div class="eyebrow">Répétition espacée</div><h1 class="h-large">Révision du jour</h1><p class="lead">' + lead + "</p></div></header>" +
-    modes + chips + '<div id="fc-slot"></div>';
-  const bind = () => {
-    $$("[data-filter]").forEach((b) => (b.onclick = () => { revFilter = b.dataset.filter; app.render(); }));
-    $$("[data-mode]").forEach((b) => (b.onclick = () => { revMode = b.dataset.mode; app.render(); }));
-    if (revMode === "erreurs") {
-      const errs = errorItems(app.content, app.state.plan, revFilter).map((e) => Object.assign({ _m: e.m.nom + " · " + e.c.titre }, e.q));
-      if (!errs.length) $("#fc-slot").innerHTML = '<div class="card empty"><div class="icon-tile" style="background:var(--good-soft);color:var(--good)">' + ic("check") + '</div><p>Aucune erreur dans ton carnet' + (revFilter ? " pour cette matière" : "") + '. Fais un quiz ou un <a href="#defi">Défi éclair</a> : les questions ratées apparaîtront ici.</p></div>';
-      else mountQuiz($("#fc-slot"), errs, null, { report: true });
-    } else if (revMode === "faibles") mountFlashcards($("#fc-slot"), weakCards(app.content, app.state.cartes, revFilter), { emptyText: "Aucun point faible pour l'instant : les fiches notées « À revoir » ou « Difficile » apparaîtront ici." });
-    else mountFlashcards($("#fc-slot"), orderDue(dueCards(app.content, app.state.cartes, app.today(), revFilter), app.state.cartes, app.state.lu, app.today(), shuffle).list, { allCards: allCards(app.content, revFilter), emptyText: "Aucune fiche à réviser aujourd'hui. Les prochaines reviendront automatiquement." });
-  };
-  return { html, bind };
-}
-
-function examsView() {
-  const t0 = app.today();
-  const list = app.M.filter(examDate).sort((a, b) => examDate(a) - examDate(b));
-  const html = '<header class="page-head"><div><div class="eyebrow">' + esc(app.content.session ? app.content.session.nom : "") + '</div><h1 class="h-large">Examens</h1><p class="lead">Dates, formats et consignes de chaque examen. Pour chaque matière : un examen blanc au format réel et une fiche dernière heure.</p></div></header>' + banner() +
-    (list.length ? "" : '<div class="card empty"><p>Aucune date d\'examen enregistrée pour l\'instant.</p></div>') +
-    '<div class="timeline">' + list.map((m) => {
-      const ex = examDate(m), n = daysBetween(t0, ex), p = subjectProgress(app.state, m), e = m.examen;
-      const chip = n < 0 ? '<span class="pill pill-neutral">Passé</span>' : n === 0 ? '<span class="pill pill-bad">Aujourd\'hui</span>' : '<span class="pill ' + (n <= 7 ? "pill-bad" : n <= 21 ? "pill-warn" : "pill-neutral") + '">Dans ' + n + " jour" + (n > 1 ? "s" : "") + "</span>";
-      return '<div class="card exam-row' + (n < 0 ? " past" : "") + '"><div class="datebox"><div class="m">' + fmt(ex, { month: "short" }) + '</div><div class="d">' + ex.getDate() + '</div><div class="w">' + fmt(ex, { weekday: "short" }) + " " + fmtTime(ex) + "</div></div>" +
-        '<div style="min-width:0"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">' + dot(m) + '<a class="h-card" style="color:var(--fg)" href="#m-' + m.id + '">' + esc(m.nom) + "</a></div>" +
-        '<div class="meta-row"><span>' + ic("exam") + esc(e.type || "") + "</span><span>" + ic("clock") + esc(e.duree || "") + "</span><span>" + ic("pin") + esc(e.lieu || "") + "</span></div>" +
-        '<div class="small muted" style="margin-top:6px">Pondération : ' + esc(e.poids || "à préciser") + "</div>" +
-        trainLinks(m) +
-        ((e.consignes || []).length ? "<details><summary>Consignes (" + e.consignes.length + ")</summary><ul>" + e.consignes.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></details>" : "") + "</div>" +
-        '<div class="er-right">' + chip + '<div style="width:140px;max-width:100%">' + bar(p, m.couleur) + '</div><span class="small muted tnum">Préparé à ' + Math.round(p * 100) + " %</span></div></div>";
-    }).join("") + "</div>" + undatedExams();
-  return { html };
-}
-
-// Entraînement au format de l'examen : examen blanc, dictée (Expression écrite), fiche dernière heure.
-function trainLinks(m) {
-  const hasQ = (m.chapitres || []).some((c) => (c.quiz || []).length || (c.questionsExamen || []).length);
-  return '<div class="train-links">' + (hasQ ? '<a class="btn btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 14) + "Examen blanc</a>" : "") +
-    (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-sm" href="#dictee">' + ic("pen", 14) + "Dictée</a>" : "") +
-    (recitChapter(m) ? '<a class="btn btn-sm" href="#recit-' + m.id + '">' + ic("pen", 14) + "Récit de BD</a>" : "") +
-    (analyseChapter(m) ? '<a class="btn btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 14) + "Analyse d'image</a>" : "") +
-    '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 14) + "Dernière heure</a></div>";
-}
-
-// Matières dont l'examen est décrit mais pas encore daté : affichées à part,
-// pour que leur format, leurs crédits et leurs consignes restent visibles.
-function undatedExams() {
-  const has = (e) => e && (e.type || e.duree || e.poids || e.lieu || (e.consignes || []).length);
-  const list = app.M.filter((m) => !examDate(m) && has(m.examen));
-  if (!list.length) return "";
-  return '<h2 class="h-sec" style="margin:32px 0 12px">Date à confirmer</h2><div class="timeline">' + list.map((m) => {
-    const e = m.examen, p = subjectProgress(app.state, m);
-    const meta = [e.type ? "<span>" + ic("exam") + esc(e.type) + "</span>" : "", e.duree ? "<span>" + ic("clock") + esc(e.duree) + "</span>" : "", e.lieu ? "<span>" + ic("pin") + esc(e.lieu) + "</span>" : "", m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : ""].join("");
-    return '<div class="card exam-row"><div class="datebox"><div class="m">date</div><div class="d">?</div><div class="w">' + esc(m.quadrimestre || "") + "</div></div>" +
-      '<div style="min-width:0"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">' + dot(m) + '<a class="h-card" style="color:var(--fg)" href="#m-' + m.id + '">' + esc(m.nom) + "</a></div>" +
-      (meta ? '<div class="meta-row">' + meta + "</div>" : "") +
-      (e.poids ? '<div class="small muted" style="margin-top:6px">Pondération : ' + esc(e.poids) + "</div>" : "") +
-      trainLinks(m) +
-      ((e.consignes || []).length ? "<details><summary>Consignes (" + e.consignes.length + ")</summary><ul>" + e.consignes.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></details>" : "") + "</div>" +
-      '<div class="er-right"><span class="pill pill-neutral">Date à confirmer</span><div style="width:140px;max-width:100%">' + bar(p, m.couleur) + '</div><span class="small muted tnum">Préparé à ' + Math.round(p * 100) + " %</span></div></div>";
-  }).join("") + "</div>";
-}
-
-const fmtDur = (n) => (n >= 60 ? Math.floor(n / 60) + " h" + (n % 60 ? " " + String(n % 60).padStart(2, "0") : "") : n + " min");
-
-/** Bilan du planning : chapitres lus en entier ou en lecture de l'essentiel. */
-const planStats = (plan) => {
-  const st = plan.flatMap((d) => d.tasks).filter((t) => /\|etude\|/.test(t.key));
-  return { full: st.filter((t) => !t.quick).length, quick: st.filter((t) => t.quick).length };
-};
-
-function planningView() {
-  const t0 = app.today();
-  const plan = buildPlan(app.content, app.state, t0);
-  const tk = dayKey(t0), tomorrow = dayKey(addDays(t0, 1));
-  const total = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam).length, 0);
-  const done = plan.reduce((a, d) => a + d.tasks.filter((t) => !t.exam && app.state.plan[t.key]).length, 0);
-  const h = hoursOf(app.state), ps = planStats(plan), heavy = plan.filter((d) => d.min > h * 60 + 30).length;
-  // Ce que changerait une heure de plus par jour.
-  const more = HOURS_CHOICES.includes(h + 1) && ps.quick ? planStats(buildPlan(app.content, Object.assign({}, app.state, { plan: Object.assign({}, app.state.plan, { heures: h + 1 }) }), t0)) : null;
-  const budget = '<div class="card plan-budget"><div class="recall-head"><div><h2 class="h-card">Mon temps de travail par jour</h2><p class="small muted" style="margin:4px 0 0">Tout compris : cours, quiz, rappels, entraînements et fiches. La veille d\'un examen et le jour même, le planning t\'en demande moins.</p></div></div>' +
-    '<div class="seg" role="group" aria-label="Heures de travail par jour" style="margin-top:12px">' + HOURS_CHOICES.map((x) => '<button type="button" class="seg-btn' + (x === h ? " on" : "") + '" data-hours="' + x + '" aria-pressed="' + (x === h) + '">' + x + " h</button>").join("") + "</div>" +
-    (ps.full + ps.quick ? '<p class="plan-verdict' + (ps.quick ? " warn" : "") + '" id="plan-verdict">' + (ps.quick
-      ? "Avec " + h + " h par jour, il n\'y a pas le temps de tout lire en détail : <b>" + ps.full + " chapitre" + (ps.full > 1 ? "s" : "") + " en entier</b> et <b>" + ps.quick + " en lecture de l\'essentiel</b> (points clés, définitions, astuces et quiz : deux fois plus court)." + (more ? " Avec " + (h + 1) + " h : " + more.full + " chapitres en entier." : "")
-      : "Avec " + h + " h par jour, tous les chapitres (" + ps.full + ") sont lus en entier, avec du temps pour réviser.") +
-      (heavy ? " <b>" + heavy + " journée" + (heavy > 1 ? "s dépassent" : " dépasse") + " quand même " + h + " h</b> : rattrape dès que tu peux, ou choisis plus d\'heures." : "") + "</p>" : "") + "</div>";
-  const html = '<header class="page-head"><div><div class="eyebrow">Généré automatiquement</div><h1 class="h-large">Planning de révision</h1><p class="lead">Les matières passent dans l\'ordre des examens, deux à la fois au plus, pour finir chaque première lecture 3 jours avant l\'examen. Le lendemain d\'un chapitre : rappel de mémoire. Chaque jour : fiches, et les entraînements au format de l\'examen (dictée, analyse d\'image, récit, questions du syllabus, dates). J-2 : toutes les fiches ; J-1 : examen blanc ; jour J : fiche dernière heure. Le planning se recalcule avec ta progression. <a href="#methode">Pourquoi cette méthode ?</a></p></div>' +
-    '<div class="card" style="padding:16px 20px;display:flex;align-items:center;gap:14px">' + ring(total ? done / total : 0, 52, 6, "var(--good)", '<span class="small" style="font-weight:600">' + (total ? Math.round((done / total) * 100) : 0) + "%</span>") + '<div><b class="tnum">' + done + " / " + total + '</b><div class="small muted">tâches faites</div></div></div></header>' +
-    (plan.length ? budget : "") +
-    (plan.length ? '<div class="card ics-card" id="ics-card"><div class="recall-head"><div><h2 class="h-card">Ajouter le planning à mon agenda</h2><p class="small muted" style="margin:4px 0 0">Un fichier .ics avec une séance de révision par jour (et la liste des tâches) et tes examens, avec rappels. Ouvre-le sur ton téléphone ou importe-le dans Google Agenda, Outlook ou Calendrier. Si ton planning change, télécharge-le à nouveau.</p></div></div>' +
-      '<div class="ics-row"><label class="small" for="ics-hour">Heure de début des révisions</label><select class="input" id="ics-hour" style="width:auto">' + [8, 9, 10, 13, 14, 15, 17, 19].map((h) => '<option value="' + h + '"' + (h === 9 ? " selected" : "") + ">" + h + " h</option>").join("") + '</select><button class="btn" id="ics-dl" type="button">' + ic("calendar", 16) + "Télécharger (.ics)</button></div></div>" : "") +
-    '<div class="card">' + (plan.length ? plan.map((d) => {
-      const isT = d.k === tk;
-      return '<div class="plan-day' + (isT ? " is-today" : "") + '"><div class="pd-date">' + (isT ? "Aujourd'hui" : d.k === tomorrow ? "Demain" : cap(fmt(d.d, { weekday: "long" }))) + "<small>" + fmt(d.d, { day: "numeric", month: "long" }) + "</small>" + (d.min ? '<small class="tnum">≈ ' + fmtDur(d.min) + "</small>" : "") + (d.min > h * 60 + 30 ? '<small class="pill pill-warn">Journée chargée</small>' : "") +
-        (d.tasks.some((t) => t.exam) ? "" : '<button type="button" class="btn btn-plain btn-sm pd-off" data-off="' + d.k + '" aria-pressed="' + !!d.off + '">' + (d.off ? "Je travaille ce jour-là" : "Jour off") + "</button>") + '</div><div class="task-list" style="min-width:0">' +
-        (d.off ? '<div class="pd-offnote small muted">Jour off : le travail de ce jour est réparti sur les autres jours.' + (d.tasks.some((t) => !t.exam) ? " Seule la préparation de l\'examen du lendemain reste ici." : "") + "</div>" : "") +
-        d.tasks.map((t) => t.exam ? '<div class="exam-flag">' + ic("exam", 18) + esc(t.titre) + '<span style="font-weight:400;margin-left:auto">' + esc(t.sub) + "</span></div>" : taskRow(t)).join("") + "</div></div>";
-    }).join("") : '<div class="empty"><p>Aucun examen à venir.</p></div>') + "</div>";
-  const bind = () => {
-    $$("[data-off]").forEach((x) => (x.onclick = () => {
-      const k = "off|" + x.dataset.off, on = !app.state.plan[k];
-      if (on) app.state.plan[k] = true; else Reflect.deleteProperty(app.state.plan, k);
-      app.save();
-      app.render();
-      toast(on ? "Jour off : le planning est réparti sur les autres jours" : "Ce jour revient dans le planning");
-    }));
-    $$("[data-hours]").forEach((x) => (x.onclick = () => {
-      app.state.plan.heures = +x.dataset.hours;
-      app.save();
-      app.render();
-      toast("Planning recalculé pour " + x.dataset.hours + " h par jour");
-    }));
-    const b = $("#ics-dl");
-    if (!b) return;
-    b.onclick = () => {
-      try {
-        const url = /^https?:/.test(location.protocol) ? location.origin + location.pathname : "";
-        const txt = buildIcs(plan, { hour: parseInt($("#ics-hour").value, 10), now: new Date(), url });
-        const a = document.createElement("a");
-        a.href = URL.createObjectURL(new Blob([txt], { type: "text/calendar;charset=utf-8" }));
-        a.download = icsFileName(t0);
-        document.body.appendChild(a); a.click(); a.remove();
-        toast("Fichier d'agenda téléchargé : ouvre-le pour l'ajouter");
-      } catch (e) { toast("Téléchargement impossible ici."); }
-    };
-  };
-  return { html, bind };
-}
-
-return { setRevMode, revisionView, examsView, planningView };
-})();
-
 // ---- src/ui/views/jeux.js
 const __m60 = (() => {
 const { esc, safeColor } = __m0;
@@ -7794,14 +7834,14 @@ const { ic } = __m7;
 const { inline } = __m8;
 const { examDate, startOfDay } = __m3;
 const { errorItems } = __m31;
-const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m57;
+const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m59;
 const { dueCards } = __m15;
 const { extractDates } = __m45;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m10;
 const { sortByExam } = __m13;
-const { confetti, setDefiPick } = __m55;
-const { setRevMode } = __m59;
+const { confetti, setDefiPick } = __m57;
+const { setRevMode } = __m53;
 // Salle de jeux : tous les jeux de révision au même endroit, plus « Associer » et « Vrai ou faux »
 // (construits avec les définitions du cours) et « Surprends-moi ».
 // Records : plan["assoc|<matière>"] (secondes, plus bas = mieux), plan["vf|<matière>"] (bonnes réponses).
@@ -8591,15 +8631,15 @@ const { dicteeView, epreuveView, flashView } = __m46;
 const { audioView } = __m47;
 const { oralView } = __m48;
 const { analyseView, recitView } = __m50;
-const { homeView } = __m53;
-const { methodeView } = __m54;
-const { defiView } = __m55;
-const { friseView } = __m56;
+const { homeView } = __m55;
+const { methodeView } = __m56;
+const { defiView } = __m57;
+const { friseView } = __m58;
 const { jeuxView } = __m60;
 const { downloadsView } = __m38;
 const { settingsView } = __m61;
 const { importView } = __m62;
-const { examsView, planningView, revisionView } = __m59;
+const { examsView, planningView, revisionView } = __m53;
 const { subjectsView, subjectView } = __m64;
 // Point d'entrée : charge l'espace de travail, l'état, puis gère la navigation.
 

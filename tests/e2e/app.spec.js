@@ -152,7 +152,7 @@ test("séance guidée : étapes, chronomètre, fin = chapitre lu et date enregis
 test("méthode : les 5 règles, la séance guidée et les sources", async ({ page }) => {
   await page.goto(APP + "#methode");
   await expect(page.locator(".regle")).toHaveCount(5);
-  await expect(page.locator("#sources a")).toHaveCount(5);
+  await expect(page.locator("#sources a")).toHaveCount(8);
   await expect(page.locator("#seance")).toContainText("pré-test");
   await expect(page.locator("#seance a.btn")).toHaveAttribute("href", /^#guide-/);
 });
@@ -454,4 +454,15 @@ test("vrai ou faux : répondre au clavier, correction et bilan", async ({ page }
     await page.locator("#vf-next").click();
   }
   await expect(page.locator(".defi-end")).toContainText("/ " + total);
+});
+
+test("accueil le soir : « Avant de dormir » ouvre les points faibles", async ({ page }) => {
+  await page.addInitScript(() => { const D = Date; const fixed = new D(2026, 11, 23, 21, 30).getTime(); globalThis.Date = class extends D { constructor(...a) { super(...(a.length ? a : [fixed])); } static now() { return fixed; } }; });
+  await page.goto(APP + "#c-socio-c1-fiches");
+  await page.locator("#fc").click();
+  await page.locator('#rate [data-r="2"]').click();
+  await page.goto(APP + "#accueil");
+  await expect(page.locator("#soir")).toContainText("Avant de dormir");
+  await page.locator("[data-soir]").click();
+  await expect(page.locator('[data-mode="faibles"]')).toHaveAttribute("aria-pressed", "true");
 });

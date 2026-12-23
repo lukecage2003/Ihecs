@@ -7,7 +7,8 @@ import { lastWeek, streak } from "../../domain/activity.js";
 import { gameProfile } from "../../domain/gamify.js";
 import { buildPlan } from "../../domain/planner.js";
 import { overall, subjectProgress } from "../../domain/progress.js";
-import { dueCards, orderDue } from "../../domain/srs.js";
+import { dueCards, orderDue, weakCards } from "../../domain/srs.js";
+import { setRevMode } from "./study.js";
 import { app } from "../app.js";
 import { renderTimer } from "../components/timer.js";
 import { banner, bar, heroColors, ring, sortByExam, statTile, taskRow, tile } from "../widgets.js";
@@ -67,6 +68,10 @@ export function homeView() {
       '<div class="mission-foot"><a href="#planning">' + (todo.length > 5 ? "+ " + (todo.length - 5) + " autres tâches · " : "") + 'Tout le planning</a><span class="mission-links"><a href="#jeux">Lassé ? Change de format</a><a href="#methode">Comment travailler ?</a></span></div>'
       : '<p class="muted" style="margin:8px 0 0">Bravo. Si tu as encore de l\'énergie : <a href="#revision">tes points faibles</a>, puis repos.</p>') + "</section>";
 
+  // Le soir : revoir les fiches fragiles juste avant de dormir (Mazza et al., 2016).
+  const nWeak = hour >= 19 ? weakCards(app.content, st.cartes).length : 0;
+  const soir = nWeak ? '<section class="card soir" id="soir"><div class="soir-ico">' + ic("clock", 20) + '</div><div><div class="eyebrow">Avant de dormir · 10 min</div><p style="margin:4px 0 8px">Revois tes <b>' + nWeak + " fiche" + (nWeak > 1 ? "s" : "") + " fragile" + (nWeak > 1 ? "s" : "") + "</b>, puis dors : le sommeil fixe ce que tu viens de revoir. Demain matin, elles reviennent dans les fiches du jour.</p>" +
+    '<a class="btn btn-sm" href="#revision" data-soir>' + ic("cards", 14) + "Mes points faibles</a></div></section>" : "";
   const g = gameProfile(app.content, st, t0);
   const got = g.badges.filter((b) => b.got).length;
   const quick = '<section class="quick" aria-label="Accès rapides">' +
@@ -85,7 +90,7 @@ export function homeView() {
     : "";
   const html = banner() +
     '<header class="page-head"><div><div class="eyebrow">' + cap(fmtLong(app.now())) + '</div><h1 class="h-large">' + hello + "</h1></div></header>" + emptyReal +
-    mission + quick + '<section class="hero">' + hero +
+    mission + soir + quick + '<section class="hero">' + hero +
     '<div class="card overall"><div class="h-card">Progression globale</div><div class="overall-top">' + ring(o.p, 132, 14, "var(--accent)", '<div style="font-size:30px;font-weight:700;letter-spacing:-.03em">' + Math.round(o.p * 100) + '%</div><div class="small muted">global</div>') +
     '<div class="legend"><div><i style="background:var(--accent)"></i>' + o.lu + "/" + o.chapters + ' chapitres lus</div><div><i style="background:var(--good)"></i>' + o.mast + "/" + o.cards + ' fiches maîtrisées</div><div><i style="background:var(--warn)"></i>' + o.done + "/" + o.chapters + " chapitres maîtrisés</div></div></div>" +
     '<a class="btn btn-ghost" href="#revision">' + ic("cards", 16) + (due ? "Réviser mes fiches" : "Toutes les fiches sont à jour") + "</a></div></section>" +
@@ -101,5 +106,5 @@ export function homeView() {
     '<div class="card" style="grid-column:span 2;min-width:0"><div class="section-head" style="margin-bottom:0"><h2 class="h-card">Activité des 7 derniers jours</h2><span class="small muted">Fiches et questions travaillées</span></div>' + weekHtml + "</div>" +
     '<div class="card"><h2 class="h-card">Focus</h2><p class="small muted" style="margin:4px 0 14px">25 minutes sans téléphone, puis 5 minutes de pause.</p><div id="focus-slot"></div></div>' +
     "</section>";
-  return { html, bind: renderTimer };
+  return { html, bind: () => { const a = document.querySelector("[data-soir]"); if (a) a.onclick = () => setRevMode("faibles"); renderTimer(); } };
 }

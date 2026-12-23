@@ -1004,3 +1004,7 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 .ready-item.ok .ready-row span { color: var(--good); }
 .ready-item.ok .bar > i { background: var(--good); }
 .ready-next { margin-top: 14px; max-width: 100%; white-space: normal; text-align: left; height: auto; min-height: 44px; }
+
+/* Le soir, avant de dormir */
+.soir { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; border: 1px solid var(--line); }
+.soir-ico { flex-shrink: 0; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: #5e5ce6; color: #fff; }

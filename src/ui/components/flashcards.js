@@ -1,5 +1,6 @@
 // Session de fiches recto verso avec notation Leitner.
 
+import { examDate } from "../../core/dates.js";
 import { esc } from "../../core/html.js";
 import { ic } from "../../core/icons.js";
 import { inline } from "../../core/markdown.js";
@@ -12,7 +13,7 @@ export function mountFlashcards(slot, cards, opts = {}) {
   let queue = cards.slice();
   let i = 0, flipped = false, seen = 0;
   const counts = { 1: 0, 2: 0, 3: 0, 4: 0 };
-  const label = (k, r) => { const d = nextDelay(cardState(app.state.cartes, k), r); return d === 1 ? "1 jour" : d + " jours"; };
+  const label = (x, r) => { const d = nextDelay(cardState(app.state.cartes, x.k), r, app.today(), examDate(x.m)); return d === 1 ? "1 jour" : d + " jours"; };
 
   function render() {
     if (!queue.length) {
@@ -33,7 +34,7 @@ export function mountFlashcards(slot, cards, opts = {}) {
       '<div class="qbar" aria-hidden="true">' + queue.map((_, j) => "<i" + (j < i ? ' class="ok"' : j === i ? ' class="cur"' : "") + "></i>").join("") + "</div>" +
       '<div class="fc" id="fc" tabindex="0" role="button" aria-label="Retourner la fiche" aria-pressed="false"><div class="fc-inner"><div class="fc-face"><span class="fc-tag">Question</span><div class="fc-q">' + inline(x.f.q) + '</div><div class="fc-hint">Clique ou appuie sur Espace pour voir la réponse</div></div>' +
       '<div class="fc-face fc-back" aria-live="polite"><span class="fc-tag">Réponse</span><div class="fc-a">' + inline(x.f.r) + "</div></div></div></div>" +
-      '<div class="rate" id="rate" hidden><button class="r1" type="button" data-r="1">À revoir<small>aujourd\'hui</small></button><button class="r2" type="button" data-r="2">Difficile<small>demain</small></button><button class="r3" type="button" data-r="3">Bien<small>' + label(x.k, 3) + '</small></button><button class="r4" type="button" data-r="4">Facile<small>' + label(x.k, 4) + "</small></button></div>" +
+      '<div class="rate" id="rate" hidden><button class="r1" type="button" data-r="1">À revoir<small>aujourd\'hui</small></button><button class="r2" type="button" data-r="2">Difficile<small>demain</small></button><button class="r3" type="button" data-r="3">Bien<small>' + label(x, 3) + '</small></button><button class="r4" type="button" data-r="4">Facile<small>' + label(x, 4) + "</small></button></div>" +
       '<div class="kbd-hint"><kbd>Espace</kbd> retourner · <kbd>1</kbd>–<kbd>4</kbd> noter</div></div>';
     $("#fc", slot).onclick = flip;
     $$("#rate button", slot).forEach((b) => (b.onclick = () => rate(+b.dataset.r)));
@@ -49,7 +50,7 @@ export function mountFlashcards(slot, cards, opts = {}) {
     if (!flipped) return;
     const x = queue[i];
     const before = cardState(app.state.cartes, x.k);
-    const after = rateCard(before, r, app.today());
+    const after = rateCard(before, r, app.today(), examDate(x.m));
     app.state.cartes[x.k] = after;
     if (app.recordReview) app.recordReview({ cardId: x.k, rating: r, before, after });
     app.log(1);

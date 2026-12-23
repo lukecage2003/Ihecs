@@ -21,3 +21,25 @@ test("quizReport : score par chapitre (pire d'abord), ratées et sans réponse",
   assert.deepEqual(r.byChapter, [{ titre: "Ch2", ok: 1, total: 3 }, { titre: "Ch1", ok: 2, total: 2 }]);
   assert.deepEqual(r.missed, [qs[1], qs[4]]);
 });
+
+// Espacement calé sur la date d'examen (Cepeda et al., 2008).
+import { examCap, isDue as isDueX, nextDelay as nextDelayX, rate as rateX } from "../../src/domain/srs.js";
+test("fiches : une fiche sue revient avant l'examen, à un quart du temps restant", () => {
+  const today = new Date(2026, 11, 23), exam = new Date(2027, 0, 4, 9);
+  assert.equal(examCap(16, today, exam), 3, "12 jours restants : 3 jours d'écart au plus");
+  assert.equal(examCap(2, today, exam), 2);
+  assert.equal(examCap(8, new Date(2027, 0, 1), exam), 1, "3 jours restants : revoir demain");
+  assert.equal(examCap(8, new Date(2027, 0, 3), exam), 8, "veille de l'examen : plus de plafond");
+  assert.equal(examCap(8, today, null), 8, "sans date d'examen : espacement normal");
+  const s = rateX({ box: 4, due: "2026-12-23" }, 3, today, exam);
+  assert.equal(s.box, 5);
+  assert.equal(s.due, "2026-12-26");
+  assert.equal(nextDelayX({ box: 4 }, 4, today, exam), 3);
+  assert.equal(nextDelayX({ box: 4 }, 4), 32, "sans date : affichage inchangé");
+});
+test("fiches : une fiche programmée après l'examen revient la veille", () => {
+  const exam = new Date(2027, 0, 4, 9), c = { k: { box: 6, due: "2027-01-20" } };
+  assert.equal(isDueX(c, "k", new Date(2027, 0, 1), exam), false);
+  assert.equal(isDueX(c, "k", new Date(2027, 0, 3), exam), true);
+  assert.equal(isDueX(c, "k", new Date(2027, 0, 3)), false);
+});

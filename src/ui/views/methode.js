@@ -20,6 +20,9 @@ const TECHNIQUES = [
   ["Sommeil", "La mémoire se consolide pendant le sommeil. Une nuit blanche fait perdre plus qu'elle ne fait gagner.", "Le planning garde les deux derniers jours avant chaque examen pour réviser, pas pour découvrir."],
   ["Pré-test", "Essayer de répondre aux questions d'un chapitre avant de le lire. On se trompe, mais on retient ensuite mieux les bonnes réponses que si on avait seulement lu plus longtemps.", "Séance guidée, étape 1 : trois questions du quiz avant la lecture."],
   ["Réapprentissage successif", "Se tester jusqu'à une bonne réponse, puis recommencer d'autres jours. Trois séances espacées valent bien plus que trois bonnes réponses le même jour.", "Révision du jour : une fiche ratée revient le lendemain, une fiche sue revient de plus en plus tard."],
+  ["Espacer selon la date d'examen", "L'écart idéal entre deux révisions dépend du temps qui reste : environ un quart à un tiers du délai avant l'épreuve. Avec 12 jours, revoir une notion tous les 3 à 4 jours vaut mieux que tous les jours ou une seule fois.", "Les fiches s'espacent, mais jamais au-delà de ton examen : chaque fiche repasse au plus tard la veille."],
+  ["Revoir le soir, dormir, revoir le matin", "Revoir ce qui est fragile juste avant de dormir, puis le reprendre le lendemain : on oublie beaucoup moins, et le réapprentissage du matin est plus rapide.", "Accueil, le soir : « Avant de dormir · 10 min » (tes points faibles). Le matin : les fiches du jour."],
+  ["Mélanger, mais pas tout", "Alterner des notions proches qu'on confond (deux théories, deux auteurs) aide à les distinguer. Pour une liste de mots ou la première lecture d'un texte, mieux vaut un chapitre à la fois.", "Fiches à revoir et QCM blanc mélangés ; les nouvelles fiches et la séance guidée gardent l'ordre du chapitre."],
   ["Écrire ses inquiétudes avant l'examen", "10 minutes juste avant l'examen pour écrire ce qui te stresse : chez les élèves anxieux, cela a amélioré la note (le stress occupe moins la mémoire).", "Fiche dernière heure et « Le jour J » ci-dessous."]
 ];
 
@@ -38,7 +41,10 @@ const SOURCES = [
   ["Méta-analyse des 10 techniques (2021, 242 études) : mêmes conclusions", "https://www.doi.org/10.3389/feduc.2021.581216"],
   ["Richland, Kornell et Kao (2009) : l'effet du pré-test", "https://pubmed.ncbi.nlm.nih.gov/19751074/"],
   ["Dunlosky, Rawson et al. (2022) : le réapprentissage successif", "https://journals.sagepub.com/doi/full/10.1177/09637214221100484"],
-  ["Ramirez et Beilock (2011, Science) : écrire ses inquiétudes avant un examen", "https://pubmed.ncbi.nlm.nih.gov/21233387/"]
+  ["Ramirez et Beilock (2011, Science) : écrire ses inquiétudes avant un examen", "https://pubmed.ncbi.nlm.nih.gov/21233387/"],
+  ["Cepeda et al. (2008) : l'écart idéal entre deux révisions dépend du délai avant l'examen", "https://pubmed.ncbi.nlm.nih.gov/19076480/"],
+  ["Mazza et al. (2016) : le sommeil entre deux séances fait réapprendre plus vite et oublier moins", "https://www.psychologicalscience.org/news/releases/sleep-makes-relearning-faster-and-longer-lasting.html"],
+  ["Brunmair et Richter (2019), méta-analyse : mélanger aide pour les notions proches, pas pour les listes de mots ni les textes", "https://pubmed.ncbi.nlm.nih.gov/31556629/"]
 ];
 
 const MEMO = [
@@ -115,7 +121,7 @@ export function methodeView() {
     "<li><div><b>10 min par chapitre d'hier · Rappel de mémoire.</b> Onglet « L'essentiel » &gt; Rappel de mémoire : écris tout ce que tu sais, puis coche ce que tu avais.</div></li>" +
     "<li><div><b>Le reste de ta journée · Les tâches du planning</b> (choisis tes heures par jour dans le Planning), en blocs de 25 à 50 min avec pauses. Pour chaque chapitre, lance la séance guidée (ci-contre).</div></li>" +
     "<li><div><b>Dans les transports · audio.</b> Page d'une matière › Écouter : les <b>questions-réponses</b> (tu réponds pendant le silence) valent mieux que le cours lu, qui sert surtout à découvrir.</div></li>" +
-    "<li><div><b>Le soir · 10 min.</b> Coche tes tâches du planning. Pas d'écran juste avant de dormir, et 8 h de sommeil.</div></li>" +
+    "<li><div><b>Le soir · 15 min.</b> Coche tes tâches du planning, puis <b>10 min de points faibles juste avant de dormir</b> (fiches sur papier ou écran en mode nuit), et 8 h de sommeil. Le matin, commence par les fiches du jour.</div></li>" +
     "</ol></div>" +
     '<div class="card" id="seance"><h2 class="h-card" style="margin-bottom:14px">Un chapitre en une séance guidée</h2><ol class="methode-steps">' +
     "<li><div><b>Survol et pré-test (3 min).</b> Les titres seulement, puis trois questions du quiz <i>avant</i> de lire : même faux, ça aide.</div></li>" +

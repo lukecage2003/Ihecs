@@ -1,5 +1,21 @@
 # Journal des modifications
 
+## 0.31.0 — Espacement calé sur l'examen, révision avant de dormir
+
+### Changé
+- **Fiches : espacement calé sur la date d'examen** (Cepeda et al. 2008).
+  - Une fiche sue ne revient jamais après l'examen de sa matière. L'écart vaut au plus un quart du temps restant (3 jours à J-12, 1 jour à J-3), et la fiche repasse au plus tard la veille.
+  - Les fiches déjà programmées après l'examen reviennent la veille.
+  - Les délais affichés sur les boutons tiennent compte de cette limite.
+
+### Ajouté
+- **Accueil, après 19 h : « Avant de dormir · 10 min »**, vers les points faibles (Mazza et al. 2016 : revoir, dormir, puis revoir).
+- **Méthode** : trois techniques en plus.
+  - Espacer selon la date d'examen.
+  - Revoir le soir, dormir, revoir le matin.
+  - Mélanger seulement les notions proches (Brunmair et Richter 2019).
+- Méthode : trois sources ajoutées, et la routine du soir mise à jour.
+
 ## 0.30.0 — « Prêt pour l'examen ? » et oral dans le planning
 
 ### Ajouté
