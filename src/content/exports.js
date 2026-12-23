@@ -1,6 +1,18 @@
 // Généré à partir du dossier exports/ (fiches PDF publiées avec le site). Ne pas modifier à la main.
 export const EXPORTS = [
  {
+  "file": "Entrainement-examen-code-image-son.pdf",
+  "m": "code",
+  "nom": "Code, image et son",
+  "couleur": "#ffd60a",
+  "icone": "camera",
+  "kind": "examen",
+  "titre": "Cahier d'entraînement à l'examen",
+  "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
+  "pages": 25,
+  "ko": 524
+ },
+ {
   "file": "Fiche-synthese-code-image-son.pdf",
   "m": "code",
   "nom": "Code, image et son",
@@ -83,6 +95,18 @@ export const EXPORTS = [
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
   "pages": 41,
   "ko": 810
+ },
+ {
+  "file": "Entrainement-examen-histoire.pdf",
+  "m": "hist",
+  "nom": "Histoire",
+  "couleur": "#bf5af2",
+  "icone": "book",
+  "kind": "examen",
+  "titre": "Cahier d'entraînement à l'examen",
+  "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
+  "pages": 30,
+  "ko": 560
  },
  {
   "file": "Fiche-synthese-histoire.pdf",

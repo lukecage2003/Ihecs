@@ -1,5 +1,19 @@
 # Journal des modifications
 
+## 0.32.0 — Cahiers d'entraînement pour les deux premiers examens
+
+### Ajouté
+- **Cahier d'entraînement à l'examen** (PDF à imprimer) pour **Code, image & son** (4 janvier, 25 pages) et **Histoire** (5 janvier, 30 pages). Chaque cahier contient :
+  - le jour J, d'après les consignes du cours ;
+  - un suivi à cocher par chapitre ;
+  - tout le par cœur : points clés, moyens mnémotechniques et définitions ;
+  - pour Histoire, les 66 dates et un test des dates ;
+  - pour Code, la méthode de l'analyse d'image : croix d'analyse, simulation et corrigé du cours ;
+  - deux examens blancs différents (QCM répartis sur tous les chapitres, questions ouvertes et, pour Code, l'analyse d'image) ;
+  - toutes les questions d'examen, avec des lignes pour répondre ;
+  - les corrigés.
+- Tout le contenu vient des cours. Les cahiers sont publiés dans « Fiches PDF » et en premier sur la page de la matière.
+
 ## 0.31.0 — Espacement calé sur l'examen, révision avant de dormir
 
 ### Changé
