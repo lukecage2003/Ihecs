@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 0.40.0
+
+- Fiches : l'encadré « Pourquoi · exemple » existe maintenant dans toutes les matières (719 fiches en tout). Il couvre l'Histoire, la Philosophie, les Médias, la Critique des sources, l'Expression écrite (règle et truc pour chaque faute courante), la Narration, le son et l'image du cours de Code, ainsi que le reste de l'Économie. Ce sont des explications ajoutées : la réponse attendue à l'examen reste celle de la fiche.
+
 ## 0.39.0
 
 - Fiches : après avoir retourné une fiche, un encadré « Pourquoi · exemple » explique la réponse en mots simples, avec un petit exemple (89 fiches de Code, 49 d'Économie). Les faits techniques de p5.js ont été vérifiés dans la documentation officielle (p5js.org).

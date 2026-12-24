@@ -56,9 +56,9 @@ test("explications « En clair » : chaque définition des cours intégrés en a
   assert.equal(searchGlossary(g, "carré").length, 1);
 });
 
-test("fiches : explications présentes pour le code et l'économie, texte non vide", async () => {
+test("fiches : explications présentes dans toutes les matières, texte non vide", async () => {
   const fs = await import("node:fs");
-  for (const [fn, min] of [["code-fabrique", 80], ["economie", 40]]) {
+  for (const [fn, min] of [["code-fabrique", 160], ["economie", 120], ["histoire", 60], ["philosophie", 60], ["medias", 90], ["critique-sources", 40], ["expression-ecrite", 70], ["narration", 50]]) {
     const d = JSON.parse(fs.readFileSync(new URL("../../cours/" + fn + ".json", import.meta.url), "utf8"));
     const fiches = d.subjects.flatMap((s) => s.chapitres.flatMap((c) => c.fiches || []));
     const ex = fiches.filter((f) => f.explication !== undefined);

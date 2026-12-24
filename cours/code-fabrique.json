@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "CODE1101 — Code & langages médiatiques (dont La Fabrique d'images)",
- "createdAt": "2026-12-24T14:54:50.000Z",
+ "createdAt": "2026-12-24T15:11:20.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du descriptif de l'UE, de la présentation du 15/09, des pages Learn, des slides Code #0 à #8 (D. Leynen), du syllabus « Essence et sens de l'image » (M. Bries, 2026-27), du syllabus « Essence et Sens du Son » (S. Schmitz, 2026-27), de la croix d'analyse, des exemples de rhétorique de Noël, de l'exercice 04 d'image et de la simulation d'examen d'image avec leurs correctifs. Les slides d'image très illustrées (02 à 12) n'ont pas été transcrites : leur texte suit le syllabus."
@@ -162,7 +162,8 @@
       {
        "id": "card:code:c4:006",
        "q": "Le problème du voyageur de commerce montre quoi ?",
-       "r": "Qu'on ne connaît aucune méthode qui trouve à coup sûr le meilleur itinéraire en un temps raisonnable : on accepte une bonne solution (ex. aller à la ville la plus proche)."
+       "r": "Qu'on ne connaît aucune méthode qui trouve à coup sûr le meilleur itinéraire en un temps raisonnable : on accepte une bonne solution (ex. aller à la ville la plus proche).",
+       "explication": "Exemple : visiter 5 villes, c'est 120 ordres possibles, on peut tous les tester. Avec 20 villes, il y en a des milliards de milliards : même un ordinateur ne peut pas tout essayer. On se contente donc d'une bonne solution, pas forcément la meilleure."
       },
       {
        "id": "card:code:c4:007",
@@ -1691,7 +1692,8 @@
       {
        "id": "card:code:c9:001",
        "q": "Les 3 familles de sons selon Bernie Krause ?",
-       "r": "Géophonie (sons naturels non biologiques), biophonie (êtres vivants non humains), anthropophonie (humains)."
+       "r": "Géophonie (sons naturels non biologiques), biophonie (êtres vivants non humains), anthropophonie (humains).",
+       "explication": "Retiens les préfixes : « géo » = la Terre (vent, pluie, vagues) ; « bio » = la vie (oiseaux, insectes) ; « anthropo » = l'humain (voix, voitures, machines)."
       },
       {
        "id": "card:code:c9:002",
@@ -1706,22 +1708,26 @@
       {
        "id": "card:code:c9:004",
        "q": "Tigres et éléphants : quel type de sons ?",
-       "r": "Des infrasons (basse fréquence, ex. 20 Hz) : le tigre est perçu jusqu'à 8 km, les éléphants émettent des ondes sismiques sur 2,2 km."
+       "r": "Des infrasons (basse fréquence, ex. 20 Hz) : le tigre est perçu jusqu'à 8 km, les éléphants émettent des ondes sismiques sur 2,2 km.",
+       "explication": "« Infra » = en dessous : des sons plus graves que ce que l'oreille humaine entend (sous 20 Hz). Les sons graves voyagent plus loin et traversent mieux les obstacles, d'où leur portée de plusieurs kilomètres."
       },
       {
        "id": "card:code:c9:005",
        "q": "Pourquoi l'orchestre des animaux de Krause est-il critiquable ?",
-       "r": "C'est une posture anthropocentrée et romantique, même si elle sert un projet écologique scientifique."
+       "r": "C'est une posture anthropocentrée et romantique, même si elle sert un projet écologique scientifique.",
+       "explication": "« Anthropocentré » = qui met l'humain au centre. Parler d'« orchestre », c'est voir les animaux comme des musiciens qui joueraient pour nous, alors qu'ils communiquent pour eux."
       },
       {
        "id": "card:code:c9:006",
        "q": "Effet de masque ?",
-       "r": "Un son en recouvre un autre par son niveau ou ses fréquences ; les basses tendent à recouvrir les aiguës."
+       "r": "Un son en recouvre un autre par son niveau ou ses fréquences ; les basses tendent à recouvrir les aiguës.",
+       "explication": "Exemple : dans un bar, la musique forte t'empêche d'entendre ton ami : elle « masque » sa voix. Les sons graves (une basse, un camion) masquent plus facilement les sons aigus que l'inverse."
       },
       {
        "id": "card:code:c9:007",
        "q": "Effet de créneau ?",
-       "r": "Émettre un son au moment où le contexte lui laisse la place la plus adaptée (Augoyard)."
+       "r": "Émettre un son au moment où le contexte lui laisse la place la plus adaptée (Augoyard).",
+       "explication": "Exemple : attendre que le bus soit passé pour parler, ou qu'un silence s'installe pour faire une annonce. Le son trouve un « créneau » libre, comme une voiture qui se gare dans une place vide."
       },
       {
        "id": "card:code:c9:008",
@@ -1736,7 +1742,8 @@
       {
        "id": "card:code:c9:010",
        "q": "Pourquoi le son est-il un événement (Wolff) ?",
-       "r": "Ce n'est pas la chose qui sonne mais un événement (mouvement, action) : une porte est muette, elle grince si elle bouge."
+       "r": "Ce n'est pas la chose qui sonne mais un événement (mouvement, action) : une porte est muette, elle grince si elle bouge.",
+       "explication": "Une chose seule ne fait pas de bruit : il faut qu'il se passe quelque chose. Un verre posé sur la table est silencieux ; il tinte quand on le touche, se brise quand il tombe. Le son raconte une action."
       },
       {
        "id": "card:code:c9:011",
@@ -1746,12 +1753,14 @@
       {
        "id": "card:code:c9:012",
        "q": "Limite de cette conception : le ventriloque ?",
-       "r": "La reprojection du son sur sa source : on croit que la marionnette parle ; domination de l'œil sur l'oreille."
+       "r": "La reprojection du son sur sa source : on croit que la marionnette parle ; domination de l'œil sur l'oreille.",
+       "explication": "Le ventriloque parle sans bouger les lèvres, et on « entend » la marionnette parler parce qu'on voit sa bouche bouger. Notre œil décide d'où vient le son : la vue domine l'ouïe."
       },
       {
        "id": "card:code:c9:013",
        "q": "Qu'est-ce que l'acousmatique ?",
-       "r": "Entendre sans voir la source : les disciples de Pythagore écoutaient ses leçons derrière un voile."
+       "r": "Entendre sans voir la source : les disciples de Pythagore écoutaient ses leçons derrière un voile.",
+       "explication": "« Acousmatique » = entendre sans voir la source. Exemple aujourd'hui : écouter un podcast, la radio, une voix au téléphone. Comme les disciples de Pythagore derrière leur rideau, on se concentre sur le son seul."
       },
       {
        "id": "card:code:c9:014",
@@ -1766,7 +1775,8 @@
       {
        "id": "card:code:c9:016",
        "q": "« À la radio l'écran est plus grand qu'au cinéma » : de qui, pourquoi ?",
-       "r": "Orson Welles : le son seul génère des images mentales sans limite de cadre."
+       "r": "Orson Welles : le son seul génère des images mentales sans limite de cadre.",
+       "explication": "À la radio, il n'y a pas d'image : c'est ton imagination qui fabrique le décor, sans limite de taille. Au cinéma, le cadre de l'écran limite ce que tu vois."
       },
       {
        "id": "card:code:c9:017",
@@ -1776,7 +1786,8 @@
       {
        "id": "card:code:c9:018",
        "q": "Les 2 façons de sortir de la caverne sonore ?",
-       "r": "Cognitive : remonter du son à sa cause. Esthétique : écouter les sons pour eux-mêmes (la musique)."
+       "r": "Cognitive : remonter du son à sa cause. Esthétique : écouter les sons pour eux-mêmes (la musique).",
+       "explication": "Deux manières d'écouter : « cognitive » = reconnaître ce qui fait le son (c'est une moto) ; « esthétique » = écouter le son pour sa beauté, sans penser à sa cause (c'est ce qu'on fait avec la musique)."
       },
       {
        "id": "card:code:c9:019",
@@ -1791,7 +1802,8 @@
       {
        "id": "card:code:c9:021",
        "q": "Qu'étudie le paraverbal ?",
-       "r": "Ton, intonation, rythme, pauses (pleines ou silencieuses), latence : la voix hors sémantique."
+       "r": "Ton, intonation, rythme, pauses (pleines ou silencieuses), latence : la voix hors sémantique.",
+       "explication": "« Para-verbal » = à côté des mots. Exemple : « c'est super » dit avec enthousiasme ou d'un ton ironique : mêmes mots, sens opposé. C'est le ton, le rythme et les pauses qui changent tout."
       },
       {
        "id": "card:code:c9:022",
@@ -1801,12 +1813,14 @@
       {
        "id": "card:code:c9:023",
        "q": "« L'oreille n'a pas de paupières » : sens ?",
-       "r": "On ne peut pas arrêter l'audition, même en dormant ; nous subissons le sonore en permanence."
+       "r": "On ne peut pas arrêter l'audition, même en dormant ; nous subissons le sonore en permanence.",
+       "explication": "On peut fermer les yeux, pas les oreilles. Même la nuit, un bruit peut nous réveiller. On est donc toujours exposé aux sons, qu'on le veuille ou non."
       },
       {
        "id": "card:code:c9:024",
        "q": "« Ouïr, c'est obéir » (Quignard) ?",
-       "r": "Écouter se dit obaudire en latin, qui a donné obéir : l'audition est une obéissance."
+       "r": "Écouter se dit obaudire en latin, qui a donné obéir : l'audition est une obéissance.",
+       "explication": "Le jeu sur l'étymologie : « ob-audire » (écouter devant) a donné « obéir ». Entendre un ordre, une alarme, c'est déjà s'y soumettre un peu : le son nous commande."
       },
       {
        "id": "card:code:c9:025",
@@ -1816,12 +1830,14 @@
       {
        "id": "card:code:c9:026",
        "q": "Le silence absolu existe-t-il ?",
-       "r": "Non : c'est une question d'amplitude ; on ressent un silence relatif par contraste."
+       "r": "Non : c'est une question d'amplitude ; on ressent un silence relatif par contraste.",
+       "explication": "Même dans une pièce très isolée, on entend son cœur, son souffle, le sang dans ses oreilles. Le silence est toujours relatif : un endroit paraît silencieux parce qu'il l'est **plus** qu'ailleurs."
       },
       {
        "id": "card:code:c9:027",
        "q": "Qu'est-ce que l'effet Doppler ?",
-       "r": "La fréquence perçue dépend de la vitesse de la source : la sirène est plus aiguë quand elle approche que quand elle s'éloigne."
+       "r": "La fréquence perçue dépend de la vitesse de la source : la sirène est plus aiguë quand elle approche que quand elle s'éloigne.",
+       "explication": "Quand l'ambulance s'approche, les ondes sonores sont « tassées » devant elle : la fréquence perçue monte, le son est plus aigu. Quand elle s'éloigne, les ondes sont étirées : le son devient plus grave. C'est le « niiiiii-ooooon » caractéristique."
       }
      ],
      "quiz": [
@@ -1997,22 +2013,26 @@
       {
        "id": "card:code:c10:001",
        "q": "Les 4 propriétés du son musical ?",
-       "r": "Hauteur (fréquence, Hz), intensité (volume, dB), durée, timbre."
+       "r": "Hauteur (fréquence, Hz), intensité (volume, dB), durée, timbre.",
+       "explication": "Pour une note de piano : hauteur = grave ou aigu (la fréquence en hertz) ; intensité = fort ou faible (en décibels) ; durée = longue ou courte ; timbre = ce qui fait qu'un piano et une guitare jouant la même note ne sonnent pas pareil."
       },
       {
        "id": "card:code:c10:002",
        "q": "Bande passante de l'oreille humaine ?",
-       "r": "De 20 Hz à 20 000 Hz ; sensibilité maximale entre 1 000 et 4 000 Hz (parole)."
+       "r": "De 20 Hz à 20 000 Hz ; sensibilité maximale entre 1 000 et 4 000 Hz (parole).",
+       "explication": "Hz (hertz) = nombre de vibrations par seconde. 20 Hz = une basse très grave, 20 000 Hz = un sifflement très aigu. L'oreille est la plus sensible là où se trouve la voix humaine (1 000 à 4 000 Hz), ce qui est utile pour communiquer."
       },
       {
        "id": "card:code:c10:003",
        "q": "Corde longue ou courte : quel son ?",
-       "r": "Plus la corde est longue, plus la note est grave (fréquence inversement proportionnelle à la longueur)."
+       "r": "Plus la corde est longue, plus la note est grave (fréquence inversement proportionnelle à la longueur).",
+       "explication": "Pense à une guitare : en appuyant sur une case, tu raccourcis la partie de la corde qui vibre, et la note monte. Une contrebasse, avec ses longues cordes, joue grave ; un violon, avec des cordes courtes, joue aigu."
       },
       {
        "id": "card:code:c10:004",
        "q": "De quoi dépend l'intensité ?",
-       "r": "De l'amplitude de la vibration ; elle se mesure en décibels."
+       "r": "De l'amplitude de la vibration ; elle se mesure en décibels.",
+       "explication": "« Amplitude » = la taille de la vibration. Une corde qu'on pince doucement vibre peu (son faible) ; pincée fort, elle vibre beaucoup (son fort). Les décibels sont une échelle « logarithmique » : +10 dB, c'est une intensité 10 fois plus grande."
       },
       {
        "id": "card:code:c10:005",
@@ -2022,7 +2042,8 @@
       {
        "id": "card:code:c10:006",
        "q": "Qu'est-ce qui fait le timbre ?",
-       "r": "Les harmoniques : un son fondamental et des sons partiels superposés, propres à chaque instrument."
+       "r": "Les harmoniques : un son fondamental et des sons partiels superposés, propres à chaque instrument.",
+       "explication": "Une note n'est jamais un son pur : il y a la fréquence principale (le fondamental) plus d'autres fréquences plus aiguës, les harmoniques. Leur mélange est propre à chaque instrument, comme une signature : c'est le timbre."
       },
       {
        "id": "card:code:c10:007",
@@ -2032,12 +2053,14 @@
       {
        "id": "card:code:c10:008",
        "q": "Qu'est-ce que le Mosquito ?",
-       "r": "Un signal de 17,5-18,5 kHz qui éloigne les jeunes de moins de 25 ans ; interdit en Belgique."
+       "r": "Un signal de 17,5-18,5 kHz qui éloigne les jeunes de moins de 25 ans ; interdit en Belgique.",
+       "explication": "Avec l'âge, l'oreille perd d'abord les sons très aigus. Un son de 18 000 Hz est donc entendu par les jeunes mais plus par la plupart des adultes : le Mosquito s'en sert pour faire fuir les jeunes d'un lieu."
       },
       {
        "id": "card:code:c10:009",
        "q": "Le trajet du son dans l'oreille ?",
-       "r": "Tympan → 3 osselets (marteau, enclume, étrier) → cochlée (≈ 3 500 cellules ciliées) → nerf cochléaire → cerveau."
+       "r": "Tympan → 3 osselets (marteau, enclume, étrier) → cochlée (≈ 3 500 cellules ciliées) → nerf cochléaire → cerveau.",
+       "explication": "Le chemin en 4 étapes : le tympan vibre comme la peau d'un tambour, les osselets amplifient, la cochlée (en forme d'escargot) transforme la vibration en signal nerveux grâce aux cellules ciliées, et le nerf l'envoie au cerveau."
       },
       {
        "id": "card:code:c10:010",
@@ -2052,17 +2075,20 @@
       {
        "id": "card:code:c10:012",
        "q": "Hypoacousie, hyperacousie, acouphènes ?",
-       "r": "Baisse de l'acuité (commence vers 4 000 Hz) ; sons moyens perçus comme trop forts ; sifflements sans source extérieure."
+       "r": "Baisse de l'acuité (commence vers 4 000 Hz) ; sons moyens perçus comme trop forts ; sifflements sans source extérieure.",
+       "explication": "« Hypo » = en dessous (on entend moins) ; « hyper » = au-dessus (les sons paraissent trop forts) ; acouphènes = un bruit (sifflement, bourdonnement) que seule la personne entend, sans source réelle."
       },
       {
        "id": "card:code:c10:013",
        "q": "Comment localise-t-on un son ?",
-       "r": "Par la différence d'intensité et de temps d'arrivée entre les deux oreilles ; on écoute mieux de face (cône de vigilance)."
+       "r": "Par la différence d'intensité et de temps d'arrivée entre les deux oreilles ; on écoute mieux de face (cône de vigilance).",
+       "explication": "Si un son vient de ta droite, il arrive un tout petit peu plus tôt et plus fort dans l'oreille droite. Ton cerveau compare les deux oreilles et en déduit la direction, comme pour la vision en 3D avec deux yeux."
       },
       {
        "id": "card:code:c10:014",
        "q": "Entendre vs écouter selon Barthes ?",
-       "r": "Entendre : phénomène physiologique, réflexe. Écouter : acte psychologique et intentionnel."
+       "r": "Entendre : phénomène physiologique, réflexe. Écouter : acte psychologique et intentionnel.",
+       "explication": "Entendre = ça arrive tout seul (le bruit de la rue). Écouter = je fais attention, je veux comprendre (le prof). On peut entendre sans écouter."
       },
       {
        "id": "card:code:c10:015",
@@ -2077,12 +2103,14 @@
       {
        "id": "card:code:c10:017",
        "q": "Piège Barthes / Schaeffer ?",
-       "r": "L'« entendre » de Barthes (réception physiologique) correspond à l'« ouïr » de Schaeffer."
+       "r": "L'« entendre » de Barthes (réception physiologique) correspond à l'« ouïr » de Schaeffer.",
+       "explication": "Piège de vocabulaire : les deux auteurs n'utilisent pas les mêmes mots pour la même chose. Ce que Barthes appelle « entendre » (recevoir le son sans y faire attention), Schaeffer l'appelle « ouïr ». Retiens : Barthes-entendre = Schaeffer-ouïr."
       },
       {
        "id": "card:code:c10:018",
        "q": "Écoute de protection vs écoute de désir (Deshays) ?",
-       "r": "Protection : involontaire, exogène (alarme, cri). Désir : volontaire, endogène (conversation, musique)."
+       "r": "Protection : involontaire, exogène (alarme, cri). Désir : volontaire, endogène (conversation, musique).",
+       "explication": "Protection : le son vient à toi sans que tu le cherches et t'alerte (une alarme, un klaxon). Désir : tu choisis d'écouter (une chanson, une conversation). « Exogène » = vient de l'extérieur ; « endogène » = vient de toi."
       },
       {
        "id": "card:code:c10:019",
@@ -2092,22 +2120,26 @@
       {
        "id": "card:code:c10:020",
        "q": "Qu'est-ce que l'anamnèse ?",
-       "r": "Un son ou un contexte sonore fait revenir un souvenir, souvent involontairement."
+       "r": "Un son ou un contexte sonore fait revenir un souvenir, souvent involontairement.",
+       "explication": "Exemple : une chanson entendue par hasard te ramène soudain à un été précis. Comme la madeleine de Proust, mais par l'oreille : un son réveille un souvenir."
       },
       {
        "id": "card:code:c10:021",
        "q": "Effet McGurk ?",
-       "r": "La vue trompe l'audition : on voit « Far, far », on croit entendre « Far » alors que le son dit « Bar »."
+       "r": "La vue trompe l'audition : on voit « Far, far », on croit entendre « Far » alors que le son dit « Bar ».",
+       "explication": "Le cerveau mélange ce qu'il voit et ce qu'il entend. Si les lèvres font « fa », on entend « fa » même si le son dit « ba ». Ferme les yeux : tu entends à nouveau « ba »."
       },
       {
        "id": "card:code:c10:022",
        "q": "Effet cocktail party ?",
-       "r": "Se concentrer sur un interlocuteur dans le bruit ; au cinéma, la bande son le simule (Lost Highway de David Lynch)."
+       "r": "Se concentrer sur un interlocuteur dans le bruit ; au cinéma, la bande son le simule (Lost Highway de David Lynch).",
+       "explication": "Dans une fête bruyante, tu arrives à suivre la voix de ton ami et à « ignorer » le reste. Et si quelqu'un dit ton prénom à l'autre bout de la pièce, tu le remarques quand même."
       },
       {
        "id": "card:code:c10:023",
        "q": "Gamme de Shepard ?",
-       "r": "Illusion d'une gamme qui monte (ou descend) à l'infini ; utilisée dans Dunkerque (Hans Zimmer)."
+       "r": "Illusion d'une gamme qui monte (ou descend) à l'infini ; utilisée dans Dunkerque (Hans Zimmer).",
+       "explication": "Plusieurs gammes qui montent sont jouées en même temps, une octave d'écart, et pendant que les plus aiguës disparaissent doucement, des graves apparaissent. L'oreille a l'impression que ça monte sans jamais s'arrêter, ce qui crée une tension continue."
       },
       {
        "id": "card:code:c10:024",
@@ -2122,12 +2154,14 @@
       {
        "id": "card:code:c10:026",
        "q": "Qu'est-ce que l'ergo-audition ?",
-       "r": "L'écoute de celui qui produit le son ; on sous-estime son propre bruit ; le son confirme et régule l'action."
+       "r": "L'écoute de celui qui produit le son ; on sous-estime son propre bruit ; le son confirme et régule l'action.",
+       "explication": "« Ergo » = l'action, le travail. Exemple : tu trouves que tu ne fais pas de bruit en marchant, mais ton voisin du dessous t'entend très bien. Le son de ce qu'on fait sert aussi à contrôler son geste (entendre qu'on tape bien sur le clavier)."
       },
       {
        "id": "card:code:c10:027",
        "q": "Pourquoi détestons-nous notre voix enregistrée ?",
-       "r": "Nous l'entendons d'habitude de l'intérieur (covibration) ; enregistrée, le timbre nous paraît étranger (boucle audio-phonatoire)."
+       "r": "Nous l'entendons d'habitude de l'intérieur (covibration) ; enregistrée, le timbre nous paraît étranger (boucle audio-phonatoire).",
+       "explication": "Quand tu parles, tu entends ta voix par l'air **et** par les os de ton crâne, qui la rendent plus grave. Enregistrée, tu n'entends plus que le son par l'air : la voix paraît plus aiguë et étrangère."
       }
      ],
      "quiz": [
@@ -2343,7 +2377,8 @@
       {
        "id": "card:code:c11:003",
        "q": "Les objectifs de Muzak ?",
-       "r": "Stimuler la productivité, influencer les comportements (Stimulus Progression), orienter l'expérience des consommateurs."
+       "r": "Stimuler la productivité, influencer les comportements (Stimulus Progression), orienter l'expérience des consommateurs.",
+       "explication": "Muzak = la musique d'ambiance dans les magasins ou les ascenseurs. « Stimulus progression » : la musique devient plus entraînante aux heures où l'on se fatigue, pour garder les gens productifs. Elle est conçue pour agir, pas pour être écoutée."
       },
       {
        "id": "card:code:c11:004",
@@ -2353,12 +2388,14 @@
       {
        "id": "card:code:c11:005",
        "q": "Sonorisation vs sonification (Bobrie) ?",
-       "r": "Sonorisation : ajouter une bande-son à une image ou un lieu. Sonification : concevoir le son d'un objet pour lui donner du sens (portière solide)."
+       "r": "Sonorisation : ajouter une bande-son à une image ou un lieu. Sonification : concevoir le son d'un objet pour lui donner du sens (portière solide).",
+       "explication": "Sonorisation : on **ajoute** du son à quelque chose (une musique sur une vidéo). Sonification : on **conçoit** le son d'un objet lui-même (le « clac » solide d'une portière de voiture, travaillé pour donner une impression de qualité)."
       },
       {
        "id": "card:code:c11:006",
        "q": "Les 4 fonctions du son dans une publicité ?",
-       "r": "Narrative, émotionnelle, attentionnelle, identitaire."
+       "r": "Narrative, émotionnelle, attentionnelle, identitaire.",
+       "explication": "Exemple dans une pub : narrative (un bruit de pas raconte qu'on arrive), émotionnelle (une musique triste), attentionnelle (un bruit qui fait lever la tête), identitaire (le jingle qu'on reconnaît tout de suite)."
       },
       {
        "id": "card:code:c11:007",
@@ -2373,7 +2410,8 @@
       {
        "id": "card:code:c11:009",
        "q": "Sonal vs identité sonore ?",
-       "r": "Sonal : logo sonore bref. Identité sonore : ensemble plus vaste des sons d'une marque."
+       "r": "Sonal : logo sonore bref. Identité sonore : ensemble plus vaste des sons d'une marque.",
+       "explication": "Sonal = le petit jingle de 2 secondes (le « ta-dam » d'une marque). Identité sonore = tous les sons de la marque (la musique de ses pubs, la voix, le son de son appli)."
       },
       {
        "id": "card:code:c11:010",
@@ -2388,7 +2426,8 @@
       {
        "id": "card:code:c11:012",
        "q": "Paysage hi-fi vs lo-fi (Schafer) ?",
-       "r": "Hi-fi : sons aisément discernables sur un faible bruit de fond. Lo-fi : densité et masquages compliquent l'identification."
+       "r": "Hi-fi : sons aisément discernables sur un faible bruit de fond. Lo-fi : densité et masquages compliquent l'identification.",
+       "explication": "Hi-fi (haute fidélité) : une campagne la nuit, on entend chaque son clairement (un chien au loin). Lo-fi : une grande ville, tous les sons se mélangent et se masquent, on ne distingue plus rien."
       },
       {
        "id": "card:code:c11:013",
@@ -2403,7 +2442,8 @@
       {
        "id": "card:code:c11:015",
        "q": "L'oreille morale (Alexandre Vincent) ?",
-       "r": "Nos jugements sur les sons sont socialement construits : la bourgeoisie tolérait le bruit des usines mais se plaignait des chanteurs de rue."
+       "r": "Nos jugements sur les sons sont socialement construits : la bourgeoisie tolérait le bruit des usines mais se plaignait des chanteurs de rue.",
+       "explication": "Ce qu'on appelle « bruit » dépend de qui le fait. Les bourgeois acceptaient le vacarme des usines (qui les enrichissaient) mais se plaignaient des chanteurs de rue (des pauvres). Nos jugements sur les sons sont sociaux."
       },
       {
        "id": "card:code:c11:016",
@@ -2569,22 +2609,26 @@
       {
        "id": "card:code:c12:002",
        "q": "Que faut-il pour qu'un signe intentionnel fonctionne ?",
-       "r": "Un code commun à l'émetteur et au destinataire : une série de règles qui attribue un sens au signe."
+       "r": "Un code commun à l'émetteur et au destinataire : une série de règles qui attribue un sens au signe.",
+       "explication": "Un code, c'est une règle partagée. Exemple : un feu rouge veut dire « arrête-toi » parce que tous les conducteurs connaissent la règle. Quelqu'un qui ne connaît pas le code ne comprend pas le signe."
       },
       {
        "id": "card:code:c12:003",
        "q": "Signe intentionnel vs non intentionnel ?",
-       "r": "Intentionnel : créé par l'humain pour communiquer par convention. Non intentionnel : le ciel qui annonce la pluie, la nervosité perçue."
+       "r": "Intentionnel : créé par l'humain pour communiquer par convention. Non intentionnel : le ciel qui annonce la pluie, la nervosité perçue.",
+       "explication": "Intentionnel : quelqu'un l'a créé pour dire quelque chose (un panneau, un emoji). Non intentionnel : personne ne veut rien dire, c'est nous qui interprétons (des nuages noirs → il va pleuvoir)."
       },
       {
        "id": "card:code:c12:004",
        "q": "Qu'est-ce que la sémiose ? la sémiotique ?",
-       "r": "La sémiose est le processus de communication par signes ; la sémiotique est la discipline qui l'étudie."
+       "r": "La sémiose est le processus de communication par signes ; la sémiotique est la discipline qui l'étudie.",
+       "explication": "Même logique que « biologie » (étude de la vie) : la sémiotique est l'étude des signes. La sémiose est ce qui se passe quand un signe produit du sens chez quelqu'un."
       },
       {
        "id": "card:code:c12:005",
        "q": "Les 3 pôles du triangle du signe ?",
-       "r": "Le signifiant (ce qui est perçu), le signifié (le contenu, psychique), le référent (l'objet réel auquel il renvoie)."
+       "r": "Le signifiant (ce qui est perçu), le signifié (le contenu, psychique), le référent (l'objet réel auquel il renvoie).",
+       "explication": "Exemple avec le mot « arbre » : le signifiant = les lettres ou le son « arbre » ; le signifié = l'idée d'arbre dans ta tête ; le référent = un vrai arbre dans le jardin."
       },
       {
        "id": "card:code:c12:006",
@@ -2604,7 +2648,8 @@
       {
        "id": "card:code:c12:009",
        "q": "Qu'est-ce qui caractérise l'art abstrait ?",
-       "r": "L'absence totale de référent : ne subsistent que composition, couleurs et formes (Malévitch, Carré blanc sur fond blanc, 1915)."
+       "r": "L'absence totale de référent : ne subsistent que composition, couleurs et formes (Malévitch, Carré blanc sur fond blanc, 1915).",
+       "explication": "Une peinture abstraite ne représente rien de reconnaissable : pas de personne, pas d'objet. On ne regarde que les formes, les couleurs et leur organisation. « Référent » = la chose réelle que l'image montrerait."
       },
       {
        "id": "card:code:c12:010",
@@ -2614,12 +2659,14 @@
       {
        "id": "card:code:c12:011",
        "q": "Qu'est-ce que l'échelle d'iconicité ?",
-       "r": "L'échelle d'Abraham Moles qui classe les figures selon leur degré de ressemblance au référent, du réaliste (photo) à l'abstrait."
+       "r": "L'échelle d'Abraham Moles qui classe les figures selon leur degré de ressemblance au référent, du réaliste (photo) à l'abstrait.",
+       "explication": "Une échelle de ressemblance, du plus au moins : une photo d'un chien (ressemble beaucoup) → un dessin réaliste → un pictogramme de chien → un simple rond (ne ressemble plus du tout). « Iconicité » = degré de ressemblance."
       },
       {
        "id": "card:code:c12:012",
        "q": "Relation entre iconicité et schématisation ?",
-       "r": "Inversement proportionnelle : plus une figure est schématisée, plus son iconicité est faible."
+       "r": "Inversement proportionnelle : plus une figure est schématisée, plus son iconicité est faible.",
+       "explication": "Plus tu simplifies un dessin (schématisation), moins il ressemble à la réalité (iconicité). Exemple : la silhouette de bonhomme sur les toilettes ne ressemble à personne en particulier, mais tout le monde la comprend."
       },
       {
        "id": "card:code:c12:013",
@@ -2629,22 +2676,26 @@
       {
        "id": "card:code:c12:014",
        "q": "Signe iconique, signe plastique, symbole ?",
-       "r": "Iconique : ressemble au référent. Plastique : lien rompu, libre et polysémique. Symbole : signification codée, partagée et contextualisée."
+       "r": "Iconique : ressemble au référent. Plastique : lien rompu, libre et polysémique. Symbole : signification codée, partagée et contextualisée.",
+       "explication": "Iconique : ressemble à ce qu'il montre (la photo d'une pomme). Plastique : formes et couleurs libres, sans lien de ressemblance, qu'on peut interpréter de plusieurs façons. Symbole : un sens fixé par convention (la colombe = la paix)."
       },
       {
        "id": "card:code:c12:015",
        "q": "Qu'est-ce qu'un pictogramme ?",
-       "r": "Un signe très schématisé, au sens largement partagé et univoque, permettant une lecture instantanée (signalétique)."
+       "r": "Un signe très schématisé, au sens largement partagé et univoque, permettant une lecture instantanée (signalétique).",
+       "explication": "« Univoque » = qui n'a qu'un seul sens possible. Exemple : le pictogramme de sortie de secours, compris tout de suite par tout le monde, sans lire de texte, quelle que soit sa langue."
       },
       {
        "id": "card:code:c12:016",
        "q": "Pourquoi la tente évoque-t-elle le camping ?",
-       "r": "C'est une métonymie : une tente exprime toutes les tentes et évoque le concept « camping »."
+       "r": "C'est une métonymie : une tente exprime toutes les tentes et évoque le concept « camping ».",
+       "explication": "« Métonymie » = désigner une chose par une autre qui lui est liée. Le dessin d'une tente ne parle pas de cette tente-là : il évoque tout le camping."
       },
       {
        "id": "card:code:c12:017",
        "q": "Pourquoi schématiser ? (au moins 5 avantages)",
-       "r": "Le signe devient plus prégnant, plus lisible, plus générique, plus conceptuel, plus polysémique ; la schématisation gomme les rapports d'échelle, lisse la nature des signes, rapproche l'image de la lettre, facilite l'animation vectorielle, rend le signe codable."
+       "r": "Le signe devient plus prégnant, plus lisible, plus générique, plus conceptuel, plus polysémique ; la schématisation gomme les rapports d'échelle, lisse la nature des signes, rapproche l'image de la lettre, facilite l'animation vectorielle, rend le signe codable.",
+       "explication": "« Prégnant » = qui s'impose, qu'on retient. « Générique » = qui représente toute une catégorie (un arbre, pas un chêne précis). Schématiser rend donc un signe plus rapide à lire et plus facile à mémoriser."
       },
       {
        "id": "card:code:c12:018",
@@ -2847,22 +2898,26 @@
       {
        "id": "card:code:c13:009",
        "q": "Que cherche la théorie de la Gestalt ?",
-       "r": "Les lois qui organisent la perception physique et objective d'une image, sans définir le sens ni juger l'esthétique."
+       "r": "Les lois qui organisent la perception physique et objective d'une image, sans définir le sens ni juger l'esthétique.",
+       "explication": "« Gestalt » = « forme » en allemand. Ces lois expliquent comment notre œil regroupe ce qu'il voit, automatiquement, avant même qu'on réfléchisse au sens. Elles décrivent la perception, pas la beauté ni la signification."
       },
       {
        "id": "card:code:c13:010",
        "q": "Loi fond-forme ?",
-       "r": "Capacité d'isoler un sujet sur un fond (vase de Rubin) ; l'image de communication privilégie un contraste fond-forme marqué."
+       "r": "Capacité d'isoler un sujet sur un fond (vase de Rubin) ; l'image de communication privilégie un contraste fond-forme marqué.",
+       "explication": "Le vase de Rubin : on voit soit un vase blanc, soit deux visages noirs de profil, mais jamais les deux en même temps. Le cerveau choisit ce qui est « forme » et ce qui est « fond »."
       },
       {
        "id": "card:code:c13:011",
        "q": "Loi de familiarité ?",
-       "r": "Des éléments se groupent plus facilement s'ils forment une figure familière ; le visage est souvent la figure dominante."
+       "r": "Des éléments se groupent plus facilement s'ils forment une figure familière ; le visage est souvent la figure dominante.",
+       "explication": "Exemple : on voit des visages dans les prises électriques ou les nuages. Le cerveau groupe des éléments en une forme qu'il connaît, et le visage est la forme qu'il cherche le plus."
       },
       {
        "id": "card:code:c13:012",
        "q": "Loi de prégnance ?",
-       "r": "La loi dominante : une figure est facilement identifiée si sa structure est simple et stable ; les formes élémentaires sont perçues en priorité."
+       "r": "La loi dominante : une figure est facilement identifiée si sa structure est simple et stable ; les formes élémentaires sont perçues en priorité.",
+       "explication": "« Prégnance » = la forme la plus simple s'impose. Face à une image compliquée, l'œil repère d'abord un cercle, un carré, un triangle. C'est pour ça que les logos efficaces utilisent des formes simples."
       },
       {
        "id": "card:code:c13:013",
@@ -2872,12 +2927,14 @@
       {
        "id": "card:code:c13:014",
        "q": "Loi de proximité ?",
-       "r": "Des formes proches tendent à être perçues comme un seul composant."
+       "r": "Des formes proches tendent à être perçues comme un seul composant.",
+       "explication": "Exemple : ●● ●● ●● : on voit trois paires de points, pas six points séparés, simplement parce que les points sont rapprochés deux à deux."
       },
       {
        "id": "card:code:c13:015",
        "q": "Continuité et fermeture ?",
-       "r": "Des formes voisines liées par une logique se groupent ; une figure incomplète est fermée virtuellement (emblème du WWF)."
+       "r": "Des formes voisines liées par une logique se groupent ; une figure incomplète est fermée virtuellement (emblème du WWF).",
+       "explication": "Fermeture : le logo WWF n'a pas de contour complet, mais ton œil « ferme » lui-même la forme et voit un panda entier. Continuité : une ligne qui passe derrière un objet est vue comme une seule ligne continue."
       },
       {
        "id": "card:code:c13:016",
@@ -3065,12 +3122,14 @@
       {
        "id": "card:code:c14:004",
        "q": "Comment nomme-t-on l'effet de cadre dans le cadre ?",
-       "r": "Une mise en abyme (l'image dans l'image)."
+       "r": "Une mise en abyme (l'image dans l'image).",
+       "explication": "« Mise en abyme » = une image à l'intérieur d'une image, comme une photo où l'on voit quelqu'un tenir la même photo, ou deux miroirs face à face."
       },
       {
        "id": "card:code:c14:005",
        "q": "Composition centrée, en miroir, décentrée ?",
-       "r": "Centrée : sujet au milieu (icônes, pictos). Miroir : symétrie reposante. Décentrée : déséquilibre, souvent en 1/3-2/3."
+       "r": "Centrée : sujet au milieu (icônes, pictos). Miroir : symétrie reposante. Décentrée : déséquilibre, souvent en 1/3-2/3.",
+       "explication": "La règle des tiers : on divise l'image en 3 bandes verticales et 3 horizontales, et on place le sujet sur une des lignes plutôt qu'au centre. Ça donne une image plus vivante, moins figée."
       },
       {
        "id": "card:code:c14:006",
@@ -3085,7 +3144,8 @@
       {
        "id": "card:code:c14:008",
        "q": "Dénotation vs connotation ?",
-       "r": "Dénotation : sens littéral, premier degré. Connotation : sens ajouté, second degré, jamais fixé."
+       "r": "Dénotation : sens littéral, premier degré. Connotation : sens ajouté, second degré, jamais fixé.",
+       "explication": "Exemple : une photo de rose rouge. Dénotation : une fleur rouge avec une tige (ce qu'on voit). Connotation : l'amour, la Saint-Valentin, la passion (ce que ça évoque). La connotation change selon la culture et la personne."
       },
       {
        "id": "card:code:c14:009",
@@ -3095,12 +3155,14 @@
       {
        "id": "card:code:c14:010",
        "q": "Que montre « Ceci n'est pas une pipe » ?",
-       "r": "Magritte (La trahison des images, 1929) : l'image n'est pas la chose mais l'évocation de la chose."
+       "r": "Magritte (La trahison des images, 1929) : l'image n'est pas la chose mais l'évocation de la chose.",
+       "explication": "Le tableau montre une pipe, mais tu ne peux pas la fumer : c'est une image de pipe, pas une pipe. Magritte rappelle que toute image est une représentation, jamais la chose elle-même."
       },
       {
        "id": "card:code:c14:011",
        "q": "Les 3 interactions texte-image ?",
-       "r": "La redondance (même message), la complémentarité (le cas le plus courant), la discordance (sens opposés)."
+       "r": "La redondance (même message), la complémentarité (le cas le plus courant), la discordance (sens opposés).",
+       "explication": "Redondance : la photo d'un chat avec le mot « chat » (même info). Complémentarité : la photo d'une plage avec « offre spéciale été » (chacun ajoute quelque chose). Discordance : une image joyeuse avec un texte qui la contredit, pour surprendre."
       },
       {
        "id": "card:code:c14:012",
@@ -3110,12 +3172,14 @@
       {
        "id": "card:code:c14:013",
        "q": "Qu'est-ce qu'un glissement de sens ?",
-       "r": "Le texte modifie le sens de l'image : le titre agit comme un doigt pointé sur une partie de l'image."
+       "r": "Le texte modifie le sens de l'image : le titre agit comme un doigt pointé sur une partie de l'image.",
+       "explication": "Exemple : la même photo d'une foule, titrée « Une fête populaire » ou « Une foule inquiétante », ne se lit pas pareil. Le texte guide le regard et oriente le sens."
       },
       {
        "id": "card:code:c14:014",
        "q": "Logotype vs image de marque ?",
-       "r": "Logotype : seulement le nom typographié. Image de marque : logotype + signe + slogan, dans une charte graphique."
+       "r": "Logotype : seulement le nom typographié. Image de marque : logotype + signe + slogan, dans une charte graphique.",
+       "explication": "Logotype : juste le nom écrit dans une police particulière (Google, Coca-Cola). Image de marque : le logotype + un dessin (la pomme d'Apple) + un slogan, avec des règles d'utilisation précises (la charte graphique)."
       },
       {
        "id": "card:code:c14:015",
@@ -3125,7 +3189,8 @@
       {
        "id": "card:code:c14:016",
        "q": "Emblème vs symbole ?",
-       "r": "Emblème : figure ou couleur qui incarne une marque, un pays, une équipe. Symbole : signe qui évoque par convention un concept difficile à représenter."
+       "r": "Emblème : figure ou couleur qui incarne une marque, un pays, une équipe. Symbole : signe qui évoque par convention un concept difficile à représenter.",
+       "explication": "Emblème : une figure qui représente un groupe précis (le crocodile de Lacoste, le coq pour la France). Symbole : un signe qui représente une idée abstraite par convention (la colombe pour la paix)."
       },
       {
        "id": "card:code:c14:017",
@@ -3314,12 +3379,14 @@
       {
        "id": "card:code:c15:003",
        "q": "Qu'est-ce qu'une allégorie ?",
-       "r": "Une représentation indirecte qui emploie une image comme signe d'une idée abstraite, souvent sous forme de personnification et avec des symboles (la balance pour la justice)."
+       "r": "Une représentation indirecte qui emploie une image comme signe d'une idée abstraite, souvent sous forme de personnification et avec des symboles (la balance pour la justice).",
+       "explication": "Exemple : la Justice représentée par une femme aux yeux bandés tenant une balance. On montre une personne et des objets pour faire comprendre une idée abstraite (la justice impartiale)."
       },
       {
        "id": "card:code:c15:004",
        "q": "Simulation d'examen : comment se nomme très précisément le type de représentation allégorique demandé ?",
-       "r": "Une vanité (correctif)."
+       "r": "Une vanité (correctif).",
+       "explication": "Une vanité est un type précis d'allégorie : une image (souvent avec un crâne, une bougie, un sablier) qui rappelle que la vie est courte et que tout passe."
       },
       {
        "id": "card:code:c15:005",
@@ -3334,7 +3401,8 @@
       {
        "id": "card:code:c15:007",
        "q": "Métaphore vs comparaison ?",
-       "r": "Métaphore : association de deux univers par analogie ou substitution. Comparaison : « c'est comme », deux réalités associées mais distinctes."
+       "r": "Métaphore : association de deux univers par analogie ou substitution. Comparaison : « c'est comme », deux réalités associées mais distinctes.",
+       "explication": "Comparaison : il y a un mot qui compare (« comme », « tel ») : « fort comme un lion ». Métaphore : le mot qui compare disparaît : « c'est un lion ». En image : une bouteille qui devient une fusée."
       },
       {
        "id": "card:code:c15:008",
@@ -3344,7 +3412,8 @@
       {
        "id": "card:code:c15:009",
        "q": "Les types de métonymie du syllabus ?",
-       "r": "Une partie pour le tout, la possession, l'effet ou la causalité, la fonction."
+       "r": "Une partie pour le tout, la possession, l'effet ou la causalité, la fonction.",
+       "explication": "Exemples : partie pour le tout (une voile pour un bateau) ; possession (la cigarette pour le fumeur) ; effet (la fumée pour le feu) ; fonction (un stéthoscope pour le médecin)."
       },
       {
        "id": "card:code:c15:010",
@@ -3354,17 +3423,20 @@
       {
        "id": "card:code:c15:011",
        "q": "Synecdoque ?",
-       "r": "Une métonymie qui prend la partie pour le tout (les 4 roues Dunlop évoquent la voiture) ou l'inverse."
+       "r": "Une métonymie qui prend la partie pour le tout (les 4 roues Dunlop évoquent la voiture) ou l'inverse.",
+       "explication": "La synecdoque est un cas particulier de métonymie : la partie pour le tout. Dans une pub, montrer quatre pneus suffit à faire penser à toute la voiture."
       },
       {
        "id": "card:code:c15:012",
        "q": "Hyperbole vs litote ?",
-       "r": "Hyperbole : exagérer. Litote : dire moins pour suggérer davantage (VW Coccinelle d'Ogilvy)."
+       "r": "Hyperbole : exagérer. Litote : dire moins pour suggérer davantage (VW Coccinelle d'Ogilvy).",
+       "explication": "Hyperbole : en faire trop (« je meurs de faim »). Litote : en dire moins pour faire comprendre plus (« ce n'est pas mauvais » = c'est très bon). La pub Coccinelle « Think small » jouait sur la modestie."
       },
       {
        "id": "card:code:c15:013",
        "q": "Paradoxe vs oxymore ?",
-       "r": "Paradoxe : formulation ou image qui paraît illogique. Oxymore : variété de paradoxe liant deux réalités contradictoires (« c'est grand d'être petit »)."
+       "r": "Paradoxe : formulation ou image qui paraît illogique. Oxymore : variété de paradoxe liant deux réalités contradictoires (« c'est grand d'être petit »).",
+       "explication": "Paradoxe : quelque chose qui semble illogique mais qui fait réfléchir. Oxymore : deux mots contraires collés ensemble : « un silence assourdissant », « une obscure clarté »."
       },
       {
        "id": "card:code:c15:014",
@@ -3379,7 +3451,8 @@
       {
        "id": "card:code:c15:016",
        "q": "Mystification ?",
-       "r": "Un trompe-l'œil qui s'appuie sur une analogie formelle pour créer une confusion chez le lecteur."
+       "r": "Un trompe-l'œil qui s'appuie sur une analogie formelle pour créer une confusion chez le lecteur.",
+       "explication": "« Trompe-l'œil » : on croit voir une chose, et en regardant mieux, c'en est une autre (un gâteau qui est en fait une éponge). L'image joue sur la ressemblance de forme pour piéger un moment le regard."
       },
       {
        "id": "card:code:c15:017",
@@ -3591,7 +3664,8 @@
       {
        "id": "card:code:c16:004",
        "q": "Les 5 axes de la croix d'analyse ?",
-       "r": "1. Information ; 2. Description / composition ; 3. Perception ; 4. Signification(s) ; 5. Conclusion."
+       "r": "1. Information ; 2. Description / composition ; 3. Perception ; 4. Signification(s) ; 5. Conclusion.",
+       "explication": "La croix d'analyse est une méthode en 5 étapes : 1) les infos (qui, quand, pour quoi) ; 2) décrire ce qu'on voit ; 3) comment l'œil parcourt l'image ; 4) ce que ça veut dire ; 5) conclure. Suis toujours cet ordre à l'examen."
       },
       {
        "id": "card:code:c16:005",
@@ -3601,7 +3675,8 @@
       {
        "id": "card:code:c16:006",
        "q": "Description vs signification ?",
-       "r": "Description : ce que l'image dénote, sans interprétation. Signification : ce qu'elle connote (figures, symboles, texte-image)."
+       "r": "Description : ce que l'image dénote, sans interprétation. Signification : ce qu'elle connote (figures, symboles, texte-image).",
+       "explication": "Décrire : « il y a un serpent enroulé autour d'un dos » (ce qu'on voit, sans juger). Signifier : « le serpent évoque la douleur qui serre » (ce que ça veut dire). Ne mélange pas les deux étapes."
       },
       {
        "id": "card:code:c16:007",
@@ -3636,12 +3711,14 @@
       {
        "id": "card:code:c16:013",
        "q": "Les 7 variables visuelles de Bertin ?",
-       "r": "Forme, couleur, taille, valeur, texture, orientation, position (+ le temps, 8e variable)."
+       "r": "Forme, couleur, taille, valeur, texture, orientation, position (+ le temps, 8e variable).",
+       "explication": "Variables visuelles = les moyens de faire varier un signe sur une carte ou un graphique. Exemple : sur une carte, des cercles plus **grands** (taille) pour les villes plus peuplées, une **couleur** différente pour chaque parti."
       },
       {
        "id": "card:code:c16:014",
        "q": "Quelle est la variable sélective par excellence ?",
-       "r": "La forme."
+       "r": "La forme.",
+       "explication": "« Sélective » = qui permet de repérer d'un coup d'œil un groupe d'éléments. Sur une carte, tous les triangles se repèrent immédiatement parmi des ronds."
       },
       {
        "id": "card:code:c16:015",
@@ -3651,7 +3728,8 @@
       {
        "id": "card:code:c16:016",
        "q": "Les couples de couleurs complémentaires ?",
-       "r": "Vert et rouge, bleu et orange, jaune et violet."
+       "r": "Vert et rouge, bleu et orange, jaune et violet.",
+       "explication": "Sur le cercle des couleurs, les complémentaires sont face à face. Placées côte à côte, elles se renforcent et « vibrent » : c'est pour ça que les pubs utilisent souvent bleu et orange, ou jaune et violet."
       },
       {
        "id": "card:code:c16:017",
@@ -3666,12 +3744,14 @@
       {
        "id": "card:code:c16:019",
        "q": "Topologie vs topographie ?",
-       "r": "Topologie : signes sans échelle ni distances (plan de métro). Topographie : signes à l'échelle (relevé de terrain)."
+       "r": "Topologie : signes sans échelle ni distances (plan de métro). Topographie : signes à l'échelle (relevé de terrain).",
+       "explication": "Le plan du métro ne respecte pas les distances réelles : il montre seulement l'ordre des stations et les correspondances (topologie). Une carte routière respecte les distances et l'échelle (topographie)."
       },
       {
        "id": "card:code:c16:020",
        "q": "La graphique vs le graphisme ?",
-       "r": "La graphique est monosémique (univoque, codée) ; le graphisme est polysémique."
+       "r": "La graphique est monosémique (univoque, codée) ; le graphisme est polysémique.",
+       "explication": "La graphique (au féminin) = les graphiques, cartes et schémas codés, qui n'ont qu'une seule lecture possible. Le graphisme = la création graphique, qu'on peut interpréter de plusieurs façons."
       }
      ],
      "quiz": [

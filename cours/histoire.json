@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "HIST1117 — Histoire (de 1789 à nos jours)",
- "createdAt": "2026-12-24T13:24:54.000Z",
+ "createdAt": "2026-12-24T15:03:26.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du syllabus d'Histoire 2026-2027 (Vincent Delcorps), du descriptif du cours, de la liste provisoire des dates et des slides déposés dans le dossier Drive IHECS STUDY OS."
@@ -145,17 +145,20 @@
       {
        "id": "card:hist:c1:003",
        "q": "Qu'est-ce que la révolution cognitive de Sapiens ?",
-       "r": "Vers −70 000, Sapiens développe un langage capable de parler de choses qui n'existent pas (mythes, religions, États) : la fiction partagée lui permet de s'organiser collectivement et de supplanter les autres espèces humaines."
+       "r": "Vers −70 000, Sapiens développe un langage capable de parler de choses qui n'existent pas (mythes, religions, États) : la fiction partagée lui permet de s'organiser collectivement et de supplanter les autres espèces humaines.",
+       "explication": "Pense à l'argent, à un pays ou à une marque : ils n'existent que parce que des millions de gens y croient ensemble. C'est cette capacité à partager des « histoires » qui permet à des inconnus de coopérer à grande échelle."
       },
       {
        "id": "card:hist:c1:004",
        "q": "Donnez la périodisation traditionnelle de l'histoire.",
-       "r": "Antiquité (−3500 – 476), Moyen Âge (476 – 1453 ou 1492), Temps modernes (1453/1492 – 1789), époque contemporaine (depuis 1789)."
+       "r": "Antiquité (−3500 – 476), Moyen Âge (476 – 1453 ou 1492), Temps modernes (1453/1492 – 1789), époque contemporaine (depuis 1789).",
+       "explication": "Astuce : chaque période se termine par une grande rupture. 476 = chute de l'Empire romain d'Occident ; 1453 = prise de Constantinople (ou 1492, Colomb en Amérique) ; 1789 = Révolution française."
       },
       {
        "id": "card:hist:c1:005",
        "q": "Pourquoi faire commencer l'époque contemporaine en 1789 est-il discutable ?",
-       "r": "C'est une rupture politique, institutionnelle et idéologique, mais pas économique (révolution industrielle vers 1750-1830), ni culturelle ; elle n'affecte pas l'Angleterre ; la périodisation est occidentalo-centrée."
+       "r": "C'est une rupture politique, institutionnelle et idéologique, mais pas économique (révolution industrielle vers 1750-1830), ni culturelle ; elle n'affecte pas l'Angleterre ; la périodisation est occidentalo-centrée.",
+       "explication": "Une date de début est toujours un choix. 1789 change le pouvoir et les idées en France, mais les usines, elles, transforment la vie plus tôt et plus lentement, d'abord en Angleterre. Retiens « rupture politique oui, économique non »."
       },
       {
        "id": "card:hist:c1:006",
@@ -165,12 +168,14 @@
       {
        "id": "card:hist:c1:007",
        "q": "Qu'est-ce que l'histoire du temps présent et quelles sont ses spécificités ?",
-       "r": "L'histoire de la période où vivent des témoins (IHTP, 1978) : phénomènes non clos, recul comme posture intellectuelle, source orale à critiquer, interdisciplinarité, sujets chauds, rôle d'expert."
+       "r": "L'histoire de la période où vivent des témoins (IHTP, 1978) : phénomènes non clos, recul comme posture intellectuelle, source orale à critiquer, interdisciplinarité, sujets chauds, rôle d'expert.",
+       "explication": "« Non clos » veut dire que l'histoire n'est pas finie : on ne connaît pas encore toutes les conséquences (par ex. de la guerre en Ukraine). Le témoin est une source précieuse, mais sa mémoire peut se tromper : il faut la vérifier comme un document."
       },
       {
        "id": "card:hist:c1:008",
        "q": "Qu'est-ce qui distingue l'historien du temps présent du journaliste ?",
-       "r": "L'histoire est une science, le journalisme une pratique professionnelle ; conditions de travail (recul, urgence), but (dire comment les choses se sont passées vs prendre position) et style différents."
+       "r": "L'histoire est une science, le journalisme une pratique professionnelle ; conditions de travail (recul, urgence), but (dire comment les choses se sont passées vs prendre position) et style différents.",
+       "explication": "Le journaliste raconte vite, le jour même, et peut prendre position (éditorial). L'historien prend le temps, croise les sources et cherche à expliquer ce qui s'est passé, pas à convaincre."
       },
       {
        "id": "card:hist:c1:009",
@@ -180,12 +185,14 @@
       {
        "id": "card:hist:c1:010",
        "q": "Sur quels éléments repose la démocratie, au-delà du suffrage ?",
-       "r": "Les grandes libertés, les droits humains (et des minorités), la séparation des pouvoirs, l'État de droit et le pluralisme politique."
+       "r": "Les grandes libertés, les droits humains (et des minorités), la séparation des pouvoirs, l'État de droit et le pluralisme politique.",
+       "explication": "Le vote ne suffit pas : un dictateur peut organiser des élections. Une vraie démocratie protège aussi la presse, les opposants et les minorités, et un juge indépendant peut dire au gouvernement qu'il a tort (État de droit)."
       },
       {
        "id": "card:hist:c1:011",
        "q": "Comparez libéralisme, marxisme et fascisme.",
-       "r": "Libéralisme : liberté individuelle, État limité, rapport pragmatique à la révolution. Marxisme : messianique, mise en commun, rapport absolu à la révolution. Fascisme : étatisme, culte du chef, masse, réaction contre démocratie et droits humains."
+       "r": "Libéralisme : liberté individuelle, État limité, rapport pragmatique à la révolution. Marxisme : messianique, mise en commun, rapport absolu à la révolution. Fascisme : étatisme, culte du chef, masse, réaction contre démocratie et droits humains.",
+       "explication": "Pour comparer, pose les mêmes questions à chacun : qui compte le plus (l'individu, la classe ouvrière, la nation/le chef) ? quelle place pour l'État ? et que pense-t-il de la révolution ?"
       }
      ],
      "quiz": [
@@ -350,22 +357,26 @@
       {
        "id": "card:hist:c2:002",
        "q": "Caractérisez l'Ancien Régime.",
-       "r": "Société d'ordres hiérarchisés (clergé, noblesse, tiers état) et privilèges ; absolutisme royal ; économie agricole et autoconsommation ; forte mortalité, crises, révoltes."
+       "r": "Société d'ordres hiérarchisés (clergé, noblesse, tiers état) et privilèges ; absolutisme royal ; économie agricole et autoconsommation ; forte mortalité, crises, révoltes.",
+       "explication": "« Ordres » = trois groupes fixés à la naissance : ceux qui prient (clergé), ceux qui combattent (noblesse), ceux qui travaillent (tiers état, l'immense majorité). « Privilèges » = des règles différentes selon l'ordre (par ex. ne pas payer certains impôts). « Absolutisme » = le roi a tous les pouvoirs, sans contrôle."
       },
       {
        "id": "card:hist:c2:003",
        "q": "Quelles sont les causes de la Révolution française ?",
-       "r": "Contestation de l'absolutisme, évolution des idées (droits individuels, raison), crise sociale (société d'ordres, bourgeoisie non reconnue), crise économique (récoltes de 1788) et financière menant à la convocation des États généraux."
+       "r": "Contestation de l'absolutisme, évolution des idées (droits individuels, raison), crise sociale (société d'ordres, bourgeoisie non reconnue), crise économique (récoltes de 1788) et financière menant à la convocation des États généraux.",
+       "explication": "Pour retenir, classe les causes en 4 familles : idées (les Lumières), société (le tiers état riche mais sans pouvoir), économie (mauvaises récoltes, pain cher), finances (l'État en faillite). C'est cette crise d'argent qui oblige le roi à convoquer les États généraux."
       },
       {
        "id": "card:hist:c2:004",
        "q": "Donnez la chronologie de l'été 1789.",
-       "r": "5 mai : ouverture des États généraux ; 17 juin : Assemblée nationale ; 20 juin : serment du Jeu de paume ; 9 juillet : Assemblée constituante ; 14 juillet : prise de la Bastille ; 26 août : Déclaration des droits de l'homme."
+       "r": "5 mai : ouverture des États généraux ; 17 juin : Assemblée nationale ; 20 juin : serment du Jeu de paume ; 9 juillet : Assemblée constituante ; 14 juillet : prise de la Bastille ; 26 août : Déclaration des droits de l'homme.",
+       "explication": "Le fil de l'été 1789 : les députés du tiers état se proclament représentants de la nation (Assemblée nationale), jurent de donner une Constitution (Jeu de paume), le peuple de Paris prend une prison symbole (Bastille), puis l'Assemblée écrit les droits (Déclaration)."
       },
       {
        "id": "card:hist:c2:005",
        "q": "Quelles sont les étapes après 1789 ?",
-       "r": "3 septembre 1791 : Constitution (monarchie constitutionnelle, suffrage censitaire) ; 21 septembre 1792 : Première République ; 21 janvier 1793 : exécution de Louis XVI ; 1795-1799 : Directoire."
+       "r": "3 septembre 1791 : Constitution (monarchie constitutionnelle, suffrage censitaire) ; 21 septembre 1792 : Première République ; 21 janvier 1793 : exécution de Louis XVI ; 1795-1799 : Directoire.",
+       "explication": "Suis la place du roi : d'abord limité par une Constitution (1791), puis supprimé (République, 1792), puis exécuté (1793). Le Directoire suit, avant le coup d'État de Napoléon en 1799."
       },
       {
        "id": "card:hist:c2:006",
@@ -375,7 +386,8 @@
       {
        "id": "card:hist:c2:007",
        "q": "Quelles sont les caractéristiques de la Déclaration de 1789 ?",
-       "r": "Sa prétention universelle, le primat de l'individu (méfiance envers les groupes) et la transformation d'idées en droits à défendre."
+       "r": "Sa prétention universelle, le primat de l'individu (méfiance envers les groupes) et la transformation d'idées en droits à défendre.",
+       "explication": "« Universelle » : elle parle de tous les humains, pas seulement des Français. « Primat de l'individu » : les droits appartiennent à chaque personne, pas aux groupes (corporations, ordres), dont on se méfie après l'Ancien Régime."
       },
       {
        "id": "card:hist:c2:008",
@@ -385,7 +397,8 @@
       {
        "id": "card:hist:c2:009",
        "q": "Décrivez les générations de droits humains.",
-       "r": "1re : libertés-franchises (État passif) ; 2e : droits économiques et sociaux (État-providence) ; 3e : droits collectifs (paix, développement, environnement) ; 4e : problèmes globaux (environnement sain, ONU 2021)."
+       "r": "1re : libertés-franchises (État passif) ; 2e : droits économiques et sociaux (État-providence) ; 3e : droits collectifs (paix, développement, environnement) ; 4e : problèmes globaux (environnement sain, ONU 2021).",
+       "explication": "Retiens la progression : 1re génération = l'État doit te laisser libre (ne pas t'arrêter sans raison) ; 2e = l'État doit agir pour toi (école, sécurité sociale) ; 3e = des droits qu'on partage tous ensemble (paix, environnement)."
       },
       {
        "id": "card:hist:c2:010",
@@ -395,7 +408,8 @@
       {
        "id": "card:hist:c2:011",
        "q": "Pourquoi le Premier Empire est-il une dictature ?",
-       "r": "Législatif impuissant, ministres exécutants, police toute-puissante et arrestations arbitraires, liberté d'opinion abolie, contrôle de l'Église et de l'enseignement."
+       "r": "Législatif impuissant, ministres exécutants, police toute-puissante et arrestations arbitraires, liberté d'opinion abolie, contrôle de l'Église et de l'enseignement.",
+       "explication": "Une dictature ne se reconnaît pas qu'au titre d'empereur : regarde qui contrôle le pouvoir. Ici, personne ne contrôle Napoléon : le Parlement ne pèse rien, la police arrête sans juge, la presse est muselée."
       },
       {
        "id": "card:hist:c2:012",
@@ -591,22 +605,26 @@
       {
        "id": "card:hist:c3:002",
        "q": "Quels principes guident le Congrès de Vienne et que décide-t-il ?",
-       "r": "Équilibre des puissances et retour des dynasties (retour à 1792). La France perd ses conquêtes, les Pays-Bas sont rattachés à la Hollande, Confédération germanique de 39 États, Russie et Autriche agrandies, Angleterre maîtresse des routes maritimes."
+       "r": "Équilibre des puissances et retour des dynasties (retour à 1792). La France perd ses conquêtes, les Pays-Bas sont rattachés à la Hollande, Confédération germanique de 39 États, Russie et Autriche agrandies, Angleterre maîtresse des routes maritimes.",
+       "explication": "Après Napoléon, les vainqueurs veulent deux choses : qu'aucun pays ne redevienne trop fort (équilibre) et que les anciens rois reviennent (légitimité). C'est pour ça que la Belgique est rattachée aux Pays-Bas : faire un voisin solide au nord de la France."
       },
       {
        "id": "card:hist:c3:003",
        "q": "Pourquoi l'équilibre de Vienne est-il précaire ?",
-       "r": "Il ignore la volonté des peuples et les aspirations nationales, alors que le XIXe siècle sera celui de l'État-nation ; le principe d'intervention échoue faute d'intérêts communs (révolution belge de 1830)."
+       "r": "Il ignore la volonté des peuples et les aspirations nationales, alors que le XIXe siècle sera celui de l'État-nation ; le principe d'intervention échoue faute d'intérêts communs (révolution belge de 1830).",
+       "explication": "Les diplomates de Vienne redessinent la carte sans demander l'avis des peuples. Or le XIXe siècle sera celui des nations qui veulent leur propre État : la révolution belge de 1830 est justement un des premiers coups portés à cet ordre."
       },
       {
        "id": "card:hist:c3:004",
        "q": "Que garde et que rejette la Charte de 1814 ?",
-       "r": "Elle rejette la souveraineté nationale et le régime parlementaire, mais garde une monarchie constitutionnelle : égalité civile, Codes, libertés publiques, propriété, vote du budget, oubli des opinions passées."
+       "r": "Elle rejette la souveraineté nationale et le régime parlementaire, mais garde une monarchie constitutionnelle : égalité civile, Codes, libertés publiques, propriété, vote du budget, oubli des opinions passées.",
+       "explication": "Le roi revient (Restauration) mais il ne peut pas tout effacer : il garde les acquis de la Révolution les plus concrets (égalité devant la loi, Code civil). Il refuse en revanche l'idée que le pouvoir vient du peuple."
       },
       {
        "id": "card:hist:c3:005",
        "q": "Quels sont les trois moteurs des révolutions de 1830 ?",
-       "r": "La soif de libéralisme, la révolte populaire pour des droits sociaux, la fibre nationale contre un souverain étranger."
+       "r": "La soif de libéralisme, la révolte populaire pour des droits sociaux, la fibre nationale contre un souverain étranger.",
+       "explication": "Trois mots à retenir : liberté (les libéraux), pain (le peuple), nation (contre un roi étranger). En Belgique, les trois se mélangent en 1830 contre Guillaume d'Orange."
       },
       {
        "id": "card:hist:c3:006",
@@ -626,7 +644,8 @@
       {
        "id": "card:hist:c3:009",
        "q": "Pourquoi les Belges s'opposent-ils à Guillaume d'Orange ?",
-       "r": "Représentation inégale, pouvoir personnel, contrôle des collèges catholiques, néerlandais imposé, hausse des impôts : opposition des catholiques, libéraux, francophones et milieux pauvres."
+       "r": "Représentation inégale, pouvoir personnel, contrôle des collèges catholiques, néerlandais imposé, hausse des impôts : opposition des catholiques, libéraux, francophones et milieux pauvres.",
+       "explication": "Chaque grief touche un groupe différent : les catholiques (écoles contrôlées), les libéraux (pouvoir personnel du roi), les francophones (néerlandais imposé), tout le monde (impôts). D'habitude opposés, catholiques et libéraux s'unissent contre lui : c'est l'« unionisme »."
       },
       {
        "id": "card:hist:c3:010",
@@ -636,7 +655,8 @@
       {
        "id": "card:hist:c3:011",
        "q": "Quels sont les grands principes de la Constitution belge de 1831 ?",
-       "r": "Souveraineté de la nation, régime parlementaire (élection directe, responsabilité ministérielle), absence de privilèges, liberté d'enseignement, liberté de culte (cultes reconnus et subsidiés)."
+       "r": "Souveraineté de la nation, régime parlementaire (élection directe, responsabilité ministérielle), absence de privilèges, liberté d'enseignement, liberté de culte (cultes reconnus et subsidiés).",
+       "explication": "« Responsabilité ministérielle » : ce sont les ministres qui répondent des décisions devant le Parlement, pas le roi. Le roi règne mais ne gouverne pas seul. La Constitution belge de 1831 était l'une des plus libérales d'Europe à l'époque."
       },
       {
        "id": "card:hist:c3:012",
@@ -646,7 +666,8 @@
       {
        "id": "card:hist:c3:013",
        "q": "Pourquoi la société libérale n'est-elle pas démocratique ?",
-       "r": "Elle place la liberté avant l'égalité, se méfie des groupes, et la bourgeoisie garde le pouvoir par le suffrage censitaire et l'interdiction des syndicats."
+       "r": "Elle place la liberté avant l'égalité, se méfie des groupes, et la bourgeoisie garde le pouvoir par le suffrage censitaire et l'interdiction des syndicats.",
+       "explication": "Libéral n'est pas démocrate : on défend la liberté, mais seuls les riches votent (« censitaire » = il faut payer un certain montant d'impôt, le cens, pour voter). Interdire les syndicats empêche les ouvriers de s'organiser."
       },
       {
        "id": "card:hist:c3:014",
@@ -656,7 +677,8 @@
       {
        "id": "card:hist:c3:015",
        "q": "Comment évolue le droit de vote en Belgique ?",
-       "r": "1831 : suffrage censitaire ; 1893 : suffrage universel masculin tempéré par le vote plural et vote obligatoire (136 000 → 1 370 000 électeurs) ; 1921 : suffrage universel masculin à 21 ans ; 1948 : vote des femmes aux législatives."
+       "r": "1831 : suffrage censitaire ; 1893 : suffrage universel masculin tempéré par le vote plural et vote obligatoire (136 000 → 1 370 000 électeurs) ; 1921 : suffrage universel masculin à 21 ans ; 1948 : vote des femmes aux législatives.",
+       "explication": "« Vote plural » : tout homme vote, mais certains ont 2 ou 3 voix (selon la fortune ou le diplôme). Retiens la progression : riches seulement (1831) → tous les hommes mais inégaux (1893) → un homme une voix (1921) → les femmes aussi (1948)."
       }
      ],
      "quiz": [
@@ -837,7 +859,8 @@
       {
        "id": "card:hist:c4:001",
        "q": "Quelles sont les causes profondes de la révolution industrielle ?",
-       "r": "Le développement des techniques de production, du capitalisme (banques, Bourse, libre-échange), des moyens de communication (routes, chemin de fer) et une pression de la demande (démographie, marchés, mentalités)."
+       "r": "Le développement des techniques de production, du capitalisme (banques, Bourse, libre-échange), des moyens de communication (routes, chemin de fer) et une pression de la demande (démographie, marchés, mentalités).",
+       "explication": "Retiens les 4 ingrédients : des techniques (machines), de l'argent à investir (capitalisme, banques), des moyens de transport pour vendre, et des gens qui veulent acheter (la population augmente)."
       },
       {
        "id": "card:hist:c4:002",
@@ -847,7 +870,8 @@
       {
        "id": "card:hist:c4:003",
        "q": "Quel est le rôle de la machine à vapeur ?",
-       "r": "Mise au point par Newcomen et Watt pour pomper l'eau des mines, elle crée un cercle vertueux entre textile, métallurgie et énergie (plus de fer et de charbon)."
+       "r": "Mise au point par Newcomen et Watt pour pomper l'eau des mines, elle crée un cercle vertueux entre textile, métallurgie et énergie (plus de fer et de charbon).",
+       "explication": "La machine à vapeur crée un cercle : elle a besoin de fer et de charbon, elle aide à extraire plus de charbon et à fabriquer plus de fer, qui servent à construire plus de machines… et à tisser plus vite."
       },
       {
        "id": "card:hist:c4:004",
@@ -857,7 +881,8 @@
       {
        "id": "card:hist:c4:005",
        "q": "Pourquoi la mortalité baisse-t-elle à partir de 1750 ?",
-       "r": "Hausse du niveau de vie (alimentation, logement), hygiène publique et privée (égouts, eau, quarantaines), progrès de la médecine (Claude Bernard, stéthoscope, rayons X, anesthésie)."
+       "r": "Hausse du niveau de vie (alimentation, logement), hygiène publique et privée (égouts, eau, quarantaines), progrès de la médecine (Claude Bernard, stéthoscope, rayons X, anesthésie).",
+       "explication": "Retiens 3 raisons : on vit mieux (on mange mieux), c'est plus propre (égouts, eau potable), on soigne mieux (médecine). Comme les naissances, elles, restent nombreuses au début, la population explose."
       },
       {
        "id": "card:hist:c4:006",
@@ -887,22 +912,26 @@
       {
        "id": "card:hist:c4:011",
        "q": "Distinguez colonie, protectorat et zone d'influence.",
-       "r": "Colonie : administrée par et pour la métropole. Protectorat : souveraineté maintenue en apparence (Maroc, Égypte). Zone d'influence : dépendance moins précise."
+       "r": "Colonie : administrée par et pour la métropole. Protectorat : souveraineté maintenue en apparence (Maroc, Égypte). Zone d'influence : dépendance moins précise.",
+       "explication": "Du plus fort au plus faible : colonie (la métropole gouverne directement), protectorat (un dirigeant local reste en place, mais la métropole décide), zone d'influence (le pays reste indépendant mais dépend économiquement)."
       },
       {
        "id": "card:hist:c4:012",
        "q": "Comment Léopold II obtient-il le Congo ?",
-       "r": "Passionné de géographie, il finance des projets personnels, engage Stanley pour fonder des postes, use de ruses (humanitaire, presse) et obtient en 1885 l'État indépendant du Congo, sa propriété personnelle."
+       "r": "Passionné de géographie, il finance des projets personnels, engage Stanley pour fonder des postes, use de ruses (humanitaire, presse) et obtient en 1885 l'État indépendant du Congo, sa propriété personnelle.",
+       "explication": "Point clé : le Congo appartient d'abord à Léopold II **personnellement**, pas à la Belgique. Ce n'est qu'en 1908 que la Belgique le reprend et qu'il devient une colonie belge."
       },
       {
        "id": "card:hist:c4:013",
        "q": "Pourquoi la violence de l'EIC était-elle systémique ?",
-       "r": "Elle découlait de l'obsession de rentabilité (ivoire, caoutchouc) et était le fait des agents de l'État comme des sociétés concessionnaires, pas de quelques excès isolés."
+       "r": "Elle découlait de l'obsession de rentabilité (ivoire, caoutchouc) et était le fait des agents de l'État comme des sociétés concessionnaires, pas de quelques excès isolés.",
+       "explication": "« Systémique » veut dire que la violence n'est pas un accident : elle fait partie du fonctionnement. Les agents doivent ramener toujours plus de caoutchouc, donc la contrainte et la violence sont le moyen normal d'y arriver."
       },
       {
        "id": "card:hist:c4:014",
        "q": "Peut-on parler de génocide au Congo léopoldien ?",
-       "r": "Juridiquement non (pas de volonté d'exterminer), mais moralement on peut parler de crime contre l'humanité : en 1930, 1 à 5 millions de personnes manquent à l'appel."
+       "r": "Juridiquement non (pas de volonté d'exterminer), mais moralement on peut parler de crime contre l'humanité : en 1930, 1 à 5 millions de personnes manquent à l'appel.",
+       "explication": "La nuance est importante à l'examen : un génocide suppose la volonté de faire disparaître un peuple. Ici, le but était le profit, pas l'extermination ; mais le nombre de morts et la violence en font un crime contre l'humanité."
       },
       {
        "id": "card:hist:c4:015",
@@ -1119,7 +1148,8 @@
       {
        "id": "card:hist:c5:002",
        "q": "Quelles sont les causes de la Première Guerre mondiale ?",
-       "r": "Rivalités coloniales, ambitions mondiales de l'Allemagne, fragilité de l'Autriche-Hongrie, et forces profondes : nationalisme, rivalités, course aux armements, course aux territoires, système d'alliances."
+       "r": "Rivalités coloniales, ambitions mondiales de l'Allemagne, fragilité de l'Autriche-Hongrie, et forces profondes : nationalisme, rivalités, course aux armements, course aux territoires, système d'alliances.",
+       "explication": "Image utile : une poudrière (les tensions profondes : nationalisme, armements, alliances) et une étincelle (l'attentat de Sarajevo). Le système d'alliances transforme un conflit local en guerre européenne."
       },
       {
        "id": "card:hist:c5:003",
@@ -1129,7 +1159,8 @@
       {
        "id": "card:hist:c5:004",
        "q": "Retracez l'engrenage de l'été 1914.",
-       "r": "28 juin : Sarajevo ; 23 juillet : ultimatum à la Serbie ; 28 juillet : guerre ; mobilisation russe et allemande ; 31 juillet : assassinat de Jaurès ; 4 août : invasion de la Belgique, entrée en guerre de l'Angleterre."
+       "r": "28 juin : Sarajevo ; 23 juillet : ultimatum à la Serbie ; 28 juillet : guerre ; mobilisation russe et allemande ; 31 juillet : assassinat de Jaurès ; 4 août : invasion de la Belgique, entrée en guerre de l'Angleterre.",
+       "explication": "Suis la réaction en chaîne : l'Autriche accuse la Serbie → la Russie protège la Serbie → l'Allemagne soutient l'Autriche → la France est alliée de la Russie → l'Allemagne passe par la Belgique pour attaquer la France → le Royaume-Uni entre en guerre."
       },
       {
        "id": "card:hist:c5:005",
@@ -1139,12 +1170,14 @@
       {
        "id": "card:hist:c5:006",
        "q": "Quelles sont les caractéristiques de cette guerre ?",
-       "r": "Longue (on la croyait courte), moderne (gaz, chars, mitrailleuses, aviation), de masse (Verdun : 1 million de victimes) et totale (civils, génocide arménien)."
+       "r": "Longue (on la croyait courte), moderne (gaz, chars, mitrailleuses, aviation), de masse (Verdun : 1 million de victimes) et totale (civils, génocide arménien).",
+       "explication": "« Totale » veut dire que tout le pays participe : les usines fabriquent des armes, les femmes remplacent les hommes, les civils sont visés. Ce n'est plus seulement une affaire de soldats."
       },
       {
        "id": "card:hist:c5:007",
        "q": "Comment la guerre renforce-t-elle l'État ?",
-       "r": "Fin de la convertibilité et inflation, emprunts aux États-Unis, appel aux femmes et aux colonies, rationnement, alliance armée-industrie : fin du libéralisme traditionnel, préfiguration de l'interventionnisme."
+       "r": "Fin de la convertibilité et inflation, emprunts aux États-Unis, appel aux femmes et aux colonies, rationnement, alliance armée-industrie : fin du libéralisme traditionnel, préfiguration de l'interventionnisme.",
+       "explication": "Pour payer la guerre, l'État imprime de l'argent (inflation), emprunte et organise lui-même l'économie (rationnement). On sort du libéralisme où l'État laissait faire le marché."
       },
       {
        "id": "card:hist:c5:008",
@@ -1169,7 +1202,8 @@
       {
        "id": "card:hist:c5:012",
        "q": "Que décide le traité de Versailles (28 juin 1919) ?",
-       "r": "Sous l'influence de Wilson : droit des peuples, sécurité collective ; l'Allemagne, jugée responsable, perd ses colonies, l'Alsace-Lorraine, les cantons de l'Est, et doit payer ; la Russie est ignorée."
+       "r": "Sous l'influence de Wilson : droit des peuples, sécurité collective ; l'Allemagne, jugée responsable, perd ses colonies, l'Alsace-Lorraine, les cantons de l'Est, et doit payer ; la Russie est ignorée.",
+       "explication": "Retiens les deux faces : Wilson veut un monde nouveau (les peuples décident d'eux-mêmes, la SDN garantit la paix), mais l'Allemagne est punie durement. Ce « diktat » nourrira la rancune exploitée plus tard par Hitler."
       },
       {
        "id": "card:hist:c5:013",
@@ -1194,7 +1228,8 @@
       {
        "id": "card:hist:c5:017",
        "q": "Distinguez les révolutions de février et d'octobre 1917.",
-       "r": "Février : grève, abdication de Nicolas II, gouvernement provisoire (Kerensky) incapable de donner paix et terre. Octobre (25) : insurrection bolchevique de Lénine, prise du palais d'Hiver."
+       "r": "Février : grève, abdication de Nicolas II, gouvernement provisoire (Kerensky) incapable de donner paix et terre. Octobre (25) : insurrection bolchevique de Lénine, prise du palais d'Hiver.",
+       "explication": "Deux révolutions la même année : février renverse le tsar mais le nouveau gouvernement continue la guerre ; octobre, les bolcheviks de Lénine promettent « la paix, la terre, le pain » et prennent le pouvoir par la force."
       },
       {
        "id": "card:hist:c5:018",
@@ -1396,7 +1431,8 @@
       {
        "id": "card:hist:c6:001",
        "q": "Quels signaux annonçaient la crise de 1929 ?",
-       "r": "Surproduction, inégalités et consommation à crédit, spéculation boursière à crédit, protectionnisme, déséquilibres financiers (États-Unis créanciers, dettes et réparations)."
+       "r": "Surproduction, inégalités et consommation à crédit, spéculation boursière à crédit, protectionnisme, déséquilibres financiers (États-Unis créanciers, dettes et réparations).",
+       "explication": "Imagine une fête qui dure grâce au crédit : on achète des voitures et des actions avec de l'argent emprunté, en pariant que tout continuera à monter. Quand la confiance tombe, tout le monde vend en même temps."
       },
       {
        "id": "card:hist:c6:002",
@@ -1406,7 +1442,8 @@
       {
        "id": "card:hist:c6:003",
        "q": "Comment les États réagissent-ils à la crise ?",
-       "r": "Ils abandonnent le libéralisme et renforcent l'État : dévaluations (Angleterre, États-Unis), New Deal de Roosevelt ; en Allemagne, la crise pousse au vote nazi."
+       "r": "Ils abandonnent le libéralisme et renforcent l'État : dévaluations (Angleterre, États-Unis), New Deal de Roosevelt ; en Allemagne, la crise pousse au vote nazi.",
+       "explication": "Face à la crise, le laisser-faire ne marche plus : l'État intervient (grands travaux, aide aux chômeurs). « Dévaluer » = baisser la valeur de sa monnaie pour vendre moins cher à l'étranger."
       },
       {
        "id": "card:hist:c6:004",
@@ -1421,7 +1458,8 @@
       {
        "id": "card:hist:c6:006",
        "q": "Qu'est-ce que le pacte germano-soviétique ?",
-       "r": "Pacte de non-agression Molotov-Ribbentrop (août 1939) avec partage secret de l'Europe de l'Est ; il permet à Hitler de ne combattre que sur un front, jusqu'à Barbarossa (22 juin 1941)."
+       "r": "Pacte de non-agression Molotov-Ribbentrop (août 1939) avec partage secret de l'Europe de l'Est ; il permet à Hitler de ne combattre que sur un front, jusqu'à Barbarossa (22 juin 1941).",
+       "explication": "Deux ennemis jurés signent un accord par intérêt : Hitler évite une guerre sur deux fronts, Staline gagne du temps et des territoires. Neuf jours plus tard, l'Allemagne envahit la Pologne (1er septembre 1939)."
       },
       {
        "id": "card:hist:c6:007",
@@ -1431,7 +1469,8 @@
       {
        "id": "card:hist:c6:008",
        "q": "Dans quel contexte naît le fascisme ?",
-       "r": "Irruption des masses en politique, traumatisme de la Première Guerre, recherche d'une troisième voie entre libéralisme et socialisme, ambition totalitaire."
+       "r": "Irruption des masses en politique, traumatisme de la Première Guerre, recherche d'une troisième voie entre libéralisme et socialisme, ambition totalitaire.",
+       "explication": "« Masses » = le peuple entier, devenu acteur politique (suffrage universel, journaux, grandes manifestations). « Totalitaire » = un régime qui veut contrôler toute la vie, y compris ce que les gens pensent."
       },
       {
        "id": "card:hist:c6:009",
@@ -1441,7 +1480,8 @@
       {
        "id": "card:hist:c6:010",
        "q": "Pourquoi la République de Weimar est-elle fragile ?",
-       "r": "Hyperinflation, défaut de paiement des réparations et occupation de la Ruhr (1923), puis crise de 1929 qui réveille les oppositions à Versailles et la violence entre nazis et communistes."
+       "r": "Hyperinflation, défaut de paiement des réparations et occupation de la Ruhr (1923), puis crise de 1929 qui réveille les oppositions à Versailles et la violence entre nazis et communistes.",
+       "explication": "Weimar = la république allemande née en 1919. Hyperinflation : les prix doublent si vite que l'argent ne vaut plus rien (on paie avec des brouettes de billets). Ces crises font perdre confiance dans la démocratie."
       },
       {
        "id": "card:hist:c6:011",
@@ -1641,7 +1681,8 @@
       {
        "id": "card:hist:c7:002",
        "q": "Pourquoi les Occidentaux signent-ils les accords de Munich ?",
-       "r": "Pas prêts militairement, ils veulent gagner du temps ; Hitler obtient les Sudètes (29 septembre 1938) sans les Tchécoslovaques, qui sont envahis le 1er octobre."
+       "r": "Pas prêts militairement, ils veulent gagner du temps ; Hitler obtient les Sudètes (29 septembre 1938) sans les Tchécoslovaques, qui sont envahis le 1er octobre.",
+       "explication": "« Apaisement » : on cède à Hitler en espérant qu'il s'arrêtera. Ça ne marche pas : il va plus loin. C'est pourquoi « Munich » est devenu un symbole de capitulation face à un agresseur."
       },
       {
        "id": "card:hist:c7:003",
@@ -1661,7 +1702,8 @@
       {
        "id": "card:hist:c7:006",
        "q": "Que se passe-t-il à Wijnendaele le 25 mai 1940 ?",
-       "r": "Le gouvernement demande au roi de le suivre en exil ; Léopold III refuse et reste avec l'armée. Le roi n'ayant pas de pouvoir personnel, c'est le début de la Question royale."
+       "r": "Le gouvernement demande au roi de le suivre en exil ; Léopold III refuse et reste avec l'armée. Le roi n'ayant pas de pouvoir personnel, c'est le début de la Question royale.",
+       "explication": "Le cœur de la Question royale : selon la Constitution belge, le roi ne gouverne pas seul, il doit agir avec ses ministres. En restant contre l'avis du gouvernement, Léopold III agit seul, et une partie du pays le lui reprochera."
       },
       {
        "id": "card:hist:c7:007",
@@ -1676,7 +1718,8 @@
       {
        "id": "card:hist:c7:009",
        "q": "Comment se dénoue la Question royale ?",
-       "r": "Testament politique du roi, régence de Charles ; consultation du 12 mars 1950 (57,68 % de oui, mais la Wallonie contre) ; retour du roi le 22 juillet 1950, émeutes (4 morts) ; Baudouin prince royal puis roi après l'abdication de juillet 1951."
+       "r": "Testament politique du roi, régence de Charles ; consultation du 12 mars 1950 (57,68 % de oui, mais la Wallonie contre) ; retour du roi le 22 juillet 1950, émeutes (4 morts) ; Baudouin prince royal puis roi après l'abdication de juillet 1951.",
+       "explication": "Retiens les deux chiffres qui posent problème : une majorité nationale pour le retour du roi, mais pas en Wallonie. Le pays est divisé, la rue s'enflamme ; pour apaiser, le roi laisse la place à son fils Baudouin."
       },
       {
        "id": "card:hist:c7:010",
@@ -1701,7 +1744,8 @@
       {
        "id": "card:hist:c7:014",
        "q": "Comment fonctionne l'ONU ?",
-       "r": "Charte de San Francisco (26 juin 1945), 51 fondateurs ; Conseil de sécurité (5 membres permanents avec veto, résolutions contraignantes), Assemblée générale (recommandations), secrétaire général, Cour internationale de justice, agences."
+       "r": "Charte de San Francisco (26 juin 1945), 51 fondateurs ; Conseil de sécurité (5 membres permanents avec veto, résolutions contraignantes), Assemblée générale (recommandations), secrétaire général, Cour internationale de justice, agences.",
+       "explication": "« Veto » = droit de bloquer à lui seul une décision. Les 5 membres permanents du Conseil de sécurité (vainqueurs de 1945) l'ont : il suffit qu'un seul dise non pour qu'une résolution tombe."
       },
       {
        "id": "card:hist:c7:015",
@@ -1919,7 +1963,8 @@
       {
        "id": "card:hist:c8:001",
        "q": "Qu'est-ce que la Guerre froide ?",
-       "r": "Le conflit (1947-1989) entre l'Occident et le monde soviétique : pas d'affrontement direct, menace nucléaire, guerres par alliés interposés, rivalité idéologique, militaire, technologique et culturelle."
+       "r": "Le conflit (1947-1989) entre l'Occident et le monde soviétique : pas d'affrontement direct, menace nucléaire, guerres par alliés interposés, rivalité idéologique, militaire, technologique et culturelle.",
+       "explication": "« Froide » parce que les deux Grands (États-Unis et URSS) ne se battent jamais directement : la bombe atomique rendrait la guerre suicidaire. Ils s'affrontent ailleurs (Corée, Vietnam) et dans tous les domaines (espace, sport, idées)."
       },
       {
        "id": "card:hist:c8:002",
@@ -1929,7 +1974,8 @@
       {
        "id": "card:hist:c8:003",
        "q": "Quelle est la double finalité du plan Marshall ?",
-       "r": "Économique (relever l'Europe, prospérité 1947-1973, américanisation) et politique (endiguer le communisme : containment)."
+       "r": "Économique (relever l'Europe, prospérité 1947-1973, américanisation) et politique (endiguer le communisme : containment).",
+       "explication": "« Containment » = endiguement, comme une digue contre l'eau : empêcher le communisme de s'étendre. L'idée : un pays pauvre est tenté par le communisme, un pays prospère beaucoup moins. Donc on aide l'Europe à se relever."
       },
       {
        "id": "card:hist:c8:004",
@@ -1949,7 +1995,8 @@
       {
        "id": "card:hist:c8:007",
        "q": "Pourquoi parle-t-on de coexistence pacifique après 1955 ?",
-       "r": "Mort de Staline (1953) et déstalinisation, émergence du Tiers Monde, équilibre de la terreur (« paix impossible, guerre improbable ») ; rencontres diplomatiques, bataille économique et spatiale."
+       "r": "Mort de Staline (1953) et déstalinisation, émergence du Tiers Monde, équilibre de la terreur (« paix impossible, guerre improbable ») ; rencontres diplomatiques, bataille économique et spatiale.",
+       "explication": "« Équilibre de la terreur » : chacun a assez de bombes pour détruire l'autre. Personne n'ose attaquer : la guerre devient « improbable », mais la paix vraie reste « impossible » car les deux restent rivaux."
       },
       {
        "id": "card:hist:c8:008",
@@ -1969,7 +2016,8 @@
       {
        "id": "card:hist:c8:011",
        "q": "Quels sont les acquis de la détente ?",
-       "r": "Téléphone rouge (1963), traité de Moscou limitant les essais (1963), accords SALT (1972), conférence d'Helsinki (1975 : inviolabilité des frontières et droits de l'homme, OSCE)."
+       "r": "Téléphone rouge (1963), traité de Moscou limitant les essais (1963), accords SALT (1972), conférence d'Helsinki (1975 : inviolabilité des frontières et droits de l'homme, OSCE).",
+       "explication": "« Détente » = baisse des tensions. Le téléphone rouge, créé après la crise de Cuba, permet aux deux chefs de se parler directement pour éviter une guerre par malentendu."
       },
       {
        "id": "card:hist:c8:012",
@@ -1994,7 +2042,8 @@
       {
        "id": "card:hist:c8:016",
        "q": "Comment l'URSS disparaît-elle ?",
-       "r": "Perestroïka et glasnost de Gorbatchev, élections libres et multipartisme, nationalismes, Eltsine président de la Russie (juin 1991), putsch raté (19 août 1991), accords de Belovej, démission de Gorbatchev le 25 décembre 1991."
+       "r": "Perestroïka et glasnost de Gorbatchev, élections libres et multipartisme, nationalismes, Eltsine président de la Russie (juin 1991), putsch raté (19 août 1991), accords de Belovej, démission de Gorbatchev le 25 décembre 1991.",
+       "explication": "Perestroïka = reconstruction (réformer l'économie) ; glasnost = transparence (on peut critiquer). En ouvrant le système pour le sauver, Gorbatchev libère des forces (nationalismes, opposition) qui le font éclater."
       },
       {
        "id": "card:hist:c8:017",
@@ -2235,7 +2284,8 @@
       {
        "id": "card:hist:c9:002",
        "q": "Qu'est-ce que le supranationalisme ?",
-       "r": "Des États délèguent librement certains pouvoirs à une autorité supérieure et se soumettent à ses décisions."
+       "r": "Des États délèguent librement certains pouvoirs à une autorité supérieure et se soumettent à ses décisions.",
+       "explication": "Exemple concret : quand la Cour de justice de l'UE décide, les États doivent appliquer sa décision même s'ils ne sont pas d'accord. Le contraire, c'est l'« intergouvernemental » : chaque État garde le dernier mot (comme à l'ONU)."
       },
       {
        "id": "card:hist:c9:003",
@@ -2250,7 +2300,8 @@
       {
        "id": "card:hist:c9:005",
        "q": "Quel clivage apparaît au congrès de La Haye (1948) ?",
-       "r": "Fédéralistes (France, Benelux, Italie) contre partisans de l'intergouvernemental (Grande-Bretagne, Scandinavie)."
+       "r": "Fédéralistes (France, Benelux, Italie) contre partisans de l'intergouvernemental (Grande-Bretagne, Scandinavie).",
+       "explication": "Fédéralistes : on veut une Europe qui ressemble à un État, au-dessus des pays. Intergouvernementaux : on coopère, mais chaque pays garde sa souveraineté. Ce clivage traverse toute l'histoire européenne, jusqu'au Brexit."
       },
       {
        "id": "card:hist:c9:006",
@@ -2265,7 +2316,8 @@
       {
        "id": "card:hist:c9:008",
        "q": "Pourquoi le charbon et l'acier ?",
-       "r": "Le charbon fait tourner l'économie, l'acier est indispensable aux armes : les mettre en commun rend la guerre impossible."
+       "r": "Le charbon fait tourner l'économie, l'acier est indispensable aux armes : les mettre en commun rend la guerre impossible.",
+       "explication": "Pas d'acier, pas de canons ni de chars. En mettant ces deux industries sous une autorité commune, la France et l'Allemagne, ennemies de trois guerres, ne peuvent plus s'armer en secret l'une contre l'autre."
       },
       {
        "id": "card:hist:c9:009",
@@ -2310,7 +2362,8 @@
       {
        "id": "card:hist:c9:017",
        "q": "Quelles sont les raisons du veto de De Gaulle ?",
-       "r": "Doute sur la volonté européenne britannique, peur d'une simple zone de libre-échange, protection de la PAC, refus de l'influence américaine (« Europe européenne »), approfondir avant d'élargir."
+       "r": "Doute sur la volonté européenne britannique, peur d'une simple zone de libre-échange, protection de la PAC, refus de l'influence américaine (« Europe européenne »), approfondir avant d'élargir.",
+       "explication": "« PAC » = politique agricole commune : l'Europe soutient ses agriculteurs, ce qui profite beaucoup à la France. De Gaulle craint que le Royaume-Uni, proche des États-Unis, en fasse une simple zone de libre-échange."
       },
       {
        "id": "card:hist:c9:018",
@@ -2340,7 +2393,8 @@
       {
        "id": "card:hist:c9:023",
        "q": "Quels sont les trois piliers de Maastricht ?",
-       "r": "La Communauté européenne (communautaire), la PESC et la JAI (intergouvernementales)."
+       "r": "La Communauté européenne (communautaire), la PESC et la JAI (intergouvernementales).",
+       "explication": "« Communautaire » : l'UE décide pour tous (ex. le marché unique). « Intergouvernemental » : les États décident ensemble, chacun pouvant bloquer (PESC = politique étrangère, JAI = justice et police). Image : un temple à trois colonnes."
       },
       {
        "id": "card:hist:c9:024",
@@ -2355,7 +2409,8 @@
       {
        "id": "card:hist:c9:026",
        "q": "Quels sont les critères de Copenhague (1993) ?",
-       "r": "Institutions démocratiques, économie de marché viable, reprise de l'acquis communautaire, adhésion aux objectifs de l'Union."
+       "r": "Institutions démocratiques, économie de marché viable, reprise de l'acquis communautaire, adhésion aux objectifs de l'Union.",
+       "explication": "Ce sont les conditions d'entrée pour un nouveau pays : être une démocratie, avoir une économie qui tient, et accepter toutes les règles déjà adoptées par l'UE (l'« acquis communautaire »)."
       },
       {
        "id": "card:hist:c9:027",
@@ -2365,7 +2420,8 @@
       {
        "id": "card:hist:c9:028",
        "q": "Que révèle la crise grecque ?",
-       "r": "Les manipulations comptables grecques et une union monétaire incomplète, sans convergence budgétaire ni outil de solidarité au départ."
+       "r": "Les manipulations comptables grecques et une union monétaire incomplète, sans convergence budgétaire ni outil de solidarité au départ.",
+       "explication": "« Union monétaire incomplète » : les pays partagent une monnaie (l'euro) mais chacun garde son propre budget. Si un pays dépense trop, les autres sont touchés sans avoir eu leur mot à dire, ni d'outil prévu pour l'aider."
       },
       {
        "id": "card:hist:c9:029",
@@ -2624,7 +2680,8 @@
       {
        "id": "card:hist:c10:004",
        "q": "Que symbolise la conférence de Bandoeng (1955) ?",
-       "r": "La montée du tiers-monde : des peuples de couleur refusent d'« être agis » par les puissances blanches."
+       "r": "La montée du tiers-monde : des peuples de couleur refusent d'« être agis » par les puissances blanches.",
+       "explication": "Tiers-monde = les pays qui ne sont ni dans le bloc occidental ni dans le bloc soviétique, souvent d'anciennes colonies. À Bandoeng, ils montrent qu'ils veulent décider de leur avenir eux-mêmes."
       },
       {
        "id": "card:hist:c10:005",
@@ -2900,7 +2957,8 @@
       {
        "id": "card:hist:c11:004",
        "q": "Qu'est-ce que la stagflation ?",
-       "r": "Un mélange de stagnation de la croissance et d'inflation (fin des années 1960)."
+       "r": "Un mélange de stagnation de la croissance et d'inflation (fin des années 1960).",
+       "explication": "Normalement, quand l'économie ralentit, les prix ralentissent aussi. La stagflation, c'est le pire des deux : la croissance s'arrête **et** les prix montent quand même."
       },
       {
        "id": "card:hist:c11:005",
@@ -2915,7 +2973,8 @@
       {
        "id": "card:hist:c11:007",
        "q": "Quels facteurs expliquaient la croissance des Trente Glorieuses ?",
-       "r": "La reconstruction, la compétition technologique des superpuissances, le baby-boom, la généralisation du fordisme (et un pétrole bon marché)."
+       "r": "La reconstruction, la compétition technologique des superpuissances, le baby-boom, la généralisation du fordisme (et un pétrole bon marché).",
+       "explication": "Fordisme (d'Henry Ford) : produire en grande série, sur des chaînes de montage, et bien payer les ouvriers pour qu'ils puissent acheter ce qu'ils fabriquent. Production de masse + consommation de masse."
       },
       {
        "id": "card:hist:c11:008",
@@ -2955,7 +3014,8 @@
       {
        "id": "card:hist:c11:015",
        "q": "Quels sont les deux courants du féminisme ?",
-       "r": "Égalitariste (même humanité) et dualiste (spécificités féminines, maternité)."
+       "r": "Égalitariste (même humanité) et dualiste (spécificités féminines, maternité).",
+       "explication": "Égalitariste : hommes et femmes sont pareils, donc mêmes droits. Dualiste : les femmes ont des spécificités (comme la maternité) qui doivent être reconnues et protégées."
       },
       {
        "id": "card:hist:c11:016",
@@ -2975,7 +3035,8 @@
       {
        "id": "card:hist:c11:019",
        "q": "Pourquoi socialistes et libéraux belges freinent-ils le vote des femmes ?",
-       "r": "Ils craignent qu'elles votent comme leur curé."
+       "r": "Ils craignent qu'elles votent comme leur curé.",
+       "explication": "Ironie à retenir : les partis qui défendent le progrès (socialistes, libéraux, anticléricaux) freinent le vote des femmes parce qu'ils pensent qu'elles voteraient catholique, donc pour leurs adversaires."
       },
       {
        "id": "card:hist:c11:020",
@@ -3177,7 +3238,8 @@
       {
        "id": "card:hist:c12:008",
        "q": "Que se passe-t-il : 18 juin 1815 ?",
-       "r": "défaite de Napoléon à la bataille de Waterloo"
+       "r": "défaite de Napoléon à la bataille de Waterloo",
+       "explication": "Accroche : Waterloo (18 juin 1815) et l'appel du général de Gaulle (18 juin 1940) tombent le même jour de l'année, à 125 ans d'écart."
       },
       {
        "id": "card:hist:c12:009",
@@ -3232,7 +3294,8 @@
       {
        "id": "card:hist:c12:018",
        "q": "Que se passe-t-il : 1893 ?",
-       "r": "en Belgique, instauration du suffrage universel (masculin) tempéré par vote plural"
+       "r": "en Belgique, instauration du suffrage universel (masculin) tempéré par vote plural",
+       "explication": "Accroche : 1893 = suffrage universel masculin plural en Belgique, et la même année la Nouvelle-Zélande est le premier pays à faire voter les femmes."
       },
       {
        "id": "card:hist:c12:019",
@@ -3332,7 +3395,8 @@
       {
        "id": "card:hist:c12:023",
        "q": "Que se passe-t-il : 1949 ?",
-       "r": "création de l'OTAN – création de la RFA – création de la RDA"
+       "r": "création de l'OTAN – création de la RFA – création de la RDA",
+       "explication": "Accroche : 1949, les deux Allemagnes naissent la même année que l'OTAN. Le Pacte de Varsovie, la réponse de l'Est, suit en 1955, juste après l'entrée de la RFA dans l'OTAN."
       },
       {
        "id": "card:hist:c12:049",
@@ -3372,7 +3436,8 @@
       {
        "id": "card:hist:c12:026",
        "q": "Que se passe-t-il : 30 juin 1960 ?",
-       "r": "indépendance du Congo"
+       "r": "indépendance du Congo",
+       "explication": "Accroche : 1960, c'est le début de la décennie des indépendances africaines. Et la date du 30 juin a été fixée très vite, par la Table ronde de début 1960, à peine quelques mois avant."
       },
       {
        "id": "card:hist:c12:054",
@@ -3412,7 +3477,8 @@
       {
        "id": "card:hist:c12:058",
        "q": "Que se passe-t-il : 9 novembre 1989 ?",
-       "r": "chute du Mur de Berlin"
+       "r": "chute du Mur de Berlin",
+       "explication": "Accroche : la chute du Mur (1989) arrive exactement 200 ans après la Révolution française (1789), et elle met fin à la Guerre froide commencée en 1947."
       },
       {
        "id": "card:hist:c12:030",

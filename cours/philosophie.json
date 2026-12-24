@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "FILO1114 — Philosophie (Pascal Chabot)",
- "createdAt": "2026-12-24T13:24:54.000Z",
+ "createdAt": "2026-12-24T15:04:43.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du syllabus FILO1114 2026-2027 (Pascal Chabot) déposé dans le dossier Drive IHECS STUDY OS."
@@ -151,7 +151,8 @@
       {
        "id": "card:filo:c1:002",
        "q": "En quoi Socrate a-t-il hérité du métier de sa mère ?",
-       "r": "Sa mère était sage-femme (elle accouchait les corps). Socrate transpose ce métier sur le plan moral et intellectuel : il accouche les esprits. C'est la maïeutique."
+       "r": "Sa mère était sage-femme (elle accouchait les corps). Socrate transpose ce métier sur le plan moral et intellectuel : il accouche les esprits. C'est la maïeutique.",
+       "explication": "Image à retenir : la sage-femme ne fabrique pas le bébé, elle aide la mère à le mettre au monde. Socrate ne donne pas la réponse : par ses questions, il aide l'autre à la trouver en lui-même. Maïeutique vient du grec « art de faire accoucher »."
       },
       {
        "id": "card:filo:c1:003",
@@ -161,22 +162,26 @@
       {
        "id": "card:filo:c1:004",
        "q": "En quoi Socrate se distingue-t-il des sophistes ?",
-       "r": "Les sophistes se font payer pour enseigner l'art de la parole et ont un avis assuré sur tout. Socrate oppose le doute et le questionnement : il sait qu'il ne sait rien et ne croit pas savoir ce qu'il ne sait pas."
+       "r": "Les sophistes se font payer pour enseigner l'art de la parole et ont un avis assuré sur tout. Socrate oppose le doute et le questionnement : il sait qu'il ne sait rien et ne croit pas savoir ce qu'il ne sait pas.",
+       "explication": "Exemple d'aujourd'hui : un sophiste, c'est un coach en éloquence payé pour t'apprendre à gagner un débat, peu importe si tu as raison. Socrate, lui, cherche la vérité, quitte à avouer qu'il ne sait pas."
       },
       {
        "id": "card:filo:c1:005",
        "q": "Quelle est la méthode socratique ?",
-       "r": "Interroger pour passer de la multiplicité des exemples à l'unicité de l'idée (l'essence), en tournant le dos à l'opinion (doxa). C'est une méthode dialectique."
+       "r": "Interroger pour passer de la multiplicité des exemples à l'unicité de l'idée (l'essence), en tournant le dos à l'opinion (doxa). C'est une méthode dialectique.",
+       "explication": "Exemple : « Qu'est-ce que le courage ? » Tu réponds « le soldat qui ne fuit pas ». Socrate demande : et le pompier ? l'élève qui dit non au groupe ? On cherche ce qu'ils ont **tous** en commun : c'est l'essence. « Doxa » = l'opinion qu'on répète sans l'avoir examinée."
       },
       {
        "id": "card:filo:c1:006",
        "q": "Comment la méthode socratique s'oppose-t-elle au bon sens dans le Ménon ?",
-       "r": "Ménon définit la vertu en énumérant des exemples ; Socrate cherche ce qui est commun à toutes les vertus, comme ce qui fait qu'une abeille est une abeille."
+       "r": "Ménon définit la vertu en énumérant des exemples ; Socrate cherche ce qui est commun à toutes les vertus, comme ce qui fait qu'une abeille est une abeille.",
+       "explication": "Une liste d'exemples ne dit pas ce qu'est une chose. Toutes les abeilles sont différentes (grosses, petites), mais quelque chose fait qu'elles sont toutes des abeilles : c'est ça que Socrate cherche pour la vertu."
       },
       {
        "id": "card:filo:c1:007",
        "q": "Quelle théorie de l'amour Socrate développe-t-il dans le Banquet ?",
-       "r": "Selon Diotime, l'amour (Eros) est un démon intermédiaire entre le divin et le mortel, fils de Poros et Penia. C'est une initiation en trois degrés : beauté des corps, puis des âmes et des conduites, puis de la connaissance, jusqu'au beau en soi."
+       "r": "Selon Diotime, l'amour (Eros) est un démon intermédiaire entre le divin et le mortel, fils de Poros et Penia. C'est une initiation en trois degrés : beauté des corps, puis des âmes et des conduites, puis de la connaissance, jusqu'au beau en soi.",
+       "explication": "Retiens l'échelle à trois marches : on aime d'abord un beau corps, puis une belle personne (son caractère), puis la beauté du savoir, jusqu'au Beau lui-même. Eros est « entre deux » : fils de Poros (la ressource) et de Penia (le manque), il désire ce qu'il n'a pas."
       },
       {
        "id": "card:filo:c1:008",
@@ -191,27 +196,32 @@
       {
        "id": "card:filo:c1:010",
        "q": "En quoi la condamnation de Socrate est-elle un événement fondateur pour la philosophie ?",
-       "r": "Socrate devient le modèle du sage qui ne renonce pas à ses convictions pour sauver sa vie. Mais il fonde aussi une morale absolutiste ou dogmatique, où les valeurs comptent plus que la vie."
+       "r": "Socrate devient le modèle du sage qui ne renonce pas à ses convictions pour sauver sa vie. Mais il fonde aussi une morale absolutiste ou dogmatique, où les valeurs comptent plus que la vie.",
+       "explication": "Deux faces à retenir pour l'examen : un héros (il meurt plutôt que de trahir ce qu'il pense) mais aussi une limite (des valeurs placées au-dessus de la vie elle-même, ce qui peut devenir rigide, « dogmatique »)."
       },
       {
        "id": "card:filo:c1:011",
        "q": "Que nous enseigne l'allégorie de la caverne sur la conception platonicienne de l'existence ?",
-       "r": "Nos sens ne livrent que des illusions (les ombres) ; le monde sensible n'est qu'apparence. La philosophie permet l'ascension de l'âme vers le monde intelligible et l'idée du Bien, symbolisée par le soleil."
+       "r": "Nos sens ne livrent que des illusions (les ombres) ; le monde sensible n'est qu'apparence. La philosophie permet l'ascension de l'âme vers le monde intelligible et l'idée du Bien, symbolisée par le soleil.",
+       "explication": "L'histoire : des prisonniers enchaînés ne voient que des ombres sur un mur et les prennent pour la réalité. L'un se libère, sort, est ébloui par le soleil, puis comprend. Ombres = ce que nous montrent nos sens ; dehors = le monde des Idées ; soleil = le Bien."
       },
       {
        "id": "card:filo:c1:012",
        "q": "En quoi Aristote est-il le fondateur de la logique ?",
-       "r": "Il a formalisé les règles du raisonnement (logos : langage et raison), notamment le syllogisme, et a recensé les erreurs de raisonnement."
+       "r": "Il a formalisé les règles du raisonnement (logos : langage et raison), notamment le syllogisme, et a recensé les erreurs de raisonnement.",
+       "explication": "Le syllogisme, l'exemple classique : « Tous les hommes sont mortels ; Socrate est un homme ; donc Socrate est mortel. » Si les deux premières phrases sont vraies, la conclusion l'est forcément."
       },
       {
        "id": "card:filo:c1:013",
        "q": "Quel est le trait majeur qui distingue la pensée d'Aristote de celle de Platon ?",
-       "r": "Aristote est empiriste (la connaissance vient de l'observation et de l'expérience) ; Platon est idéaliste (tourné vers le monde des idées)."
+       "r": "Aristote est empiriste (la connaissance vient de l'observation et de l'expérience) ; Platon est idéaliste (tourné vers le monde des idées).",
+       "explication": "Image souvent utilisée : dans le tableau de Raphaël L'École d'Athènes, Platon pointe le doigt vers le ciel (les Idées) et Aristote tend la main vers la terre (l'observation du monde réel)."
       },
       {
        "id": "card:filo:c1:014",
        "q": "Quelle est la règle d'or de l'éthique d'Aristote ?",
-       "r": "Le juste milieu entre le trop et le trop peu. Exemple : le courage est l'équilibre entre la lâcheté et la témérité."
+       "r": "Le juste milieu entre le trop et le trop peu. Exemple : le courage est l'équilibre entre la lâcheté et la témérité.",
+       "explication": "Une vertu n'est pas un extrême, c'est un équilibre entre deux défauts. Trop peu de courage = lâcheté ; trop = témérité (foncer sans réfléchir). Autre exemple : entre l'avarice et le gaspillage, la générosité."
       },
       {
        "id": "card:filo:c1:015",
@@ -221,7 +231,8 @@
       {
        "id": "card:filo:c1:016",
        "q": "Que signifie : l'homme est un « animal politique » ?",
-       "r": "Pour Aristote, l'humain a une destination sociale : la cité (polis) est naturelle et seule capable de créer le bonheur commun, car l'homme ne peut être heureux seul."
+       "r": "Pour Aristote, l'humain a une destination sociale : la cité (polis) est naturelle et seule capable de créer le bonheur commun, car l'homme ne peut être heureux seul.",
+       "explication": "« Politique » vient de « polis », la cité. Pour Aristote, vivre en société n'est pas un choix ou un contrat : c'est notre nature. Un humain seul ne peut pas réaliser pleinement ce qu'il est."
       }
      ],
      "quiz": [
@@ -490,12 +501,14 @@
       {
        "id": "card:filo:c2:001",
        "q": "Quelle démarche permet à Descartes de faire l'expérience du Cogito ?",
-       "r": "La méditation personnelle et le doute systématique et universel : il doute de ses sens, de ses souvenirs, de son corps, imagine un trompeur. Il reste une certitude : je pense, donc je suis."
+       "r": "La méditation personnelle et le doute systématique et universel : il doute de ses sens, de ses souvenirs, de son corps, imagine un trompeur. Il reste une certitude : je pense, donc je suis.",
+       "explication": "Descartes fait comme quand on vide un panier de pommes pour en retirer les pourries : il met **tout** en doute (même ses sens, même son corps), pour ne garder que ce qui résiste. Or même s'il se trompe sur tout, pour se tromper il faut penser, donc exister."
       },
       {
        "id": "card:filo:c2:002",
        "q": "Quel est le statut du Cogito dans la philosophie de Descartes ?",
-       "r": "C'est son point d'Archimède : une vérité indubitable, son propre critère, sur laquelle il bâtit toute sa philosophie."
+       "r": "C'est son point d'Archimède : une vérité indubitable, son propre critère, sur laquelle il bâtit toute sa philosophie.",
+       "explication": "Archimède disait : « donnez-moi un point d'appui et je soulèverai le monde ». Le Cogito est ce point fixe : une seule certitude solide sur laquelle Descartes reconstruit tout le reste."
       },
       {
        "id": "card:filo:c2:003",
@@ -505,12 +518,14 @@
       {
        "id": "card:filo:c2:004",
        "q": "Comment Descartes prouve-t-il que la connaissance vient de l'esprit ?",
-       "r": "Par le morceau de cire : chauffée, elle change de toutes ses qualités sensibles mais reste la même cire. Ni les sens ni l'imagination (finie) ne la saisissent : seul l'entendement la conçoit."
+       "r": "Par le morceau de cire : chauffée, elle change de toutes ses qualités sensibles mais reste la même cire. Ni les sens ni l'imagination (finie) ne la saisissent : seul l'entendement la conçoit.",
+       "explication": "Fais l'expérience en pensée : une bougie froide a une odeur, une forme, un son quand on la tape. Chauffée, tout change : elle fond, n'a plus d'odeur… Pourtant tu sais que c'est la même cire. Ce n'est donc pas tes sens qui le savent, c'est ton esprit qui le comprend."
       },
       {
        "id": "card:filo:c2:005",
        "q": "Quelles sont les deux grandes distinctions de l'épistémologie de Descartes ?",
-       "r": "1) Qualités premières (l'étendue) et qualités secondes (odeur, goût, couleur…). 2) Res extensa (chose étendue, corps) et res cogitans (chose pensante, esprit)."
+       "r": "1) Qualités premières (l'étendue) et qualités secondes (odeur, goût, couleur…). 2) Res extensa (chose étendue, corps) et res cogitans (chose pensante, esprit).",
+       "explication": "Qualités premières = ce qui est mesurable (taille, forme) ; qualités secondes = ce qui dépend de nos sens (le goût de la fraise). Res extensa / res cogitans : en latin, « chose étendue » (le corps, qui prend de la place) et « chose pensante » (l'esprit). C'est le dualisme."
       },
       {
        "id": "card:filo:c2:006",
@@ -540,22 +555,26 @@
       {
        "id": "card:filo:c2:011",
        "q": "Quelle conception Pascal se fait-il de la vie humaine ?",
-       "r": "L'homme est ignorant, mortel, perdu entre deux infinis : la condition humaine est absurde. Mais c'est un « roseau pensant » : sa dignité est dans la pensée. Il oscille entre désespoir et espoir fou."
+       "r": "L'homme est ignorant, mortel, perdu entre deux infinis : la condition humaine est absurde. Mais c'est un « roseau pensant » : sa dignité est dans la pensée. Il oscille entre désespoir et espoir fou.",
+       "explication": "« Roseau pensant » : l'homme est fragile comme un roseau, un rien peut le tuer. Mais il est plus grand que l'univers qui l'écrase, parce que lui sait qu'il meurt, et l'univers ne sait rien."
       },
       {
        "id": "card:filo:c2:012",
        "q": "Qu'est-ce que le pari de Pascal ?",
-       "r": "Un argument qui pèse les conséquences de croire : parier que Dieu existe, c'est tout gagner s'il existe et ne rien perdre s'il n'existe pas. L'existence de Dieu y est traitée comme une probabilité, la foi comme un choix rationnel."
+       "r": "Un argument qui pèse les conséquences de croire : parier que Dieu existe, c'est tout gagner s'il existe et ne rien perdre s'il n'existe pas. L'existence de Dieu y est traitée comme une probabilité, la foi comme un choix rationnel.",
+       "explication": "Pense à un tableau à quatre cases : Dieu existe / n'existe pas × je crois / je ne crois pas. Si je crois et qu'il existe, je gagne tout (le bonheur éternel) ; s'il n'existe pas, je ne perds rien. Donc, raisonne Pascal, il est plus rationnel de parier qu'il existe."
       },
       {
        "id": "card:filo:c2:013",
        "q": "Qu'est-ce que le divertissement pour Pascal, et quelle est sa fonction ?",
-       "r": "Du latin divertere, se détourner de : jeux, travail, agitation… Il sert à fuir le spectacle de notre condition faible et mortelle. « Tout le malheur des hommes vient de ne savoir pas demeurer en repos dans une chambre. »"
+       "r": "Du latin divertere, se détourner de : jeux, travail, agitation… Il sert à fuir le spectacle de notre condition faible et mortelle. « Tout le malheur des hommes vient de ne savoir pas demeurer en repos dans une chambre. »",
+       "explication": "Exemple d'aujourd'hui : faire défiler son téléphone pour ne pas penser. Pour Pascal, on s'occupe sans cesse (jeux, travail, sorties) pour ne pas regarder en face notre faiblesse et notre mort."
       },
       {
        "id": "card:filo:c2:014",
        "q": "Quelle distinction Pascal opère-t-il entre esprit de finesse et esprit de géométrie ?",
-       "r": "La géométrie raisonne à partir de principes éloignés de l'usage commun mais faciles à manier ; la finesse saisit d'un regard des principes nombreux et délicats de l'usage commun. Ils sont rarement réunis et complémentaires."
+       "r": "La géométrie raisonne à partir de principes éloignés de l'usage commun mais faciles à manier ; la finesse saisit d'un regard des principes nombreux et délicats de l'usage commun. Ils sont rarement réunis et complémentaires.",
+       "explication": "Géométrie : raisonner étape par étape à partir de règles claires (comme en maths). Finesse : sentir d'un coup d'œil une situation complexe (comprendre l'humeur d'un ami). Les deux sont utiles et rarement réunies chez une même personne."
       }
      ],
      "quiz": [
@@ -853,37 +872,44 @@
       {
        "id": "card:filo:c3:005",
        "q": "En quoi consiste la révolution copernicienne de Kant ?",
-       "r": "Comme Copernic a mis le soleil au centre, Kant met la raison du sujet au centre de la connaissance : elle prend les devants et interroge la nature comme un juge (Galilée, Torricelli, Stahl)."
+       "r": "Comme Copernic a mis le soleil au centre, Kant met la raison du sujet au centre de la connaissance : elle prend les devants et interroge la nature comme un juge (Galilée, Torricelli, Stahl).",
+       "explication": "Avant, on pensait que l'esprit suit les choses, comme un miroir. Kant inverse : c'est notre esprit qui organise ce que nous connaissons, comme des lunettes à travers lesquelles on voit tout. Comme Copernic qui a inversé Terre et Soleil."
       },
       {
        "id": "card:filo:c3:006",
        "q": "Quelle différence fondamentale Kant établit-il entre phénomènes et noumènes ?",
-       "r": "Le phénomène est la chose telle qu'elle nous apparaît, seul objet de connaissance ; le noumène est la chose en soi, inconnaissable."
+       "r": "Le phénomène est la chose telle qu'elle nous apparaît, seul objet de connaissance ; le noumène est la chose en soi, inconnaissable.",
+       "explication": "Exemple : tu vois une pomme rouge, c'est le phénomène (la pomme pour toi, avec tes yeux humains). Ce qu'elle est « en soi », sans aucun regard humain, on ne peut pas le savoir : c'est le noumène."
       },
       {
        "id": "card:filo:c3:007",
        "q": "En quoi la distinction phénomène / noumène fait-elle du projet de Kant une « critique » ?",
-       "r": "Elle fixe les limites de la connaissance : la métaphysique ne peut être une science, mais la science des phénomènes est fondée. La critique analyse notre conscience du monde plutôt que le monde."
+       "r": "Elle fixe les limites de la connaissance : la métaphysique ne peut être une science, mais la science des phénomènes est fondée. La critique analyse notre conscience du monde plutôt que le monde.",
+       "explication": "« Critique » ne veut pas dire « critiquer » ici, mais « tracer des limites ». Kant fait l'inventaire de ce que la raison peut connaître (le monde qui nous apparaît) et de ce qu'elle ne peut pas connaître (Dieu, l'âme, la chose en soi)."
       },
       {
        "id": "card:filo:c3:008",
        "q": "Pourquoi la « bonne volonté » est-elle le fondement de la morale pour Kant ?",
-       "r": "C'est la seule chose bonne sans restriction : elle tire sa valeur d'elle-même et non de ses effets. L'intelligence ou le courage peuvent servir le mal ; la bonne volonté, même impuissante, « brille comme une pierre précieuse »."
+       "r": "C'est la seule chose bonne sans restriction : elle tire sa valeur d'elle-même et non de ses effets. L'intelligence ou le courage peuvent servir le mal ; la bonne volonté, même impuissante, « brille comme une pierre précieuse ».",
+       "explication": "Exemple : deux personnes plongent pour sauver quelqu'un qui se noie ; l'une réussit, l'autre échoue. Pour Kant, elles ont la même valeur morale : ce qui compte, c'est l'intention de faire son devoir, pas le résultat."
       },
       {
        "id": "card:filo:c3:009",
        "q": "Quel est pour Kant l'impératif moral catégorique ?",
-       "r": "« Agis uniquement d'après la maxime qui fait que tu peux vouloir en même temps qu'elle devienne une loi universelle. » Ou : traite l'humanité toujours comme une fin et jamais simplement comme un moyen."
+       "r": "« Agis uniquement d'après la maxime qui fait que tu peux vouloir en même temps qu'elle devienne une loi universelle. » Ou : traite l'humanité toujours comme une fin et jamais simplement comme un moyen.",
+       "explication": "Le test à appliquer : « et si tout le monde faisait comme moi ? » Si tout le monde mentait pour s'en sortir, plus personne ne croirait personne : mentir ne peut pas devenir une loi universelle, donc c'est immoral."
       },
       {
        "id": "card:filo:c3:010",
        "q": "Que signifie le caractère « catégorique » de l'impératif ?",
-       "r": "Il ordonne sans condition, dans tous les contextes ; ce n'est pas un moyen en vue d'une fin. L'impératif hypothétique, lui, est conditionnel (ex. faire ses gammes pour bien jouer du piano)."
+       "r": "Il ordonne sans condition, dans tous les contextes ; ce n'est pas un moyen en vue d'une fin. L'impératif hypothétique, lui, est conditionnel (ex. faire ses gammes pour bien jouer du piano).",
+       "explication": "Hypothétique = « **si** tu veux X, fais Y » (si tu veux réussir, révise). Catégorique = « fais Y », point, sans condition (ne mens pas). La morale, pour Kant, ne dit jamais « si »."
       },
       {
        "id": "card:filo:c3:011",
        "q": "Quelles objections fait-on à l'impératif catégorique ?",
-       "r": "1) Sans recherche d'un bien attractif (Platon, Aristote), on voit mal pourquoi être moral. 2) Péguy : « Le kantisme a les mains pures, mais il n'a pas de mains » : il serait inapplicable en pratique."
+       "r": "1) Sans recherche d'un bien attractif (Platon, Aristote), on voit mal pourquoi être moral. 2) Péguy : « Le kantisme a les mains pures, mais il n'a pas de mains » : il serait inapplicable en pratique.",
+       "explication": "Péguy veut dire : la morale de Kant est si pure qu'elle ne se salit jamais les mains… parce qu'elle ne touche jamais la vraie vie, avec ses situations compliquées où il faut choisir entre deux maux."
       },
       {
        "id": "card:filo:c3:012",
@@ -893,7 +919,8 @@
       {
        "id": "card:filo:c3:013",
        "q": "Qu'est-ce que la « minorité » selon Kant, et pourquoi y reste-t-on ?",
-       "r": "L'incapacité de se servir de son entendement sans être guidé par autrui. On y reste par paresse et lâcheté, et parce que des tuteurs l'entretiennent : « Il est si commode d'être mineur. »"
+       "r": "L'incapacité de se servir de son entendement sans être guidé par autrui. On y reste par paresse et lâcheté, et parce que des tuteurs l'entretiennent : « Il est si commode d'être mineur. »",
+       "explication": "« Mineur » = qui a besoin d'un tuteur, comme un enfant. Exemple : ne jamais vérifier une info et croire ce que dit l'influenceur ou le livre. « Sapere aude » (latin) = « ose savoir », ose penser par toi-même."
       },
       {
        "id": "card:filo:c3:014",
@@ -1134,7 +1161,8 @@
       {
        "id": "card:filo:c4:001",
        "q": "Quel est le concept central de la philosophie de Schopenhauer ?",
-       "r": "La volonté : un vouloir-vivre aveugle et universel, essence intime de tout le réel."
+       "r": "La volonté : un vouloir-vivre aveugle et universel, essence intime de tout le réel.",
+       "explication": "Imagine une force aveugle qui pousse tout ce qui vit à continuer à vivre et à désirer : la plante vers la lumière, l'animal vers la nourriture, l'humain vers ses envies. Cette force ne vise aucun but : elle veut, c'est tout."
       },
       {
        "id": "card:filo:c4:002",
@@ -1144,7 +1172,8 @@
       {
        "id": "card:filo:c4:003",
        "q": "Quelle maxime résume le pessimisme de Schopenhauer ?",
-       "r": "« La vie oscille, comme un pendule, de droite à gauche, de la souffrance à l'ennui. »"
+       "r": "« La vie oscille, comme un pendule, de droite à gauche, de la souffrance à l'ennui. »",
+       "explication": "Quand tu désires quelque chose et ne l'as pas, tu souffres (le manque). Quand tu l'obtiens, très vite tu t'ennuies et tu désires autre chose. D'où le pendule : on ne fait que passer de l'un à l'autre."
       },
       {
        "id": "card:filo:c4:004",
@@ -1159,17 +1188,20 @@
       {
        "id": "card:filo:c4:006",
        "q": "Comment Nietzsche interprète-t-il le concept de volonté ?",
-       "r": "Comme volonté de puissance : moteur de l'univers, force créatrice et destructrice ; le bonheur est le sentiment que la puissance croît, le mal est faiblesse et déclin."
+       "r": "Comme volonté de puissance : moteur de l'univers, force créatrice et destructrice ; le bonheur est le sentiment que la puissance croît, le mal est faiblesse et déclin.",
+       "explication": "À ne pas confondre avec vouloir dominer les autres par la force brute : la volonté de puissance, c'est surtout l'élan de grandir, de créer, de se dépasser. Exemple : l'artiste qui invente une nouvelle forme."
       },
       {
        "id": "card:filo:c4:007",
        "q": "Que représentent Apollon et Dionysos chez Nietzsche ?",
-       "r": "Apollon : belles formes, mesure, règle. Dionysos : vitalité, ivresse et fureur qui brise les formes pour en créer de nouvelles ; Nietzsche s'identifie à Dionysos."
+       "r": "Apollon : belles formes, mesure, règle. Dionysos : vitalité, ivresse et fureur qui brise les formes pour en créer de nouvelles ; Nietzsche s'identifie à Dionysos.",
+       "explication": "Pense à la musique : Apollon = la partition bien écrite, l'ordre, la mesure ; Dionysos = la transe du concert, l'énergie qui déborde. Pour Nietzsche, la grandeur vient de leur tension."
       },
       {
        "id": "card:filo:c4:008",
        "q": "Qu'est-ce que le nihilisme ?",
-       "r": "La doctrine selon laquelle il n'existe rien d'absolu : les valeurs supérieures se déprécient, la question « À quoi bon ? » reste sans réponse, le devenir est sans but."
+       "r": "La doctrine selon laquelle il n'existe rien d'absolu : les valeurs supérieures se déprécient, la question « À quoi bon ? » reste sans réponse, le devenir est sans but.",
+       "explication": "« Nihil » veut dire « rien » en latin. Nihilisme : rien n'a de valeur absolue. Exemple : quand les grandes valeurs (Dieu, la morale traditionnelle) s'effondrent, la question « à quoi bon ? » reste sans réponse."
       },
       {
        "id": "card:filo:c4:009",
@@ -1179,7 +1211,8 @@
       {
        "id": "card:filo:c4:010",
        "q": "En quoi la morale des esclaves s'oppose-t-elle à la morale des maîtres ?",
-       "r": "La morale des esclaves dit d'abord « non » à ce qui est différent : c'est une réaction. La morale des maîtres naît d'une affirmation triomphale de soi : c'est une action."
+       "r": "La morale des esclaves dit d'abord « non » à ce qui est différent : c'est une réaction. La morale des maîtres naît d'une affirmation triomphale de soi : c'est une action.",
+       "explication": "Le maître dit d'abord « je suis bon » (il s'affirme), puis appelle « mauvais » ce qui n'est pas lui. L'esclave dit d'abord « eux sont méchants » (il réagit), puis se dit bon parce qu'il n'est pas comme eux. Action contre réaction."
       },
       {
        "id": "card:filo:c4:011",
@@ -1189,7 +1222,8 @@
       {
        "id": "card:filo:c4:012",
        "q": "Qu'opposent le surhomme et le dernier homme ?",
-       "r": "Le surhomme est un type supérieur, souverain et créateur ; le dernier homme ne veut que la sécurité, le bien-être et l'absence de douleur."
+       "r": "Le surhomme est un type supérieur, souverain et créateur ; le dernier homme ne veut que la sécurité, le bien-être et l'absence de douleur.",
+       "explication": "Le « dernier homme », c'est celui qui veut juste être tranquille, confortable, sans risque ni grandeur. Le surhomme, au contraire, crée ses propres valeurs et accepte le risque de vivre intensément."
       },
       {
        "id": "card:filo:c4:013",
@@ -1421,7 +1455,8 @@
       {
        "id": "card:filo:c5:001",
        "q": "Quelle est la distinction cardinale de la philosophie de Bergson ?",
-       "r": "Intelligence et intuition. L'intelligence est fabricatrice, adaptée à la matière et à l'action (science) ; l'intuition est la vision directe de l'esprit par l'esprit, qui saisit le vivant et la durée."
+       "r": "Intelligence et intuition. L'intelligence est fabricatrice, adaptée à la matière et à l'action (science) ; l'intuition est la vision directe de l'esprit par l'esprit, qui saisit le vivant et la durée.",
+       "explication": "Exemple : l'intelligence découpe et mesure (le médecin qui analyse ton sang) ; l'intuition saisit de l'intérieur ce qui est vivant (ce que tu ressens quand tu vis un moment). L'une est faite pour agir sur la matière, l'autre pour comprendre la vie."
       },
       {
        "id": "card:filo:c5:002",
@@ -1441,7 +1476,8 @@
       {
        "id": "card:filo:c5:005",
        "q": "Quels sont les deux rapports au temps selon Bergson ?",
-       "r": "Spatialiser le temps (intelligence) : quantitatif, discontinu, comme une ligne. La durée (intuition) : qualitative, continue, des moments fondus les uns dans les autres."
+       "r": "Spatialiser le temps (intelligence) : quantitatif, discontinu, comme une ligne. La durée (intuition) : qualitative, continue, des moments fondus les uns dans les autres.",
+       "explication": "Exemple : 10 minutes chez le dentiste et 10 minutes avec tes amis, c'est la même durée à l'horloge (temps « spatialisé », découpé en tranches égales), mais pas du tout la même durée vécue. Bergson appelle « durée » ce temps vécu."
       },
       {
        "id": "card:filo:c5:006",
@@ -1451,12 +1487,14 @@
       {
        "id": "card:filo:c5:007",
        "q": "Comment Bergson résout-il le paradoxe d'Achille et de la tortue ?",
-       "r": "Le paradoxe vient de ce qu'on traite le temps comme de l'espace divisible à l'infini. Vu comme une durée indivisible, Achille rattrape la tortue en quelques foulées."
+       "r": "Le paradoxe vient de ce qu'on traite le temps comme de l'espace divisible à l'infini. Vu comme une durée indivisible, Achille rattrape la tortue en quelques foulées.",
+       "explication": "Le paradoxe : avant de rattraper la tortue, Achille doit atteindre l'endroit où elle était ; mais elle a avancé ; il doit atteindre ce nouveau point ; etc., à l'infini. Bergson répond : la course est un mouvement d'un seul tenant, pas une suite infinie de points."
       },
       {
        "id": "card:filo:c5:008",
        "q": "Que distingue Bergson entre morale close et morale ouverte ?",
-       "r": "La morale close unit un groupe contre les autres (instinct primitif, ennemi commun, xénophobie). La morale ouverte s'adresse d'un bond à toute l'humanité (religions monothéistes, Socrate, droits de l'homme)."
+       "r": "La morale close unit un groupe contre les autres (instinct primitif, ennemi commun, xénophobie). La morale ouverte s'adresse d'un bond à toute l'humanité (religions monothéistes, Socrate, droits de l'homme).",
+       "explication": "« Close » comme une porte fermée : on est solidaire de son groupe (son clan, sa nation) contre les autres. « Ouverte » : on s'adresse à tous les humains sans exception, comme les droits de l'homme."
       },
       {
        "id": "card:filo:c5:009",
@@ -1471,7 +1509,8 @@
       {
        "id": "card:filo:c5:011",
        "q": "Pourquoi Bergson réclame-t-il un « supplément d'âme » ?",
-       "r": "La technique a démesurément agrandi le corps humain, mais l'âme est restée trop petite pour diriger cette puissance. La mécanique exige donc une nouvelle mystique : plus de puissance exige plus de sagesse."
+       "r": "La technique a démesurément agrandi le corps humain, mais l'âme est restée trop petite pour diriger cette puissance. La mécanique exige donc une nouvelle mystique : plus de puissance exige plus de sagesse.",
+       "explication": "Image : la technique nous a donné un corps de géant (avions, machines, bombes), mais notre âme est restée de taille humaine. Il faut grandir intérieurement (en sagesse) pour diriger cette puissance."
       }
      ],
      "quiz": [
@@ -1680,7 +1719,8 @@
       {
        "id": "card:filo:c6:003",
        "q": "Qu'est-ce que la « banalité du mal » ?",
-       "r": "Le constat qu'Eichmann n'était pas un monstre mais un fonctionnaire banal, soumis à l'autorité, qui avait cessé de penser et commettait le mal comme un travail. Ce n'est pas une excuse : il reste entièrement coupable."
+       "r": "Le constat qu'Eichmann n'était pas un monstre mais un fonctionnaire banal, soumis à l'autorité, qui avait cessé de penser et commettait le mal comme un travail. Ce n'est pas une excuse : il reste entièrement coupable.",
+       "explication": "Eichmann organisait les trains vers les camps de la mort. Au procès, Arendt voit un fonctionnaire ordinaire qui « faisait son travail » sans réfléchir à ce qu'il faisait. Le mal le plus terrible peut naître de l'absence de pensée, pas forcément de la haine."
       },
       {
        "id": "card:filo:c6:004",
@@ -1690,7 +1730,8 @@
       {
        "id": "card:filo:c6:005",
        "q": "Quelles sont les trois activités de la vita activa ?",
-       "r": "Le travail (animal laborans), l'œuvre (homo faber) et l'action (zoon politikon)."
+       "r": "Le travail (animal laborans), l'œuvre (homo faber) et l'action (zoon politikon).",
+       "explication": "Exemple pour les trois : faire la cuisine (travail : c'est consommé tout de suite) ; construire une table (œuvre : elle dure) ; prendre la parole dans une assemblée pour défendre une idée (action : on agit avec et devant les autres)."
       },
       {
        "id": "card:filo:c6:006",
@@ -1715,12 +1756,14 @@
       {
        "id": "card:filo:c6:010",
        "q": "Qu'est-ce que l'action pour Arendt, et que révèle-t-elle ?",
-       "r": "Agir et parler dans l'espace public : l'individu y actualise sa liberté et révèle qui il est (who we are), sa singularité, et non seulement ce qu'il est (what we are)."
+       "r": "Agir et parler dans l'espace public : l'individu y actualise sa liberté et révèle qui il est (who we are), sa singularité, et non seulement ce qu'il est (what we are).",
+       "explication": "« Who » / « what » : ce que tu es (étudiant, 18 ans, Belge) se lit sur un CV ; qui tu es (ta manière unique d'agir et de penser) n'apparaît que quand tu agis et parles devant les autres."
       },
       {
        "id": "card:filo:c6:011",
        "q": "Quelles sont les quatre conséquences de la théorie de l'action ?",
-       "r": "1) Elle révèle la natalité (nouveauté imprévisible). 2) Elle révèle la fragilité de l'espace public. 3) La raison d'être de la politique est la liberté. 4) Elle ouvre sur une quête d'immortalité, non d'éternité."
+       "r": "1) Elle révèle la natalité (nouveauté imprévisible). 2) Elle révèle la fragilité de l'espace public. 3) La raison d'être de la politique est la liberté. 4) Elle ouvre sur une quête d'immortalité, non d'éternité.",
+       "explication": "« Natalité » : chaque naissance apporte quelqu'un de nouveau, capable de commencer quelque chose d'imprévisible. Agir, c'est montrer qu'on peut toujours commencer du neuf."
       },
       {
        "id": "card:filo:c6:012",
@@ -1939,7 +1982,8 @@
       {
        "id": "card:filo:c7:006",
        "q": "Qu'est-ce qu'élucider en philosophie ?",
-       "r": "Du latin lux : faire la lumière, rendre clair l'obscur, en changeant notre manière de voir et le cadre du problème, souvent par les mots et les définitions."
+       "r": "Du latin lux : faire la lumière, rendre clair l'obscur, en changeant notre manière de voir et le cadre du problème, souvent par les mots et les définitions.",
+       "explication": "« Lux » = lumière en latin. Élucider, c'est comme allumer la lumière dans une pièce : rien n'a changé dans la pièce, mais tu la vois autrement."
       },
       {
        "id": "card:filo:c7:007",
@@ -1954,7 +1998,8 @@
       {
        "id": "card:filo:c7:009",
        "q": "Pourquoi libérer est-il paradoxalement une opération « négative » ?",
-       "r": "La liberté est positive, mais libérer commence par dire non : à une croyance, une idéologie, une autorité. La critique vaut par elle-même : montrer que le roi est nu."
+       "r": "La liberté est positive, mais libérer commence par dire non : à une croyance, une idéologie, une autorité. La critique vaut par elle-même : montrer que le roi est nu.",
+       "explication": "Exemple : avant de construire ta propre façon de vivre, il faut d'abord dire non à ce qu'on t'impose sans raison (une croyance, une mode, un préjugé). « Le roi est nu » : comme dans le conte, c'est oser dire ce que tout le monde fait semblant de ne pas voir."
       },
       {
        "id": "card:filo:c7:010",
@@ -1964,12 +2009,14 @@
       {
        "id": "card:filo:c7:011",
        "q": "Que symbolisent les trois métamorphoses de Nietzsche ?",
-       "r": "Le chameau porte le poids du devoir et de la culpabilité ; le lion affirme sa force et découvre la liberté ; l'enfant est innocence, oubli, renouveau, jeu, « sainte affirmation » : la libération de l'esprit vers la création."
+       "r": "Le chameau porte le poids du devoir et de la culpabilité ; le lion affirme sa force et découvre la liberté ; l'enfant est innocence, oubli, renouveau, jeu, « sainte affirmation » : la libération de l'esprit vers la création.",
+       "explication": "Retiens les trois étapes : le chameau dit « je dois » (il porte les règles des autres) ; le lion dit « je veux » (il se révolte) ; l'enfant dit « oui » (il crée du neuf en jouant, sans rancune)."
       },
       {
        "id": "card:filo:c7:012",
        "q": "Comment Épictète conçoit-il la libération ?",
-       "r": "Distinguer ce qui dépend de nous (opinions, jugements, désirs) de ce qui n'en dépend pas (richesse, célébrité, pouvoir), et cesser de gaspiller son énergie à vouloir maîtriser le second."
+       "r": "Distinguer ce qui dépend de nous (opinions, jugements, désirs) de ce qui n'en dépend pas (richesse, célébrité, pouvoir), et cesser de gaspiller son énergie à vouloir maîtriser le second.",
+       "explication": "Exemple : tu ne contrôles pas la météo ni les questions de l'examen, mais tu contrôles ta préparation et ta réaction. Les stoïciens disent : mets ton énergie seulement dans ce qui dépend de toi."
       },
       {
        "id": "card:filo:c7:013",
@@ -2183,12 +2230,14 @@
       {
        "id": "card:filo:c8:005",
        "q": "Pourquoi, chez Montaigne, se connaître rend-il plus tolérant ?",
-       "r": "On découvre la particularité de sa propre manière de vivre, qui n'est pas la norme universelle : « Chacun appelle barbarie ce qui n'est pas de son usage » (chapitre des cannibales)."
+       "r": "On découvre la particularité de sa propre manière de vivre, qui n'est pas la norme universelle : « Chacun appelle barbarie ce qui n'est pas de son usage » (chapitre des cannibales).",
+       "explication": "Exemple : on trouve « bizarre » de manger des insectes, mais d'autres trouvent bizarre de manger du fromage moisi. En se connaissant, on comprend que notre façon de vivre n'est qu'une façon parmi d'autres."
       },
       {
        "id": "card:filo:c8:006",
        "q": "Expliquez l'image de la toile d'araignée chez Rousseau.",
-       "r": "La vanité étend notre existence dans l'opinion d'autrui comme une toile : le moindre fil touché (compliment, critique) nous agite. Il faut « redevenir nous », nous rassembler ; connaître le moi rapproche de la sagesse."
+       "r": "La vanité étend notre existence dans l'opinion d'autrui comme une toile : le moindre fil touché (compliment, critique) nous agite. Il faut « redevenir nous », nous rassembler ; connaître le moi rapproche de la sagesse.",
+       "explication": "Exemple d'aujourd'hui : tu postes une photo, et chaque like ou commentaire te fait plaisir ou mal. Ta vie dépend du regard des autres comme une araignée qui sent vibrer chaque fil de sa toile."
       },
       {
        "id": "card:filo:c8:007",
@@ -2208,7 +2257,8 @@
       {
        "id": "card:filo:c8:010",
        "q": "Que signifie la distinction entre « vérités de tête » et « vérités de ventre » ?",
-       "r": "Les premières sont savantes mais extérieures à celui qui parle ; les secondes ont traversé une existence. Le génie philosophique part du singulier vécu pour atteindre l'universel."
+       "r": "Les premières sont savantes mais extérieures à celui qui parle ; les secondes ont traversé une existence. Le génie philosophique part du singulier vécu pour atteindre l'universel.",
+       "explication": "Exemple : savoir que « le deuil fait souffrir » (vérité de tête) n'est pas la même chose que l'avoir vécu (vérité de ventre). Une pensée convainc vraiment quand elle a été éprouvée."
       },
       {
        "id": "card:filo:c8:011",
@@ -2218,7 +2268,8 @@
       {
        "id": "card:filo:c8:012",
        "q": "Quelle différence entre le sage et le philosophe du point de vue de la transmission ?",
-       "r": "Le sage peut se taire et témoigner par sa vie ; le philosophe doit s'exprimer. Et il aime la sagesse (philein + sophia) sans l'être : il a des vérités, il n'est pas la vérité."
+       "r": "Le sage peut se taire et témoigner par sa vie ; le philosophe doit s'exprimer. Et il aime la sagesse (philein + sophia) sans l'être : il a des vérités, il n'est pas la vérité.",
+       "explication": "« Philo-sophia » : philein = aimer, sophia = sagesse. Le philosophe **aime** la sagesse, il la cherche ; il ne prétend pas la posséder."
       },
       {
        "id": "card:filo:c8:013",
@@ -2427,7 +2478,8 @@
       {
        "id": "card:filo:c9:002",
        "q": "En quoi la prospection se distingue-t-elle de la prédiction ?",
-       "r": "Le philosophe n'est pas un voyant : il ne prévoit pas l'avenir ni ne choisit dans un catalogue de futurs ; il invente une préférence, qui dit aussi quelque chose de lui (nos futurs préférés sont des autoportraits)."
+       "r": "Le philosophe n'est pas un voyant : il ne prévoit pas l'avenir ni ne choisit dans un catalogue de futurs ; il invente une préférence, qui dit aussi quelque chose de lui (nos futurs préférés sont des autoportraits).",
+       "explication": "Exemple : un météorologue prédit le temps qu'il fera demain. Le philosophe, lui, se demande quel monde serait souhaitable et pourquoi. Prospecter = imaginer, pas deviner."
       },
       {
        "id": "card:filo:c9:003",
@@ -2442,7 +2494,8 @@
       {
        "id": "card:filo:c9:005",
        "q": "Expliquez l'exemple de Thomas More.",
-       "r": "Utopia (1516) : île sans propriété privée ni monnaie, pacifique. Ou-topos / eu-topos. L'utopie critique le monde réel en montrant qu'il pourrait être autrement."
+       "r": "Utopia (1516) : île sans propriété privée ni monnaie, pacifique. Ou-topos / eu-topos. L'utopie critique le monde réel en montrant qu'il pourrait être autrement.",
+       "explication": "Le jeu de mots grec à retenir : « ou-topos » = le lieu qui n'existe nulle part ; « eu-topos » = le lieu où l'on est bien. L'utopie est un pays imaginaire qui sert à critiquer le nôtre."
       },
       {
        "id": "card:filo:c9:006",
@@ -2452,7 +2505,8 @@
       {
        "id": "card:filo:c9:007",
        "q": "Pourquoi, selon Kant, peu importe que la paix perpétuelle soit une chimère ?",
-       "r": "La raison pratique dit « il ne doit y avoir aucune guerre » : nous devons agir comme si elle devait être. C'est un devoir, un idéal régulateur qui se construit."
+       "r": "La raison pratique dit « il ne doit y avoir aucune guerre » : nous devons agir comme si elle devait être. C'est un devoir, un idéal régulateur qui se construit.",
+       "explication": "« Idéal régulateur » : comme l'étoile Polaire pour un marin, on ne l'atteindra jamais, mais elle donne la direction. Même si la paix totale est impossible, on doit agir comme si elle l'était."
       },
       {
        "id": "card:filo:c9:008",
@@ -2462,7 +2516,8 @@
       {
        "id": "card:filo:c9:009",
        "q": "Quelle est la thèse de Heidegger sur la technique ?",
-       "r": "Ce n'est pas un simple moyen mais une vision du monde, un dévoilement qui provoque la nature à livrer son énergie ; elle masque l'être (pensée calculante). Il lui oppose la poésie et l'éclaircie."
+       "r": "Ce n'est pas un simple moyen mais une vision du monde, un dévoilement qui provoque la nature à livrer son énergie ; elle masque l'être (pensée calculante). Il lui oppose la poésie et l'éclaircie.",
+       "explication": "Exemple : une rivière n'est plus vue comme un paysage, mais comme une réserve d'énergie pour un barrage. Pour Heidegger, la technique change notre façon de regarder le monde : tout devient ressource à exploiter."
       },
       {
        "id": "card:filo:c9:010",
@@ -2497,7 +2552,8 @@
       {
        "id": "card:filo:c9:016",
        "q": "Expliquez la distinction entre progrès utile et progrès subtil.",
-       "r": "Utile : matériel, efficace, multilinéaire et capitalisable, sans réponse au sens de la vie. Subtil : progrès de chaque existence vers la formulation de son sens, circulaire par initiation, non capitalisable, fragile. Il faut les articuler."
+       "r": "Utile : matériel, efficace, multilinéaire et capitalisable, sans réponse au sens de la vie. Subtil : progrès de chaque existence vers la formulation de son sens, circulaire par initiation, non capitalisable, fragile. Il faut les articuler.",
+       "explication": "Utile : ton téléphone est plus puissant que celui de tes parents (ça s'accumule, ça se transmet). Subtil : comprendre ce qui compte pour toi dans la vie ; chacun doit le refaire à zéro, ça ne s'achète pas."
       }
      ],
      "quiz": [
@@ -2740,12 +2796,14 @@
       {
        "id": "card:filo:c10:003",
        "q": "Distinguez sens unique, sens perdu et sens ouvert.",
-       "r": "Unique : pas d'interprétation (panneau, QCM). Perdu : ce qui comptait cesse de compter (le sens est historique). Ouvert : questions sans réponse unique mais non absurdes (amour, vie réussie), domaine de la philosophie."
+       "r": "Unique : pas d'interprétation (panneau, QCM). Perdu : ce qui comptait cesse de compter (le sens est historique). Ouvert : questions sans réponse unique mais non absurdes (amour, vie réussie), domaine de la philosophie.",
+       "explication": "Sens unique : un panneau « stop » (aucune interprétation). Sens perdu : une tradition qui ne parle plus à personne. Sens ouvert : « qu'est-ce qu'une vie réussie ? » (pas une seule réponse, mais pas n'importe quoi non plus)."
       },
       {
        "id": "card:filo:c10:004",
        "q": "Quelles sont les trois significations du mot « sens » ?",
-       "r": "Sensation (ce que je sens), signification (ce que je comprends), orientation (ce que je deviens). Il y a du sens quand elles communiquent."
+       "r": "Sensation (ce que je sens), signification (ce que je comprends), orientation (ce que je deviens). Il y a du sens quand elles communiquent.",
+       "explication": "Le même mot « sens » veut dire trois choses : les cinq sens (sentir), le sens d'une phrase (comprendre), le sens de la marche (aller vers). Une vie a du sens quand ce que je ressens, ce que je comprends et là où je vais s'accordent."
       },
       {
        "id": "card:filo:c10:005",
@@ -2765,7 +2823,8 @@
       {
        "id": "card:filo:c10:008",
        "q": "Qu'est-ce que l'absurde selon Camus ?",
-       "r": "Dans Le Mythe de Sisyphe : l'humain demande du sens au monde, qui reste silencieux. C'est la conscience qui nous sépare du monde."
+       "r": "Dans Le Mythe de Sisyphe : l'humain demande du sens au monde, qui reste silencieux. C'est la conscience qui nous sépare du monde.",
+       "explication": "Exemple : face à une catastrophe, on demande « pourquoi ? », et le monde ne répond rien. L'absurde n'est ni dans l'homme seul ni dans le monde seul : il naît de leur rencontre. Sisyphe pousse son rocher sans fin, et Camus l'imagine pourtant heureux."
       },
       {
        "id": "card:filo:c10:009",
@@ -2999,17 +3058,20 @@
       {
        "id": "card:filo:c11:003",
        "q": "Pourquoi Kant dit-il que le bonheur est un idéal de l'imagination ?",
-       "r": "Ses éléments sont empiriques mais il exige un tout absolu ; pour savoir ce qui nous rendrait heureux, il faudrait connaître toutes les conséquences : l'omniscience. Il n'y a donc que des conseils, pas des commandements de la raison."
+       "r": "Ses éléments sont empiriques mais il exige un tout absolu ; pour savoir ce qui nous rendrait heureux, il faudrait connaître toutes les conséquences : l'omniscience. Il n'y a donc que des conseils, pas des commandements de la raison.",
+       "explication": "Kant veut dire : on ne sait jamais à l'avance ce qui nous rendra heureux. Tu crois que la richesse te rendra heureux ? Elle peut aussi t'apporter des soucis. Il faudrait tout savoir sur l'avenir pour être sûr."
       },
       {
        "id": "card:filo:c11:004",
        "q": "Pourquoi le bonheur est-il une fin et non un moyen (Aristote) ?",
-       "r": "On ne peut remonter à l'infini de moyen en moyen ; il faut une fin recherchée pour elle-même : le souverain bien, que tous appellent bonheur (Éthique à Nicomaque)."
+       "r": "On ne peut remonter à l'infini de moyen en moyen ; il faut une fin recherchée pour elle-même : le souverain bien, que tous appellent bonheur (Éthique à Nicomaque).",
+       "explication": "Exemple : tu révises pour réussir l'examen, tu veux réussir pour avoir un diplôme, tu veux un diplôme pour un bon métier… et un bon métier pour être heureux. Le bonheur est au bout de la chaîne : on ne le veut pour rien d'autre."
       },
       {
        "id": "card:filo:c11:005",
        "q": "Quelle différence entre plaisir et bonheur ?",
-       "r": "Le plaisir est intense, bref, éphémère (Don Juan) ; le bonheur implique durée, continuité, plénitude (le couple, l'amitié). Le plaisir peut mener au bonheur, mais sa multiplication peut l'empêcher (Rousseau : un état fugitif laisse le cœur vide)."
+       "r": "Le plaisir est intense, bref, éphémère (Don Juan) ; le bonheur implique durée, continuité, plénitude (le couple, l'amitié). Le plaisir peut mener au bonheur, mais sa multiplication peut l'empêcher (Rousseau : un état fugitif laisse le cœur vide).",
+       "explication": "Exemple : manger une glace = plaisir (fort, court). Une amitié qui dure = bonheur (stable, profond). Enchaîner les plaisirs peut même empêcher le bonheur : Don Juan multiplie les conquêtes sans jamais être heureux."
       },
       {
        "id": "card:filo:c11:006",
@@ -3059,7 +3121,8 @@
       {
        "id": "card:filo:c11:015",
        "q": "Expliquez l'équilibre entre effort et résignation.",
-       "r": "Agir là où l'action peut changer quelque chose, accepter ce qui ne peut l'être (proche des stoïciens). Effort sans résignation : épuisement ; résignation sans effort : passivité."
+       "r": "Agir là où l'action peut changer quelque chose, accepter ce qui ne peut l'être (proche des stoïciens). Effort sans résignation : épuisement ; résignation sans effort : passivité.",
+       "explication": "Ça ressemble à la « prière de la sérénité » (Reinhold Niebuhr) : « le courage de changer ce qui peut l'être, la sérénité d'accepter ce qui ne peut pas l'être, et la sagesse de faire la différence ». Exemple : réviser (effort), mais accepter que le sujet tiré dépend du hasard (résignation)."
       },
       {
        "id": "card:filo:c11:016",
@@ -3069,7 +3132,8 @@
       {
        "id": "card:filo:c11:017",
        "q": "Quelle est la leçon centrale de Russell ?",
-       "r": "Le malheur est un enfermement en soi, le bonheur une ouverture : décentrement. On ne conquiert pas le bonheur en le visant directement ; on le rencontre en s'intéressant à autre chose."
+       "r": "Le malheur est un enfermement en soi, le bonheur une ouverture : décentrement. On ne conquiert pas le bonheur en le visant directement ; on le rencontre en s'intéressant à autre chose.",
+       "explication": "Exemple : celui qui ne pense qu'à son propre bonheur s'enferme et tourne en rond. Celui qui se passionne pour un sport, une cause, des amis… finit par être heureux sans l'avoir cherché directement."
       },
       {
        "id": "card:filo:c11:018",

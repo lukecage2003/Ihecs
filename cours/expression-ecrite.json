@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "ECRI1118 — Expression écrite I, partie langue (Jonathan Buscarlet)",
- "createdAt": "2026-12-24T13:24:54.000Z",
+ "createdAt": "2026-12-24T15:08:53.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir des documents Learn d'Expression écrite I déposés dans le dossier Drive IHECS STUDY OS : présentation EE1-2026-2027, descriptif de l'UE, document « Fautes courantes », fiches mémo des semaines 1 à 4, documents Fautomaton, règles de la nouvelle orthographe et exercices CCDMD avec corrigés. La fiche image « accord du participe passé » ne contient pas de texte lisible."
@@ -136,22 +136,26 @@
       {
        "id": "card:ecri:c2:002",
        "q": "Que ne faut-il pas faire dans le récit de BD ?",
-       "r": "Décrire, légender ou ajouter des dialogues : il faut raconter l'histoire."
+       "r": "Décrire, légender ou ajouter des dialogues : il faut raconter l'histoire.",
+       "explication": "Décrire = dire ce qu'on voit dans une case (« le chat est gris »). Raconter = dire ce qui se passe et pourquoi, d'une case à l'autre (« Affamé, le chat guette l'oiseau, puis bondit… »). On attend une histoire qui avance, pas un inventaire des images."
       },
       {
        "id": "card:ecri:c2:003",
        "q": "Quel temps éviter de préférence ?",
-       "r": "Le passé simple."
+       "r": "Le passé simple.",
+       "explication": "Le passé simple est le temps du récit écrit, mais ses terminaisons sont pleines de pièges (il fut / il fût, ils prirent…), et chaque faute coûte des points. Au présent de narration, tu racontes aussi bien avec moins de risques."
       },
       {
        "id": "card:ecri:c2:004",
        "q": "Quelles sont les 6 étapes de préparation proposées ?",
-       "r": "Situation initiale, élément perturbateur, réaction du protagoniste, développement de l'action, coup de théâtre, situation finale."
+       "r": "Situation initiale, élément perturbateur, réaction du protagoniste, développement de l'action, coup de théâtre, situation finale.",
+       "explication": "C'est le « schéma narratif » : une phrase par étape. Avant : tout est calme (1). Un problème arrive (2). Le héros réagit (3). L'action se développe (4). Surprise ! (5). Comment ça finit (6). Six étapes = tes six phrases."
       },
       {
        "id": "card:ecri:c2:005",
        "q": "Quels critères de fond sont évalués ?",
-       "r": "Cohérence narrative, connecteurs logiques, compréhension de l'histoire, sélection des informations, absence de redondances, reprises anaphoriques correctes."
+       "r": "Cohérence narrative, connecteurs logiques, compréhension de l'histoire, sélection des informations, absence de redondances, reprises anaphoriques correctes.",
+       "explication": "« Connecteurs logiques » = les mots qui relient les idées (d'abord, soudain, alors, pourtant, finalement). « Reprise anaphorique » = désigner à nouveau un personnage par un autre mot pour éviter les répétitions (le chat → le félin → il)."
       },
       {
        "id": "card:ecri:c2:006",
@@ -161,12 +165,14 @@
       {
        "id": "card:ecri:c2:008",
        "q": "Quelles reprises anaphoriques utilise le modèle pour le chat et l'oiseau ?",
-       "r": "Le chat → le félin → il ; l'oiseau → le volatile."
+       "r": "Le chat → le félin → il ; l'oiseau → le volatile.",
+       "explication": "Pourquoi varier : répéter « le chat » six fois alourdit le texte et montre un vocabulaire pauvre. « Félin » (la famille du chat) et « volatile » (un oiseau) sont des synonymes plus précis, que le correcteur valorise."
       },
       {
        "id": "card:ecri:c2:009",
        "q": "Quelle est la dernière phrase du modèle ?",
-       "r": "« Tel est finalement pris qui croyait prendre… »"
+       "r": "« Tel est finalement pris qui croyait prendre… »",
+       "explication": "« Tel est pris qui croyait prendre » est un proverbe : celui qui voulait piéger l'autre se fait piéger lui-même. Terminer sur une formule qui résume la morale donne une vraie fin à ton récit."
       },
       {
        "id": "card:ecri:c2:010",
@@ -299,22 +305,26 @@
       {
        "id": "card:ecri:c3:002",
        "q": "« cette ville là » ?",
-       "r": "cette ville-là (« là » toujours relié par un trait d'union)."
+       "r": "cette ville-là (« là » toujours relié par un trait d'union).",
+       "explication": "« -là » et « -ci » se collent toujours au nom par un trait d'union : cette ville-là, ce jour-ci, celui-là. Le trait d'union montre que « là » fait partie du groupe."
       },
       {
        "id": "card:ecri:c3:003",
        "q": "« non-efficace » ou « non efficace » ?",
-       "r": "non efficace : non + adjectif, pas de trait d'union (mais non-prolifération : non + nom)."
+       "r": "non efficace : non + adjectif, pas de trait d'union (mais non-prolifération : non + nom).",
+       "explication": "Astuce : si le mot après « non » est un **nom** (la prolifération), trait d'union : non-prolifération. Si c'est un **adjectif** (efficace), pas de trait d'union : non efficace."
       },
       {
        "id": "card:ecri:c3:004",
        "q": "« les belges » / « un jeu Belge » ?",
-       "r": "les Belges (habitants : majuscule) / un jeu belge (adjectif : minuscule)."
+       "r": "les Belges (habitants : majuscule) / un jeu belge (adjectif : minuscule).",
+       "explication": "Teste : peux-tu mettre « un » ou « les » devant ? « Les Belges » = des personnes, c'est un nom → majuscule. Dans « un jeu belge », le mot décrit le jeu, c'est un adjectif → minuscule. Pareil pour les Français / un vin français."
       },
       {
        "id": "card:ecri:c3:005",
        "q": "« Y a-t'il » ?",
-       "r": "Y a-t-il : jamais d'apostrophe."
+       "r": "Y a-t-il : jamais d'apostrophe.",
+       "explication": "Le « t » n'est pas un mot élidé (il ne remplace pas « te »), c'est une lettre ajoutée pour la prononciation, entre deux traits d'union : a-t-il, va-t-on, y a-t-il. L'apostrophe n'apparaît que dans « va-t'en » (= va-toi-en)."
       },
       {
        "id": "card:ecri:c3:006",
@@ -324,27 +334,32 @@
       {
        "id": "card:ecri:c3:007",
        "q": "« un, voir deux » ?",
-       "r": "un, voire deux."
+       "r": "un, voire deux.",
+       "explication": "« Voire » (avec e) veut dire « et même » : un, voire deux = un, et même deux. « Voir » est le verbe (voir un film). Truc : si tu peux remplacer par « et même », écris voire."
       },
       {
        "id": "card:ecri:c3:008",
        "q": "« d'avantage » ?",
-       "r": "davantage."
+       "r": "davantage.",
+       "explication": "« Davantage » s'écrit en un seul mot et veut dire « plus » : travailler davantage. On n'écrit « d'avantage » que dans un autre sens, avec « avantage » nom : il n'a pas tiré d'avantage de la situation."
       },
       {
        "id": "card:ecri:c3:009",
        "q": "« La plupart a cessé de fumer » ?",
-       "r": "La plupart ont cessé de fumer."
+       "r": "La plupart ont cessé de fumer.",
+       "explication": "Avec « la plupart », le verbe s'accorde avec ceux dont on parle (la plupart des gens) : c'est un pluriel. On dit « la plupart sont venus », jamais « la plupart est venue »."
       },
       {
        "id": "card:ecri:c3:010",
        "q": "« Plus d'un élève songent » ?",
-       "r": "Plus d'un élève songe."
+       "r": "Plus d'un élève songe.",
+       "explication": "C'est un piège de logique : « plus d'un » contient le mot « un », donc le verbe reste au singulier. À l'inverse, « moins de deux » → pluriel : moins de deux élèves songent."
       },
       {
        "id": "card:ecri:c3:011",
        "q": "« aucun soucis » ?",
-       "r": "aucun souci."
+       "r": "aucun souci.",
+       "explication": "« Aucun » veut dire « pas un seul » : il est donc au singulier, et le nom aussi. Aucun souci, aucune idée. Exception : les noms toujours au pluriel (aucuns frais)."
       },
       {
        "id": "card:ecri:c3:012",
@@ -354,12 +369,14 @@
       {
        "id": "card:ecri:c3:013",
        "q": "« dores et déjà » ?",
-       "r": "d'ores et déjà."
+       "r": "d'ores et déjà.",
+       "explication": "« Ores » est un vieux mot qui veut dire « maintenant ». D'ores et déjà = dès maintenant et déjà. Le « d' » vient de « de »."
       },
       {
        "id": "card:ecri:c3:014",
        "q": "« soit-disant » ?",
-       "r": "soi-disant."
+       "r": "soi-disant.",
+       "explication": "« Soi » est le pronom de « soi-même » : soi-disant = qui se dit lui-même (un soi-disant expert = il se dit expert). Ça n'a rien à voir avec le verbe « soit »."
       },
       {
        "id": "card:ecri:c3:015",
@@ -369,92 +386,110 @@
       {
        "id": "card:ecri:c3:016",
        "q": "balade ou ballade ?",
-       "r": "balade = promenade ; ballade = chanson."
+       "r": "balade = promenade ; ballade = chanson.",
+       "explication": "Truc : une **ba**lade = on se **ba**lade avec un seul l, comme on marche sur une seule route. Une ba**ll**ade = un poème ou une chanson (comme une ballade de Chopin)."
       },
       {
        "id": "card:ecri:c3:017",
        "q": "« aux dépends de » ?",
-       "r": "aux dépens de."
+       "r": "aux dépens de.",
+       "explication": "« Dépens » vient de « dépenser » (pas de « dépendre ») : vivre aux dépens de quelqu'un = vivre à ses frais, avec son argent."
       },
       {
        "id": "card:ecri:c3:018",
        "q": "« sans dessus dessous » ?",
-       "r": "sens dessus dessous."
+       "r": "sens dessus dessous.",
+       "explication": "« Sens » ici veut dire « direction » : sens dessus dessous = le dessus se trouve à la place du dessous, tout est à l'envers."
       },
       {
        "id": "card:ecri:c3:019",
        "q": "« Être entrain de » ?",
-       "r": "Être en train de."
+       "r": "Être en train de.",
+       "explication": "« En train de » s'écrit en trois mots (comme « en route »). Il n'existe pas de mot « entrain » dans ce sens ; « entrain » (nom) veut dire « énergie, bonne humeur » : il travaille avec entrain."
       },
       {
        "id": "card:ecri:c3:020",
        "q": "« Autant pour moi » ?",
-       "r": "Au temps pour moi."
+       "r": "Au temps pour moi.",
+       "explication": "L'expression viendrait des ordres militaires : « au temps ! » = reprenez le mouvement depuis le début, c'est raté. Dire « au temps pour moi », c'est reconnaître son erreur."
       },
       {
        "id": "card:ecri:c3:021",
        "q": "« des balles oranges » ?",
-       "r": "des balles orange (adjectif de couleur issu d'un nom : invariable)."
+       "r": "des balles orange (adjectif de couleur issu d'un nom : invariable).",
+       "explication": "Règle : si la couleur est un nom de chose (une orange, un marron, une cerise), elle reste invariable : des balles orange, des yeux marron. Exceptions qui s'accordent : rose, mauve, pourpre, écarlate, fauve."
       },
       {
        "id": "card:ecri:c3:022",
        "q": "« cents euros » ?",
-       "r": "cent euros."
+       "r": "cent euros.",
+       "explication": "« Cent » ne prend un s que s'il est multiplié **et** rien ne le suit : deux cents euros, mais cent euros (pas multiplié) et deux cent dix euros (suivi d'un autre nombre)."
       },
       {
        "id": "card:ecri:c3:023",
        "q": "« Elle coûte chère » ?",
-       "r": "Elle coûte cher (adverbe, invariable)."
+       "r": "Elle coûte cher (adverbe, invariable).",
+       "explication": "Ici « cher » ne décrit pas la robe, il dit **comment** elle coûte : c'est un adverbe, comme « beaucoup ». Un adverbe ne s'accorde jamais. Compare : une robe chère (adjectif, accordé)."
       },
       {
        "id": "card:ecri:c3:024",
        "q": "« une toute autre action » ?",
-       "r": "une tout autre action (tout adverbe, invariable)."
+       "r": "une tout autre action (tout adverbe, invariable).",
+       "explication": "Truc : remplace par « complètement » ou « tout à fait ». « Une tout à fait autre action » marche → tout est un adverbe → invariable. Si tu peux mettre « n'importe quelle » (toute autre action = n'importe quelle autre), il s'accorde."
       },
       {
        "id": "card:ecri:c3:025",
        "q": "« Une demie-heure » ?",
-       "r": "Une demi-heure."
+       "r": "Une demi-heure.",
+       "explication": "« Demi » placé **avant** le nom ne s'accorde pas et prend un trait d'union : une demi-heure. Placé **après**, il s'accorde en genre : une heure et demie."
       },
       {
        "id": "card:ecri:c3:026",
        "q": "« Des pommes, il en a mangées » ?",
-       "r": "Des pommes, il en a mangé (avec « en », pas d'accord)."
+       "r": "Des pommes, il en a mangé (avec « en », pas d'accord).",
+       "explication": "Le pronom « en » (= de cela) est un COD qui n'a pas de genre ni de nombre précis. Le participe passé reste donc au masculin singulier : des pommes, il en a mangé."
       },
       {
        "id": "card:ecri:c3:027",
        "q": "« Elle s'est lavée les mains » ?",
-       "r": "Elle s'est lavé les mains (COD « les mains » après le verbe)."
+       "r": "Elle s'est lavé les mains (COD « les mains » après le verbe).",
+       "explication": "Méthode : demande « elle a lavé quoi ? » → « les mains ». Le COD est placé **après** le verbe, donc pas d'accord. Compare : « elle s'est lavée » (se = elle-même, COD placé avant → accord)."
       },
       {
        "id": "card:ecri:c3:028",
        "q": "« Ils se sont rendus compte » ?",
-       "r": "Ils se sont rendu compte (invariable)."
+       "r": "Ils se sont rendu compte (invariable).",
+       "explication": "« Se rendre compte » : le COD est « compte » (on rend compte de quelque chose), placé après le participe. Donc pas d'accord : ils se sont rendu compte, elle s'est rendu compte."
       },
       {
        "id": "card:ecri:c3:029",
        "q": "« C'est toi qui est » ?",
-       "r": "C'est toi qui es."
+       "r": "C'est toi qui es.",
+       "explication": "Le verbe s'accorde avec ce que « qui » remplace. Ici « qui » = toi, donc 2e personne : toi qui es, toi qui chantes. Pareil : c'est moi qui suis, c'est nous qui avons."
       },
       {
        "id": "card:ecri:c3:030",
        "q": "« Elle fût surprise » ?",
-       "r": "Elle fut surprise (passé simple, pas de subjonctif imparfait)."
+       "r": "Elle fut surprise (passé simple, pas de subjonctif imparfait).",
+       "explication": "Fut (sans accent) = passé simple, un fait raconté : elle fut surprise. Fût (avec accent) = subjonctif imparfait, après « que » : bien qu'elle fût surprise. Truc : remplace par « était » → si ça marche, pas d'accent."
       },
       {
        "id": "card:ecri:c3:031",
        "q": "« Bien que j'ai » ?",
-       "r": "Bien que j'aie (bien que + subjonctif)."
+       "r": "Bien que j'aie (bien que + subjonctif).",
+       "explication": "« Bien que » exprime une concession et est toujours suivi du subjonctif. Au subjonctif, avoir donne : que j'aie, que tu aies, qu'il ait. Truc : remplace par « bien que je sois » (être) : c'est bien le subjonctif."
       },
       {
        "id": "card:ecri:c3:032",
        "q": "« Manges ta soupe ! » ?",
-       "r": "Mange ta soupe ! (impératif des verbes en -er : pas de s)."
+       "r": "Mange ta soupe ! (impératif des verbes en -er : pas de s).",
+       "explication": "À l'impératif, les verbes en -er perdent le s du présent : tu manges → mange ! Exception : on remet le s devant « en » et « y » pour la prononciation : manges-en, vas-y."
       },
       {
        "id": "card:ecri:c3:033",
        "q": "« Les étudiants et moi, on … pas content… » : quelle est la bonne graphie ?",
-       "r": "On n'est pas contents : négation complète et accord par le sens (on = les étudiants et moi)."
+       "r": "On n'est pas contents : négation complète et accord par le sens (on = les étudiants et moi).",
+       "explication": "Deux pièges : 1) la négation : on entend « on est pas », mais il faut écrire « on n'est pas » (ne… pas). 2) « on » désigne ici plusieurs personnes (= nous), donc l'adjectif peut se mettre au pluriel : contents."
       }
      ],
      "quiz": [
@@ -657,7 +692,8 @@
       {
        "id": "card:ecri:c4:001",
        "q": "Quand le e prend-il un accent ?",
-       "r": "Seulement quand il termine une syllabe (é-tu-dier, mais es-tu-diant)."
+       "r": "Seulement quand il termine une syllabe (é-tu-dier, mais es-tu-diant).",
+       "explication": "Découpe le mot en syllabes à l'oral. Si le « e » est la dernière lettre de sa syllabe, il prend un accent : é-tu-dier. S'il est suivi d'une consonne dans la même syllabe, pas d'accent : es-tu-diant, mer-ci."
       },
       {
        "id": "card:ecri:c4:002",
@@ -672,7 +708,8 @@
       {
        "id": "card:ecri:c4:004",
        "q": "Quelle lettre a disparu dans « hôpital » ?",
-       "r": "Le s (hospital)."
+       "r": "Le s (hospital).",
+       "explication": "Le circonflexe marque souvent un « s » disparu. Truc : cherche un mot de la même famille qui a gardé le s : hôpital → hospitalier, forêt → forestier, fenêtre → défenestrer."
       },
       {
        "id": "card:ecri:c4:005",
@@ -687,7 +724,8 @@
       {
        "id": "card:ecri:c4:007",
        "q": "À quoi sert le tréma ?",
-       "r": "À indiquer que deux voyelles se prononcent séparément (naïf, Noël)."
+       "r": "À indiquer que deux voyelles se prononcent séparément (naïf, Noël).",
+       "explication": "Le tréma (¨) indique qu'il faut prononcer la voyelle séparément : sans tréma, « naif » se lirait « nèf ». Avec : na-ïf. Noël = No-ël."
       },
       {
        "id": "card:ecri:c4:008",
@@ -717,7 +755,8 @@
       {
        "id": "card:ecri:c4:013",
        "q": "Garde champêtre ou garde-champêtre ?",
-       "r": "Garde champêtre : quand le mot qui suit garde est un adjectif, pas de trait d'union."
+       "r": "Garde champêtre : quand le mot qui suit garde est un adjectif, pas de trait d'union.",
+       "explication": "Teste le mot qui suit « garde » : si c'est un adjectif (champêtre décrit le garde), pas de trait d'union. Si c'est un nom ou un verbe, trait d'union : un garde-chasse, un garde-fou."
       },
       {
        "id": "card:ecri:c4:014",
@@ -737,7 +776,8 @@
       {
        "id": "card:ecri:c4:017",
        "q": "La Corée du Nord / vers l'ouest : pourquoi la différence ?",
-       "r": "Majuscule quand le point cardinal désigne une région, minuscule pour une orientation."
+       "r": "Majuscule quand le point cardinal désigne une région, minuscule pour une orientation.",
+       "explication": "Si on peut le situer sur une carte comme une région (l'Afrique du Nord, l'Ouest américain), majuscule. Si c'est juste une direction (aller vers l'ouest, au nord de Bruxelles), minuscule."
       },
       {
        "id": "card:ecri:c4:018",
@@ -747,7 +787,8 @@
       {
        "id": "card:ecri:c4:019",
        "q": "Majuscule dans « la présidente de la République » ?",
-       "r": "Non pour la fonction ; oui dans une adresse : Madame la Présidente."
+       "r": "Non pour la fonction ; oui dans une adresse : Madame la Présidente.",
+       "explication": "La fonction (« la présidente a parlé ») est un nom commun : minuscule. Quand on s'adresse directement à la personne (dans une lettre : « Madame la Présidente »), on met la majuscule par politesse."
       },
       {
        "id": "card:ecri:c4:020",
@@ -930,7 +971,8 @@
       {
        "id": "card:ecri:c5:004",
        "q": "in + voyelle / in + consonne ?",
-       "r": "Un seul n devant voyelle (inavouable) ; doublement devant n ou m (innommable, immobile)."
+       "r": "Un seul n devant voyelle (inavouable) ; doublement devant n ou m (innommable, immobile).",
+       "explication": "« In » devient « im » devant m, b, p (immobile, imbuvable). Il double le n devant un n (innommable = in + nommable) et le m devant un m (immobile = in + mobile). Devant une voyelle, un seul n : inavouable."
       },
       {
        "id": "card:ecri:c5:005",
@@ -960,7 +1002,8 @@
       {
        "id": "card:ecri:c5:010",
        "q": "Adverbe de « évident » ?",
-       "r": "évidemment (-ent → -emment)."
+       "r": "évidemment (-ent → -emment).",
+       "explication": "La règle des adverbes : adjectif en -ent → -emment (évident → évidemment) ; en -ant → -amment (constant → constamment). Les deux se prononcent « -amant » : c'est le a ou le e de l'adjectif qui décide."
       },
       {
        "id": "card:ecri:c5:011",
@@ -1015,7 +1058,8 @@
       {
        "id": "card:ecri:c5:021",
        "q": "Comment trouver la lettre muette de « plomb » ?",
-       "r": "Par un dérivé : plombage."
+       "r": "Par un dérivé : plombage.",
+       "explication": "Les lettres muettes en fin de mot se retrouvent souvent dans un mot de la même famille, où on les entend : plomb → plombier, grand → grandeur, tard → tarder, sport → sportif."
       },
       {
        "id": "card:ecri:c5:022",
@@ -1183,7 +1227,8 @@
       {
        "id": "card:ecri:c6:001",
        "q": "Une robe et un veston … (neuf) ?",
-       "r": "neufs : accord au masculin pluriel."
+       "r": "neufs : accord au masculin pluriel.",
+       "explication": "Quand on accorde un adjectif avec plusieurs noms de genres différents, le masculin l'emporte : une robe et un veston neufs. C'est la règle traditionnelle demandée à l'examen."
       },
       {
        "id": "card:ecri:c6:002",
@@ -1223,7 +1268,8 @@
       {
        "id": "card:ecri:c6:009",
        "q": "Les bonnes gens / les gens sont déçus : pourquoi ?",
-       "r": "Gens est féminin si l'adjectif est avant, masculin après."
+       "r": "Gens est féminin si l'adjectif est avant, masculin après.",
+       "explication": "Retiens la position : adjectif **avant** « gens » → féminin (les vieilles gens) ; adjectif **après** → masculin (les gens sont déçus, des gens heureux)."
       },
       {
        "id": "card:ecri:c6:010",
@@ -1253,7 +1299,8 @@
       {
        "id": "card:ecri:c6:015",
        "q": "quatre-vingt euros ou quatre-vingts euros ?",
-       "r": "quatre-vingts : vingt multiplié et en fin de nombre."
+       "r": "quatre-vingts : vingt multiplié et en fin de nombre.",
+       "explication": "« Vingt » et « cent » prennent un s quand ils sont multipliés (quatre × vingt) **et** en fin de nombre. Quatre-vingts euros, mais quatre-vingt-deux euros (suivi d'un nombre)."
       },
       {
        "id": "card:ecri:c6:016",
@@ -1263,7 +1310,8 @@
       {
        "id": "card:ecri:c6:017",
        "q": "la page quatre-vingts ?",
-       "r": "la page quatre-vingt : sens ordinal, invariable."
+       "r": "la page quatre-vingt : sens ordinal, invariable.",
+       "explication": "« Page quatre-vingt » = la 80e page (sens ordinal, pour un rang). Dans ce cas, vingt et cent ne s'accordent pas : page deux cent, l'an mille neuf cent."
       },
       {
        "id": "card:ecri:c6:018",
@@ -1278,7 +1326,8 @@
       {
        "id": "card:ecri:c6:020",
        "q": "La foule des visiteurs se dirigea / se dirigèrent ?",
-       "r": "se dirigea : déterminant défini → singulier."
+       "r": "se dirigea : déterminant défini → singulier.",
+       "explication": "« La foule » est un nom singulier, accompagné d'un article défini (la) qui insiste sur l'ensemble : le verbe reste au singulier. Avec « une foule de visiteurs », on peut accorder au pluriel (on pense aux visiteurs)."
       },
       {
        "id": "card:ecri:c6:021",
@@ -1469,7 +1518,8 @@
       {
        "id": "card:ecri:c7:001",
        "q": "Une famille tout heureuse ou toute heureuse ?",
-       "r": "tout heureuse : h muet, tout adverbe invariable."
+       "r": "tout heureuse : h muet, tout adverbe invariable.",
+       "explication": "La règle de « tout » devant un adjectif féminin : il s'accorde seulement si l'adjectif commence par une consonne ou un h aspiré (toute petite, toute honteuse). Devant une voyelle ou un h muet, il reste « tout » (tout heureuse, tout entière)."
       },
       {
        "id": "card:ecri:c7:002",
@@ -1484,7 +1534,8 @@
       {
        "id": "card:ecri:c7:004",
        "q": "Comment tester un h aspiré ?",
-       "r": "Si l'article est élidé (l'herbe), h muet ; sinon (la honte), h aspiré."
+       "r": "Si l'article est élidé (l'herbe), h muet ; sinon (la honte), h aspiré.",
+       "explication": "Le test de l'article : « l'herbe » (on élide, on colle l'article) → h muet, comme une voyelle. « La honte » (on ne peut pas dire « l'honte ») → h aspiré, comme une consonne."
       },
       {
        "id": "card:ecri:c7:005",
@@ -1504,7 +1555,8 @@
       {
        "id": "card:ecri:c7:008",
        "q": "Quoique ou quoi que : le test ?",
-       "r": "Si on peut remplacer par « bien que », c'est quoique ; sinon, quoi que."
+       "r": "Si on peut remplacer par « bien que », c'est quoique ; sinon, quoi que.",
+       "explication": "Exemple : « Quoiqu'il pleuve, je sors » = bien qu'il pleuve → quoique. « Quoi que tu dises, je sors » = quelle que soit la chose que tu dises → on ne peut pas dire « bien que tu dises » → quoi que en deux mots."
       },
       {
        "id": "card:ecri:c7:009",
@@ -1514,22 +1566,26 @@
       {
        "id": "card:ecri:c7:010",
        "q": "a ou à : le test ?",
-       "r": "Remplacer par « avait » : si c'est possible, c'est a."
+       "r": "Remplacer par « avait » : si c'est possible, c'est a.",
+       "explication": "« a » est le verbe avoir, donc on peut le mettre à l'imparfait : il a faim → il avait faim. « à » est une préposition : je vais à Bruxelles → « je vais avait Bruxelles » ne veut rien dire, donc accent."
       },
       {
        "id": "card:ecri:c7:011",
        "q": "ou ou où : le test ?",
-       "r": "Remplacer par « ou bien » : si c'est possible, ou sans accent."
+       "r": "Remplacer par « ou bien » : si c'est possible, ou sans accent.",
+       "explication": "« ou » sans accent = un choix (ou bien) : thé ou café ? « où » avec accent = un lieu ou un moment : où vas-tu ? le jour où il est venu."
       },
       {
        "id": "card:ecri:c7:012",
        "q": "se ou ce ?",
-       "r": "se devant un verbe (pronom réfléchi) ; ce devant un nom (remplaçable par le/un/son) ou devant être."
+       "r": "se devant un verbe (pronom réfléchi) ; ce devant un nom (remplaçable par le/un/son) ou devant être.",
+       "explication": "« se » fait partie d'un verbe pronominal (se laver, se demander) : il se lave. « ce » montre une chose : ce livre (= le livre), ou se met devant être : ce sont, c'est."
       },
       {
        "id": "card:ecri:c7:013",
        "q": "s'est ou c'est ?",
-       "r": "s'est est toujours suivi d'un participe passé ; c'est (= cela est) d'un nom, pronom ou adjectif."
+       "r": "s'est est toujours suivi d'un participe passé ; c'est (= cela est) d'un nom, pronom ou adjectif.",
+       "explication": "Truc : remplace par « cela est ». « C'est beau » → « cela est beau » : ça marche, donc c'est. « Il s'est levé » → « il cela est levé » : impossible, donc s'est (verbe pronominal se lever)."
       },
       {
        "id": "card:ecri:c7:014",
@@ -1554,7 +1610,8 @@
       {
        "id": "card:ecri:c7:018",
        "q": "On a ou on n'a pas faim ?",
-       "r": "On n'a pas faim : la négation ne s'entend pas mais doit s'écrire."
+       "r": "On n'a pas faim : la négation ne s'entend pas mais doit s'écrire.",
+       "explication": "On ne l'entend pas parce que le n se lie à la voyelle : « on n'a » se prononce comme « on a ». Truc : remplace « on » par « il ». « Il n'a pas faim » : le n' est là, donc il faut l'écrire aussi après « on »."
       }
      ],
      "quiz": [
@@ -1768,22 +1825,26 @@
       {
        "id": "card:ecri:c8:011",
        "q": "Comment forme-t-on le conditionnel présent ?",
-       "r": "r du futur + terminaisons de l'imparfait : je chanterais."
+       "r": "r du futur + terminaisons de l'imparfait : je chanterais.",
+       "explication": "Le conditionnel se construit comme le futur (je chanter-) avec les terminaisons de l'imparfait (-ais, -ais, -ait…) : je chanterais. Truc pour distinguer : mets « nous » → futur : nous chanterons ; conditionnel : nous chanterions."
       },
       {
        "id": "card:ecri:c8:012",
        "q": "Si j'aurais su : correct ?",
-       "r": "Non : si + imparfait (ou plus-que-parfait) : si j'avais su."
+       "r": "Non : si + imparfait (ou plus-que-parfait) : si j'avais su.",
+       "explication": "Moyen mnémotechnique : « les si n'aiment pas les -rais ». Après « si », jamais de conditionnel : si j'avais su, je serais venu (le conditionnel va dans l'autre partie de la phrase)."
       },
       {
        "id": "card:ecri:c8:013",
        "q": "je souhaiterai ou je souhaiterais vous voir (politesse) ?",
-       "r": "je souhaiterais (conditionnel)."
+       "r": "je souhaiterais (conditionnel).",
+       "explication": "Ici on exprime un souhait poli (pas une chose qui arrivera sûrement), donc conditionnel : je souhaiterais. Truc : remplace par « nous » → « nous souhaiterions » (conditionnel) et non « nous souhaiterons » (futur)."
       },
       {
        "id": "card:ecri:c8:014",
        "q": "Il est important que tu (venir) ?",
-       "r": "viennes (subjonctif obligatoire)."
+       "r": "viennes (subjonctif obligatoire).",
+       "explication": "Après une expression de nécessité, de volonté ou de sentiment (il faut que, il est important que, je veux que), on met le subjonctif. Truc : essaie avec « faire », où on entend la différence : il est important que tu fasses (et pas « que tu fais »). Donc : que tu viennes."
       },
       {
        "id": "card:ecri:c8:015",
@@ -1793,7 +1854,8 @@
       {
        "id": "card:ecri:c8:016",
        "q": "que vous appréciez ou appréciiez ?",
-       "r": "que vous appréciiez (le i du subjonctif est écrit)."
+       "r": "que vous appréciiez (le i du subjonctif est écrit).",
+       "explication": "Au subjonctif, nous et vous prennent -ions et -iez. Le verbe « apprécier » a déjà un i dans son radical (appréci-) : on obtient donc deux i : que vous appréciiez, que nous appréciions."
       },
       {
        "id": "card:ecri:c8:017",
@@ -1808,12 +1870,14 @@
       {
        "id": "card:ecri:c8:019",
        "q": "Voici ce que (réclamer) les joueurs ?",
-       "r": "réclament : sujet inversé « les joueurs »."
+       "r": "réclament : sujet inversé « les joueurs ».",
+       "explication": "Le sujet est placé après le verbe : « les joueurs réclament ». Question à se poser : « qui est-ce qui réclame ? » → les joueurs → pluriel."
       },
       {
        "id": "card:ecri:c8:020",
        "q": "Paul et toi (hésiter) ?",
-       "r": "hésitez (toi + autre = vous)."
+       "r": "hésitez (toi + autre = vous).",
+       "explication": "Paul et toi = lui + toi = vous. Règle des personnes : moi + n'importe qui = nous ; toi + quelqu'un d'autre (sans moi) = vous."
       }
      ],
      "quiz": [
@@ -1986,12 +2050,14 @@
       {
        "id": "card:ecri:c9:001",
        "q": "Truc pour trouver la consonne finale d'un participe passé ?",
-       "r": "Le mettre au féminin : crainte, acquise, dite, mise."
+       "r": "Le mettre au féminin : crainte, acquise, dite, mise.",
+       "explication": "Le féminin fait entendre la lettre finale cachée : un fait → une chose faite ; il est assis → elle est assise ; c'est dit → c'est dite. Donc on sait qu'il faut un t ou un s au masculin."
       },
       {
        "id": "card:ecri:c9:002",
        "q": "J'ai tout lieu de (redouter / redouté) ?",
-       "r": "redouter : on peut remplacer par craindre (infinitif)."
+       "r": "redouter : on peut remplacer par craindre (infinitif).",
+       "explication": "Pour choisir entre -er (infinitif) et -é (participe), remplace par un verbe du 3e groupe comme « prendre » ou « craindre ». « J'ai tout lieu de craindre » (pas « de craint ») → infinitif : redouter."
       },
       {
        "id": "card:ecri:c9:003",
@@ -2001,7 +2067,8 @@
       {
        "id": "card:ecri:c9:004",
        "q": "Accord avec avoir ?",
-       "r": "Avec le COD s'il est placé avant l'auxiliaire ; sinon invariable."
+       "r": "Avec le COD s'il est placé avant l'auxiliaire ; sinon invariable.",
+       "explication": "Méthode : pose la question « avoir + participe + quoi ? ». Ex. « J'ai mangé quoi ? des pommes » : le COD est après → pas d'accord. « Les pommes que j'ai mangées » : le COD (que = les pommes) est avant → accord."
       },
       {
        "id": "card:ecri:c9:005",
@@ -2011,7 +2078,8 @@
       {
        "id": "card:ecri:c9:006",
        "q": "Des solutions auxquelles j'ai (penser) ?",
-       "r": "pensé : auxquelles est COI, jamais d'accord."
+       "r": "pensé : auxquelles est COI, jamais d'accord.",
+       "explication": "« Penser à quelque chose » : il y a « à », donc c'est un COI (complément indirect), pas un COD. Or avec avoir, seul un COD placé avant fait accorder. « Auxquelles » (= à + lesquelles) ne compte donc jamais."
       },
       {
        "id": "card:ecri:c9:007",
@@ -2026,12 +2094,14 @@
       {
        "id": "card:ecri:c9:009",
        "q": "Ils se sont (voir) dans la glace ?",
-       "r": "vus : se est COD."
+       "r": "vus : se est COD.",
+       "explication": "Question : « ils ont vu qui ? » → « se » (eux-mêmes). Le COD « se » est placé avant → accord : ils se sont vus. Compare : « ils se sont parlé » (parler **à** quelqu'un : pas de COD)."
       },
       {
        "id": "card:ecri:c9:010",
        "q": "Ces promoteurs se sont (nuire) ?",
-       "r": "nui : nuire à quelqu'un, pas de COD."
+       "r": "nui : nuire à quelqu'un, pas de COD.",
+       "explication": "Avec un verbe pronominal, remplace « être » par « avoir » : « ils ont nui à eux-mêmes ». Il y a « à » → COI, pas de COD → pas d'accord. Mêmes verbes : se parler, se plaire, se sourire, se succéder, se mentir."
       },
       {
        "id": "card:ecri:c9:011",
@@ -2273,22 +2343,26 @@
       {
        "id": "card:ecri:c10:003",
        "q": "Quel écart dans « Marie déteste et divorce de Pierre » ?",
-       "r": "Un zeugme syntaxique : détester qqn / divorcer de qqn ne se construisent pas pareil."
+       "r": "Un zeugme syntaxique : détester qqn / divorcer de qqn ne se construisent pas pareil.",
+       "explication": "Un zeugme syntaxique relie deux verbes à un même complément alors qu'ils ne se construisent pas pareil : on déteste **quelqu'un** mais on divorce **de** quelqu'un. Correction : « Marie déteste Pierre et divorce de lui. »"
       },
       {
        "id": "card:ecri:c10:004",
        "q": "Quel écart dans « Dans l'attente de vous rencontrer, veuillez croire… » ?",
-       "r": "Une anacoluthe (rupture de construction)."
+       "r": "Une anacoluthe (rupture de construction).",
+       "explication": "Le début (« dans l'attente de vous rencontrer ») a pour sujet sous-entendu « je », mais la suite (« veuillez ») s'adresse à « vous » : la phrase change de construction en route. Correction : « Dans l'attente de vous rencontrer, je vous prie de croire… »"
       },
       {
        "id": "card:ecri:c10:005",
        "q": "Corrige : « Pierre me demande qu'est-ce qui se passe. »",
-       "r": "Pierre me demande ce qui se passe (confusion discours direct / indirect)."
+       "r": "Pierre me demande ce qui se passe (confusion discours direct / indirect).",
+       "explication": "Au discours indirect (« il me demande »), on n'utilise pas les tournures de question : « qu'est-ce qui » devient « ce qui », « qu'est-ce que » devient « ce que ». Il me demande ce que je fais."
       },
       {
        "id": "card:ecri:c10:006",
        "q": "pallier à un problème ?",
-       "r": "pallier un problème (transitif direct)."
+       "r": "pallier un problème (transitif direct).",
+       "explication": "« Pallier » veut dire « remédier à, compenser » mais se construit sans « à » : pallier un manque. Truc : remplace par « compenser » (on compense un manque, pas « à » un manque)."
       },
       {
        "id": "card:ecri:c10:007",
@@ -2298,12 +2372,14 @@
       {
        "id": "card:ecri:c10:008",
        "q": "ce qu'il a besoin ?",
-       "r": "ce dont il a besoin."
+       "r": "ce dont il a besoin.",
+       "explication": "« Avoir besoin **de** quelque chose » : le « de » se retrouve dans le pronom « dont » (= de quoi). Ce dont il a besoin, ce dont je parle (parler de). Mais : ce que je veux (vouloir quelque chose, sans de)."
       },
       {
        "id": "card:ecri:c10:009",
        "q": "Qu'est-ce qu'un pléonasme lexical ?",
-       "r": "Un mot qui répète un sens déjà contenu dans un autre (bruit sonore)."
+       "r": "Un mot qui répète un sens déjà contenu dans un autre (bruit sonore).",
+       "explication": "Exemples : monter en haut, descendre en bas, un bruit sonore, prévoir à l'avance. Le second mot répète ce que le premier dit déjà : il faut le supprimer."
       },
       {
        "id": "card:ecri:c10:010",
@@ -2313,7 +2389,8 @@
       {
        "id": "card:ecri:c10:011",
        "q": "fatiguant ou fatigant (adjectif) ?",
-       "r": "fatigant ; fatiguant est le participe présent."
+       "r": "fatigant ; fatiguant est le participe présent.",
+       "explication": "Truc : le participe présent est invariable et peut se mettre avec « en » ou avoir un complément (en fatiguant ses amis). L'adjectif s'accorde et décrit (une journée fatigante). Les deux s'écrivent différemment : fatiguant / fatigant."
       },
       {
        "id": "card:ecri:c10:012",
@@ -2333,7 +2410,8 @@
       {
        "id": "card:ecri:c10:015",
        "q": "Bimensuel ou bimestriel ?",
-       "r": "Bimensuel = deux fois par mois ; bimestriel = tous les deux mois."
+       "r": "Bimensuel = deux fois par mois ; bimestriel = tous les deux mois.",
+       "explication": "Truc : « mensuel » = mois, « bi » = deux. Bimensuel : deux fois par mois. Bimestriel vient de « bimestre » (deux mois) : une fois tous les deux mois, comme « trimestriel » (tous les trois mois)."
       },
       {
        "id": "card:ecri:c10:016",
@@ -2500,12 +2578,14 @@
       {
        "id": "card:ecri:c11:001",
        "q": "La nouvelle orthographe est-elle obligatoire ?",
-       "r": "Non, elle est recommandée : les deux orthographes sont acceptées."
+       "r": "Non, elle est recommandée : les deux orthographes sont acceptées.",
+       "explication": "Les « rectifications de 1990 » simplifient certaines graphies (moins d'accents circonflexes, traits d'union dans les nombres…). Les deux orthographes sont justes : à l'examen, aucune ne peut te coûter de point."
       },
       {
        "id": "card:ecri:c11:002",
        "q": "Vingt et un en nouvelle orthographe ?",
-       "r": "vingt-et-un."
+       "r": "vingt-et-un.",
+       "explication": "En nouvelle orthographe, tous les nombres composés sont reliés par des traits d'union, même avec « et » : vingt-et-un, trois-cent-quinze, mille-deux-cents. C'est plus simple : un trait d'union partout."
       },
       {
        "id": "card:ecri:c11:003",
@@ -2525,7 +2605,8 @@
       {
        "id": "card:ecri:c11:006",
        "q": "Où l'accent circonflexe disparaît-il ?",
-       "r": "Sur i et u (cout, paraitre, entrainer)."
+       "r": "Sur i et u (cout, paraitre, entrainer).",
+       "explication": "Retiens : on peut enlever le circonflexe sur i et u (paraitre, cout, diner), sauf quand il évite une confusion de sens : dû (devoir) / du, mûr / mur, sûr / sur, jeûne / jeune."
       },
       {
        "id": "card:ecri:c11:007",

@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "NARA1129 — Narration",
- "createdAt": "2026-12-24T13:24:54.000Z",
+ "createdAt": "2026-12-24T15:10:00.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du syllabus de narration 2026 de Thomas Lavachery (13 chapitres et conclusion), du plan du cours et du support « Formes littéraires » déposés dans le dossier Drive IHECS STUDY OS. Les slides NARRATION 1 à 6 (plus de 10 Mo) n'ont pas été lues."
@@ -108,7 +108,8 @@
       {
        "id": "card:nara:c1:001",
        "q": "Quelles sont les deux visions du métier d'écrivain ?",
-       "r": "Romantique (Auster : écrire sous l'emprise de l'inspiration) et pragmatique (Boyd : entreprise délibérée et consciente)."
+       "r": "Romantique (Auster : écrire sous l'emprise de l'inspiration) et pragmatique (Boyd : entreprise délibérée et consciente).",
+       "explication": "Deux images : le romantique attend l'inspiration comme un éclair ; le pragmatique travaille comme un artisan, avec méthode, chaque jour. Le cours montre qu'il faut un peu des deux."
       },
       {
        "id": "card:nara:c1:002",
@@ -118,7 +119,8 @@
       {
        "id": "card:nara:c1:003",
        "q": "Pourquoi l'auteur de fiction est-il « double » ?",
-       "r": "À côté de l'écrivain inspiré, il y a un autre soi qui porte un regard froid et critique sur le travail en cours."
+       "r": "À côté de l'écrivain inspiré, il y a un autre soi qui porte un regard froid et critique sur le travail en cours.",
+       "explication": "Pense à un cuisinier qui goûte sa sauce : il crée, puis il juge. L'écrivain aussi a deux casquettes : celui qui écrit avec élan, et celui qui relit froidement pour corriger."
       },
       {
        "id": "card:nara:c1:004",
@@ -128,7 +130,8 @@
       {
        "id": "card:nara:c1:005",
        "q": "Que dit Stephen King de l'histoire et du thème ?",
-       "r": "La bonne fiction part d'une histoire et progresse vers son thème, presque jamais l'inverse."
+       "r": "La bonne fiction part d'une histoire et progresse vers son thème, presque jamais l'inverse.",
+       "explication": "« Thème » = ce dont parle profondément l'histoire (la solitude, le pouvoir). « Histoire » = ce qui arrive aux personnages. Pour King, on part de « ce qui arrive », et le thème apparaît en écrivant."
       },
       {
        "id": "card:nara:c1:006",
@@ -173,7 +176,8 @@
       {
        "id": "card:nara:c1:014",
        "q": "Quels sont les trois rapports possibles entre idée de départ et thème ?",
-       "r": "Thème connu d'avance (Hugo, Orwell) ; thème issu de l'inconscient, compris après coup (Vargas Llosa, Auster) ; thème découvert en cours d'écriture (Lavachery, le pouvoir dans Bjorn aux armées)."
+       "r": "Thème connu d'avance (Hugo, Orwell) ; thème issu de l'inconscient, compris après coup (Vargas Llosa, Auster) ; thème découvert en cours d'écriture (Lavachery, le pouvoir dans Bjorn aux armées).",
+       "explication": "Trois cas : on sait dès le début ce qu'on veut dire (Orwell contre le totalitarisme) ; on le comprend seulement après avoir écrit ; ou on le découvre pendant l'écriture. Il n'y a pas une seule bonne méthode."
       }
      ],
      "quiz": [
@@ -295,7 +299,8 @@
       {
        "id": "card:nara:c2:001",
        "q": "Quelles sont les trois écoles face au plan ?",
-       "r": "Les improvisateurs (sans plan), les préparateurs (plans détaillés), le milieu du gué (résumés courts)."
+       "r": "Les improvisateurs (sans plan), les préparateurs (plans détaillés), le milieu du gué (résumés courts).",
+       "explication": "Comme pour un voyage : certains partent sans itinéraire, d'autres planifient chaque étape, d'autres savent juste les grandes villes par où passer. Le cours présente ces trois façons d'écrire un roman."
       },
       {
        "id": "card:nara:c2:002",
@@ -315,17 +320,20 @@
       {
        "id": "card:nara:c2:005",
        "q": "Que contient un synopsis ?",
-       "r": "Une rapide présentation des personnages et de l'univers, puis l'intrigue, c'est-à-dire l'enchaînement des épisodes principaux jusqu'au dénouement."
+       "r": "Une rapide présentation des personnages et de l'univers, puis l'intrigue, c'est-à-dire l'enchaînement des épisodes principaux jusqu'au dénouement.",
+       "explication": "Le synopsis est le résumé de travail de l'auteur : qui sont les personnages, dans quel monde, puis tout ce qui se passe **jusqu'à la fin** (on dévoile la fin, contrairement à un résumé pour donner envie)."
       },
       {
        "id": "card:nara:c2:006",
        "q": "Quelle longueur pour le synopsis d'un roman ?",
-       "r": "3 000 à 5 000 signes, espaces compris."
+       "r": "3 000 à 5 000 signes, espaces compris.",
+       "explication": "« Signes, espaces compris » = on compte chaque lettre, chaque ponctuation et chaque espace. 3 000 à 5 000 signes, c'est environ une à deux pages."
       },
       {
        "id": "card:nara:c2:007",
        "q": "Qu'est-ce qu'un synopsis n'est pas ?",
-       "r": "Ni une quatrième de couverture, ni une « bible » de série avec des listes de personnages."
+       "r": "Ni une quatrième de couverture, ni une « bible » de série avec des listes de personnages.",
+       "explication": "La quatrième de couverture (le texte au dos d'un livre) donne envie sans révéler la fin. La « bible » d'une série est un document de référence avec les personnages, les lieux, les règles. Le synopsis, lui, raconte l'histoire du début à la fin."
       },
       {
        "id": "card:nara:c2:008",
@@ -335,12 +343,14 @@
       {
        "id": "card:nara:c2:009",
        "q": "Comment savoir si un élément fait partie de l'intrigue ?",
-       "r": "S'il peut être ôté sans empêcher le bon déroulement de l'action, il n'en fait pas partie."
+       "r": "S'il peut être ôté sans empêcher le bon déroulement de l'action, il n'en fait pas partie.",
+       "explication": "Le test de suppression : enlève l'élément. Si la suite de l'histoire tient toujours, ce n'est pas de l'intrigue (c'est du décor, de l'ambiance). Si tout s'écroule, c'est de l'intrigue."
       },
       {
        "id": "card:nara:c2:010",
        "q": "Dans Les Trois Mousquetaires, quel épisode est de l'intrigue : le vin de Mousqueton ou les ferrets ?",
-       "r": "Les ferrets offerts à Buckingham (ils déclenchent toute la suite) ; le vol de vin n'est pas de l'intrigue."
+       "r": "Les ferrets offerts à Buckingham (ils déclenchent toute la suite) ; le vol de vin n'est pas de l'intrigue.",
+       "explication": "Applique le test : si on supprime le vol de vin, rien ne change dans l'histoire. Si on supprime les ferrets, tout le reste de l'aventure n'a plus de raison d'exister. Donc les ferrets = intrigue."
       },
       {
        "id": "card:nara:c2:011",
@@ -514,27 +524,32 @@
       {
        "id": "card:nara:c3:002",
        "q": "Définis le conflit selon Lavandier.",
-       "r": "Toute situation ou sentiment conflictuels (luttes, épreuves, dangers, échecs…) produisant des sensations et sentiments désagréables, surtout anxiété et frustration."
+       "r": "Toute situation ou sentiment conflictuels (luttes, épreuves, dangers, échecs…) produisant des sensations et sentiments désagréables, surtout anxiété et frustration.",
+       "explication": "Sans problème, pas d'histoire. Le conflit, c'est tout ce qui rend la vie difficile au personnage (un ennemi, une peur, un échec). C'est l'anxiété et la frustration qu'on ressent avec lui qui nous font tourner les pages."
       },
       {
        "id": "card:nara:c3:003",
        "q": "Que dit John le Carré sur le chat et le panier ?",
-       "r": "« Le chat s'est assis dans son panier » n'est pas une histoire ; « dans le panier du chien » en est le début."
+       "r": "« Le chat s'est assis dans son panier » n'est pas une histoire ; « dans le panier du chien » en est le début.",
+       "explication": "Un chat dans son propre panier : rien ne se passe. Un chat dans le panier du **chien** : on sent tout de suite qu'un problème va arriver. C'est le conflit qui crée une histoire."
       },
       {
        "id": "card:nara:c3:004",
        "q": "Pourquoi le conflit est-il si puissant ?",
-       "r": "Il favorise l'identification : le lecteur se fond partiellement dans le personnage et est tenu en haleine."
+       "r": "Il favorise l'identification : le lecteur se fond partiellement dans le personnage et est tenu en haleine.",
+       "explication": "« Identification » : on se met à la place du personnage. Quand il est en danger ou frustré, on l'est un peu avec lui, et on veut savoir comment il s'en sortira."
       },
       {
        "id": "card:nara:c3:005",
        "q": "Définis le protagoniste.",
-       "r": "Le personnage qui vit le plus de conflit."
+       "r": "Le personnage qui vit le plus de conflit.",
+       "explication": "Attention, piège : protagoniste ≠ héros. Le héros est souvent le personnage le plus admirable ; le protagoniste est celui qui vit le plus de difficultés, celui qu'on suit."
       },
       {
        "id": "card:nara:c3:006",
        "q": "Donne deux exemples où le protagoniste n'est pas le héros.",
-       "r": "Amadeus (Salieri, pas Mozart) ; Les Bijoux de la Castafiore (Haddock, pas Tintin)."
+       "r": "Amadeus (Salieri, pas Mozart) ; Les Bijoux de la Castafiore (Haddock, pas Tintin).",
+       "explication": "Dans Amadeus, c'est Salieri qui souffre le plus (sa jalousie envers Mozart) : c'est lui le protagoniste. Dans Les Bijoux de la Castafiore, c'est Haddock qui accumule les ennuis, plus que Tintin."
       },
       {
        "id": "card:nara:c3:007",
@@ -544,7 +559,8 @@
       {
        "id": "card:nara:c3:008",
        "q": "Quels sont les trois types d'objectifs ? (exemple du Fugitif)",
-       "r": "Général (prouver son innocence), local (accéder à l'ordinateur des prothèses), secondaire (aider un garçon en maths)."
+       "r": "Général (prouver son innocence), local (accéder à l'ordinateur des prothèses), secondaire (aider un garçon en maths).",
+       "explication": "Retiens par la taille : l'objectif général porte tout le film (prouver son innocence) ; un objectif local dure une scène ou une séquence (entrer dans un bâtiment) ; un objectif secondaire est à côté de l'intrigue principale (aider un enfant)."
       },
       {
        "id": "card:nara:c3:009",
@@ -554,7 +570,8 @@
       {
        "id": "card:nara:c3:010",
        "q": "Quels sont les trois types d'obstacles ?",
-       "r": "Externe (un rival), interne (timidité, phobie), externe d'origine interne (le policier jadis harcelé)."
+       "r": "Externe (un rival), interne (timidité, phobie), externe d'origine interne (le policier jadis harcelé).",
+       "explication": "Externe : l'obstacle vient d'ailleurs (un rival, une tempête). Interne : il vient du personnage lui-même (sa peur du vide). Externe d'origine interne : un obstacle extérieur que le personnage a lui-même causé (quelqu'un qu'il a blessé autrefois et qui se venge)."
       },
       {
        "id": "card:nara:c3:011",
@@ -564,12 +581,14 @@
       {
        "id": "card:nara:c3:012",
        "q": "Quel est le schéma narratif proposé par la dramaturgie ?",
-       "r": "Protagoniste – objectif – obstacles : un protagoniste poursuit un objectif général fort et rencontre beaucoup d'obstacles."
+       "r": "Protagoniste – objectif – obstacles : un protagoniste poursuit un objectif général fort et rencontre beaucoup d'obstacles.",
+       "explication": "C'est la formule de base de presque toutes les histoires : **quelqu'un** veut **quelque chose** très fort, et **des obstacles** l'en empêchent. Teste-la sur n'importe quel film que tu connais."
       },
       {
        "id": "card:nara:c3:013",
        "q": "Quelles sont les étapes du schéma classique ?",
-       "r": "Incipit, élément déclencheur, péripéties, dénouement, situation finale (explicit)."
+       "r": "Incipit, élément déclencheur, péripéties, dénouement, situation finale (explicit).",
+       "explication": "« Incipit » = le début du récit (du latin « il commence ») ; « explicit » = la fin. Entre les deux : un événement lance l'histoire, les péripéties s'enchaînent, et le dénouement résout le problème."
       },
       {
        "id": "card:nara:c3:014",
@@ -697,12 +716,14 @@
       {
        "id": "card:nara:c4:001",
        "q": "Définis l'ironie dramatique.",
-       "r": "Donner au lecteur une information qu'au moins un personnage ignore, donc de l'avance sur ce personnage."
+       "r": "Donner au lecteur une information qu'au moins un personnage ignore, donc de l'avance sur ce personnage.",
+       "explication": "Exemple : tu sais qu'une bombe est cachée sous la table, mais les personnages qui discutent ne le savent pas. Tu as une longueur d'avance sur eux, et chaque réplique devient tendue."
       },
       {
        "id": "card:nara:c4:002",
        "q": "Quelles sont les trois phases de l'ironie dramatique ?",
-       "r": "Installation, exploitation, résolution."
+       "r": "Installation, exploitation, résolution.",
+       "explication": "Pour la bombe sous la table : installation = on te montre la bombe ; exploitation = les personnages discutent sans savoir, tu as peur pour eux ; résolution = la bombe est découverte (ou explose)."
       },
       {
        "id": "card:nara:c4:003",
@@ -722,7 +743,8 @@
       {
        "id": "card:nara:c4:006",
        "q": "Pourquoi l'ironie dramatique plaît-elle au lecteur ?",
-       "r": "Elle attise sa curiosité (attente de la résolution) et le valorise : il se sent supérieur au personnage ignorant."
+       "r": "Elle attise sa curiosité (attente de la résolution) et le valorise : il se sent supérieur au personnage ignorant.",
+       "explication": "Deux plaisirs : la curiosité (« quand va-t-il découvrir la vérité ? ») et la supériorité (« moi je sais, lui non »). Le lecteur se sent malin, impliqué."
       },
       {
        "id": "card:nara:c4:007",
@@ -732,7 +754,8 @@
       {
        "id": "card:nara:c4:008",
        "q": "Qu'est-ce qu'une ironie dramatique diffuse ? Exemple ?",
-       "r": "Le lecteur devine sans être informé : dans Quentin Durward, le vieux marchand est en réalité Louis XI."
+       "r": "Le lecteur devine sans être informé : dans Quentin Durward, le vieux marchand est en réalité Louis XI.",
+       "explication": "« Diffuse » : on ne te dit pas clairement le secret, mais des indices te le font deviner. Tu soupçonnes que le vieux marchand est le roi, sans en être certain : le plaisir vient de cette intuition."
       }
      ],
      "quiz": [
@@ -837,17 +860,20 @@
       {
        "id": "card:nara:c5:001",
        "q": "Que faut-il éviter pour rester crédible ?",
-       "r": "Les grosses coïncidences, les deus ex machina, les intrigues mécaniques, les happy ends trop flagrants."
+       "r": "Les grosses coïncidences, les deus ex machina, les intrigues mécaniques, les happy ends trop flagrants.",
+       "explication": "« Deus ex machina » (latin : « dieu sorti de la machine ») = une solution qui tombe du ciel pour sauver le héros, sans avoir été préparée. Au théâtre antique, un dieu descendait sur scène grâce à une machine pour tout régler."
       },
       {
        "id": "card:nara:c5:002",
        "q": "La crédibilité est-elle une religion ?",
-       "r": "Non : un épisode invraisemblable passe s'il n'est pas ressenti comme tel et s'il est intéressant (l'avion dans La Mort aux trousses)."
+       "r": "Non : un épisode invraisemblable passe s'il n'est pas ressenti comme tel et s'il est intéressant (l'avion dans La Mort aux trousses).",
+       "explication": "Exemple : l'attaque d'un avion contre un seul homme dans un champ est peu probable, mais la scène est si prenante qu'on n'y pense pas. L'invraisemblable passe si le lecteur ne le remarque pas."
       },
       {
        "id": "card:nara:c5:003",
        "q": "Comment Defoe rend-il crédible l'abordage du navire dans Robinson Crusoé ?",
-       "r": "Le cordage est difficile à atteindre et Robinson ne le voit qu'au second tour : l'épisode paraît moins providentiel."
+       "r": "Le cordage est difficile à atteindre et Robinson ne le voit qu'au second tour : l'épisode paraît moins providentiel.",
+       "explication": "Si tout était trop facile (un cordage pile devant Robinson), on sentirait la main de l'auteur. En ajoutant une difficulté (il le rate au premier tour), l'événement paraît plus naturel, comme dans la vraie vie."
       },
       {
        "id": "card:nara:c5:004",
@@ -857,12 +883,14 @@
       {
        "id": "card:nara:c5:005",
        "q": "Que montre l'anecdote de l'ami mort « au pied du lit » ?",
-       "r": "Un détail singulier et surprenant rend une histoire plus plausible : crédibilité et originalité sont liées."
+       "r": "Un détail singulier et surprenant rend une histoire plus plausible : crédibilité et originalité sont liées.",
+       "explication": "Un détail inattendu fait « vrai » parce qu'on ne l'aurait pas inventé. Exemple : dans une anecdote, un détail précis et un peu étrange convainc plus qu'un récit lisse et prévisible."
       },
       {
        "id": "card:nara:c5:006",
        "q": "Qu'est-ce que le procédé des fausses limites du narrateur ?",
-       "r": "Le narrateur avoue ne pas tout savoir (Marlow dans Lord Jim, « Ce point n'a pas été éclairci » chez Hugo), ce qui renforce la confiance du lecteur."
+       "r": "Le narrateur avoue ne pas tout savoir (Marlow dans Lord Jim, « Ce point n'a pas été éclairci » chez Hugo), ce qui renforce la confiance du lecteur.",
+       "explication": "Si le narrateur dit « je ne sais pas tout » ou « ce point reste mystérieux », on lui fait plus confiance, comme à un témoin honnête qui avoue les limites de ce qu'il a vu."
       },
       {
        "id": "card:nara:c5:007",
@@ -877,12 +905,14 @@
       {
        "id": "card:nara:c5:009",
        "q": "Qu'est-ce que la préparation ?",
-       "r": "Placer en amont un élément qui rendra logique, vraisemblable ou prévisible un événement ultérieur."
+       "r": "Placer en amont un élément qui rendra logique, vraisemblable ou prévisible un événement ultérieur.",
+       "explication": "C'est le principe du fusil de Tchekhov : si un objet important servira plus tard, montre-le avant. Exemple : on montre que le héros sait nager au début, pour que son sauvetage final soit crédible."
       },
       {
        "id": "card:nara:c5:010",
        "q": "Quelle préparation rend crédible l'oubli de l'agenda dans Working Girl ?",
-       "r": "Tess avait déjà oublié son agenda à la teinturerie dans une scène précédente."
+       "r": "Tess avait déjà oublié son agenda à la teinturerie dans une scène précédente.",
+       "explication": "Grâce à la scène de la teinturerie, quand Tess oublie à nouveau son agenda, on ne crie pas à la facilité : on sait déjà qu'elle est étourdie. La préparation rend logique ce qui pourrait paraître arrangé."
       },
       {
        "id": "card:nara:c5:011",
@@ -892,7 +922,8 @@
       {
        "id": "card:nara:c5:012",
        "q": "Qu'est-ce qu'une explication a posteriori ? Exemple ?",
-       "r": "Une information donnée après coup qui rend un fait crédible : dans Good Doctor, Carly a une petite sœur autiste."
+       "r": "Une information donnée après coup qui rend un fait crédible : dans Good Doctor, Carly a une petite sœur autiste.",
+       "explication": "La préparation vient avant l'événement ; l'explication a posteriori vient après. Exemple : on comprend après coup pourquoi Carly est si patiente avec le héros autiste : elle a une petite sœur autiste."
       }
      ],
      "quiz": [
@@ -991,12 +1022,14 @@
       {
        "id": "card:nara:c6:002",
        "q": "Pourquoi la scène de l'annonce du décès dans Il faut sauver le soldat Ryan est-elle originale ?",
-       "r": "La mère est vue de dos, sans parole ni gros plan : l'épure est plus puissante qu'un champ-contrechamp avec dialogue."
+       "r": "La mère est vue de dos, sans parole ni gros plan : l'épure est plus puissante qu'un champ-contrechamp avec dialogue.",
+       "explication": "Montrer moins peut toucher plus. Sans paroles ni gros plan, le spectateur imagine lui-même la douleur de la mère, et ça le frappe plus qu'une scène de pleurs classique."
       },
       {
        "id": "card:nara:c6:003",
        "q": "Comment Dumas met-il en scène la récompense de d'Artagnan par la reine ?",
-       "r": "Dans l'obscurité, seule une main passe à travers la tapisserie et lui laisse une bague : priver le lecteur d'images attise son imagination."
+       "r": "Dans l'obscurité, seule une main passe à travers la tapisserie et lui laisse une bague : priver le lecteur d'images attise son imagination.",
+       "explication": "Même principe que pour Ryan : priver le lecteur d'images le pousse à imaginer. Une simple main qui passe à travers une tapisserie dans le noir crée du mystère et de l'émotion."
       },
       {
        "id": "card:nara:c6:004",
@@ -1016,12 +1049,14 @@
       {
        "id": "card:nara:c6:007",
        "q": "Pourquoi chercher l'originalité ?",
-       "r": "Pas pour se démarquer gratuitement (maniérisme), mais parce qu'originalité et crédibilité sont liées."
+       "r": "Pas pour se démarquer gratuitement (maniérisme), mais parce qu'originalité et crédibilité sont liées.",
+       "explication": "« Maniérisme » = vouloir être original juste pour se faire remarquer. Le cours dit : on cherche l'originalité parce qu'un détail neuf rend une scène plus vraie, pas pour faire le malin."
       },
       {
        "id": "card:nara:c6:008",
        "q": "Donne un exemple de scène bateau.",
-       "r": "Le héros poursuivi qui saute dans une rivière et est emporté par des rapides providentiels (1917, The Revenant)."
+       "r": "Le héros poursuivi qui saute dans une rivière et est emporté par des rapides providentiels (1917, The Revenant).",
+       "explication": "« Scène bateau » = une scène vue mille fois, un cliché (le héros qui saute dans une rivière juste au bon moment). Le lecteur la reconnaît, et ne croit plus à l'histoire."
       },
       {
        "id": "card:nara:c6:009",
@@ -1152,7 +1187,8 @@
       {
        "id": "card:nara:c7:005",
        "q": "Quelles sont les trois fonctions des fiches de personnages ?",
-       "r": "Fixer l'essentiel et éviter les incohérences ; faciliter les vérifications sans casser l'élan ; noter les détails inventés pour les rappeler."
+       "r": "Fixer l'essentiel et éviter les incohérences ; faciliter les vérifications sans casser l'élan ; noter les détails inventés pour les rappeler.",
+       "explication": "Une fiche par personnage : âge, aspect, tics, passé, relations. Elle sert à ne pas se contredire (des yeux bleus au chapitre 2, verts au chapitre 10) et à retrouver vite un détail sans casser son élan."
       },
       {
        "id": "card:nara:c7:006",
@@ -1162,7 +1198,8 @@
       {
        "id": "card:nara:c7:007",
        "q": "Pourquoi d'Artagnan, Nemo et Athos sont-ils de grands personnages ?",
-       "r": "Ils sont contrastés, avec des défauts (arrivisme, remords, alcoolisme) qui les rendent humains et crédibles."
+       "r": "Ils sont contrastés, avec des défauts (arrivisme, remords, alcoolisme) qui les rendent humains et crédibles.",
+       "explication": "Un personnage parfait n'est pas crédible et on s'y attache peu. Ce sont les défauts (l'ambition, la culpabilité, l'alcool) qui le rendent humain, donc attachant."
       },
       {
        "id": "card:nara:c7:008",
@@ -1172,7 +1209,8 @@
       {
        "id": "card:nara:c7:009",
        "q": "Pourquoi un protagoniste passif pose-t-il problème ?",
-       "r": "Les personnages qui subissent l'action sont rarement attrayants ; il faut un héros moteur aux objectifs clairs (sauf si la passivité est le sujet, comme Oblomov)."
+       "r": "Les personnages qui subissent l'action sont rarement attrayants ; il faut un héros moteur aux objectifs clairs (sauf si la passivité est le sujet, comme Oblomov).",
+       "explication": "« Moteur » = le personnage qui agit et fait avancer l'histoire par ses choix. Un héros qui ne fait que subir ce qui lui arrive ne donne pas envie de le suivre."
       },
       {
        "id": "card:nara:c7:010",
@@ -1187,7 +1225,8 @@
       {
        "id": "card:nara:c7:012",
        "q": "Différence entre méchant absolu et méchant à facettes ?",
-       "r": "L'absolu (Voldemort, Milady) crée du conflit mais manque de profondeur ; celui à facettes (Richelieu, Lecter, Long John Silver) a des qualités et fascine."
+       "r": "L'absolu (Voldemort, Milady) crée du conflit mais manque de profondeur ; celui à facettes (Richelieu, Lecter, Long John Silver) a des qualités et fascine.",
+       "explication": "Méchant absolu : il est méchant, point (Voldemort). Méchant à facettes : il a aussi des qualités, des raisons, du charme (Hannibal Lecter, intelligent et cultivé). Le second est plus inquiétant parce qu'il ressemble davantage à un vrai être humain."
       }
      ],
      "quiz": [
@@ -1313,12 +1352,14 @@
       {
        "id": "card:nara:c8:003",
        "q": "Pourquoi décrire le héros tôt dans le récit ?",
-       "r": "Trop tard, la description risque de contredire l'image que le lecteur s'est déjà forgée."
+       "r": "Trop tard, la description risque de contredire l'image que le lecteur s'est déjà forgée.",
+       "explication": "Si tu attends le chapitre 10 pour dire que le héros est roux et très grand, le lecteur l'imaginait déjà autrement depuis le début : la description le dérange au lieu de l'aider."
       },
       {
        "id": "card:nara:c8:004",
        "q": "Qu'est-ce que le « regard prédateur » ?",
-       "r": "Lire en cherchant les secrets de fabrication : la lecture est la première école d'écriture."
+       "r": "Lire en cherchant les secrets de fabrication : la lecture est la première école d'écriture.",
+       "explication": "« Prédateur » comme un chasseur qui observe : quand tu lis, demande-toi **comment** l'auteur a fait (comment il crée le suspense, décrit un lieu). Lire en écrivain, c'est démonter le mécanisme."
       },
       {
        "id": "card:nara:c8:005",
@@ -1343,7 +1384,8 @@
       {
        "id": "card:nara:c8:009",
        "q": "Qu'est-ce qu'un décor suggestif ? Exemple ?",
-       "r": "Un décor décrit pour créer une impression : chez Chandler, le blanc et l'ivoire de la maison Sternwood inspirent un malaise."
+       "r": "Un décor décrit pour créer une impression : chez Chandler, le blanc et l'ivoire de la maison Sternwood inspirent un malaise.",
+       "explication": "Le décor ne sert pas seulement à situer, il donne une émotion. Exemple : une maison toute blanche et froide crée un malaise, avant même qu'il se passe quelque chose."
       },
       {
        "id": "card:nara:c8:010",
@@ -1363,7 +1405,8 @@
       {
        "id": "card:nara:c8:013",
        "q": "Quelle est la leçon de Stevenson sur la description ?",
-       "r": "« Il n'y a qu'un seul art : l'art d'omettre ! », contre la profusion de Balzac."
+       "r": "« Il n'y a qu'un seul art : l'art d'omettre ! », contre la profusion de Balzac.",
+       "explication": "« Omettre » = laisser de côté. Le bon écrivain choisit quelques détails forts au lieu de tout décrire : le lecteur complète lui-même. Balzac, au contraire, décrit longuement."
       }
      ],
      "quiz": [
@@ -1496,7 +1539,8 @@
       {
        "id": "card:nara:c9:003",
        "q": "Pourquoi dit-on que le dialogue est du temps réel ?",
-       "r": "Le temps de lecture est presque égal au temps de l'histoire, contrairement à la narration qui résume."
+       "r": "Le temps de lecture est presque égal au temps de l'histoire, contrairement à la narration qui résume.",
+       "explication": "Lire un dialogue de 10 répliques prend à peu près le temps de la conversation réelle. Une phrase de narration, elle, peut résumer une année (« Il passa l'hiver à attendre »). Le dialogue ralentit donc le rythme."
       },
       {
        "id": "card:nara:c9:004",
@@ -1511,7 +1555,8 @@
       {
        "id": "card:nara:c9:006",
        "q": "Que veut dire Céline avec l'image des colonnes grecques ?",
-       "r": "Le langage parlé en littérature doit être retravaillé pour paraître naturel : copier la réalité mot pour mot ne marche pas."
+       "r": "Le langage parlé en littérature doit être retravaillé pour paraître naturel : copier la réalité mot pour mot ne marche pas.",
+       "explication": "Une colonne grecque paraît droite à l'œil, mais les architectes la courbaient légèrement pour qu'elle **ait l'air** droite. Le dialogue de roman, c'est pareil : il faut le retravailler pour qu'il **paraisse** naturel."
       },
       {
        "id": "card:nara:c9:007",
@@ -1526,7 +1571,8 @@
       {
        "id": "card:nara:c9:009",
        "q": "Qu'est-ce qu'un faux dialogue ?",
-       "r": "Une réplique qui sert à informer le lecteur alors que l'interlocuteur sait déjà la chose (les soldats de Monte-Cristo)."
+       "r": "Une réplique qui sert à informer le lecteur alors que l'interlocuteur sait déjà la chose (les soldats de Monte-Cristo).",
+       "explication": "Exemple : « Comme tu le sais, nous sommes frères et notre père est mort il y a dix ans. » Les deux personnages le savent déjà : la réplique ne sert qu'à informer le lecteur, et ça sonne faux."
       },
       {
        "id": "card:nara:c9:010",
@@ -1692,7 +1738,8 @@
       {
        "id": "card:nara:c10:007",
        "q": "Pourquoi une tension constante est-elle contre-productive ?",
-       "r": "« L'horreur continue devient indifférente ; l'angoisse se nourrit d'intervalles sereins » (Tadié)."
+       "r": "« L'horreur continue devient indifférente ; l'angoisse se nourrit d'intervalles sereins » (Tadié).",
+       "explication": "Une histoire qui reste tout le temps à fond fatigue le lecteur, qui s'y habitue. Les moments calmes entre les scènes fortes font monter l'angoisse, comme le silence avant un orage."
       },
       {
        "id": "card:nara:c10:008",
@@ -1702,7 +1749,8 @@
       {
        "id": "card:nara:c10:009",
        "q": "Qu'est-ce que l'art du survol ? Exemple ?",
-       "r": "Raconter une longue période en peu de paragraphes : la fin galopante de La Chartreuse de Parme."
+       "r": "Raconter une longue période en peu de paragraphes : la fin galopante de La Chartreuse de Parme.",
+       "explication": "Exemple : « Les trois années suivantes passèrent sans nouvelles. » En une phrase, on avance très vite dans le temps, pour garder l'élan du récit."
       }
      ],
      "quiz": [
@@ -1842,7 +1890,8 @@
       {
        "id": "card:nara:c11:008",
        "q": "Qu'est-ce qu'un anachronisme d'esprit et pourquoi est-il grave ?",
-       "r": "Des personnages qui pensent comme aujourd'hui ; Mme de Staël le jugeait plus grave qu'une erreur de date."
+       "r": "Des personnages qui pensent comme aujourd'hui ; Mme de Staël le jugeait plus grave qu'une erreur de date.",
+       "explication": "Exemple : une héroïne du Moyen Âge qui raisonne comme une militante de 2026 sonne faux. L'erreur de date se remarque peu ; une mentalité anachronique trahit toute l'époque."
       },
       {
        "id": "card:nara:c11:009",
@@ -1862,7 +1911,8 @@
       {
        "id": "card:nara:c11:012",
        "q": "Qu'est-ce que le procédé du personnage ignorant ? Exemples ?",
-       "r": "Un néophyte à qui l'on explique les choses : Tintin et Haddock dans Objectif Lune, Stephen Maturin et la navigation."
+       "r": "Un néophyte à qui l'on explique les choses : Tintin et Haddock dans Objectif Lune, Stephen Maturin et la navigation.",
+       "explication": "Le personnage qui ne sait rien permet d'expliquer les choses naturellement : en répondant à ses questions, on informe aussi le lecteur, sans faire de « faux dialogue »."
       }
      ],
      "quiz": [
@@ -1983,12 +2033,14 @@
       {
        "id": "card:nara:c12:003",
        "q": "Qu'est-ce que le maniérisme ?",
-       "r": "Vouloir se faire remarquer par des mots rares et des tournures recherchées : le style fait écran à l'histoire."
+       "r": "Vouloir se faire remarquer par des mots rares et des tournures recherchées : le style fait écran à l'histoire.",
+       "explication": "Exemple : écrire « l'astre diurne dardait ses rayons ignés » au lieu de « le soleil brûlait ». Les mots rares attirent l'attention sur l'auteur au lieu de laisser voir l'histoire."
       },
       {
        "id": "card:nara:c12:004",
        "q": "Quelle image Orwell donne-t-il de la bonne prose ?",
-       "r": "Une vitre transparente."
+       "r": "Une vitre transparente.",
+       "explication": "Une vitre transparente : on voit le paysage (l'histoire), on ne remarque même pas la vitre (les mots). Le bon style se fait oublier."
       },
       {
        "id": "card:nara:c12:005",
@@ -2013,7 +2065,8 @@
       {
        "id": "card:nara:c12:009",
        "q": "Pourquoi éviter la voix passive selon Stephen King ?",
-       "r": "Elle produit des textes faiblards, tortueux, alambiqués ; la voix active est plus directe."
+       "r": "Elle produit des textes faiblards, tortueux, alambiqués ; la voix active est plus directe.",
+       "explication": "Voix passive : « La lettre fut écrite par Marie. » Voix active : « Marie écrivit la lettre. » L'active est plus courte et plus vivante : on voit qui agit."
       },
       {
        "id": "card:nara:c12:010",
@@ -2165,12 +2218,14 @@
       {
        "id": "card:nara:c13:004",
        "q": "Quelle convention simple pour dialogues et pensées ?",
-       "r": "Tiret cadratin pour les dialogues, guillemets pour les pensées (méthode de Simenon)."
+       "r": "Tiret cadratin pour les dialogues, guillemets pour les pensées (méthode de Simenon).",
+       "explication": "Le tiret cadratin (—) est le tiret long utilisé pour introduire chaque réplique. Le tiret court (-) sert aux mots composés. Les guillemets « » servent ici pour les pensées des personnages."
       },
       {
        "id": "card:nara:c13:005",
        "q": "Où placer l'incise et quelle ponctuation ?",
-       "r": "Tôt, après une virgule ou directement après « ! » ou « ? », sans virgule après ces signes."
+       "r": "Tôt, après une virgule ou directement après « ! » ou « ? », sans virgule après ces signes.",
+       "explication": "L'incise, c'est le petit « dit-il » dans une réplique. Exemple correct : « Viens ! cria-t-il. » (pas de virgule après le !) ou « Je viens, dit-elle, attends-moi. » On la place tôt pour savoir vite qui parle."
       },
       {
        "id": "card:nara:c13:006",
@@ -2359,7 +2414,8 @@
       {
        "id": "card:nara:c14:005",
        "q": "Différence entre thèmes, catégories et genres ?",
-       "r": "Thèmes : amour, mort… ; catégories : western, épouvante, SF… ; genres : poésie, roman, cinéma, théâtre."
+       "r": "Thèmes : amour, mort… ; catégories : western, épouvante, SF… ; genres : poésie, roman, cinéma, théâtre.",
+       "explication": "Retiens du plus petit au plus grand : le **thème** (de quoi ça parle : l'amour), la **catégorie** (quel type d'histoire : un western, de la SF), le **genre** (quelle forme : roman, théâtre, cinéma)."
       },
       {
        "id": "card:nara:c14:006",
@@ -2369,7 +2425,8 @@
       {
        "id": "card:nara:c14:007",
        "q": "Quelles sont les caractéristiques de l'apologue ?",
-       "r": "Un récit bref, symbolique, contenant un enseignement moral, avec une double lecture (divertir et instruire)."
+       "r": "Un récit bref, symbolique, contenant un enseignement moral, avec une double lecture (divertir et instruire).",
+       "explication": "Exemple : les fables de La Fontaine. On s'amuse de l'histoire du corbeau et du renard (1re lecture), et on en tire une leçon (2e lecture : méfie-toi des flatteurs)."
       },
       {
        "id": "card:nara:c14:008",
@@ -2379,7 +2436,8 @@
       {
        "id": "card:nara:c14:009",
        "q": "Quels sont les trois types de biographie ?",
-       "r": "Savante (faits rigoureux), romancée (enjolivée), hagiographie (vies de saints puis biographies de commande)."
+       "r": "Savante (faits rigoureux), romancée (enjolivée), hagiographie (vies de saints puis biographies de commande).",
+       "explication": "« Hagiographie » vient du grec « hagios » (saint) : à l'origine la vie des saints, puis toute biographie trop élogieuse, qui ne montre que les qualités."
       },
       {
        "id": "card:nara:c14:010",
@@ -2389,7 +2447,8 @@
       {
        "id": "card:nara:c14:011",
        "q": "Différence entre conte et légende ?",
-       "r": "Le conte se déroule dans l'imaginaire ; la légende est vraisemblable et mêle le vrai au faux."
+       "r": "Le conte se déroule dans l'imaginaire ; la légende est vraisemblable et mêle le vrai au faux.",
+       "explication": "Le conte se passe dans un monde imaginaire (« il était une fois », fées, ogres). La légende part d'un fond réel (un lieu, un personnage) et l'embellit : on ne sait plus ce qui est vrai."
       },
       {
        "id": "card:nara:c14:012",
@@ -2414,7 +2473,8 @@
       {
        "id": "card:nara:c14:016",
        "q": "Quelles sont les deux constantes d'une bonne histoire ?",
-       "r": "L'enjeu (sans enjeu, pas d'histoire) et l'identification (sans identification, pas d'intérêt)."
+       "r": "L'enjeu (sans enjeu, pas d'histoire) et l'identification (sans identification, pas d'intérêt).",
+       "explication": "Teste n'importe quelle histoire avec deux questions : « qu'est-ce qui est en jeu ? » (que risque le héros ?) et « est-ce que je me mets à sa place ? ». Si une réponse manque, l'histoire ne prend pas."
       },
       {
        "id": "card:nara:c14:017",

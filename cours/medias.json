@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "MEDI1113 — Introduction aux médias numériques et sociologie des médias",
- "createdAt": "2026-12-24T13:24:54.000Z",
+ "createdAt": "2026-12-24T15:06:33.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir des cours IAMN (Bonvoisin, Orban) et du syllabus de sociologie des médias (Raskin) 2026-2027 déposés dans le dossier Drive IHECS STUDY OS."
@@ -187,12 +187,14 @@
       {
        "id": "card:medi:c1:002",
        "q": "Quelle différence entre numérique et analogique ?",
-       "r": "Le numérique encode la donnée en chiffres (puis la décode) ; l'analogique la reproduit par équivalence physique (mercure du thermomètre, onde de la voix)."
+       "r": "Le numérique encode la donnée en chiffres (puis la décode) ; l'analogique la reproduit par équivalence physique (mercure du thermomètre, onde de la voix).",
+       "explication": "Exemple : un vinyle est analogique (le sillon a la même forme que l'onde du son) ; un MP3 est numérique (le son est transformé en une suite de 0 et de 1, puis reconverti en son à l'écoute)."
       },
       {
        "id": "card:medi:c1:003",
        "q": "Quelle différence entre bit et octet ?",
-       "r": "Le bit (0/1) est l'unité de base, utilisée pour les débits (kbps, mbps) ; l'octet = 8 bits, unité de taille (ko, Mo). 1 mbps n'est donc pas 1 Mo par seconde."
+       "r": "Le bit (0/1) est l'unité de base, utilisée pour les débits (kbps, mbps) ; l'octet = 8 bits, unité de taille (ko, Mo). 1 mbps n'est donc pas 1 Mo par seconde.",
+       "explication": "Le calcul à connaître : 1 octet = 8 bits, donc pour passer de bits à octets on divise par 8. Une connexion de 100 Mbps (mégabits par seconde) télécharge au mieux 100 ÷ 8 = 12,5 Mo (mégaoctets) par seconde. Petit « b » = bit, grand « B » / « o » = octet."
       },
       {
        "id": "card:medi:c1:004",
@@ -207,22 +209,26 @@
       {
        "id": "card:medi:c1:006",
        "q": "Décrivez la chaîne qui relie un ordinateur à un serveur.",
-       "r": "Ordinateur ↔ modem ↔ routeurs ↔ fournisseur d'accès (ISP) ↔ routeurs ↔ serveurs ; via câbles, fibre, satellites, ondes."
+       "r": "Ordinateur ↔ modem ↔ routeurs ↔ fournisseur d'accès (ISP) ↔ routeurs ↔ serveurs ; via câbles, fibre, satellites, ondes.",
+       "explication": "Image : ton ordinateur poste une lettre. Le modem est la boîte aux lettres, les routeurs sont les centres de tri qui choisissent la route, le fournisseur d'accès (Proximus, Telenet…) est la poste, et le serveur est le destinataire. Tout passe par de vrais câbles et antennes."
       },
       {
        "id": "card:medi:c1:007",
        "q": "Que fait le protocole TCP ?",
-       "r": "Il ajoute le port du programme (IP + port = socket), découpe les données en paquets numérotés (souvent ≤ 1500 octets) et supervise leur bonne réception."
+       "r": "Il ajoute le port du programme (IP + port = socket), découpe les données en paquets numérotés (souvent ≤ 1500 octets) et supervise leur bonne réception.",
+       "explication": "IP = l'adresse de la maison (la machine) ; port = le numéro de l'appartement (le programme : navigateur, mail…). TCP découpe un fichier en petits paquets numérotés, comme les pages d'un livre envoyées une à une, et vérifie que toutes sont arrivées pour les remettre dans l'ordre."
       },
       {
        "id": "card:medi:c1:008",
        "q": "Pourquoi est-on passé de l'IPv4 à l'IPv6 ?",
-       "r": "Les plus de 4 milliards d'adresses IPv4 ont été épuisées par la croissance des machines connectées ; l'IPv6 offre des millions de milliards d'adresses."
+       "r": "Les plus de 4 milliards d'adresses IPv4 ont été épuisées par la croissance des machines connectées ; l'IPv6 offre des millions de milliards d'adresses.",
+       "explication": "Une adresse IPv4 s'écrit avec 4 nombres (ex. 192.168.1.1), ce qui donne un peu plus de 4 milliards d'adresses possibles. Avec les smartphones, les objets connectés… il n'y en avait plus assez. IPv6 a des adresses bien plus longues, donc un nombre gigantesque de possibilités."
       },
       {
        "id": "card:medi:c1:009",
        "q": "Quelle différence entre Internet et le Web ?",
-       "r": "Internet est la technologie de réseau qui connecte les machines ; le Web est un système hypertexte de pages reliées (URL + http + html) qui fonctionne grâce à Internet."
+       "r": "Internet est la technologie de réseau qui connecte les machines ; le Web est un système hypertexte de pages reliées (URL + http + html) qui fonctionne grâce à Internet.",
+       "explication": "Image : Internet = les routes ; le Web = un des services qui roulent dessus (les sites et les liens). Les mails, les jeux en ligne ou WhatsApp utilisent aussi Internet sans être « le Web »."
       },
       {
        "id": "card:medi:c1:010",
@@ -232,12 +238,14 @@
       {
        "id": "card:medi:c1:011",
        "q": "Comment fonctionne la gestion des noms de domaine ?",
-       "r": "L'ICANN gère les TLD et délègue à des registries (État pour .be, Verisign pour .com), qui peuvent accréditer des registrars. ICANN → Registry → Registrar."
+       "r": "L'ICANN gère les TLD et délègue à des registries (État pour .be, Verisign pour .com), qui peuvent accréditer des registrars. ICANN → Registry → Registrar.",
+       "explication": "TLD = « top-level domain », la fin de l'adresse (.be, .com). L'ICANN gère la liste ; une « registry » gère chaque extension (Verisign pour .com) ; un « registrar » est le magasin où tu achètes ton nom de domaine (OVH, GoDaddy…)."
       },
       {
        "id": "card:medi:c1:012",
        "q": "Qu'est-ce que la neutralité du Net et qu'est-ce qui la menace ?",
-       "r": "Aucun paquet n'est discriminé. Menaces : filtrage par les autorités et priorité payante pour des industriels (Netflix). Garantie en Europe depuis 2015."
+       "r": "Aucun paquet n'est discriminé. Menaces : filtrage par les autorités et priorité payante pour des industriels (Netflix). Garantie en Europe depuis 2015.",
+       "explication": "Exemple : sans neutralité, ton fournisseur pourrait ralentir YouTube et accélérer sa propre plateforme vidéo, ou faire payer Netflix pour passer plus vite. Avec la neutralité, tous les paquets de données sont traités de la même façon."
       },
       {
        "id": "card:medi:c1:013",
@@ -247,22 +255,26 @@
       {
        "id": "card:medi:c1:014",
        "q": "Que révèle l'adresse IP d'un internaute ?",
-       "r": "Son fournisseur d'accès et sa ville ; le fournisseur sait qui se connecte. Journaux conservés 6 mois à 2 ans ; sur mandat d'un juge, on peut identifier les visiteurs d'un site."
+       "r": "Son fournisseur d'accès et sa ville ; le fournisseur sait qui se connecte. Journaux conservés 6 mois à 2 ans ; sur mandat d'un juge, on peut identifier les visiteurs d'un site.",
+       "explication": "Ton adresse IP est comme le numéro de ton compteur : le site voit seulement le fournisseur et la région, mais ton fournisseur, lui, sait à quel abonné elle correspond, et peut le dire à un juge."
       },
       {
        "id": "card:medi:c1:015",
        "q": "Comment fonctionnent les cookies et les cookies tiers ?",
-       "r": "Le site dépose un fichier texte qui le fait nous reconnaître (le post-it sur la veste). Les cookies tiers d'un service intégré à plusieurs sites suivent notre parcours, surtout pour le ciblage publicitaire."
+       "r": "Le site dépose un fichier texte qui le fait nous reconnaître (le post-it sur la veste). Les cookies tiers d'un service intégré à plusieurs sites suivent notre parcours, surtout pour le ciblage publicitaire.",
+       "explication": "Exemple : tu regardes des chaussures sur un site, puis tu les revois en pub sur un autre site. C'est un cookie tiers : la régie publicitaire est présente sur les deux sites et te reconnaît d'un site à l'autre."
       },
       {
        "id": "card:medi:c1:016",
        "q": "Que sont les métadonnées ?",
-       "r": "Des données sur les données (heure d'envoi, format, logiciel) ; anodines seules, elles révèlent par recoupement les comportements."
+       "r": "Des données sur les données (heure d'envoi, format, logiciel) ; anodines seules, elles révèlent par recoupement les comportements.",
+       "explication": "Exemple : on ne lit pas tes messages, mais on sait que tu appelles le même numéro tous les soirs à 23 h, depuis tel endroit. Recoupées, ces « données sur les données » en disent beaucoup sur ta vie."
       },
       {
        "id": "card:medi:c1:017",
        "q": "Quelles sont les quatre catégories de traces ?",
-       "r": "Les traces passives de la navigation, les traces actives que l'on publie, les traces passives collectées sur nous par d'autres, et les traces au statut flou (synchronisation, cloud)."
+       "r": "Les traces passives de la navigation, les traces actives que l'on publie, les traces passives collectées sur nous par d'autres, et les traces au statut flou (synchronisation, cloud).",
+       "explication": "Pour retenir : 1) ce que tu laisses sans le vouloir en naviguant ; 2) ce que tu publies toi-même ; 3) ce que d'autres publient ou collectent sur toi (une photo où on t'identifie) ; 4) ce qui part dans le cloud sans que tu saches bien où."
       },
       {
        "id": "card:medi:c1:018",
@@ -277,22 +289,26 @@
       {
        "id": "card:medi:c1:020",
        "q": "Qu'est-ce que le Big Data et à quoi sert-il ?",
-       "r": "Un volume de données exploitable seulement par des algorithmes ; il sert au profilage marketing et désormais à l'entraînement des IA."
+       "r": "Un volume de données exploitable seulement par des algorithmes ; il sert au profilage marketing et désormais à l'entraînement des IA.",
+       "explication": "« Big Data » = tellement de données qu'aucun humain ne peut les lire : il faut des algorithmes. Exemple : des millions de paniers d'achat analysés pour deviner ce que tu vas acheter ensuite."
       },
       {
        "id": "card:medi:c1:021",
        "q": "Que garantissent le RGPD et l'arrêt Schrems ?",
-       "r": "Schrems (2015) : interdiction des transferts vers les serveurs américains (fin du Safe Harbor, puis Privacy Shield en 2016). RGPD (en vigueur en mai 2018) : droit de voir et de faire supprimer ses données ; délégué à la protection des données."
+       "r": "Schrems (2015) : interdiction des transferts vers les serveurs américains (fin du Safe Harbor, puis Privacy Shield en 2016). RGPD (en vigueur en mai 2018) : droit de voir et de faire supprimer ses données ; délégué à la protection des données.",
+       "explication": "RGPD = Règlement général sur la protection des données (UE). Concrètement, tu peux demander à une entreprise quelles données elle a sur toi et lui demander de les effacer. L'arrêt Schrems vient d'un étudiant autrichien, Max Schrems, qui a attaqué Facebook en justice."
       },
       {
        "id": "card:medi:c1:022",
        "q": "Comment les algorithmes reproduisent-ils les inégalités ? (exemple)",
-       "r": "Pokémon Go reprend les lieux choisis par les joueurs d'Ingress (classes moyennes, étudiants) : les quartiers populaires et ruraux ont moins de ressources. Aussi : biais des générateurs d'images (personnes blanches, couples hétérosexuels)."
+       "r": "Pokémon Go reprend les lieux choisis par les joueurs d'Ingress (classes moyennes, étudiants) : les quartiers populaires et ruraux ont moins de ressources. Aussi : biais des générateurs d'images (personnes blanches, couples hétérosexuels).",
+       "explication": "Un algorithme apprend à partir de données ; si les données sont déséquilibrées, il reproduit le déséquilibre. Pokémon Go reprend les lieux choisis par les joueurs d'un jeu précédent, qui vivaient surtout dans certains quartiers : les autres quartiers ont moins de Pokéstops."
       },
       {
        "id": "card:medi:c1:023",
        "q": "Qu'est-ce que la traçabilité numérique ? Exemples.",
-       "r": "La possibilité d'être suivi grâce à nos empreintes numériques : on googlise les gens (enquête du Tigre, recruteurs, banques), cyber-enquêtes, doxxing. D'où l'e-réputation à maîtriser."
+       "r": "La possibilité d'être suivi grâce à nos empreintes numériques : on googlise les gens (enquête du Tigre, recruteurs, banques), cyber-enquêtes, doxxing. D'où l'e-réputation à maîtriser.",
+       "explication": "« Googliser » quelqu'un = taper son nom dans Google. « Doxxing » = publier les infos personnelles de quelqu'un (adresse, téléphone) pour lui nuire. « E-réputation » = l'image de toi que donnent ces traces."
       },
       {
        "id": "card:medi:c1:024",
@@ -559,12 +575,14 @@
       {
        "id": "card:medi:c2:004",
        "q": "Comment fonctionne un moteur de recherche ?",
-       "r": "Un crawler parcourt les liens et copie les pages (cache) ; ces copies sont analysées pour former un index ; la requête sort de l'index les pages contenant le mot-clé, classées par le ranking."
+       "r": "Un crawler parcourt les liens et copie les pages (cache) ; ces copies sont analysées pour former un index ; la requête sort de l'index les pages contenant le mot-clé, classées par le ranking.",
+       "explication": "Trois étapes, comme une bibliothèque : 1) un robot (crawler) visite les pages en suivant les liens et les copie ; 2) il fait un index (comme l'index à la fin d'un livre : tel mot → telles pages) ; 3) quand tu cherches, le moteur classe les pages trouvées (ranking)."
       },
       {
        "id": "card:medi:c2:005",
        "q": "Quels critères de ranking ont été utilisés et détournés ?",
-       "r": "Occurrences du mot-clé, metanames cachés, mots-clés des liens (Google Bombing), puis citations par d'autres sites et notoriété des sites citants, et clics."
+       "r": "Occurrences du mot-clé, metanames cachés, mots-clés des liens (Google Bombing), puis citations par d'autres sites et notoriété des sites citants, et clics.",
+       "explication": "Chaque règle de classement a été « trichée » : répéter un mot-clé, cacher des mots dans le code, faire beaucoup de liens avec le même texte (Google Bombing). C'est la lutte entre le moteur et ceux qui veulent apparaître en premier (le SEO)."
       },
       {
        "id": "card:medi:c2:006",
@@ -579,22 +597,26 @@
       {
        "id": "card:medi:c2:008",
        "q": "Expliquez la longue traîne et son lien avec les moteurs.",
-       "r": "Les nombreux contenus peu consultés contiennent plus d'information que les quelques sites dominants ; les moteurs l'explorent peu, ce qui favorise la concentration et la bestsellerisation de la culture."
+       "r": "Les nombreux contenus peu consultés contiennent plus d'information que les quelques sites dominants ; les moteurs l'explorent peu, ce qui favorise la concentration et la bestsellerisation de la culture.",
+       "explication": "Image : dans une librairie, quelques best-sellers vendent beaucoup, mais des milliers de livres peu connus, ensemble, représentent énormément. Les moteurs montrent surtout les premiers résultats, donc les mêmes gros sites, et la « traîne » reste peu visitée."
       },
       {
        "id": "card:medi:c2:009",
        "q": "Qu'est-ce que la sérendipité ?",
-       "r": "Trouver par hasard des choses intéressantes ; intégrée par Amazon ou Netflix via les recommandations."
+       "r": "Trouver par hasard des choses intéressantes ; intégrée par Amazon ou Netflix via les recommandations.",
+       "explication": "Exemple : tu cherches une recette et tu tombes sur un article passionnant sur l'histoire des épices. La sérendipité, c'est trouver ce qu'on ne cherchait pas."
       },
       {
        "id": "card:medi:c2:010",
        "q": "Qu'est-ce que la recherche sémantique et quel problème pose le Knowledge Graph ?",
-       "r": "Relier le sens et non les signes (Google depuis 2012). Google s'approprie des extraits de sites tiers : consultations « no click » (≈ 60 %), sites privés de visites et de revenus."
+       "r": "Relier le sens et non les signes (Google depuis 2012). Google s'approprie des extraits de sites tiers : consultations « no click » (≈ 60 %), sites privés de visites et de revenus.",
+       "explication": "« No click » : Google t'affiche directement la réponse (horaires, définition) en haut de la page. Tu ne cliques plus sur le site qui a produit l'info, donc ce site perd des visites et de la pub."
       },
       {
        "id": "card:medi:c2:011",
        "q": "Pourquoi le terme « intelligence artificielle » est-il impropre selon le cours ?",
-       "r": "C'est du marketing : les LLM ne réfléchissent pas, ils génèrent la réponse statistiquement la plus plausible sans pouvoir en évaluer la validité, comme des perroquets. Et leur apprentissage repose sur du travail humain invisibilisé."
+       "r": "C'est du marketing : les LLM ne réfléchissent pas, ils génèrent la réponse statistiquement la plus plausible sans pouvoir en évaluer la validité, comme des perroquets. Et leur apprentissage repose sur du travail humain invisibilisé.",
+       "explication": "LLM = « large language model », grand modèle de langage (comme ChatGPT). Il prédit le mot le plus probable après les précédents, d'après des milliards de textes. Il peut écrire une phrase très sûre d'elle et fausse, parce qu'il ne vérifie rien."
       },
       {
        "id": "card:medi:c2:012",
@@ -604,22 +626,26 @@
       {
        "id": "card:medi:c2:013",
        "q": "Quels sont les deux modèles de circulation de l'information ?",
-       "r": "L'internaute vers le contenu (hypertexte, moteurs) et le contenu vers l'internaute (Web 2.0, réseaux sociaux, de personne à personne : mails, RSS, fils d'actualité, buzz)."
+       "r": "L'internaute vers le contenu (hypertexte, moteurs) et le contenu vers l'internaute (Web 2.0, réseaux sociaux, de personne à personne : mails, RSS, fils d'actualité, buzz).",
+       "explication": "Deux sens de circulation : soit tu vas chercher l'info (tu tapes dans Google), soit l'info vient à toi (ton fil Instagram te la pousse, un ami te la partage). Le Web 2.0 a fait exploser le second."
       },
       {
        "id": "card:medi:c2:014",
        "q": "Qu'a montré Stanley Milgram et qu'en est-il sur Facebook ?",
-       "r": "Expérience du petit monde : 5 degrés de séparation entre deux Américains. Sur Facebook : 5,3 (2008), 4,7 (2011), 3,7 (2016)."
+       "r": "Expérience du petit monde : 5 degrés de séparation entre deux Américains. Sur Facebook : 5,3 (2008), 4,7 (2011), 3,7 (2016).",
+       "explication": "« Degrés de séparation » : le nombre d'intermédiaires pour relier deux inconnus (« l'ami d'un ami d'un ami »). Plus le chiffre baisse, plus le monde est « petit »."
       },
       {
        "id": "card:medi:c2:015",
        "q": "Qu'est-ce que l'homophilie et quel est son effet ?",
-       "r": "La tendance à se lier à ses semblables ; elle enferme dans des bulles de filtres, renforcées par les algorithmes (mais nous les créons aussi nous-mêmes)."
+       "r": "La tendance à se lier à ses semblables ; elle enferme dans des bulles de filtres, renforcées par les algorithmes (mais nous les créons aussi nous-mêmes).",
+       "explication": "« Qui se ressemble s'assemble. » Tes amis pensent souvent comme toi, et l'algorithme te montre ce qui te plaît. Résultat : une « bulle de filtres » où tu vois surtout des avis proches du tien."
       },
       {
        "id": "card:medi:c2:016",
        "q": "Expliquez la force des liens faibles (Granovetter).",
-       "r": "Les liens faibles (relations distantes) aident le plus à trouver un emploi et apportent des informations nouvelles ; plus nombreux, ils font circuler l'information plus largement que les liens forts."
+       "r": "Les liens faibles (relations distantes) aident le plus à trouver un emploi et apportent des informations nouvelles ; plus nombreux, ils font circuler l'information plus largement que les liens forts.",
+       "explication": "Liens forts = famille, meilleurs amis : ils savent souvent les mêmes choses que toi. Liens faibles = connaissances lointaines (un ancien camarade) : ils fréquentent d'autres milieux, donc t'apportent des infos nouvelles, comme une offre d'emploi."
       },
       {
        "id": "card:medi:c2:017",
@@ -629,7 +655,8 @@
       {
        "id": "card:medi:c2:018",
        "q": "Quels sont les critères de l'EdgeRank de Facebook ?",
-       "r": "L'affinité (lien avec l'auteur), le poids (vidéo > texte, commentaire > j'aime), la date. Facebook favorise ainsi les liens forts."
+       "r": "L'affinité (lien avec l'auteur), le poids (vidéo > texte, commentaire > j'aime), la date. Facebook favorise ainsi les liens forts.",
+       "explication": "Exemple : une vidéo de ta cousine, commentée par beaucoup, publiée il y a une heure, sera montrée avant le texte d'un vague contact posté hier. Affinité × poids × fraîcheur."
       },
       {
        "id": "card:medi:c2:019",
@@ -639,7 +666,8 @@
       {
        "id": "card:medi:c2:020",
        "q": "En quoi TikTok diffère-t-il de Facebook ?",
-       "r": "Il injecte presque aléatoirement des contenus nouveaux et valorise surtout le temps passé sur une vidéo : il fait explorer la longue traîne."
+       "r": "Il injecte presque aléatoirement des contenus nouveaux et valorise surtout le temps passé sur une vidéo : il fait explorer la longue traîne.",
+       "explication": "Facebook te montre surtout tes proches (ton réseau). TikTok te montre surtout ce qui te retient, même venant d'inconnus : c'est le temps de visionnage qui compte, pas qui tu connais."
       }
      ],
      "quiz": [
@@ -863,7 +891,8 @@
       {
        "id": "card:medi:c3:001",
        "q": "Pourquoi les médias traditionnels avaient-ils un monopole ?",
-       "r": "Produire et diffuser exigeait des techniques et des canaux onéreux (poste, librairie, ondes) ; une salle de rédaction contrôlait ce qui était publié. On parlait de quatrième pouvoir."
+       "r": "Produire et diffuser exigeait des techniques et des canaux onéreux (poste, librairie, ondes) ; une salle de rédaction contrôlait ce qui était publié. On parlait de quatrième pouvoir.",
+       "explication": "« Quatrième pouvoir » : après le législatif (faire les lois), l'exécutif (gouverner) et le judiciaire (juger), la presse surveille les trois. Avant Internet, il fallait une imprimerie ou une antenne pour publier : peu de gens pouvaient le faire."
       },
       {
        "id": "card:medi:c3:002",
@@ -873,7 +902,8 @@
       {
        "id": "card:medi:c3:003",
        "q": "Décrivez la typologie des usages éditoriaux d'Annabelle Klein.",
-       "r": "Deux axes : implication (je ↔ ça) et interactivité (à toi ↔ pour tous). Quatre zones : correspondance, interpellation, témoignage, information."
+       "r": "Deux axes : implication (je ↔ ça) et interactivité (à toi ↔ pour tous). Quatre zones : correspondance, interpellation, témoignage, information.",
+       "explication": "Deux questions pour classer un contenu : parle-t-on de soi (« je ») ou du monde (« ça ») ? s'adresse-t-on à quelqu'un en particulier (« à toi ») ou à tout le monde (« pour tous ») ? Ex. un mail à un ami = correspondance ; un article de presse = information."
       },
       {
        "id": "card:medi:c3:004",
@@ -883,7 +913,8 @@
       {
        "id": "card:medi:c3:005",
        "q": "Que montre l'affaire Amina Arraf (2011) ?",
-       "r": "La blogueuse syrienne Gay Girl in Damascus était un Américain de 40 ans : sans entité qui certifie, la fiabilité est faible ; mais la communauté démasque souvent ces faux."
+       "r": "La blogueuse syrienne Gay Girl in Damascus était un Américain de 40 ans : sans entité qui certifie, la fiabilité est faible ; mais la communauté démasque souvent ces faux.",
+       "explication": "Ce cas montre qu'en ligne, n'importe qui peut prétendre être n'importe qui. Sans un média qui vérifie l'identité de la source, la fiabilité baisse ; mais ici ce sont des internautes qui ont mené l'enquête et révélé la supercherie."
       },
       {
        "id": "card:medi:c3:006",
@@ -898,12 +929,14 @@
       {
        "id": "card:medi:c3:008",
        "q": "Quel rôle joue Twitter dans l'information ?",
-       "r": "Témoignage en direct par hashtags (Tahrir, live-tweet), plus rapide que les médias (Thalys 2015) : un rôle d'agence de presse ; aussi couverture alternative (Occupy Wall Street)."
+       "r": "Témoignage en direct par hashtags (Tahrir, live-tweet), plus rapide que les médias (Thalys 2015) : un rôle d'agence de presse ; aussi couverture alternative (Occupy Wall Street).",
+       "explication": "Exemple : quand un événement se produit, des témoins publient des photos et des messages avant même l'arrivée des journalistes. Twitter joue alors le rôle d'une agence de presse (qui fournit les premières infos), mais sans vérification."
       },
       {
        "id": "card:medi:c3:009",
        "q": "Quelles conclusions sur le pro-am ?",
-       "r": "Mirage de la publication, liberté d'expression élargie (pour le pire et le meilleur), professionnalisation difficile, succès dans la subjectivité critique (Nanarland, EnjoyPhoenix), question du statut des newsinfluenceurs."
+       "r": "Mirage de la publication, liberté d'expression élargie (pour le pire et le meilleur), professionnalisation difficile, succès dans la subjectivité critique (Nanarland, EnjoyPhoenix), question du statut des newsinfluenceurs.",
+       "explication": "« Pro-am » = professionnel-amateur : des amateurs qui produisent des contenus presque professionnels (youtubeurs, blogueurs). « Newsinfluenceur » = influenceur qui parle d'actualité sans être journaliste."
       },
       {
        "id": "card:medi:c3:010",
@@ -918,7 +951,8 @@
       {
        "id": "card:medi:c3:012",
        "q": "Quelles nouvelles formes d'enquête le numérique permet-il ?",
-       "r": "Le fact-checking, le data journalisme sur données libérées (Offshore Leaks, Pandora Papers, ICIJ) et l'OSINT (Ukraine 2022, Bellingcat)."
+       "r": "Le fact-checking, le data journalisme sur données libérées (Offshore Leaks, Pandora Papers, ICIJ) et l'OSINT (Ukraine 2022, Bellingcat).",
+       "explication": "« Fact-checking » = vérifier une affirmation (« ce politicien a-t-il dit vrai ? »). « Data journalisme » = enquêter en analysant des masses de données (fichiers fuités). « OSINT » = enquêter avec des sources ouvertes, accessibles à tous (images satellites, vidéos publiques)."
       },
       {
        "id": "card:medi:c3:013",
@@ -928,12 +962,14 @@
       {
        "id": "card:medi:c3:014",
        "q": "Les plateformes sont-elles des intermédiaires ou des éditeurs ?",
-       "r": "Leurs choix algorithmiques et de modération (photo de la fillette au napalm, bannissement de Trump, score de qualité des médias) sont éditoriaux, même si elles refusent ce rôle."
+       "r": "Leurs choix algorithmiques et de modération (photo de la fillette au napalm, bannissement de Trump, score de qualité des médias) sont éditoriaux, même si elles refusent ce rôle.",
+       "explication": "Un intermédiaire transporte sans choisir (comme la poste). Un éditeur choisit ce qu'il publie (comme un journal). Quand Facebook supprime une photo ou bannit un président, il choisit : il agit comme un éditeur."
       },
       {
        "id": "card:medi:c3:015",
        "q": "Que sont les droits voisins et comment ont réagi les GAFAM ?",
-       "r": "Directive européenne (2019) : rémunérer les éditeurs pour les extraits repris. Google a réduit le référencement en France puis signé un accord (20 M€, 2022) ; Facebook a réduit la visibilité des articles belges (2022) ; bras de fer en Australie (2021)."
+       "r": "Directive européenne (2019) : rémunérer les éditeurs pour les extraits repris. Google a réduit le référencement en France puis signé un accord (20 M€, 2022) ; Facebook a réduit la visibilité des articles belges (2022) ; bras de fer en Australie (2021).",
+       "explication": "« Droits voisins » : un droit proche du droit d'auteur, ici pour les éditeurs de presse. Quand Google affiche un extrait d'article, il devrait payer le journal qui l'a produit."
       },
       {
        "id": "card:medi:c3:016",
@@ -1161,12 +1197,14 @@
       {
        "id": "card:medi:c4:003",
        "q": "Pourquoi les réseaux sociaux ont-ils une responsabilité allégée ?",
-       "r": "Ils sont des hébergeurs (article 14, directive commerce électronique) : s'ils restent neutres et retirent vite les contenus signalés, ils ne sont pas responsables des contenus illicites. Le DSA renforce leurs obligations."
+       "r": "Ils sont des hébergeurs (article 14, directive commerce électronique) : s'ils restent neutres et retirent vite les contenus signalés, ils ne sont pas responsables des contenus illicites. Le DSA renforce leurs obligations.",
+       "explication": "Un hébergeur, c'est comme le propriétaire d'un mur où chacun peut coller des affiches : il n'est pas responsable de chaque affiche, mais il doit retirer celles qui sont illégales quand on les lui signale. Le DSA ajoute des obligations."
       },
       {
        "id": "card:medi:c4:004",
        "q": "Comment le marché des réseaux sociaux a-t-il évolué ?",
-       "r": "D'un écosystème fragmenté à une oligopolisation (rachats d'Instagram et WhatsApp, effet de réseau), mélange des genres (tout-en-un), fossé générationnel, mobilité (Strava), et l'algorithme comme vrai éditeur."
+       "r": "D'un écosystème fragmenté à une oligopolisation (rachats d'Instagram et WhatsApp, effet de réseau), mélange des genres (tout-en-un), fossé générationnel, mobilité (Strava), et l'algorithme comme vrai éditeur.",
+       "explication": "« Oligopole » = un marché dominé par quelques grandes entreprises. « Effet de réseau » = plus il y a d'utilisateurs, plus le service est utile (tout le monde est sur WhatsApp, donc on y va aussi), ce qui renforce le plus gros."
       },
       {
        "id": "card:medi:c4:005",
@@ -1181,17 +1219,20 @@
       {
        "id": "card:medi:c4:007",
        "q": "Quels sont les trois mythes déconstruits par Casilli ?",
-       "r": "Le repli social (les sociabilités se cumulent), le mythe générationnel (tous les âges), le dualisme numérique (continuum entre en ligne et hors ligne)."
+       "r": "Le repli social (les sociabilités se cumulent), le mythe générationnel (tous les âges), le dualisme numérique (continuum entre en ligne et hors ligne).",
+       "explication": "Exemple pour le « dualisme numérique » : on croit qu'il y a la « vraie vie » d'un côté et la vie en ligne de l'autre. Casilli montre que c'est la même vie : on parle en ligne avec les amis qu'on voit à l'école."
       },
       {
        "id": "card:medi:c4:008",
        "q": "Quelles sont les quatre affordances des publics connectés (boyd) ?",
-       "r": "Pérennité, réplication, extensibilité, recherche (searchability)."
+       "r": "Pérennité, réplication, extensibilité, recherche (searchability).",
+       "explication": "« Affordance » = ce qu'un outil permet de faire facilement. En ligne, ce qu'on publie : reste (pérennité), se copie (réplication), peut être vu par beaucoup (extensibilité) et se retrouve par une recherche (searchability)."
       },
       {
        "id": "card:medi:c4:009",
        "q": "Quelles dynamiques sociales découlent de ces affordances ?",
-       "r": "Les audiences invisibles, l'effondrement des contextes et la frontière floue entre public et privé."
+       "r": "Les audiences invisibles, l'effondrement des contextes et la frontière floue entre public et privé.",
+       "explication": "« Effondrement des contextes » : un post vu à la fois par ta famille, tes amis et un futur employeur. Tu ne peux plus adapter ton message à chaque public, comme tu le fais en parlant différemment à chacun."
       },
       {
        "id": "card:medi:c4:010",
@@ -1206,12 +1247,14 @@
       {
        "id": "card:medi:c4:012",
        "q": "Citez des dispositifs techniques de captation de l'attention.",
-       "r": "Défilement infini et lecture automatique, tirer pour rafraîchir (machine à sous), notifications et pastilles rouges, algorithmes de recommandation, paramètres par défaut et dark patterns."
+       "r": "Défilement infini et lecture automatique, tirer pour rafraîchir (machine à sous), notifications et pastilles rouges, algorithmes de recommandation, paramètres par défaut et dark patterns.",
+       "explication": "« Dark pattern » = une interface conçue pour te faire faire ce que tu ne voulais pas (bouton « refuser » caché, abonnement difficile à résilier). Le « tirer pour rafraîchir » ressemble au levier d'une machine à sous : on espère une récompense."
       },
       {
        "id": "card:medi:c4:013",
        "q": "Citez des leviers comportementaux de captation de l'attention.",
-       "r": "Validation sociale (compteurs), réciprocité (« vu », « est en train d'écrire »), flammes Snapchat (aversion à la perte), FOMO (Stories, BeReal), curiosité (« quelqu'un a consulté votre profil »)."
+       "r": "Validation sociale (compteurs), réciprocité (« vu », « est en train d'écrire »), flammes Snapchat (aversion à la perte), FOMO (Stories, BeReal), curiosité (« quelqu'un a consulté votre profil »).",
+       "explication": "« Aversion à la perte » : on déteste perdre quelque chose, plus qu'on n'aime gagner. Les flammes Snapchat jouent là-dessus : tu envoies un snap juste pour ne pas perdre ta série. « FOMO » = « fear of missing out », la peur de rater quelque chose."
       },
       {
        "id": "card:medi:c4:014",
@@ -1221,12 +1264,14 @@
       {
        "id": "card:medi:c4:015",
        "q": "Expliquez le modèle de Fanny Georges.",
-       "r": "Identité déclarative (ce que je saisis), agissante (ce que le système rapporte de mes activités), calculée (compteurs). Le déclaratif s'amenuise : l'identité est sous emprise culturelle d'un système non neutre."
+       "r": "Identité déclarative (ce que je saisis), agissante (ce que le système rapporte de mes activités), calculée (compteurs). Le déclaratif s'amenuise : l'identité est sous emprise culturelle d'un système non neutre.",
+       "explication": "Exemple sur Instagram : la bio que tu écris = identité déclarative ; « a aimé ta photo », « en ligne » = identité agissante ; nombre d'abonnés, de likes = identité calculée. Le site décide beaucoup de ce qui est montré de toi."
       },
       {
        "id": "card:medi:c4:016",
        "q": "Qu'est-ce que l'extimité selon Tisseron ?",
-       "r": "Exposer certains aspects de son intimité dans une mise en scène pour obtenir validation et reconnaissance ; un va-et-vient soi/autrui qui construit l'identité et le lien, pas une simple exhibition."
+       "r": "Exposer certains aspects de son intimité dans une mise en scène pour obtenir validation et reconnaissance ; un va-et-vient soi/autrui qui construit l'identité et le lien, pas une simple exhibition.",
+       "explication": "Intimité = ce que tu gardes pour toi. Extimité = montrer une partie de ton intimité aux autres (une story triste, un selfie au réveil), non pour s'exhiber, mais pour qu'on te reconnaisse et te réponde."
       },
       {
        "id": "card:medi:c4:017",
@@ -1241,7 +1286,8 @@
       {
        "id": "card:medi:c4:019",
        "q": "Quelles sont les quatre logiques algorithmiques de Dominique Cardon ?",
-       "r": "Popularité (audience), autorité (liens, PageRank), réputation (likes, partages), prédiction (comportements passés). Effets : homophilie accrue, moins de sérendipité ; mais les usagers négocient (empowerment)."
+       "r": "Popularité (audience), autorité (liens, PageRank), réputation (likes, partages), prédiction (comportements passés). Effets : homophilie accrue, moins de sérendipité ; mais les usagers négocient (empowerment).",
+       "explication": "Quatre façons de classer : la plus vue (popularité), la plus citée par des sites sérieux (autorité), la plus likée et partagée (réputation), ce que des gens comme toi ont aimé (prédiction, comme les recommandations Netflix)."
       }
      ],
      "quiz": [
@@ -1464,7 +1510,8 @@
       {
        "id": "card:medi:c5:003",
        "q": "Quels sont les quatre pouvoirs du modèle multi-acteurs ?",
-       "r": "Technique (normalisation), législatif (décideurs politiques), privé des services (éditeurs), civil et communautaire (internautes)."
+       "r": "Technique (normalisation), législatif (décideurs politiques), privé des services (éditeurs), civil et communautaire (internautes).",
+       "explication": "Exemple : pour une règle sur Internet, il faut que les ingénieurs la rendent possible (technique), qu'un État la vote (législatif), que les entreprises l'appliquent (privé), et que les utilisateurs l'acceptent (société civile)."
       },
       {
        "id": "card:medi:c5:004",
@@ -1484,7 +1531,8 @@
       {
        "id": "card:medi:c5:007",
        "q": "D'où vient l'âge minimal de 13 ans sur les réseaux sociaux ?",
-       "r": "Du COPPA américain (1998) : pas de collecte de données d'enfants de moins de 13 ans sans consentement parental ; les plateformes l'ont étendu au monde entier. Le RGPD fixe un âge de 13 à 16 ans selon les pays."
+       "r": "Du COPPA américain (1998) : pas de collecte de données d'enfants de moins de 13 ans sans consentement parental ; les plateformes l'ont étendu au monde entier. Le RGPD fixe un âge de 13 à 16 ans selon les pays.",
+       "explication": "COPPA est une loi américaine. Comme les grandes plateformes sont américaines, elles ont appliqué la même règle partout dans le monde par simplicité. C'est un exemple de loi d'un pays qui devient une norme mondiale."
       },
       {
        "id": "card:medi:c5:008",
@@ -1494,17 +1542,20 @@
       {
        "id": "card:medi:c5:009",
        "q": "Qu'illustre l'affaire du bouton « j'aime » au Schleswig-Holstein ?",
-       "r": "La territorialité : le Land juge le bouton illégal mais ne peut condamner Facebook (siège en Irlande) ; il l'interdit aux sites hébergés sur son territoire."
+       "r": "La territorialité : le Land juge le bouton illégal mais ne peut condamner Facebook (siège en Irlande) ; il l'interdit aux sites hébergés sur son territoire.",
+       "explication": "« Territorialité » : une loi ne s'applique que sur le territoire d'un État. Une région allemande ne peut pas condamner une entreprise installée en Irlande ; elle peut seulement agir sur les sites installés chez elle."
       },
       {
        "id": "card:medi:c5:010",
        "q": "Quels droits le RGPD garantit-il ?",
-       "r": "Accès, rectification, effacement, limitation du traitement, portabilité, opposition. Amendes jusqu'à 20 M€ ou 4 % du CA mondial ; portée extraterritoriale."
+       "r": "Accès, rectification, effacement, limitation du traitement, portabilité, opposition. Amendes jusqu'à 20 M€ ou 4 % du CA mondial ; portée extraterritoriale.",
+       "explication": "« Portabilité » : récupérer tes données pour les emporter ailleurs (ta playlist vers une autre appli). « Extraterritoriale » : même une entreprise hors d'Europe doit respecter le RGPD si elle traite les données d'Européens."
       },
       {
        "id": "card:medi:c5:011",
        "q": "Quels sont les trois piliers du DSA ?",
-       "r": "Maintien de l'exonération conditionnelle de responsabilité, nouvelles obligations de diligence raisonnable, renforcement de la mise en œuvre et de la coopération entre autorités."
+       "r": "Maintien de l'exonération conditionnelle de responsabilité, nouvelles obligations de diligence raisonnable, renforcement de la mise en œuvre et de la coopération entre autorités.",
+       "explication": "DSA = Digital Services Act, la loi européenne sur les services numériques. « Diligence raisonnable » = faire des efforts sérieux et prouvés pour éviter les problèmes (pas seulement réagir après coup)."
       },
       {
        "id": "card:medi:c5:012",
@@ -1514,12 +1565,14 @@
       {
        "id": "card:medi:c5:013",
        "q": "Quelles obligations spécifiques pour les VLOP ?",
-       "r": "Évaluation annuelle des risques systémiques et atténuation, audit externe annuel, transmission de la structure des algorithmes, accès des chercheurs aux données. Amendes jusqu'à 6 % du CA mondial."
+       "r": "Évaluation annuelle des risques systémiques et atténuation, audit externe annuel, transmission de la structure des algorithmes, accès des chercheurs aux données. Amendes jusqu'à 6 % du CA mondial.",
+       "explication": "VLOP = « very large online platforms » : les très grandes plateformes, au moins 45 millions d'utilisateurs dans l'UE. « Risque systémique » = un risque pour toute la société (désinformation pendant une élection, santé mentale des jeunes)."
       },
       {
        "id": "card:medi:c5:014",
        "q": "Quels sont les niveaux de risque de l'IA Act ?",
-       "r": "Inacceptable (interdit : notation sociale, reconnaissance faciale en temps réel…), haut risque (recrutement, éducation, prestations sociales), transparence (chatbots, contenus générés), minimal. Plus les modèles à usage général."
+       "r": "Inacceptable (interdit : notation sociale, reconnaissance faciale en temps réel…), haut risque (recrutement, éducation, prestations sociales), transparence (chatbots, contenus générés), minimal. Plus les modèles à usage général.",
+       "explication": "Plus une IA peut faire du mal, plus elle est encadrée. Interdit : noter les citoyens selon leur comportement. Haut risque : une IA qui trie des CV (contrôles stricts). Transparence : un chatbot doit dire qu'il est une IA. Minimal : un filtre anti-spam."
       },
       {
        "id": "card:medi:c5:015",
@@ -1761,7 +1814,8 @@
       {
        "id": "card:medi:c6:002",
        "q": "Qu'est-ce que l'éclatement de la bulle Internet ?",
-       "r": "En 2000, la chute brutale des cours des start-up Internet (visible sur le Nasdaq), dont la rentabilité était inférieure aux espérances des investisseurs."
+       "r": "En 2000, la chute brutale des cours des start-up Internet (visible sur le Nasdaq), dont la rentabilité était inférieure aux espérances des investisseurs.",
+       "explication": "Une « bulle » financière : les prix montent parce que tout le monde croit qu'ils vont encore monter, pas parce que les entreprises gagnent de l'argent. Le Nasdaq est la Bourse américaine des entreprises technologiques."
       },
       {
        "id": "card:medi:c6:003",
@@ -1776,12 +1830,14 @@
       {
        "id": "card:medi:c6:005",
        "q": "Quels sont les quatre facteurs de l'hégémonie des GAFAM ?",
-       "r": "Rendements croissants (l'échelle sans la masse), effets de réseau, réduction des coûts de transaction, apprentissage organisationnel."
+       "r": "Rendements croissants (l'échelle sans la masse), effets de réseau, réduction des coûts de transaction, apprentissage organisationnel.",
+       "explication": "« Rendements croissants » : créer une appli coûte cher, mais la donner à un utilisateur de plus ne coûte presque rien. Donc plus tu as d'utilisateurs, plus tu gagnes. « L'échelle sans la masse » : grandir énormément sans usines ni stocks."
       },
       {
        "id": "card:medi:c6:006",
        "q": "Que signifient « winner takes all », gatekeeper et hyper-scaler ?",
-       "r": "Le gagnant rafle le marché ; il devient contrôleur d'accès qui impose ses normes ; il dispose d'une infrastructure inégalable (ex. le cloud d'Amazon). S'y ajoute le coût de migration qui rend les usagers captifs."
+       "r": "Le gagnant rafle le marché ; il devient contrôleur d'accès qui impose ses normes ; il dispose d'une infrastructure inégalable (ex. le cloud d'Amazon). S'y ajoute le coût de migration qui rend les usagers captifs.",
+       "explication": "Gatekeeper = portier : pour atteindre les utilisateurs d'iPhone, une appli doit passer par l'App Store d'Apple, qui fixe les règles. Le coût de migration : changer de téléphone ou de cloud est si compliqué qu'on reste."
       },
       {
        "id": "card:medi:c6:007",
@@ -1801,12 +1857,14 @@
       {
        "id": "card:medi:c6:010",
        "q": "Que fait le DMA ?",
-       "r": "Depuis 2023, il impose aux 7 contrôleurs d'accès (Apple, Alphabet, Meta, Amazon, Microsoft, ByteDance, Booking) de ne pas favoriser leurs produits, de permettre la désinstallation et les paiements tiers, etc., sous peine d'amendes."
+       "r": "Depuis 2023, il impose aux 7 contrôleurs d'accès (Apple, Alphabet, Meta, Amazon, Microsoft, ByteDance, Booking) de ne pas favoriser leurs produits, de permettre la désinstallation et les paiements tiers, etc., sous peine d'amendes.",
+       "explication": "DMA = Digital Markets Act, la loi européenne sur les marchés numériques. Exemple : Apple doit permettre d'autres moyens de paiement ou d'autres magasins d'applis ; Google ne peut pas mettre ses propres services en tête de ses résultats."
       },
       {
        "id": "card:medi:c6:011",
        "q": "Qu'est-ce que l'économie de l'attention selon Yves Citton ?",
-       "r": "Les consommateurs détiennent la ressource la plus rare, leur attention, échangée contre des services gratuits : « si c'est gratuit, c'est toi le produit »."
+       "r": "Les consommateurs détiennent la ressource la plus rare, leur attention, échangée contre des services gratuits : « si c'est gratuit, c'est toi le produit ».",
+       "explication": "Ton temps d'écran est ce que la plateforme vend aux annonceurs. Plus tu restes, plus elle te montre de pubs. Le service est gratuit parce que c'est toi (ton attention, tes données) qui es vendu."
       },
       {
        "id": "card:medi:c6:012",
@@ -1816,12 +1874,14 @@
       {
        "id": "card:medi:c6:013",
        "q": "Citez les modes de financement des plateformes.",
-       "r": "Paiement à l'unité, abonnement, freemium, frais de service, publicité, revente de données (data brokers), don/mécénat, subvention."
+       "r": "Paiement à l'unité, abonnement, freemium, frais de service, publicité, revente de données (data brokers), don/mécénat, subvention.",
+       "explication": "« Freemium » = gratuit pour la base, payant pour les options (Spotify gratuit avec pubs ou Premium sans pubs). « Data broker » = un courtier qui achète et revend des données personnelles."
       },
       {
        "id": "card:medi:c6:014",
        "q": "Qu'est-ce que l'enshittification (Doctorow) ?",
-       "r": "La plateforme choie ses usagers, puis les dégrade au profit des annonceurs, puis dégrade annonceurs et vendeurs pour capter toute la valeur, une fois tous devenus captifs (ex. hausses et pubs de Netflix)."
+       "r": "La plateforme choie ses usagers, puis les dégrade au profit des annonceurs, puis dégrade annonceurs et vendeurs pour capter toute la valeur, une fois tous devenus captifs (ex. hausses et pubs de Netflix).",
+       "explication": "Le mot de Doctorow (« merdification ») décrit trois étapes : 1) la plateforme est super pour attirer les utilisateurs ; 2) une fois qu'ils sont coincés, elle les sacrifie pour les annonceurs ; 3) puis elle sacrifie les annonceurs pour garder tout le profit."
       },
       {
        "id": "card:medi:c6:015",
@@ -1831,7 +1891,8 @@
       {
        "id": "card:medi:c6:016",
        "q": "Qu'est-ce que le digital labor ? Exemples.",
-       "r": "Le travail fourni à travers les services en ligne, rémunéré ou non : likes et avis qui nourrissent les algorithmes, mini-jeux sur Roblox, micro-tâches sur Amazon Mechanical Turk (étiquetage pour l'IA)."
+       "r": "Le travail fourni à travers les services en ligne, rémunéré ou non : likes et avis qui nourrissent les algorithmes, mini-jeux sur Roblox, micro-tâches sur Amazon Mechanical Turk (étiquetage pour l'IA).",
+       "explication": "Exemple : quand tu coches « je ne suis pas un robot » en cliquant sur les feux rouges, tu aides gratuitement une IA à apprendre. Tes likes et avis servent aussi à améliorer les algorithmes. C'est du travail, même s'il n'en a pas l'air."
       },
       {
        "id": "card:medi:c6:017",
@@ -1841,7 +1902,8 @@
       {
        "id": "card:medi:c6:018",
        "q": "Qu'est-ce que le taylorisme numérique ?",
-       "r": "Comme les machines ont absorbé le savoir-faire des artisans (prolétarisation), l'IA s'entraîne sur les métiers cognitifs au risque de déqualifier les travailleurs."
+       "r": "Comme les machines ont absorbé le savoir-faire des artisans (prolétarisation), l'IA s'entraîne sur les métiers cognitifs au risque de déqualifier les travailleurs.",
+       "explication": "Taylorisme = organisation du travail à l'usine, découpé en gestes simples (F. Taylor, début XXe siècle). L'artisan perdait son savoir-faire au profit de la machine ; aujourd'hui l'IA apprend des métiers intellectuels (traduire, rédiger) de la même façon."
       },
       {
        "id": "card:medi:c6:019",
@@ -2083,7 +2145,8 @@
       {
        "id": "card:medi:c7:003",
        "q": "Qu'est-ce qu'un mème et en quoi diffère-t-il d'un buzz ?",
-       "r": "Un schème culturel transmis par imitation (Dawkins, 1976). Le buzz propage un contenu précis ; le mème est réapproprié et modifié en circulant, signe d'une réception active."
+       "r": "Un schème culturel transmis par imitation (Dawkins, 1976). Le buzz propage un contenu précis ; le mème est réapproprié et modifié en circulant, signe d'une réception active.",
+       "explication": "Exemple : une vidéo virale partagée telle quelle = buzz. Une image (le chat qui crie, le « distracted boyfriend ») que chacun reprend avec son propre texte = mème. Le mot « mème » a été créé par Richard Dawkins sur le modèle de « gène »."
       },
       {
        "id": "card:medi:c7:004",
@@ -2113,7 +2176,8 @@
       {
        "id": "card:medi:c7:009",
        "q": "Pourquoi le téléchargement illégal est-il de la contrefaçon et non du vol ?",
-       "r": "On ne dérobe pas un produit existant, on en fabrique une copie sans en avoir le droit ; loi belge du 15 mai 2007 : atteinte méchante ou frauduleuse au droit d'auteur et aux droits voisins."
+       "r": "On ne dérobe pas un produit existant, on en fabrique une copie sans en avoir le droit ; loi belge du 15 mai 2007 : atteinte méchante ou frauduleuse au droit d'auteur et aux droits voisins.",
+       "explication": "Voler, c'est prendre quelque chose à quelqu'un qui ne l'a plus. Copier un film ne prive personne du fichier original : on fabrique une copie sans autorisation. C'est pour ça que juridiquement c'est de la contrefaçon."
       },
       {
        "id": "card:medi:c7:010",
@@ -2128,12 +2192,14 @@
       {
        "id": "card:medi:c7:012",
        "q": "Opposez Hadopi et la licence globale.",
-       "r": "Hadopi (France, 2009) : surveillance et réponse graduée jusqu'à la coupure (critiquée : espionnage, atteinte au droit de communiquer). Licence globale : taxer les abonnements pour rémunérer les ayants droit en légalisant le téléchargement."
+       "r": "Hadopi (France, 2009) : surveillance et réponse graduée jusqu'à la coupure (critiquée : espionnage, atteinte au droit de communiquer). Licence globale : taxer les abonnements pour rémunérer les ayants droit en légalisant le téléchargement.",
+       "explication": "Deux logiques opposées : Hadopi punit l'utilisateur (avertissements puis coupure). La licence globale légalise et rémunère : chaque abonné à Internet paie un petit montant qui est redistribué aux artistes."
       },
       {
        "id": "card:medi:c7:013",
        "q": "Comment fonctionne le Content ID de YouTube ?",
-       "r": "Les ayants droit fournissent leurs œuvres ; YouTube détecte les copies et leur propose de bloquer (par territoire), de suivre les statistiques ou d'insérer de la pub pour en toucher les revenus (Harlem Shake)."
+       "r": "Les ayants droit fournissent leurs œuvres ; YouTube détecte les copies et leur propose de bloquer (par territoire), de suivre les statistiques ou d'insérer de la pub pour en toucher les revenus (Harlem Shake).",
+       "explication": "Exemple : tu mets une chanson connue dans ta vidéo. YouTube la reconnaît automatiquement, et le label peut choisir : bloquer la vidéo, ou la laisser en ligne en mettant de la pub dont il touche l'argent."
       },
       {
        "id": "card:medi:c7:014",
@@ -2148,7 +2214,8 @@
       {
        "id": "card:medi:c7:016",
        "q": "Quelle est la spécificité narrative du jeu vidéo ?",
-       "r": "L'aventure n'est plus racontée mais simulée et soumise à l'action du joueur : une simulation mathématique de la dramaturgie, propre à l'informatique."
+       "r": "L'aventure n'est plus racontée mais simulée et soumise à l'action du joueur : une simulation mathématique de la dramaturgie, propre à l'informatique.",
+       "explication": "Dans un livre, le héros fait ce que l'auteur a décidé. Dans un jeu, c'est toi qui agis, et l'histoire réagit à tes choix selon des règles programmées. Le récit devient une simulation."
       },
       {
        "id": "card:medi:c7:017",
@@ -2359,7 +2426,8 @@
       {
        "id": "card:medi:c8:002",
        "q": "Pourquoi « fracture » est-il « un mauvais terme pour une bonne question » ?",
-       "r": "La métaphore est binaire (inclus/exclus), figée (alors que les inégalités bougent) et centrée sur des solutions techniques (donner du matériel suffirait)."
+       "r": "La métaphore est binaire (inclus/exclus), figée (alors que les inégalités bougent) et centrée sur des solutions techniques (donner du matériel suffirait).",
+       "explication": "Le mot « fracture » fait penser à un os cassé en deux : d'un côté ceux qui ont Internet, de l'autre ceux qui ne l'ont pas. Mais la réalité est plus nuancée : on peut avoir un smartphone et ne pas savoir remplir un formulaire en ligne."
       },
       {
        "id": "card:medi:c8:003",
@@ -2369,12 +2437,14 @@
       {
        "id": "card:medi:c8:004",
        "q": "Quelle différence entre nombre d'internautes et taux de pénétration ?",
-       "r": "Le nombre d'internautes est un volume absolu ; le taux de pénétration est le pourcentage de la population qui a accès à Internet."
+       "r": "Le nombre d'internautes est un volume absolu ; le taux de pénétration est le pourcentage de la population qui a accès à Internet.",
+       "explication": "Exemple : l'Inde a énormément d'internautes en nombre absolu (beaucoup d'habitants), mais un taux de pénétration plus bas qu'un petit pays comme la Belgique, où une plus grande part de la population est connectée."
       },
       {
        "id": "card:medi:c8:005",
        "q": "Décrivez les trois degrés de la fracture horizontale.",
-       "r": "1er : accès et équipement (et leur qualité) ; 2e : compétences et usages ; 3e : retombées sur la participation sociale (éducation, emploi, administration, citoyenneté)."
+       "r": "1er : accès et équipement (et leur qualité) ; 2e : compétences et usages ; 3e : retombées sur la participation sociale (éducation, emploi, administration, citoyenneté).",
+       "explication": "Retiens l'escalier : 1) avoir le matériel et la connexion ; 2) savoir s'en servir ; 3) en tirer un vrai bénéfice dans sa vie (trouver un emploi, faire ses démarches). On peut monter la 1re marche et rester bloqué à la 2e."
       },
       {
        "id": "card:medi:c8:006",
@@ -2590,7 +2660,8 @@
       {
        "id": "card:medi:c14:005",
        "q": "Pourquoi la vie privée conditionne-t-elle la liberté d'expression ?",
-       "r": "Se sachant surveillés, les internautes aux opinions minoritaires ont tendance à s'autocensurer (La Rue, 2013)."
+       "r": "Se sachant surveillés, les internautes aux opinions minoritaires ont tendance à s'autocensurer (La Rue, 2013).",
+       "explication": "Exemple : si tu sais que tes messages peuvent être lus, tu hésites à écrire une opinion qui dérange. Sans vie privée, pas de vraie liberté d'expression : c'est l'autocensure."
       },
       {
        "id": "card:medi:c14:006",
@@ -2695,7 +2766,8 @@
       {
        "id": "card:medi:c14:026",
        "q": "Qu'est-ce que la sousveillance ?",
-       "r": "Les citoyens surveillent le pouvoir grâce au numérique : Wikileaks, lanceurs d'alerte, open data, Copwatch."
+       "r": "Les citoyens surveillent le pouvoir grâce au numérique : Wikileaks, lanceurs d'alerte, open data, Copwatch.",
+       "explication": "« Sur-veillance » = le pouvoir regarde d'en haut les citoyens. « Sous-veillance » = les citoyens regardent d'en bas le pouvoir (filmer une intervention policière, publier des documents secrets)."
       },
       {
        "id": "card:medi:c14:027",
@@ -2705,7 +2777,8 @@
       {
        "id": "card:medi:c14:028",
        "q": "La Cité panoptique (Foucault) ?",
-       "r": "Le Panoptique de Bentham permet de tout voir d'un point ; le numérique étend la surveillance, mais le pouvoir est à son tour exposé au regard des surveillés."
+       "r": "Le Panoptique de Bentham permet de tout voir d'un point ; le numérique étend la surveillance, mais le pouvoir est à son tour exposé au regard des surveillés.",
+       "explication": "Le Panoptique est une prison circulaire avec une tour au centre : le gardien peut voir toutes les cellules sans être vu. Les prisonniers se tiennent sages parce qu'ils se savent peut-être observés."
       },
       {
        "id": "card:medi:c14:029",
@@ -3007,7 +3080,8 @@
       {
        "id": "card:medi:c15:015",
        "q": "Qu'est-ce qu'une panique morale (Stanley Cohen) ?",
-       "r": "Réaction collective exagérée face à un phénomène perçu comme une menace pour l'ordre social ou les valeurs ; ex. les jeux inspirés de Squid Game."
+       "r": "Réaction collective exagérée face à un phénomène perçu comme une menace pour l'ordre social ou les valeurs ; ex. les jeux inspirés de Squid Game.",
+       "explication": "Exemple : à chaque nouveau média, on a crié au danger (le roman, la BD, la télévision, les jeux vidéo). Une panique morale grossit une menace, souvent relayée par les médias, sans preuve solide."
       },
       {
        "id": "card:medi:c15:016",
@@ -3022,7 +3096,8 @@
       {
        "id": "card:medi:c15:018",
        "q": "Risque ou danger ?",
-       "r": "Raisonner en risque (probabilité qu'un événement indésirable arrive) plutôt qu'en danger (capacité intrinsèque de nuire)."
+       "r": "Raisonner en risque (probabilité qu'un événement indésirable arrive) plutôt qu'en danger (capacité intrinsèque de nuire).",
+       "explication": "Exemple : une piscine est dangereuse (on peut s'y noyer), mais le risque baisse si on sait nager et qu'un maître-nageur surveille. Raisonner en risque, c'est chercher à le réduire plutôt qu'interdire."
       },
       {
        "id": "card:medi:c15:019",
@@ -3037,7 +3112,8 @@
       {
        "id": "card:medi:c15:021",
        "q": "Posture autonomisante ?",
-       "r": "Rendre l'usager acteur : transformer les dangers en prise de risques, donner des balises ; ex. médias scolaires, chartes familiales, guides pour vérifier une info."
+       "r": "Rendre l'usager acteur : transformer les dangers en prise de risques, donner des balises ; ex. médias scolaires, chartes familiales, guides pour vérifier une info.",
+       "explication": "Au lieu d'interdire, on apprend à l'usager à se protéger lui-même : comme apprendre à traverser la rue plutôt qu'interdire de sortir."
       },
       {
        "id": "card:medi:c15:022",
@@ -3446,12 +3522,14 @@
       {
        "id": "card:medi:c9:007",
        "q": "Qu'est-ce que l'utopie communicationnelle ?",
-       "r": "L'idée, née avec le téléphone aux États-Unis, que les conflits viennent d'un défaut de communication : une réponse technique à une question politique."
+       "r": "L'idée, née avec le téléphone aux États-Unis, que les conflits viennent d'un défaut de communication : une réponse technique à une question politique.",
+       "explication": "Exemple : croire qu'il suffirait que les peuples se parlent davantage (grâce au téléphone, puis à Internet) pour qu'il n'y ait plus de guerre. Or les conflits ont des causes politiques (intérêts, pouvoir), que la technique seule ne règle pas."
       },
       {
        "id": "card:medi:c9:008",
        "q": "Qu'a changé Émile de Girardin en 1836 ?",
-       "r": "Avec La Presse, il divise le prix du journal par deux grâce à la publicité : presse de masse et journalisme moderne. Le Siècle lance le roman-feuilleton."
+       "r": "Avec La Presse, il divise le prix du journal par deux grâce à la publicité : presse de masse et journalisme moderne. Le Siècle lance le roman-feuilleton.",
+       "explication": "La pub paie une partie du journal, donc il peut être vendu moitié moins cher, donc beaucoup plus de gens l'achètent. C'est le modèle de la presse de masse, et c'est encore celui de nombreux médias aujourd'hui."
       },
       {
        "id": "card:medi:c9:009",
@@ -3466,7 +3544,8 @@
       {
        "id": "card:medi:c9:011",
        "q": "En quoi la radio est-elle une rupture ?",
-       "r": "On passe d'une problématique de circulation à une problématique de diffusion vers un public indistinct, sans limites de temps et d'espace ; esthétique de la parole, dramatisation de l'événement."
+       "r": "On passe d'une problématique de circulation à une problématique de diffusion vers un public indistinct, sans limites de temps et d'espace ; esthétique de la parole, dramatisation de l'événement.",
+       "explication": "Circulation : un message va d'une personne à une autre (lettre, télégraphe). Diffusion : un message part d'un point vers des milliers de gens qu'on ne connaît pas, en même temps (radio). C'est le passage du « un à un » au « un à tous »."
       },
       {
        "id": "card:medi:c9:012",
@@ -3491,7 +3570,8 @@
       {
        "id": "card:medi:c9:016",
        "q": "Quels effets la télévision a-t-elle eus sur la politique ?",
-       "r": "Effets de propagande limités (Lazarsfeld), mais face-à-face décisifs (Kennedy-Nixon), nouvelle notion d'espace, information en temps réel, implication du citoyen et vedettisation des politiques."
+       "r": "Effets de propagande limités (Lazarsfeld), mais face-à-face décisifs (Kennedy-Nixon), nouvelle notion d'espace, information en temps réel, implication du citoyen et vedettisation des politiques.",
+       "explication": "Anecdote célèbre (souvent racontée, parfois discutée) : en 1960, ceux qui ont écouté le débat Kennedy-Nixon à la radio pensaient que Nixon avait gagné ; ceux qui l'ont regardé à la télévision donnaient l'avantage à Kennedy, plus à l'aise à l'image."
       },
       {
        "id": "card:medi:c9:017",
@@ -3501,7 +3581,8 @@
       {
        "id": "card:medi:c9:018",
        "q": "Quel est le modèle de Shannon (1948) ?",
-       "r": "Un modèle linéaire d'ingénieur : source, émetteur (encodeur), canal, récepteur (décodeur), destination, en minimisant le bruit et le coût."
+       "r": "Un modèle linéaire d'ingénieur : source, émetteur (encodeur), canal, récepteur (décodeur), destination, en minimisant le bruit et le coût.",
+       "explication": "Schéma en ligne : source → émetteur → canal → récepteur → destinataire, avec le « bruit » qui perturbe. Exemple : tu parles (source), ton téléphone code ta voix (émetteur), le réseau (canal), le téléphone de ton ami décode (récepteur), ton ami entend (destination)."
       },
       {
        "id": "card:medi:c9:019",
@@ -3687,7 +3768,8 @@
       {
        "id": "card:medi:c10:001",
        "q": "Quels sont les principes de l'approche fonctionnaliste des médias ?",
-       "r": "Les médias diffusent valeurs et normes (standardisation), créent un sentiment d'appartenance, exercent un contrôle social, répondent aux besoins de la société, et peuvent aussi introduire le changement."
+       "r": "Les médias diffusent valeurs et normes (standardisation), créent un sentiment d'appartenance, exercent un contrôle social, répondent aux besoins de la société, et peuvent aussi introduire le changement.",
+       "explication": "« Fonctionnaliste » : on se demande à quoi servent les médias pour la société, quelle fonction ils remplissent. Exemple : le JT donne à tout le pays les mêmes sujets de conversation, ce qui crée un sentiment d'appartenance."
       },
       {
        "id": "card:medi:c10:002",
@@ -3697,7 +3779,8 @@
       {
        "id": "card:medi:c10:003",
        "q": "Énoncez et expliquez le modèle de Lasswell.",
-       "r": "« Qui dit quoi, par quels canaux, à qui, avec quels effets ? » : émetteur, message, canal, récepteur, effets, qui interagissent selon le contexte sociopolitique et les caractéristiques du public."
+       "r": "« Qui dit quoi, par quels canaux, à qui, avec quels effets ? » : émetteur, message, canal, récepteur, effets, qui interagissent selon le contexte sociopolitique et les caractéristiques du public.",
+       "explication": "Applique-le à une pub : qui (une marque) dit quoi (« achète ce soda ») par quel canal (TikTok) à qui (les 15-25 ans) avec quel effet (ils l'achètent ?). C'est une grille pour analyser n'importe quel message."
       },
       {
        "id": "card:medi:c10:004",
@@ -3712,7 +3795,8 @@
       {
        "id": "card:medi:c10:006",
        "q": "Qui sont les membres de l'École de Francfort et quelle est leur thèse ?",
-       "r": "Adorno, Horkheimer, Marcuse, Habermas : la raison est instrumentalisée par la domination ; l'industrie culturelle manipule les masses et produit le conformisme (La Dialectique de la raison ; société unidimensionnelle de Marcuse)."
+       "r": "Adorno, Horkheimer, Marcuse, Habermas : la raison est instrumentalisée par la domination ; l'industrie culturelle manipule les masses et produit le conformisme (La Dialectique de la raison ; société unidimensionnelle de Marcuse).",
+       "explication": "« Industrie culturelle » : la culture fabriquée comme dans une usine (films, chansons en série), pour être consommée sans réfléchir. Pour l'école de Francfort, ça rend les gens conformes et dociles."
       },
       {
        "id": "card:medi:c10:007",
@@ -3727,7 +3811,8 @@
       {
        "id": "card:medi:c10:009",
        "q": "Qu'est-ce que l'interactionnisme symbolique appliqué aux médias ?",
-       "r": "Approche de l'École de Chicago : les médias participent à la construction des significations, que les publics interprètent selon leurs expériences ; interaction producteurs-publics ; rôle des représentations dans l'identité."
+       "r": "Approche de l'École de Chicago : les médias participent à la construction des significations, que les publics interprètent selon leurs expériences ; interaction producteurs-publics ; rôle des représentations dans l'identité.",
+       "explication": "Le message n'a pas le même sens pour tout le monde : chacun l'interprète selon son vécu. Exemple : une série sur la police n'est pas reçue pareil par un policier et par quelqu'un qui a eu des ennuis avec la police."
       },
       {
        "id": "card:medi:c10:010",
@@ -3909,7 +3994,8 @@
       {
        "id": "card:medi:c11:003",
        "q": "Quels sont les trois postulats des sondages que critique Bourdieu ?",
-       "r": "Que tout le monde a une opinion sur tout, que toutes les opinions se valent, et qu'il y a accord sur les questions qui méritent d'être posées. D'où : « l'opinion publique n'existe pas »."
+       "r": "Que tout le monde a une opinion sur tout, que toutes les opinions se valent, et qu'il y a accord sur les questions qui méritent d'être posées. D'où : « l'opinion publique n'existe pas ».",
+       "explication": "Exemple : on te demande ton avis sur une réforme fiscale très technique. Tu n'en as pas vraiment, mais tu réponds quand même. Le sondage additionne cette réponse avec celle d'un expert, comme si elles se valaient. C'est pour ça que Bourdieu dit que « l'opinion publique » mesurée n'existe pas."
       },
       {
        "id": "card:medi:c11:004",
@@ -3919,7 +4005,8 @@
       {
        "id": "card:medi:c11:005",
        "q": "Expliquez le two-step flow de Katz et Lazarsfeld.",
-       "r": "Les médias touchent d'abord les leaders d'opinion (gros consommateurs de médias), qui relaient et interprètent l'information dans les groupes primaires : diffusion verticale puis horizontale. Les médias ont des effets limités."
+       "r": "Les médias touchent d'abord les leaders d'opinion (gros consommateurs de médias), qui relaient et interprètent l'information dans les groupes primaires : diffusion verticale puis horizontale. Les médias ont des effets limités.",
+       "explication": "« Two-step flow » = « communication à deux étages ». Exemple : ton ami passionné de tech lit les tests de téléphones (1re étape), puis te conseille lequel acheter (2e étape). C'est lui qui t'influence, plus que la pub."
       },
       {
        "id": "card:medi:c11:006",
@@ -3929,12 +4016,14 @@
       {
        "id": "card:medi:c11:007",
        "q": "Qu'est-ce que l'agenda setting ?",
-       "r": "McCombs et Shaw (1972) : en sélectionnant et hiérarchisant les sujets, la presse ne dit pas aux gens ce qu'il faut penser mais ce à quoi il faut penser. Prolongé par l'agenda building (sources, médias, public)."
+       "r": "McCombs et Shaw (1972) : en sélectionnant et hiérarchisant les sujets, la presse ne dit pas aux gens ce qu'il faut penser mais ce à quoi il faut penser. Prolongé par l'agenda building (sources, médias, public).",
+       "explication": "Les médias ne te disent pas quoi penser du climat, mais en en parlant beaucoup (ou peu), ils décident si le climat sera un sujet dont tout le monde parle. Ils fixent « l'agenda », la liste des sujets importants."
       },
       {
        "id": "card:medi:c11:008",
        "q": "Expliquez la spirale du silence.",
-       "r": "Noelle-Neumann (1974) : par peur de l'isolement, évaluée par un « organe quasi statistique », les minoritaires se taisent, ce qui renforce l'opinion dominante et le faux consensus. Tocqueville l'avait décrit pour la religion au XVIIIe siècle."
+       "r": "Noelle-Neumann (1974) : par peur de l'isolement, évaluée par un « organe quasi statistique », les minoritaires se taisent, ce qui renforce l'opinion dominante et le faux consensus. Tocqueville l'avait décrit pour la religion au XVIIIe siècle.",
+       "explication": "Exemple : en classe, tu penses autrement que tout le monde mais tu te tais pour ne pas être mis à l'écart. Les autres, qui se taisent aussi, croient être seuls. L'opinion dominante paraît encore plus forte : c'est la spirale."
       },
       {
        "id": "card:medi:c11:009",
@@ -3969,12 +4058,14 @@
       {
        "id": "card:medi:c11:015",
        "q": "Qu'est-ce que le pseudo-environnement de Lippmann ?",
-       "r": "Comme nous voyons peu le monde par nous-mêmes, nos conceptions viennent des médias : des images dans nos têtes s'interposent entre nous et la réalité."
+       "r": "Comme nous voyons peu le monde par nous-mêmes, nos conceptions viennent des médias : des images dans nos têtes s'interposent entre nous et la réalité.",
+       "explication": "Exemple : tu n'as jamais été dans un pays lointain, mais tu en as une image précise… venue des films et des JT. Cette « image dans ta tête » remplace la réalité que tu ne vois pas : c'est le pseudo-environnement."
       },
       {
        "id": "card:medi:c11:016",
        "q": "Pourquoi les sondages ne rapprochent-ils pas les citoyens de la politique ?",
-       "r": "Ils créent une campagne permanente (course de chevaux), poussent les politiques à agir vite au gré des chiffres, et font fonctionner le jeu politique en circuit fermé avec l'illusion de la transparence."
+       "r": "Ils créent une campagne permanente (course de chevaux), poussent les politiques à agir vite au gré des chiffres, et font fonctionner le jeu politique en circuit fermé avec l'illusion de la transparence.",
+       "explication": "« Course de chevaux » : les médias commentent qui est devant dans les sondages, comme une course, plutôt que ce que proposent les candidats."
       }
      ],
      "quiz": [
@@ -4208,17 +4299,20 @@
       {
        "id": "card:medi:c12:006",
        "q": "Quels sont les points communs et la différence entre publicité et propagande ?",
-       "r": "Communs : communication unilatérale, contrôle de toute la chaîne, usage pluri-médiatique, activité continue. Différence : espace commercial vs espace politique."
+       "r": "Communs : communication unilatérale, contrôle de toute la chaîne, usage pluri-médiatique, activité continue. Différence : espace commercial vs espace politique.",
+       "explication": "Même technique, but différent : la publicité veut te faire acheter un produit, la propagande veut te faire adopter une idée politique. Les deux parlent sans te laisser répondre et répètent sans arrêt."
       },
       {
        "id": "card:medi:c12:007",
        "q": "Quelles sont les trois étapes de la publicité ?",
-       "r": "Mécaniste (réflexe conditionné, matraquage), suggestive (Freud, achat symbolique), sociologique (niches, marketing tribal) ; aujourd'hui le neuromarketing."
+       "r": "Mécaniste (réflexe conditionné, matraquage), suggestive (Freud, achat symbolique), sociologique (niches, marketing tribal) ; aujourd'hui le neuromarketing.",
+       "explication": "Évolution : d'abord répéter le message jusqu'au réflexe (« matraquage ») ; puis jouer sur les désirs cachés (une voiture = la liberté) ; puis viser des groupes précis avec leurs codes. « Neuromarketing » = étudier les réactions du cerveau aux pubs."
       },
       {
        "id": "card:medi:c12:008",
        "q": "Qu'est-ce que la manipulation et quelles techniques utilise-t-elle ?",
-       "r": "Une contrainte cognitive qui vise à tromper. Elle joue sur les affects (séduction, répétition) ou sur le raisonnement (cadrage manipulateur, amalgame cognitif)."
+       "r": "Une contrainte cognitive qui vise à tromper. Elle joue sur les affects (séduction, répétition) ou sur le raisonnement (cadrage manipulateur, amalgame cognitif).",
+       "explication": "« Cadrage manipulateur » : présenter un fait de façon à imposer un jugement (« 10 % d'échec » au lieu de « 90 % de réussite »). « Amalgame » : associer deux choses sans lien pour transférer l'émotion de l'une sur l'autre."
       },
       {
        "id": "card:medi:c12:009",
@@ -4238,7 +4332,8 @@
       {
        "id": "card:medi:c12:012",
        "q": "Quelle différence entre désinformation et propagande ?",
-       "r": "La désinformation travestit l'information pour faire croire à une description du réel favorable à l'émetteur ; la propagande peut utiliser des informations exactes mais partielles."
+       "r": "La désinformation travestit l'information pour faire croire à une description du réel favorable à l'émetteur ; la propagande peut utiliser des informations exactes mais partielles.",
+       "explication": "La désinformation ment (une fausse info fabriquée). La propagande peut dire des choses vraies, mais en choisissant seulement celles qui l'arrangent et en cachant le reste."
       },
       {
        "id": "card:medi:c12:013",
@@ -4443,17 +4538,20 @@
       {
        "id": "card:medi:c13:005",
        "q": "Que signifie « le message, c'est le médium » ?",
-       "r": "Pour McLuhan (1964), l'essentiel est le médium et le changement d'échelle, de rythme ou de modèles qu'il provoque, non son contenu ; le contenu d'un médium est toujours un autre médium."
+       "r": "Pour McLuhan (1964), l'essentiel est le médium et le changement d'échelle, de rythme ou de modèles qu'il provoque, non son contenu ; le contenu d'un médium est toujours un autre médium.",
+       "explication": "Exemple : ce qui a changé le monde avec le smartphone, ce n'est pas une appli précise, c'est le fait d'être joignable et connecté partout, tout le temps. Le médium transforme nos habitudes plus que les contenus qu'il transporte."
       },
       {
        "id": "card:medi:c13:006",
        "q": "Distinguez médias chauds et médias froids.",
-       "r": "Chauds : haute définition, un seul sens, peu à compléter, peu de participation (radio, cinéma). Froids : faible définition, le public complète, participation (téléphone, parole, télévision)."
+       "r": "Chauds : haute définition, un seul sens, peu à compléter, peu de participation (radio, cinéma). Froids : faible définition, le public complète, participation (téléphone, parole, télévision).",
+       "explication": "« Définition » = la quantité d'informations donnée. Médium chaud : il te donne tout, tu reçois sans compléter (le cinéma, très précis). Médium froid : il donne peu, tu dois compléter et participer (une conversation au téléphone). Attention, piège : comme le dit le cours, la télévision est classée parmi les médias froids."
       },
       {
        "id": "card:medi:c13:007",
        "q": "Qu'est-ce que le gatekeeping ?",
-       "r": "Concept de Kurt Lewin appliqué au journalisme par David White : le journaliste-portier sélectionne certaines nouvelles et en écarte d'autres, ce qui détermine les connaissances du public."
+       "r": "Concept de Kurt Lewin appliqué au journalisme par David White : le journaliste-portier sélectionne certaines nouvelles et en écarte d'autres, ce qui détermine les connaissances du public.",
+       "explication": "« Gatekeeper » = portier. Comme le videur d'une boîte de nuit qui choisit qui entre, le journaliste choisit quelles nouvelles passeront au JT. Celles qu'il écarte, le public ne les connaîtra pas."
       },
       {
        "id": "card:medi:c13:008",
@@ -4463,7 +4561,8 @@
       {
        "id": "card:medi:c13:009",
        "q": "Qu'est-ce que le framing et le priming ?",
-       "r": "Cadrage : sélectionner des éléments de la réalité pour promouvoir un aspect et un jugement. Amorçage : influer sur les critères selon lesquels le public juge acteurs et thèmes."
+       "r": "Cadrage : sélectionner des éléments de la réalité pour promouvoir un aspect et un jugement. Amorçage : influer sur les critères selon lesquels le public juge acteurs et thèmes.",
+       "explication": "Framing (cadrage) : la même grève présentée comme « usagers pris en otage » ou comme « travailleurs qui défendent leurs droits ». Priming (amorçage) : parler beaucoup d'insécurité avant une élection pousse les électeurs à juger les candidats sur ce thème."
       },
       {
        "id": "card:medi:c13:010",
@@ -4483,7 +4582,8 @@
       {
        "id": "card:medi:c13:013",
        "q": "Qu'est-ce que l'IA et quels en sont les types ?",
-       "r": "Théories et techniques pour simuler les fonctions cognitives humaines (McCarthy, Dartmouth, 1956). IA faible (tâche spécifique) vs IA forte (générale, hypothétique) ; IA générative (réseaux de neurones)."
+       "r": "Théories et techniques pour simuler les fonctions cognitives humaines (McCarthy, Dartmouth, 1956). IA faible (tâche spécifique) vs IA forte (générale, hypothétique) ; IA générative (réseaux de neurones).",
+       "explication": "IA faible : très douée pour une seule tâche (reconnaître des visages, jouer aux échecs). IA forte : une IA qui penserait comme un humain sur tout, qui n'existe pas. IA générative : elle produit du texte, des images ou du son (ChatGPT, Midjourney)."
       },
       {
        "id": "card:medi:c13:014",
@@ -4498,7 +4598,8 @@
       {
        "id": "card:medi:c13:016",
        "q": "Pourquoi l'économie du lien est-elle menacée ?",
-       "r": "Le « moteur de réponse » donne l'essentiel sans visite du site : trafic Google vers 2 500 sites −33 % (2024-2025), sans pouvoir isoler la part de l'IA. Réponses : négociation, newsletters, applis, licences."
+       "r": "Le « moteur de réponse » donne l'essentiel sans visite du site : trafic Google vers 2 500 sites −33 % (2024-2025), sans pouvoir isoler la part de l'IA. Réponses : négociation, newsletters, applis, licences.",
+       "explication": "« Économie du lien » : les médias vivent des visites venues des liens (Google, réseaux). Si l'IA donne directement la réponse, plus personne ne clique : les médias perdent leurs lecteurs et leurs revenus publicitaires."
       },
       {
        "id": "card:medi:c13:017",
@@ -4513,7 +4614,8 @@
       {
        "id": "card:medi:c13:019",
        "q": "Pourquoi 60 % d'approbation dans un sondage ne signifie-t-il pas une priorité pour 60 % de la population ?",
-       "r": "Les répondants ont réagi à une question précise, à un moment donné, parmi des réponses limitées ; ils n'auraient pas forcément formulé ni hiérarchisé le problème ainsi."
+       "r": "Les répondants ont réagi à une question précise, à un moment donné, parmi des réponses limitées ; ils n'auraient pas forcément formulé ni hiérarchisé le problème ainsi.",
+       "explication": "Exemple : à la question « êtes-vous pour plus de pistes cyclables ? », 60 % disent oui. Mais si on leur avait demandé « quelle est votre priorité ? », peu auraient cité les pistes cyclables. Approuver n'est pas prioriser."
       },
       {
        "id": "card:medi:c13:020",

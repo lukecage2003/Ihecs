@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "ECRI1108 — Critique des sources (Gilles Dal)",
- "createdAt": "2026-12-24T13:24:54.000Z",
+ "createdAt": "2026-12-24T15:07:31.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du support de cours CRIT-S001 2026-2027 (Gilles Dal) déposé dans le dossier Drive IHECS STUDY OS. Le PDF fait 48 Mo : seules ses 338 premières pages ont pu être lues. Les annexes sont des vidéos et ne sont pas résumées."
@@ -85,12 +85,14 @@
       {
        "id": "card:crit:c1:001",
        "q": "Critiquer, est-ce rejeter ?",
-       "r": "Non. Critiquer, c'est faire preuve de vigilance (attitude ouverte), par opposition au dogmatisme (attitude fermée)."
+       "r": "Non. Critiquer, c'est faire preuve de vigilance (attitude ouverte), par opposition au dogmatisme (attitude fermée).",
+       "explication": "Être critique, c'est comme un détective : on examine avant de croire ou de rejeter. Le contraire, le dogmatisme, c'est décider d'avance qu'on a raison (ou que « les médias mentent tous ») sans examiner."
       },
       {
        "id": "card:crit:c1:002",
        "q": "Qu'est-ce qu'une source ?",
-       "r": "Le média, et ce sur quoi le média se base."
+       "r": "Le média, et ce sur quoi le média se base.",
+       "explication": "Deux niveaux : le média qui te donne l'info (un journal, une vidéo YouTube) et ce sur quoi il s'appuie (un témoin, une étude, une agence de presse). Il faut vérifier les deux."
       },
       {
        "id": "card:crit:c1:003",
@@ -100,7 +102,8 @@
       {
        "id": "card:crit:c1:004",
        "q": "Que veut dire « l'actualité = la manière dont l'actualité est racontée » ?",
-       "r": "Le contenu est indissociable de son support : on n'a jamais accès aux faits sans la mise en récit du média."
+       "r": "Le contenu est indissociable de son support : on n'a jamais accès aux faits sans la mise en récit du média.",
+       "explication": "Exemple : le même fait (une manifestation) peut être raconté comme « une foule pacifique » ou « des débordements ». On ne voit jamais le fait « nu » : on voit toujours un récit, avec des choix d'images, de mots, de musique."
       },
       {
        "id": "card:crit:c1:005",
@@ -110,17 +113,20 @@
       {
        "id": "card:crit:c1:006",
        "q": "Quelles questions se poser face au reportage sur la controverse Élysée / CNews ?",
-       "r": "Pourquoi cette musique ? Est-ce factuel ou trop bienveillant ? Penche-t-il pour un camp ? Ridiculise-t-il l'autre ? Faut-il donner la parole à tout le monde (free speech) ?"
+       "r": "Pourquoi cette musique ? Est-ce factuel ou trop bienveillant ? Penche-t-il pour un camp ? Ridiculise-t-il l'autre ? Faut-il donner la parole à tout le monde (free speech) ?",
+       "explication": "Ces questions forment une grille utilisable pour toute vidéo : 1) la forme (musique, montage) ; 2) le fond (faits ou opinion ?) ; 3) l'équilibre (un camp favorisé ? l'autre moqué ?) ; 4) qui a le droit de parler."
       },
       {
        "id": "card:crit:c1:007",
        "q": "Quels mots et procédés du reportage du service public le cours relève-t-il ?",
-       "r": "« Sphère Bolloré », « Pravda » suivi d'une note de musique basse, illibéralisme, référence à « 1984 » d'Orwell et au ministère de la Vérité."
+       "r": "« Sphère Bolloré », « Pravda » suivi d'une note de musique basse, illibéralisme, référence à « 1984 » d'Orwell et au ministère de la Vérité.",
+       "explication": "Ces procédés suggèrent un jugement sans le dire : comparer une chaîne à la « Pravda » (le journal officiel de l'URSS) ou au « ministère de la Vérité » du roman 1984 (qui réécrit la réalité), c'est l'accuser de propagande sans le démontrer. La musique grave ajoute l'émotion."
       },
       {
        "id": "card:crit:c1:008",
        "q": "Quel est le dilemme final de l'introduction ?",
-       "r": "Le free speech à l'américaine, ou une réglementation jugée étouffante pour la liberté d'expression ?"
+       "r": "Le free speech à l'américaine, ou une réglementation jugée étouffante pour la liberté d'expression ?",
+       "explication": "« Free speech » à l'américaine : presque tout peut être dit, même le choquant. Règlementation à l'européenne : des limites fixées par la loi (haine, diffamation…). Le cours ne tranche pas : chaque choix a un prix."
       }
      ],
      "quiz": [
@@ -246,12 +252,14 @@
       {
        "id": "card:crit:c2:001",
        "q": "Quel principe ouvre la partie 1 ?",
-       "r": "Toute lecture critique de l'actualité n'est pas nécessairement inspirée : le critique n'a pas raison par principe, le média « mainstream » n'a pas tort par principe."
+       "r": "Toute lecture critique de l'actualité n'est pas nécessairement inspirée : le critique n'a pas raison par principe, le média « mainstream » n'a pas tort par principe.",
+       "explication": "Ce n'est pas parce que quelqu'un dit « on vous ment » qu'il dit vrai, ni parce qu'un grand média dit quelque chose qu'il a tort. « Mainstream » = les grands médias les plus suivis. On juge chaque information sur ses preuves."
       },
       {
        "id": "card:crit:c2:002",
        "q": "Cite trois paradoxes du document critique analysé.",
-       "r": "Se plaindre de ne pas pouvoir critiquer alors qu'on critique ; se plaindre d'atteintes à la liberté d'expression en l'utilisant ; dénoncer la mise en scène du pouvoir en faisant soi-même des mises en scène."
+       "r": "Se plaindre de ne pas pouvoir critiquer alors qu'on critique ; se plaindre d'atteintes à la liberté d'expression en l'utilisant ; dénoncer la mise en scène du pouvoir en faisant soi-même des mises en scène.",
+       "explication": "Repère-les comme des contradictions internes : le document fait lui-même ce qu'il reproche aux autres. Exemple : une vidéo qui dénonce « la mise en scène » avec un montage très mis en scène."
       },
       {
        "id": "card:crit:c2:003",
@@ -261,22 +269,26 @@
       {
        "id": "card:crit:c2:004",
        "q": "Pourquoi « en vérité, il a été hué » est-il à prendre avec des pincettes ?",
-       "r": "Parce que la vérité est multiple : il a pu être applaudi par certains et hué par d'autres."
+       "r": "Parce que la vérité est multiple : il a pu être applaudi par certains et hué par d'autres.",
+       "explication": "Méfie-toi des formules « en vérité », « la réalité, c'est que » : elles présentent un point de vue comme la seule vérité. Dans une foule, plusieurs choses peuvent être vraies en même temps."
       },
       {
        "id": "card:crit:c2:005",
        "q": "Quelle explication le cours donne-t-il à ces paradoxes ?",
-       "r": "L'effet Dunning-Kruger, ou effet de surconfiance."
+       "r": "L'effet Dunning-Kruger, ou effet de surconfiance.",
+       "explication": "L'effet Dunning-Kruger : moins on connaît un sujet, plus on a tendance à surestimer ce qu'on en sait (on ne voit pas ce qu'on ignore). Exemple : après une vidéo de 10 minutes, se croire plus compétent que des experts."
       },
       {
        "id": "card:crit:c2:006",
        "q": "Comment chaque propagande se présente-t-elle ?",
-       "r": "Comme une lutte contre la propagande de l'adversaire ; le propagandiste se dit toujours en minorité."
+       "r": "Comme une lutte contre la propagande de l'adversaire ; le propagandiste se dit toujours en minorité.",
+       "explication": "Exemple : chaque camp dit « nous, nous disons la vérité ; eux font de la propagande », et « nous sommes une minorité courageuse ». Se présenter en victime minoritaire rend le message plus sympathique."
       },
       {
        "id": "card:crit:c2:007",
        "q": "Que reproche Raymond Aron aux intellectuels dans L'Opium des intellectuels (1955) ?",
-       "r": "Leur crédulité et leur dogmatisme communiste : impitoyables envers les démocraties bourgeoises, complaisants envers les crimes des démocraties populaires ; ils idolâtrent l'Histoire comme un dieu."
+       "r": "Leur crédulité et leur dogmatisme communiste : impitoyables envers les démocraties bourgeoises, complaisants envers les crimes des démocraties populaires ; ils idolâtrent l'Histoire comme un dieu.",
+       "explication": "« L'opium des intellectuels » reprend la formule de Marx (« la religion est l'opium du peuple ») et la retourne : pour Aron, le marxisme est devenu une sorte de religion pour les intellectuels. Il leur reproche d'avoir deux poids, deux mesures."
       },
       {
        "id": "card:crit:c2:008",
@@ -286,7 +298,8 @@
       {
        "id": "card:crit:c2:009",
        "q": "Selon Barthes, qu'est-ce qu'un mythe ?",
-       "r": "Un signe changé en vérité, fabriqué par les médias et la publicité ; il remplace l'explication et véhicule les valeurs bourgeoises comme des évidences (ex. la frange du Romain dans le péplum)."
+       "r": "Un signe changé en vérité, fabriqué par les médias et la publicité ; il remplace l'explication et véhicule les valeurs bourgeoises comme des évidences (ex. la frange du Romain dans le péplum).",
+       "explication": "Exemple de Barthes : dans les films sur Rome antique, tous les acteurs ont une frange pour « faire romain ». Ce détail ne prouve rien, mais il est présenté comme une évidence. Un mythe, c'est ça : un signe qui fait passer une idée pour naturelle."
       },
       {
        "id": "card:crit:c2:010",
@@ -425,12 +438,14 @@
       {
        "id": "card:crit:c3:001",
        "q": "Pourquoi faut-il « décrypter les décryptages » ?",
-       "r": "Parce que les décryptages ne sont pas exempts de reproches : ils peuvent simplifier, sortir des phrases de leur contexte, user de montages tendancieux."
+       "r": "Parce que les décryptages ne sont pas exempts de reproches : ils peuvent simplifier, sortir des phrases de leur contexte, user de montages tendancieux.",
+       "explication": "Un « décryptage » (une vidéo qui explique « ce qu'on ne vous dit pas ») est lui aussi un récit, avec ses choix. Il faut lui appliquer la même vigilance qu'au média qu'il critique."
       },
       {
        "id": "card:crit:c3:002",
        "q": "Que reproche le cours à la simplification ?",
-       "r": "Elle procède de la pensée magique : prétendre faire le tour d'une question complexe en quelques minutes ; culture du raccourci, gentils contre méchants."
+       "r": "Elle procède de la pensée magique : prétendre faire le tour d'une question complexe en quelques minutes ; culture du raccourci, gentils contre méchants.",
+       "explication": "« Pensée magique » : croire qu'on peut comprendre une question compliquée (une guerre, une crise économique) en 3 minutes, avec des gentils et des méchants. La réalité a presque toujours plus de nuances."
       },
       {
        "id": "card:crit:c3:003",
@@ -440,17 +455,20 @@
       {
        "id": "card:crit:c3:004",
        "q": "Quels sont les trois travers de la rhétorique réactionnaire selon Hirschman (1992) ?",
-       "r": "L'inanité, la mise en péril, l'effet pervers."
+       "r": "L'inanité, la mise en péril, l'effet pervers.",
+       "explication": "Trois arguments pour refuser un changement : inanité = « ça ne servira à rien » ; mise en péril = « ça va menacer ce qu'on a déjà » ; effet pervers = « ça va produire l'inverse de ce qu'on veut ». Exemple : contre une aide sociale, « elle rendra les gens paresseux » (effet pervers)."
       },
       {
        "id": "card:crit:c3:005",
        "q": "Quels mécanismes de la rhétorique progressiste le cours cite-t-il ?",
-       "r": "Le sens de l'Histoire, la corrélation entre intentions et résultats, les gentils contre les méchants."
+       "r": "Le sens de l'Histoire, la corrélation entre intentions et résultats, les gentils contre les méchants.",
+       "explication": "Les arguments en miroir : « l'Histoire va dans notre sens » ; « nos intentions sont bonnes donc les résultats le seront » ; « nous sommes les gentils ». Le cours montre que les deux camps ont leurs ficelles rhétoriques."
       },
       {
        "id": "card:crit:c3:006",
        "q": "Quelle est la limite de la déconstruction ?",
-       "r": "On devient vite incompréhensible et hermétique ; et il n'y a pas forcément de vérité derrière."
+       "r": "On devient vite incompréhensible et hermétique ; et il n'y a pas forcément de vérité derrière.",
+       "explication": "« Déconstruire » = démonter un discours pour montrer ses présupposés cachés. Utile, mais si on démonte tout, on finit par ne plus rien dire de clair, et rien ne garantit qu'on trouve « la » vérité derrière."
       },
       {
        "id": "card:crit:c3:007",
@@ -470,7 +488,8 @@
       {
        "id": "card:crit:c3:010",
        "q": "Que fait-on souvent en « décryptant » un langage, selon le cours ?",
-       "r": "On le remplace par un autre, tout aussi subjectif, et non par la réalité (ex. « réformes nécessaires » → « recul social »)."
+       "r": "On le remplace par un autre, tout aussi subjectif, et non par la réalité (ex. « réformes nécessaires » → « recul social »).",
+       "explication": "Exemple : traduire « réformes nécessaires » par « recul social », ce n'est pas révéler la vérité, c'est remplacer un vocabulaire orienté par un autre vocabulaire orienté."
       },
       {
        "id": "card:crit:c3:011",
@@ -480,7 +499,8 @@
       {
        "id": "card:crit:c3:012",
        "q": "Quelle différence le cours fait-il entre propagande en dictature et langue de bois en démocratie ?",
-       "r": "En dictature, la propagande dit que tout va bien ; en démocratie, la langue de bois dit que tout va mal (l'élu doit montrer son empathie)."
+       "r": "En dictature, la propagande dit que tout va bien ; en démocratie, la langue de bois dit que tout va mal (l'élu doit montrer son empathie).",
+       "explication": "La langue de bois, ce sont des phrases creuses qui ne disent rien de précis tout en donnant l'air d'agir. En démocratie, l'élu doit montrer qu'il comprend les problèmes, d'où « tout va mal, mais je vous ai entendus »."
       },
       {
        "id": "card:crit:c3:013",
@@ -490,7 +510,8 @@
       {
        "id": "card:crit:c3:014",
        "q": "Donne un exemple de phrase de langue de bois du cours.",
-       "r": "« Il faut mettre tous les problèmes sur la table sans tabous, dans un souci de rassemblement citoyen. »"
+       "r": "« Il faut mettre tous les problèmes sur la table sans tabous, dans un souci de rassemblement citoyen. »",
+       "explication": "Test pour repérer la langue de bois : cette phrase pourrait-elle être dite par n'importe qui, sur n'importe quel sujet ? Ici oui : aucun problème n'est nommé, aucune solution n'est proposée."
       }
      ],
      "quiz": [
@@ -639,12 +660,14 @@
       {
        "id": "card:crit:c4:001",
        "q": "Donne la définition de la propagande selon le cours.",
-       "r": "La diffusion en masse d'une idéologie par tous les moyens disponibles dans le but d'influencer l'opinion publique sur un sujet politique, social ou religieux : un contrôle des esprits méthodique et réfléchi."
+       "r": "La diffusion en masse d'une idéologie par tous les moyens disponibles dans le but d'influencer l'opinion publique sur un sujet politique, social ou religieux : un contrôle des esprits méthodique et réfléchi.",
+       "explication": "Les mots clés : « en masse » (beaucoup de monde), « idéologie » (un système d'idées), « tous les moyens » (affiches, films, discours) et « méthodique » (c'est organisé, pas spontané)."
       },
       {
        "id": "card:crit:c4:002",
        "q": "Toute persuasion politique est-elle de la propagande ?",
-       "r": "Non : une campagne électorale « à la loyale » cherche à convaincre sans bourrer le crâne."
+       "r": "Non : une campagne électorale « à la loyale » cherche à convaincre sans bourrer le crâne.",
+       "explication": "La différence : une campagne loyale te donne des arguments et te laisse juger ; la propagande veut contrôler ce que tu penses, en écartant les autres voix et en répétant sans fin."
       },
       {
        "id": "card:crit:c4:003",
@@ -659,22 +682,26 @@
       {
        "id": "card:crit:c4:005",
        "q": "Cite quatre bases de la propagande « à l'ancienne ».",
-       "r": "Culte du chef ; monde simplifié en eux/nous ; diabolisation de l'ennemi ; références à des autorités ; appel aux mythes fondateurs ; euphémismes ; symboles nationaux ; argument du bon sens."
+       "r": "Culte du chef ; monde simplifié en eux/nous ; diabolisation de l'ennemi ; références à des autorités ; appel aux mythes fondateurs ; euphémismes ; symboles nationaux ; argument du bon sens.",
+       "explication": "Pour reconnaître une propagande, cherche ces signes : un chef qui a toujours raison, un monde coupé en « nous » et « eux », un ennemi présenté comme un monstre, et des mots adoucis pour cacher la violence."
       },
       {
        "id": "card:crit:c4:006",
        "q": "Donne trois euphémismes de propagande du cours.",
-       "r": "Frappes aériennes (bombardements), dommages collatéraux (victimes civiles), intervention humanitaire préventive (expédition militaire)."
+       "r": "Frappes aériennes (bombardements), dommages collatéraux (victimes civiles), intervention humanitaire préventive (expédition militaire).",
+       "explication": "Un euphémisme adoucit une réalité dure. « Dommages collatéraux » sonne technique et neutre ; « des civils tués » fait ressentir ce qui s'est passé. Choisir le mot, c'est choisir l'émotion du public."
       },
       {
        "id": "card:crit:c4:007",
        "q": "Quel est le leitmotiv de la propagande ?",
-       "r": "Une idée fausse mais claire et précise aura toujours plus de puissance qu'une idée vraie mais complexe."
+       "r": "Une idée fausse mais claire et précise aura toujours plus de puissance qu'une idée vraie mais complexe.",
+       "explication": "Une idée simple se retient et se répète facilement (« c'est la faute de… »). Une idée vraie mais nuancée demande de l'effort. C'est pour ça que la propagande simplifie toujours."
       },
       {
        "id": "card:crit:c4:008",
        "q": "Pourquoi Versailles n'est-il pas de la propagande selon Paul Veyne ?",
-       "r": "C'est de l'apparat : il manifeste la splendeur d'un roi auquel les sujets croient d'avance ; il ne cherche pas à convaincre."
+       "r": "C'est de l'apparat : il manifeste la splendeur d'un roi auquel les sujets croient d'avance ; il ne cherche pas à convaincre.",
+       "explication": "« Apparat » = le faste, la mise en scène de la grandeur (palais, cérémonies). Le roi n'a pas besoin de convaincre : ses sujets croient déjà en lui. Versailles affiche le pouvoir, il ne fait pas campagne."
       },
       {
        "id": "card:crit:c4:009",
@@ -689,12 +716,14 @@
       {
        "id": "card:crit:c4:011",
        "q": "Qu'est-ce que la force « pragmatique » des images ?",
-       "r": "Même non regardées, elles agissent : elles prouvent que le pouvoir occupe l'espace public et socialisent par imprégnation silencieuse."
+       "r": "Même non regardées, elles agissent : elles prouvent que le pouvoir occupe l'espace public et socialisent par imprégnation silencieuse.",
+       "explication": "« Pragmatique » = qui agit concrètement. Une statue du chef sur la place, même si personne ne la regarde vraiment, rappelle chaque jour qui commande. Elle agit par sa simple présence."
       },
       {
        "id": "card:crit:c4:012",
        "q": "Qu'est-ce que l'unité mentale des foules chez Le Bon ?",
-       "r": "La foule forme une âme collective transitoire où la personnalité consciente s'évanouit et l'esprit critique disparaît."
+       "r": "La foule forme une âme collective transitoire où la personnalité consciente s'évanouit et l'esprit critique disparaît.",
+       "explication": "Exemple : dans un stade, des gens calmes peuvent se mettre à crier des insultes qu'ils n'auraient jamais dites seuls. Pour Le Bon, la foule a une « âme » propre, où l'esprit critique de chacun disparaît."
       },
       {
        "id": "card:crit:c4:013",
@@ -704,7 +733,8 @@
       {
        "id": "card:crit:c4:014",
        "q": "Sur quoi repose le pouvoir du meneur selon Le Bon ?",
-       "r": "Sur l'affirmation et la répétition, et surtout sur son prestige (exemple : Napoléon Ier)."
+       "r": "Sur l'affirmation et la répétition, et surtout sur son prestige (exemple : Napoléon Ier).",
+       "explication": "Retiens les trois outils du meneur : affirmer (sans démontrer), répéter (jusqu'à ce que ça paraisse vrai) et le prestige (une aura qui empêche de le contester)."
       }
      ],
      "quiz": [
@@ -868,7 +898,8 @@
       {
        "id": "card:crit:c5:002",
        "q": "Qu'appelle Arendt les « masses » ?",
-       "r": "Des gens qui, par leur nombre ou leur indifférence, ne peuvent s'intégrer dans aucune organisation fondée sur l'intérêt commun (partis, syndicats, conseils municipaux)."
+       "r": "Des gens qui, par leur nombre ou leur indifférence, ne peuvent s'intégrer dans aucune organisation fondée sur l'intérêt commun (partis, syndicats, conseils municipaux).",
+       "explication": "Exemple : des gens qui ne se sentent représentés par aucun parti, aucun syndicat, aucun groupe. Isolés et sans repères, ils deviennent une proie facile pour un mouvement qui leur promet une appartenance."
       },
       {
        "id": "card:crit:c5:003",
@@ -878,7 +909,8 @@
       {
        "id": "card:crit:c5:004",
        "q": "Que suppriment la terreur et l'idéologie ?",
-       "r": "La terreur supprime la liberté extérieure ; l'idéologie supprime la liberté intérieure."
+       "r": "La terreur supprime la liberté extérieure ; l'idéologie supprime la liberté intérieure.",
+       "explication": "Liberté extérieure = pouvoir agir, se déplacer, se réunir (la terreur l'écrase par la peur). Liberté intérieure = pouvoir penser par soi-même (l'idéologie l'écrase en imposant une seule façon de voir)."
       },
       {
        "id": "card:crit:c5:005",
@@ -888,7 +920,8 @@
       {
        "id": "card:crit:c5:006",
        "q": "Qu'est-ce que la LTI ?",
-       "r": "La Lingua Tertii Imperii, langue du IIIe Reich, analysée par le philologue Victor Klemperer dans son Journal."
+       "r": "La Lingua Tertii Imperii, langue du IIIe Reich, analysée par le philologue Victor Klemperer dans son Journal.",
+       "explication": "« Lingua Tertii Imperii » = « langue du Troisième Reich » en latin. Klemperer, philologue (spécialiste de la langue), observait chaque jour comment les nazis transformaient les mots."
       },
       {
        "id": "card:crit:c5:007",
@@ -898,7 +931,8 @@
       {
        "id": "card:crit:c5:008",
        "q": "Quelle image Klemperer utilise-t-il pour l'effet des mots ?",
-       "r": "De minuscules doses d'arsenic : on les avale sans y prendre garde, l'effet toxique vient plus tard."
+       "r": "De minuscules doses d'arsenic : on les avale sans y prendre garde, l'effet toxique vient plus tard.",
+       "explication": "Image à retenir : une seule dose d'arsenic ne se remarque pas, mais à force, elle empoisonne. De même, à force d'entendre des mots nazis, on les répète sans y penser, et on finit par penser avec eux."
       },
       {
        "id": "card:crit:c5:009",
@@ -913,7 +947,8 @@
       {
        "id": "card:crit:c5:011",
        "q": "Que montre Rhinocéros d'Ionesco ?",
-       "r": "Une langue familière peut se métamorphoser : les mêmes mots, mais plus la même langue ; la langue se rétrécit et des mots deviennent obligatoires."
+       "r": "Une langue familière peut se métamorphoser : les mêmes mots, mais plus la même langue ; la langue se rétrécit et des mots deviennent obligatoires.",
+       "explication": "Dans la pièce, les habitants d'une ville se transforment un à un en rhinocéros. C'est une image de la contagion d'une idéologie : peu à peu, tout le monde adopte les mêmes mots et la même pensée."
       },
       {
        "id": "card:crit:c5:012",
@@ -933,12 +968,14 @@
       {
        "id": "card:crit:c5:015",
        "q": "Qu'est-ce que la reductio ad hitlerum (critique d'Erner) ?",
-       "r": "Disqualifier un phénomène par l'affinité qu'on lui prête avec le nazisme ; à force de voir du nazisme partout, on ne le distingue plus là où il est vraiment."
+       "r": "Disqualifier un phénomène par l'affinité qu'on lui prête avec le nazisme ; à force de voir du nazisme partout, on ne le distingue plus là où il est vraiment.",
+       "explication": "« Reductio ad hitlerum » (latin pour « réduction à Hitler ») : comparer un adversaire au nazisme pour le disqualifier sans argumenter. À force, le mot « nazi » perd son sens."
       },
       {
        "id": "card:crit:c5:016",
        "q": "Quelle est la conclusion du cours sur le débat Chapoutot ?",
-       "r": "Critiquer une critique du management ne signifie pas défendre le management."
+       "r": "Critiquer une critique du management ne signifie pas défendre le management.",
+       "explication": "C'est le même principe que tout le cours : critiquer la manière dont un argument est construit ne veut pas dire qu'on soutient le camp opposé."
       }
      ],
      "quiz": [
@@ -1092,7 +1129,8 @@
       {
        "id": "card:crit:c6:005",
        "q": "Quelle nuance le cours apporte-t-il aux critiques de Disney par David Colon ?",
-       "r": "Se garder des anachronismes moralisateurs : il est commode de juger une époque quand on en vit une autre."
+       "r": "Se garder des anachronismes moralisateurs : il est commode de juger une époque quand on en vit une autre.",
+       "explication": "« Anachronisme » = juger le passé avec les valeurs d'aujourd'hui. Exemple : reprocher à un film de 1943 de ne pas avoir notre regard de 2026. On peut analyser sans oublier le contexte de l'époque (la guerre mondiale)."
       },
       {
        "id": "card:crit:c6:006",
@@ -1107,7 +1145,8 @@
       {
        "id": "card:crit:c6:008",
        "q": "Que signifie « je fais du cinéma poing » (Eisenstein) ?",
-       "r": "Ses films sont un montage d'images destiné à impressionner le spectateur, pas à observer."
+       "r": "Ses films sont un montage d'images destiné à impressionner le spectateur, pas à observer.",
+       "explication": "Image : le « cinéma poing » frappe le spectateur comme un coup de poing. Le montage enchaîne des images fortes pour produire une émotion et une idée, pas pour montrer la réalité de façon neutre."
       },
       {
        "id": "card:crit:c6:009",
@@ -1117,7 +1156,8 @@
       {
        "id": "card:crit:c6:010",
        "q": "American Sniper est-il de la propagande selon le cours ?",
-       "r": "Il reflète des valeurs, mais cela ne suffit pas : les films de propagande sont des commandes de l'État (avec la nuance des commandes détournées)."
+       "r": "Il reflète des valeurs, mais cela ne suffit pas : les films de propagande sont des commandes de l'État (avec la nuance des commandes détournées).",
+       "explication": "Le critère du cours : un film de propagande est une commande de l'État. Un film qui partage les valeurs d'un pays n'est donc pas automatiquement de la propagande."
       },
       {
        "id": "card:crit:c6:011",
@@ -1127,7 +1167,8 @@
       {
        "id": "card:crit:c6:012",
        "q": "Qui est Edward Bernays ?",
-       "r": "Le neveu de Freud (1891-1995), père des relations publiques, de la propagande politique institutionnelle et du consumérisme américain."
+       "r": "Le neveu de Freud (1891-1995), père des relations publiques, de la propagande politique institutionnelle et du consumérisme américain.",
+       "explication": "« Relations publiques » (RP) = soigner l'image d'une entreprise ou d'un gouvernement auprès du public. Bernays utilisait les idées de son oncle Freud sur les désirs cachés pour faire vendre."
       },
       {
        "id": "card:crit:c6:013",
@@ -1137,12 +1178,14 @@
       {
        "id": "card:crit:c6:014",
        "q": "Comment Bernays a-t-il fait fumer les femmes ?",
-       "r": "Il a présenté la cigarette comme symbole d'émancipation : des jeunes femmes allument des cigarettes au défilé de Pâques, les « flambeaux de la liberté »."
+       "r": "Il a présenté la cigarette comme symbole d'émancipation : des jeunes femmes allument des cigarettes au défilé de Pâques, les « flambeaux de la liberté ».",
+       "explication": "La technique : ne pas vendre un produit, mais une idée à laquelle il est associé. La cigarette devient un symbole de liberté pour les femmes. C'est le principe de beaucoup de pubs : on achète une image de soi."
       },
       {
        "id": "card:crit:c6:015",
        "q": "Quelles « ficelles » le cours repère-t-il dans le documentaire sur Bernays ?",
-       "r": "Un témoin unique à charge (Chomsky), l'identité d'un témoin non précisée d'emblée, lettres de couleur et musique relax, Bernays qui se fait mousser."
+       "r": "Un témoin unique à charge (Chomsky), l'identité d'un témoin non précisée d'emblée, lettres de couleur et musique relax, Bernays qui se fait mousser.",
+       "explication": "Le même regard critique s'applique à un documentaire contre la propagande : un seul témoin, une musique qui oriente, une identité cachée. Ce sont des « ficelles » de montage à repérer."
       }
      ],
      "quiz": [
@@ -1281,7 +1324,8 @@
       {
        "id": "card:crit:c7:001",
        "q": "Qu'est-ce que l'effet d'illusion de vérité ?",
-       "r": "La répétition d'une information la rend plus crédible, parce qu'elle facilite son accès à la mémoire, qu'on prend pour un indice de crédibilité."
+       "r": "La répétition d'une information la rend plus crédible, parce qu'elle facilite son accès à la mémoire, qu'on prend pour un indice de crédibilité.",
+       "explication": "Exemple : tu entends trois fois « les carottes améliorent la vue la nuit ». Au troisième passage, l'info te semble familière, et ton cerveau confond « familier » avec « vrai ». Répéter ne prouve rien, mais ça convainc."
       },
       {
        "id": "card:crit:c7:002",
@@ -1296,12 +1340,14 @@
       {
        "id": "card:crit:c7:004",
        "q": "Quelles sont les deux théories testées par Pennycook et Rand ?",
-       "r": "La théorie classique du raisonnement (manque d'attention, intuition trompeuse) et la théorie du raisonnement motivé (l'effort sert à justifier ses croyances)."
+       "r": "La théorie classique du raisonnement (manque d'attention, intuition trompeuse) et la théorie du raisonnement motivé (l'effort sert à justifier ses croyances).",
+       "explication": "Deux explications : 1) on croit aux fake news parce qu'on ne réfléchit pas assez (on va trop vite) ; 2) on y croit parce qu'on réfléchit… mais pour défendre ce qu'on pense déjà (raisonnement motivé)."
       },
       {
        "id": "card:crit:c7:005",
        "q": "Quel est le résultat de l'article 2 ?",
-       "r": "Les plus analytiques sont les plus sceptiques face aux fake news, quelles que soient leurs préférences politiques : c'est la théorie classique qui l'emporte."
+       "r": "Les plus analytiques sont les plus sceptiques face aux fake news, quelles que soient leurs préférences politiques : c'est la théorie classique qui l'emporte.",
+       "explication": "Bonne nouvelle : prendre le temps de réfléchir aide vraiment à repérer les fausses infos, quel que soit le bord politique. Le conseil pratique : ralentir avant de partager."
       },
       {
        "id": "card:crit:c7:006",
@@ -1331,12 +1377,14 @@
       {
        "id": "card:crit:c7:011",
        "q": "Que montre La Fabrique de l'ignorance ?",
-       "r": "Comment des industries (tabac, climat, pesticides) financent des études concurrentes pour créer un nuage de doute : l'agnotologie."
+       "r": "Comment des industries (tabac, climat, pesticides) financent des études concurrentes pour créer un nuage de doute : l'agnotologie.",
+       "explication": "« Agnotologie » = l'étude de la fabrication de l'ignorance. Exemple : une industrie finance des études pour faire croire que la science « n'est pas sûre », afin de retarder les lois qui la gêneraient."
       },
       {
        "id": "card:crit:c7:012",
        "q": "Quelle est l'issue du procès Bolloré contre France Télévisions ?",
-       "r": "Juin 2018 : Bolloré est débouté (rien de diffamatoire) et condamné à verser 21 000 € de frais ; France Télévisions parlait de procédure-bâillon."
+       "r": "Juin 2018 : Bolloré est débouté (rien de diffamatoire) et condamné à verser 21 000 € de frais ; France Télévisions parlait de procédure-bâillon.",
+       "explication": "« Procédure-bâillon » : un procès lancé par un puissant non pas pour gagner, mais pour faire peur et coûter cher à un média, afin qu'il n'ose plus enquêter."
       },
       {
        "id": "card:crit:c7:013",

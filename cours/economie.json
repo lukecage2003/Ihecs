@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "ECOP1126 — Économie politique",
- "createdAt": "2026-12-24T14:56:01.000Z",
+ "createdAt": "2026-12-24T15:12:38.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir des slides d'économie politique (Coralie Muylaert, chapitres 0 à 9) et des lectures obligatoires déposés dans le dossier Drive IHECS STUDY OS. Les slides indiquent l'année 2025-2026, Q2."
@@ -217,7 +217,8 @@
       {
        "id": "card:ecop:c1:001",
        "q": "Définis l'économie.",
-       "r": "La science qui étudie comment des ressources rares sont employées pour la satisfaction des besoins des hommes vivant en société."
+       "r": "La science qui étudie comment des ressources rares sont employées pour la satisfaction des besoins des hommes vivant en société.",
+       "explication": "Le mot clé est « rares » : on n'a jamais assez de temps, d'argent ou de matières pour tout faire. L'économie étudie comment on choisit, puisqu'on ne peut pas tout avoir."
       },
       {
        "id": "card:ecop:c1:002",
@@ -227,7 +228,8 @@
       {
        "id": "card:ecop:c1:003",
        "q": "Quel arbitrage pose le droit du travail ?",
-       "r": "Sécurité contre flexibilité : un système protecteur sécurise les travailleurs mais rend l'embauche plus prudente ; un système flexible facilite l'embauche mais précarise."
+       "r": "Sécurité contre flexibilité : un système protecteur sécurise les travailleurs mais rend l'embauche plus prudente ; un système flexible facilite l'embauche mais précarise.",
+       "explication": "Exemple : s'il est très difficile de licencier (sécurité), un patron hésite à embaucher, au cas où les affaires baisseraient. S'il est très facile de licencier (flexibilité), il embauche plus vite, mais les travailleurs sont moins protégés. On ne peut pas avoir les deux à fond."
       },
       {
        "id": "card:ecop:c1:004",
@@ -237,7 +239,8 @@
       {
        "id": "card:ecop:c1:005",
        "q": "Quel est l'effet d'une hausse des taux par la BCE sur le logement ?",
-       "r": "Le crédit devient plus cher, la demande immobilière baisse et la hausse des prix peut ralentir (pas toujours immédiatement)."
+       "r": "Le crédit devient plus cher, la demande immobilière baisse et la hausse des prix peut ralentir (pas toujours immédiatement).",
+       "explication": "La chaîne : BCE monte ses taux → les banques prêtent plus cher → un prêt pour une maison coûte plus cher chaque mois → moins de gens achètent → la demande baisse → les prix montent moins vite (ou baissent)."
       },
       {
        "id": "card:ecop:c1:006",
@@ -247,7 +250,8 @@
       {
        "id": "card:ecop:c1:007",
        "q": "Qu'est-ce que le chômage conjoncturel ?",
-       "r": "Un chômage dû au ralentissement de l'économie : moins d'emplois créés, même si tout le monde veut travailler."
+       "r": "Un chômage dû au ralentissement de l'économie : moins d'emplois créés, même si tout le monde veut travailler.",
+       "explication": "« Conjoncture » = la situation de l'économie à un moment donné (elle va bien ou mal). Quand elle ralentit, les entreprises vendent moins, embauchent moins, et le chômage monte, même si les gens cherchent activement du travail."
       },
       {
        "id": "card:ecop:c1:008",
@@ -257,7 +261,8 @@
       {
        "id": "card:ecop:c1:009",
        "q": "Quels arbitrages l'économie politique aide-t-elle à évaluer ?",
-       "r": "Entre efficacité, équité et soutenabilité."
+       "r": "Entre efficacité, équité et soutenabilité.",
+       "explication": "Efficacité : produire le plus possible avec ce qu'on a. Équité : répartir de façon juste. Soutenabilité : ne pas abîmer l'avenir (la planète). Une mesure peut être bonne pour l'un et mauvaise pour l'autre : il faut arbitrer."
       },
       {
        "id": "card:ecop:c1:010",
@@ -267,7 +272,8 @@
       {
        "id": "card:ecop:c1:011",
        "q": "Qu'apporte Gramsci à l'analyse des médias ?",
-       "r": "L'hégémonie culturelle : le pouvoir s'exerce aussi par le contrôle des discours et des représentations."
+       "r": "L'hégémonie culturelle : le pouvoir s'exerce aussi par le contrôle des discours et des représentations.",
+       "explication": "« Hégémonie culturelle » : le pouvoir ne passe pas seulement par la force ou la loi, mais aussi par les idées qu'on fait paraître « normales » (à force de les voir dans les médias, on les croit évidentes)."
       },
       {
        "id": "card:ecop:c1:012",
@@ -277,17 +283,20 @@
       {
        "id": "card:ecop:c1:013",
        "q": "Qu'est-ce que le coût d'opportunité ?",
-       "r": "La valeur de la meilleure alternative à laquelle on renonce (ex. investir dans l'éducation plutôt que dans la défense)."
+       "r": "La valeur de la meilleure alternative à laquelle on renonce (ex. investir dans l'éducation plutôt que dans la défense).",
+       "explication": "Exemple concret : si tu passes ta soirée au cinéma, le coût d'opportunité n'est pas seulement le prix du ticket, c'est aussi ce que tu aurais pu faire de mieux à la place (réviser, travailler et gagner de l'argent)."
       },
       {
        "id": "card:ecop:c1:014",
        "q": "Donne un exemple de raisonnement marginal en économie politique.",
-       "r": "L'indexation des salaires ou une hausse/baisse d'impôts : on ne se demande pas s'il faut payer des salaires, mais de combien les ajuster."
+       "r": "L'indexation des salaires ou une hausse/baisse d'impôts : on ne se demande pas s'il faut payer des salaires, mais de combien les ajuster.",
+       "explication": "« Marginal » = « en plus » ou « en moins » à la marge. On ne se demande pas « faut-il un impôt ? » mais « que se passe-t-il si on l'augmente un peu ? ». Les décisions se prennent sur ces petits changements."
       },
       {
        "id": "card:ecop:c1:015",
        "q": "Donne un exemple d'incitation positive et négative en économie politique.",
-       "r": "Prime à l'isolation des toitures (positive) ; taxe carbone sur la pollution industrielle (négative)."
+       "r": "Prime à l'isolation des toitures (positive) ; taxe carbone sur la pollution industrielle (négative).",
+       "explication": "« Incitation » = ce qui pousse à changer de comportement. Positive : on te récompense (une prime si tu isoles ton toit). Négative : on te fait payer (une taxe si tu pollues)."
       },
       {
        "id": "card:ecop:c1:016",
@@ -297,22 +306,26 @@
       {
        "id": "card:ecop:c1:017",
        "q": "Comment calcule-t-on la valeur ajoutée ?",
-       "r": "Valeur de la production moins consommation intermédiaire."
+       "r": "Valeur de la production moins consommation intermédiaire.",
+       "explication": "Exemple : un boulanger vend des pains pour 1 000 €, mais il a acheté pour 400 € de farine et d'électricité (les consommations intermédiaires). La valeur qu'il a vraiment ajoutée : 1 000 − 400 = 600 €."
       },
       {
        "id": "card:ecop:c1:018",
        "q": "Quelles sont les trois conditions d'un bien économique ?",
-       "r": "Être utile, disponible et rare."
+       "r": "Être utile, disponible et rare.",
+       "explication": "L'air qu'on respire est utile et disponible, mais pas rare : ce n'est pas un bien économique (on ne le paie pas). Un téléphone est utile, disponible **et** rare : il a un prix."
       },
       {
        "id": "card:ecop:c1:019",
        "q": "Quels sont les deux critères de classification des biens ?",
-       "r": "La rivalité (mon usage empêche-t-il celui des autres ?) et l'exclusivité (l'accès est-il restreint/payant ?)."
+       "r": "La rivalité (mon usage empêche-t-il celui des autres ?) et l'exclusivité (l'accès est-il restreint/payant ?).",
+       "explication": "Rivalité : si je mange la pomme, tu ne peux plus la manger. Exclusivité (ou exclusion) : on peut t'empêcher d'y accéder si tu ne paies pas (un péage). Ces deux questions classent tous les biens."
       },
       {
        "id": "card:ecop:c1:020",
        "q": "Classe : pomme, autoroute à péage, climat, armée.",
-       "r": "Pomme : bien privé ; autoroute à péage : bien club ; climat : bien commun ; armée : bien public."
+       "r": "Pomme : bien privé ; autoroute à péage : bien club ; climat : bien commun ; armée : bien public.",
+       "explication": "Fais le tableau des deux questions. Pomme : rivale et exclusive → bien privé. Autoroute à péage : peu rivale (tant qu'il n'y a pas de bouchon) mais exclusive → bien club. Climat : rival (ma pollution te nuit) mais on ne peut exclure personne → bien commun. Armée : ni rivale ni exclusive → bien public."
       }
      ],
      "quiz": [
@@ -504,7 +517,8 @@
       {
        "id": "card:ecop:c2:001",
        "q": "Que signifient oïkos, nomos et politikos ?",
-       "r": "Maison/propriété, usage/règle de conduite, citoyen/affaires publiques."
+       "r": "Maison/propriété, usage/règle de conduite, citoyen/affaires publiques.",
+       "explication": "« Économie » vient d'oïkos + nomos = les règles de la maison. Au départ, c'était l'art de bien gérer son foyer. « Politique » ajoute la dimension de la cité, de l'État."
       },
       {
        "id": "card:ecop:c2:002",
@@ -534,12 +548,14 @@
       {
        "id": "card:ecop:c2:007",
        "q": "Quels sont les trois facteurs de croissance des mercantilistes ?",
-       "r": "Abondance d'hommes, abondance d'argent, intervention de l'État (commerce extérieur)."
+       "r": "Abondance d'hommes, abondance d'argent, intervention de l'État (commerce extérieur).",
+       "explication": "Pour les mercantilistes (XVIe-XVIIIe s.), un pays est riche s'il accumule de l'or et de l'argent. L'État doit donc pousser les exportations (qui font rentrer de l'or) et freiner les importations."
       },
       {
        "id": "card:ecop:c2:008",
        "q": "Que pensent les physiocrates ?",
-       "r": "Seule la nature (les paysans) produit la richesse ; laisser faire, laisser passer ; pas d'intervention de l'État."
+       "r": "Seule la nature (les paysans) produit la richesse ; laisser faire, laisser passer ; pas d'intervention de l'État.",
+       "explication": "« Physio-cratie » = le gouvernement de la nature. Pour eux, seule la terre crée vraiment de la richesse (une graine donne beaucoup de grains). « Laisser faire, laisser passer » : l'État ne doit pas gêner le commerce."
       },
       {
        "id": "card:ecop:c2:009",
@@ -549,7 +565,8 @@
       {
        "id": "card:ecop:c2:010",
        "q": "Quels sont les apports de Smith, Ricardo et Malthus ?",
-       "r": "Smith : avantage absolu ; Ricardo : avantages comparatifs ; Malthus : la population croît plus vite que les subsistances."
+       "r": "Smith : avantage absolu ; Ricardo : avantages comparatifs ; Malthus : la population croît plus vite que les subsistances.",
+       "explication": "Pour retenir les trois : Smith = chacun fait ce qu'il fait le mieux (avantage absolu) ; Ricardo = même celui qui est moins bon en tout gagne à se spécialiser (avantage comparatif) ; Malthus = la population augmente plus vite que la nourriture."
       },
       {
        "id": "card:ecop:c2:011",
@@ -564,7 +581,8 @@
       {
        "id": "card:ecop:c2:013",
        "q": "Pourquoi Keynes rompt-il avec les classiques ?",
-       "r": "Après 1929, le laisser-faire ne résout ni le chômage massif ni la crise : l'État doit soutenir la demande."
+       "r": "Après 1929, le laisser-faire ne résout ni le chômage massif ni la crise : l'État doit soutenir la demande.",
+       "explication": "Pendant la crise de 1929, attendre que le marché se rétablisse tout seul ne marche pas : le chômage reste énorme. Keynes dit : si les gens n'achètent plus, l'État doit dépenser (grands travaux, aides) pour relancer la demande."
       },
       {
        "id": "card:ecop:c2:014",
@@ -574,7 +592,8 @@
       {
        "id": "card:ecop:c2:015",
        "q": "Que préconisent les monétaristes ?",
-       "r": "Une masse monétaire qui croît au rythme de la croissance ; pas de politiques laxistes ; séparation des politiques monétaire et budgétaire."
+       "r": "Une masse monétaire qui croît au rythme de la croissance ; pas de politiques laxistes ; séparation des politiques monétaire et budgétaire.",
+       "explication": "Les monétaristes (Milton Friedman) pensent que trop de monnaie crée de l'inflation. Règle : augmenter la quantité de monnaie au même rythme que la production, pas plus."
       },
       {
        "id": "card:ecop:c2:016",
@@ -584,12 +603,14 @@
       {
        "id": "card:ecop:c2:017",
        "q": "Que postulent les nouveaux classiques ?",
-       "r": "Des agents rationnels qui utilisent toute l'information et anticipent l'avenir (Robert Lucas)."
+       "r": "Des agents rationnels qui utilisent toute l'information et anticipent l'avenir (Robert Lucas).",
+       "explication": "« Anticipations rationnelles » : les gens prévoient les effets des décisions. Exemple : si l'État baisse les impôts mais qu'on devine qu'il devra les remonter plus tard, on épargne au lieu de dépenser, et la relance ne marche pas."
       },
       {
        "id": "card:ecop:c2:018",
        "q": "Quelles sont les quatre solutions-types à la tragédie des communs ?",
-       "r": "Privatiser, réglementer centralement, règles co-écrites par les usagers avec surveillance et sanctions graduelles, laisser faire."
+       "r": "Privatiser, réglementer centralement, règles co-écrites par les usagers avec surveillance et sanctions graduelles, laisser faire.",
+       "explication": "« Tragédie des communs » : quand une ressource est à tout le monde (un pré, un lac), chacun a intérêt à en prendre le plus possible, et elle finit épuisée. Les solutions : la donner à un propriétaire, la faire gérer par l'État, ou laisser les usagers s'organiser eux-mêmes (Ostrom)."
       }
      ],
      "quiz": [
@@ -797,17 +818,20 @@
       {
        "id": "card:ecop:c3:001",
        "q": "Définis le PIB.",
-       "r": "La valeur marchande totale des biens et services finaux nouvellement produits à l'intérieur des frontières d'un pays sur une période donnée."
+       "r": "La valeur marchande totale des biens et services finaux nouvellement produits à l'intérieur des frontières d'un pays sur une période donnée.",
+       "explication": "Décompose les mots clés : « valeur marchande » (on compte en euros), « finaux » (seulement ce qui arrive au consommateur final), « nouvellement produits » (pas les objets d'occasion), « à l'intérieur des frontières » (même par une entreprise étrangère)."
       },
       {
        "id": "card:ecop:c3:002",
        "q": "Pourquoi exclut-on les biens intermédiaires du PIB ?",
-       "r": "Pour éviter le double comptage (blé, farine, pain : on ne compte que le produit final)."
+       "r": "Pour éviter le double comptage (blé, farine, pain : on ne compte que le produit final).",
+       "explication": "Exemple : la farine vendue au boulanger est déjà comprise dans le prix du pain. Si on comptait la farine **et** le pain, on compterait la farine deux fois. On ne compte donc que le pain."
       },
       {
        "id": "card:ecop:c3:003",
        "q": "Quelle est l'équation du PIB par les dépenses ?",
-       "r": "Y = C + I + G + (X − M)."
+       "r": "Y = C + I + G + (X − M).",
+       "explication": "Y = PIB. C = consommation des ménages, I = investissement (machines, bâtiments), G = dépenses de l'État, X = exportations, M = importations. On retire M parce que ce qui est importé a été produit ailleurs."
       },
       {
        "id": "card:ecop:c3:004",
@@ -817,7 +841,8 @@
       {
        "id": "card:ecop:c3:005",
        "q": "Quels sont les critères européens de finances publiques ?",
-       "r": "Déficit public ≤ 3 % du PIB et dette publique ≤ 60 % du PIB."
+       "r": "Déficit public ≤ 3 % du PIB et dette publique ≤ 60 % du PIB.",
+       "explication": "Le déficit, c'est ce qui manque **cette année** (on dépense plus qu'on ne gagne). La dette, c'est le total de tout ce qu'on doit, accumulé depuis des années. Les deux sont comparés à la taille de l'économie (le PIB)."
       },
       {
        "id": "card:ecop:c3:006",
@@ -837,17 +862,20 @@
       {
        "id": "card:ecop:c3:009",
        "q": "Différence entre PIB nominal et réel ?",
-       "r": "Le nominal est à prix courants (effet-prix + effet-quantité) ; le réel est corrigé de l'inflation (effet-quantité seul)."
+       "r": "Le nominal est à prix courants (effet-prix + effet-quantité) ; le réel est corrigé de l'inflation (effet-quantité seul).",
+       "explication": "Exemple : on produit les mêmes 100 pains, mais leur prix passe de 1 € à 1,10 €. Le PIB nominal augmente de 10 %, alors qu'on n'a rien produit de plus : le PIB réel n'a pas bougé. Le réel enlève l'effet de l'inflation."
       },
       {
        "id": "card:ecop:c3:010",
        "q": "Si la croissance nominale dépasse la croissance réelle, que se passe-t-il ?",
-       "r": "Il y a de l'inflation."
+       "r": "Il y a de l'inflation.",
+       "explication": "Croissance nominale = quantités + prix. Croissance réelle = quantités seulement. Si le nominal monte plus que le réel, c'est que les prix ont monté : c'est la définition de l'inflation."
       },
       {
        "id": "card:ecop:c3:011",
        "q": "Qu'est-ce que la désinflation ?",
-       "r": "Un ralentissement du rythme de l'inflation (les prix montent encore, mais moins vite)."
+       "r": "Un ralentissement du rythme de l'inflation (les prix montent encore, mais moins vite).",
+       "explication": "Attention, piège : désinflation ≠ déflation. Désinflation : les prix montent toujours, mais moins vite (de 8 % à 3 %). Déflation : les prix baissent vraiment."
       },
       {
        "id": "card:ecop:c3:012",
@@ -857,17 +885,20 @@
       {
        "id": "card:ecop:c3:013",
        "q": "Que corrige la PPA ?",
-       "r": "L'« effet monnaie » : les différences de niveaux de prix entre pays (l'inflation corrige l'effet prix)."
+       "r": "L'« effet monnaie » : les différences de niveaux de prix entre pays (l'inflation corrige l'effet prix).",
+       "explication": "PPA = « parité de pouvoir d'achat ». Avec 10 € on achète bien plus de choses dans certains pays qu'en Belgique. La PPA corrige ces différences de prix pour comparer ce qu'on peut vraiment acheter dans chaque pays."
       },
       {
        "id": "card:ecop:c3:014",
        "q": "Quand le pouvoir d'achat augmente-t-il ?",
-       "r": "Quand les revenus augmentent plus vite que les prix."
+       "r": "Quand les revenus augmentent plus vite que les prix.",
+       "explication": "Exemple : ton salaire monte de 3 %, mais les prix montent de 5 % : tu gagnes plus d'euros, mais tu peux acheter moins de choses. Ton pouvoir d'achat a baissé."
       },
       {
        "id": "card:ecop:c3:015",
        "q": "Cite cinq limites du PIB.",
-       "r": "Inégalités, environnement, qualité/satisfaction, travail non rémunéré et loisirs, économie souterraine."
+       "r": "Inégalités, environnement, qualité/satisfaction, travail non rémunéré et loisirs, économie souterraine.",
+       "explication": "Le PIB compte ce qui se vend, pas ce qui compte vraiment. Une marée noire qu'on nettoie fait **monter** le PIB (on paie des entreprises), alors que c'est une catastrophe. Le travail domestique gratuit, lui, n'est pas compté."
       },
       {
        "id": "card:ecop:c3:016",
@@ -882,12 +913,14 @@
       {
        "id": "card:ecop:c3:018",
        "q": "Quelles sont les deux méthodes pour valoriser le travail domestique ?",
-       "r": "Coût de remplacement et coût d'opportunité."
+       "r": "Coût de remplacement et coût d'opportunité.",
+       "explication": "Coût de remplacement : combien coûterait une personne payée pour faire le ménage ou garder les enfants. Coût d'opportunité : combien la personne aurait gagné en travaillant à l'extérieur pendant ce temps."
       },
       {
        "id": "card:ecop:c3:019",
        "q": "Quelles sont les trois composantes de l'IDH ?",
-       "r": "Espérance de vie à la naissance, accès à l'éducation, PIB par habitant en PPA."
+       "r": "Espérance de vie à la naissance, accès à l'éducation, PIB par habitant en PPA.",
+       "explication": "IDH = indice de développement humain : il mesure la santé (vivre longtemps), le savoir (éducation) et le niveau de vie (revenu). Un pays riche mais où l'on vit peu longtemps aura un IDH plus faible que son PIB ne le laisse penser."
       },
       {
        "id": "card:ecop:c3:020",
@@ -1108,7 +1141,8 @@
       {
        "id": "card:ecop:c4:003",
        "q": "Quand un ménage est-il en privation matérielle et sociale (sévère) ?",
-       "r": "S'il ne peut se permettre 5 des 13 dépenses (7 sur 13 pour la privation sévère)."
+       "r": "S'il ne peut se permettre 5 des 13 dépenses (7 sur 13 pour la privation sévère).",
+       "explication": "On regarde une liste de 13 choses (partir une semaine en vacances, faire face à une dépense imprévue, chauffer correctement son logement…). Si un ménage ne peut pas s'en payer 5, il est en privation ; 7 ou plus, en privation sévère."
       },
       {
        "id": "card:ecop:c4:004",
@@ -1123,7 +1157,8 @@
       {
        "id": "card:ecop:c4:006",
        "q": "Comment calcule-t-on le revenu disponible ?",
-       "r": "Revenus primaires − impôts et cotisations + prestations sociales."
+       "r": "Revenus primaires − impôts et cotisations + prestations sociales.",
+       "explication": "Exemple : tu gagnes 2 000 € de salaire (revenu primaire), tu paies 500 € d'impôts et de cotisations, tu reçois 150 € d'allocations familiales. Ton revenu disponible : 2 000 − 500 + 150 = 1 650 €."
       },
       {
        "id": "card:ecop:c4:007",
@@ -1143,7 +1178,8 @@
       {
        "id": "card:ecop:c4:010",
        "q": "Classe richesse, revenu marchand et revenu disponible du plus au moins inégal.",
-       "r": "Richesse > revenu marchand > revenu disponible (grâce aux impôts et transferts)."
+       "r": "Richesse > revenu marchand > revenu disponible (grâce aux impôts et transferts).",
+       "explication": "La richesse (maisons, actions) s'accumule et se transmet par héritage : c'est la plus inégale. Les salaires le sont moins. Après impôts et aides sociales (revenu disponible), les écarts se réduisent encore : c'est le rôle de la redistribution."
       },
       {
        "id": "card:ecop:c4:011",
@@ -1163,17 +1199,20 @@
       {
        "id": "card:ecop:c4:014",
        "q": "Comment lire une courbe de Lorenz ?",
-       "r": "Plus elle est éloignée de la bissectrice (égalité parfaite), plus la répartition est inégalitaire."
+       "r": "Plus elle est éloignée de la bissectrice (égalité parfaite), plus la répartition est inégalitaire.",
+       "explication": "Exemple de lecture : sur l'axe horizontal, le pourcentage de la population (des plus pauvres aux plus riches) ; sur l'axe vertical, le pourcentage du revenu total. Si les 50 % les plus pauvres ont 50 % du revenu, c'est l'égalité (la diagonale). S'ils n'ont que 20 %, la courbe est creusée sous la diagonale."
       },
       {
        "id": "card:ecop:c4:015",
        "q": "Comment se calcule le coefficient de Gini ?",
-       "r": "Aire entre la bissectrice et la courbe de Lorenz divisée par l'aire du triangle sous la bissectrice ; de 0 (égalité) à 1 (inégalité extrême)."
+       "r": "Aire entre la bissectrice et la courbe de Lorenz divisée par l'aire du triangle sous la bissectrice ; de 0 (égalité) à 1 (inégalité extrême).",
+       "explication": "Retiens surtout les bornes : 0 = tout le monde a pareil ; 1 = une seule personne a tout. Plus le Gini est proche de 1, plus c'est inégal. Les pays nordiques ont un Gini plus bas que les États-Unis, par exemple."
       },
       {
        "id": "card:ecop:c4:016",
        "q": "Pourquoi une hausse de productivité peut-elle réduire les inégalités ?",
-       "r": "Profits ↑ → entrée de nouvelles entreprises → chômage ↓ → meilleur pouvoir de négociation et salaires ↑."
+       "r": "Profits ↑ → entrée de nouvelles entreprises → chômage ↓ → meilleur pouvoir de négociation et salaires ↑.",
+       "explication": "Suis les flèches comme une chaîne de dominos : les entreprises gagnent plus → d'autres veulent aussi s'installer → plus d'embauches → moins de chômage → les travailleurs peuvent négocier de meilleurs salaires."
       },
       {
        "id": "card:ecop:c4:017",
@@ -1347,7 +1386,8 @@
       {
        "id": "card:ecop:c5:003",
        "q": "Sans échange, que vaut la frontière de consommation ?",
-       "r": "Elle est égale à la frontière des possibilités de production : chacun consomme ce qu'il produit."
+       "r": "Elle est égale à la frontière des possibilités de production : chacun consomme ce qu'il produit.",
+       "explication": "Sans échange, tu ne peux consommer que ce que tu produis toi-même : ta consommation est limitée par ta production. C'est l'échange qui permet de consommer au-delà de ce qu'on produit seul."
       },
       {
        "id": "card:ecop:c5:004",
@@ -1543,7 +1583,8 @@
       {
        "id": "card:ecop:c6:002",
        "q": "Quels sont les déterminants de la demande individuelle ?",
-       "r": "Le prix, le revenu, le prix des biens comparables, les goûts, les anticipations."
+       "r": "Le prix, le revenu, le prix des biens comparables, les goûts, les anticipations.",
+       "explication": "Exemple pour le cinéma : son prix, ton argent de poche (revenu), le prix d'un abonnement Netflix (bien comparable), ton envie de films (goûts), et si tu penses que le prix va monter (anticipations)."
       },
       {
        "id": "card:ecop:c6:003",
@@ -1571,7 +1612,8 @@
       {
        "id": "card:ecop:c6:007",
        "q": "Quels sont les déterminants de l'offre ?",
-       "r": "Le prix, le prix des facteurs de production, la technologie, les anticipations (+ le nombre de vendeurs pour l'offre de marché)."
+       "r": "Le prix, le prix des facteurs de production, la technologie, les anticipations (+ le nombre de vendeurs pour l'offre de marché).",
+       "explication": "Exemple pour un boulanger : le prix du pain, le prix de la farine et de l'électricité (facteurs de production), un nouveau four plus rapide (technologie), et ce qu'il prévoit pour les mois à venir (anticipations)."
       },
       {
        "id": "card:ecop:c6:008",
@@ -1862,7 +1904,8 @@
       {
        "id": "card:ecop:c7:005",
        "q": "Pourquoi une baisse de prix augmente-t-elle le surplus du consommateur ?",
-       "r": "Les anciens acheteurs paient moins cher et de nouveaux acheteurs entrent sur le marché."
+       "r": "Les anciens acheteurs paient moins cher et de nouveaux acheteurs entrent sur le marché.",
+       "explication": "Deux gains : ceux qui achetaient déjà paient moins (ils gagnent la différence), et des gens qui trouvaient le produit trop cher se mettent à l'acheter (ils gagnent un surplus qu'ils n'avaient pas)."
       },
       {
        "id": "card:ecop:c7:006",
@@ -1896,7 +1939,8 @@
       {
        "id": "card:ecop:c7:011",
        "q": "Quelles sont les deux grandes déficiences de marché ?",
-       "r": "Le pouvoir de marché et les externalités."
+       "r": "Le pouvoir de marché et les externalités.",
+       "explication": "Pouvoir de marché : une entreprise est assez grosse pour fixer ses prix (un monopole). Externalité : une activité a des effets sur d'autres qui ne sont pas payés (la pollution d'une usine sur les riverains). Dans les deux cas, le marché seul donne un mauvais résultat."
       },
       {
        "id": "card:ecop:c7:012",
@@ -1924,7 +1968,8 @@
       {
        "id": "card:ecop:c7:016",
        "q": "Quels sont les trois instruments pour corriger les externalités ?",
-       "r": "Réglementation (contrainte juridique), taxe/subvention pigouvienne (incitation par les prix), marché des droits à polluer (incitation par les quantités)."
+       "r": "Réglementation (contrainte juridique), taxe/subvention pigouvienne (incitation par les prix), marché des droits à polluer (incitation par les quantités).",
+       "explication": "Trois façons d'agir contre la pollution : interdire ou limiter par la loi (réglementation) ; faire payer le pollueur ou subventionner ce qui est bon (taxe/subvention) ; fixer un plafond total de pollution et laisser les entreprises s'échanger des droits (marché de quotas)."
       },
       {
        "id": "card:ecop:c7:017",
@@ -2134,7 +2179,8 @@
       {
        "id": "card:ecop:c8:002",
        "q": "Différence entre coûts fixes et variables ?",
-       "r": "Les coûts fixes ne dépendent pas de la production ; les coûts variables évoluent avec elle."
+       "r": "Les coûts fixes ne dépendent pas de la production ; les coûts variables évoluent avec elle.",
+       "explication": "Exemple pour une pizzeria : le loyer et le four sont des coûts fixes (on les paie même si on vend 0 pizza). La farine, le fromage et le gaz sont des coûts variables (plus on fait de pizzas, plus on en dépense)."
       },
       {
        "id": "card:ecop:c8:003",
@@ -2145,7 +2191,8 @@
       {
        "id": "card:ecop:c8:004",
        "q": "Quelles sont les caractéristiques de la concurrence parfaite ?",
-       "r": "Acheteurs et vendeurs très nombreux, biens quasi identiques, (souvent) libre entrée et sortie."
+       "r": "Acheteurs et vendeurs très nombreux, biens quasi identiques, (souvent) libre entrée et sortie.",
+       "explication": "Exemple : le marché des pommes de terre. Il y a énormément d'agriculteurs, leurs pommes de terre se ressemblent, et chacun est trop petit pour influencer le prix : il le subit (preneur de prix)."
       },
       {
        "id": "card:ecop:c8:005",
@@ -2162,7 +2209,8 @@
       {
        "id": "card:ecop:c8:007",
        "q": "Quelles sont les trois sources des barrières à l'entrée ?",
-       "r": "Une ressource essentielle (brevet), un droit exclusif accordé par l'État (Vivaqua), un monopole naturel (fibre, relais téléphoniques)."
+       "r": "Une ressource essentielle (brevet), un droit exclusif accordé par l'État (Vivaqua), un monopole naturel (fibre, relais téléphoniques).",
+       "explication": "Une barrière à l'entrée empêche les concurrents de venir. Brevet : personne d'autre n'a le droit de fabriquer le médicament. Droit exclusif : l'État confie la distribution d'eau à une seule entreprise. Monopole naturel : il serait absurde de construire deux réseaux de fibre dans la même rue."
       },
       {
        "id": "card:ecop:c8:008",
@@ -2179,7 +2227,8 @@
       {
        "id": "card:ecop:c8:010",
        "q": "Quelles sont les quatre réponses publiques au monopole ?",
-       "r": "Lois antitrust, réglementation des prix, transformation en entreprise publique, ne rien faire."
+       "r": "Lois antitrust, réglementation des prix, transformation en entreprise publique, ne rien faire.",
+       "explication": "« Antitrust » : les lois qui empêchent les entreprises de devenir trop puissantes (interdire certaines fusions). Les autres réponses : fixer les prix, nationaliser, ou ne rien faire si l'intervention coûterait plus cher que le problème."
       },
       {
        "id": "card:ecop:c8:011",
@@ -2194,7 +2243,8 @@
       {
        "id": "card:ecop:c8:013",
        "q": "Qu'est-ce qu'un cartel ?",
-       "r": "Des entreprises liées par une entente sur prix et quantités qui se comportent comme un monopole ; interdit par les lois antitrust."
+       "r": "Des entreprises liées par une entente sur prix et quantités qui se comportent comme un monopole ; interdit par les lois antitrust.",
+       "explication": "Exemple : plusieurs fabricants se mettent d'accord en secret pour vendre au même prix élevé. Ils agissent comme un seul monopole, au détriment des consommateurs. C'est interdit."
       },
       {
        "id": "card:ecop:c8:014",
@@ -2205,17 +2255,20 @@
       {
        "id": "card:ecop:c8:015",
        "q": "Quelles sont les trois caractéristiques de la concurrence monopolistique ?",
-       "r": "Plusieurs entreprises, des produits différenciés, une libre entrée."
+       "r": "Plusieurs entreprises, des produits différenciés, une libre entrée.",
+       "explication": "Exemple : les restaurants d'un quartier. Il y en a beaucoup, chacun est un peu différent (cuisine, ambiance), donc chacun a un petit « monopole » sur son style ; et n'importe qui peut ouvrir un nouveau restaurant."
       },
       {
        "id": "card:ecop:c8:016",
        "q": "À quoi ressemble la concurrence monopolistique à court et à long terme ?",
-       "r": "Au monopole à court terme ; à la concurrence parfaite à long terme (profit nul)."
+       "r": "Au monopole à court terme ; à la concurrence parfaite à long terme (profit nul).",
+       "explication": "À court terme, un nouveau restaurant original peut fixer ses prix (comme un monopole). Mais s'il gagne beaucoup, d'autres l'imitent, les clients se répartissent, et à long terme le profit extra disparaît (comme en concurrence parfaite)."
       },
       {
        "id": "card:ecop:c8:017",
        "q": "Quelles questions permettent d'identifier une structure de marché ?",
-       "r": "Combien d'entreprises (une, quelques-unes, beaucoup) ? Si beaucoup, produits similaires (concurrence parfaite) ou différenciés (concurrence monopolistique) ?"
+       "r": "Combien d'entreprises (une, quelques-unes, beaucoup) ? Si beaucoup, produits similaires (concurrence parfaite) ou différenciés (concurrence monopolistique) ?",
+       "explication": "C'est un arbre de décision : 1 entreprise → monopole ; quelques-unes → oligopole ; beaucoup avec des produits identiques → concurrence parfaite ; beaucoup avec des produits différents → concurrence monopolistique."
       }
      ],
      "quiz": [
@@ -2409,7 +2462,8 @@
       {
        "id": "card:ecop:c9:003",
        "q": "Quelles sont les trois conditions pour être chômeur ?",
-       "r": "Ne pas avoir d'emploi, être disponible, chercher activement un emploi."
+       "r": "Ne pas avoir d'emploi, être disponible, chercher activement un emploi.",
+       "explication": "Les trois conditions doivent être réunies. Un étudiant à temps plein n'a pas d'emploi, mais n'en cherche pas et n'est pas disponible : il n'est pas chômeur, il est « inactif »."
       },
       {
        "id": "card:ecop:c9:004",
@@ -2420,12 +2474,14 @@
       {
        "id": "card:ecop:c9:005",
        "q": "Que mesure le taux d'activité ?",
-       "r": "La volonté de travailler : population active / population en âge de travailler."
+       "r": "La volonté de travailler : population active / population en âge de travailler.",
+       "explication": "Population active = ceux qui travaillent + ceux qui cherchent. Le taux d'activité dit quelle part des gens en âge de travailler **veut** travailler (ou travaille déjà)."
       },
       {
        "id": "card:ecop:c9:006",
        "q": "Que mesure le taux d'emploi ?",
-       "r": "La disponibilité des emplois : personnes en emploi / population en âge de travailler."
+       "r": "La disponibilité des emplois : personnes en emploi / population en âge de travailler.",
+       "explication": "Le taux d'emploi dit quelle part des gens en âge de travailler **a** effectivement un emploi. C'est souvent l'indicateur le plus parlant, car il ne dépend pas de qui « cherche » ou pas."
       },
       {
        "id": "card:ecop:c9:007",
@@ -2441,17 +2497,20 @@
       {
        "id": "card:ecop:c9:009",
        "q": "Qu'est-ce que le chômage frictionnel et est-il un problème ?",
-       "r": "Le chômage de transition entre deux emplois ; peu problématique, voire souhaitable pour trouver un emploi adapté."
+       "r": "Le chômage de transition entre deux emplois ; peu problématique, voire souhaitable pour trouver un emploi adapté.",
+       "explication": "« Frictionnel » comme la friction d'une machine : un petit frottement normal. Exemple : tu quittes un emploi pour un meilleur, et tu mets deux mois à le trouver. Ce chômage court est normal et même utile."
       },
       {
        "id": "card:ecop:c9:010",
        "q": "Qu'est-ce que le chômage structurel ?",
-       "r": "Celui qui vient d'une inadéquation entre compétences, formation ou localisation et besoins des employeurs."
+       "r": "Celui qui vient d'une inadéquation entre compétences, formation ou localisation et besoins des employeurs.",
+       "explication": "Exemple : il y a des emplois d'informaticien à Bruxelles mais des chômeurs ouvriers dans une autre région. Les emplois existent, mais ne correspondent pas aux compétences ou au lieu de vie des chômeurs."
       },
       {
        "id": "card:ecop:c9:011",
        "q": "Qu'est-ce que le chômage cyclique ?",
-       "r": "Celui causé par une baisse de la demande globale, surtout en récession ; il touche plus durement les jeunes et les moins instruits."
+       "r": "Celui causé par une baisse de la demande globale, surtout en récession ; il touche plus durement les jeunes et les moins instruits.",
+       "explication": "« Cyclique » : il suit les cycles de l'économie. En récession, les ventes baissent, les entreprises licencient ; quand l'économie repart, ce chômage diminue. Retiens les trois types : frictionnel (transition), structurel (inadéquation), cyclique (crise)."
       },
       {
        "id": "card:ecop:c9:012",
@@ -2462,7 +2521,8 @@
       {
        "id": "card:ecop:c9:013",
        "q": "Que concluent Card et Krueger (1994) ?",
-       "r": "La hausse du salaire minimum au New Jersey (4,25 $ → 5,05 $) n'a pas réduit l'emploi dans les fast-foods par rapport à la Pennsylvanie."
+       "r": "La hausse du salaire minimum au New Jersey (4,25 $ → 5,05 $) n'a pas réduit l'emploi dans les fast-foods par rapport à la Pennsylvanie.",
+       "explication": "La théorie classique dit : si le salaire minimum monte, l'emploi baisse. Card et Krueger ont comparé deux États voisins, l'un qui a monté son salaire minimum et l'autre non : l'emploi n'a pas baissé. C'est une « expérience naturelle »."
       },
       {
        "id": "card:ecop:c9:014",
@@ -2472,12 +2532,14 @@
       {
        "id": "card:ecop:c9:015",
        "q": "Comment Keynes explique-t-il le chômage ?",
-       "r": "Par une demande insuffisante de biens et services ; baisser les salaires réduit encore la demande et aggrave la crise."
+       "r": "Par une demande insuffisante de biens et services ; baisser les salaires réduit encore la demande et aggrave la crise.",
+       "explication": "Le raisonnement en chaîne : baisser les salaires → les gens ont moins d'argent → ils achètent moins → les entreprises vendent moins → elles licencient → encore plus de chômage. C'est un cercle vicieux."
       },
       {
        "id": "card:ecop:c9:016",
        "q": "Quelles sont les trois explications de la rigidité des salaires ?",
-       "r": "Rigidités contractuelles (une forme d'assurance), salaire d'efficience, modèle insider-outsider."
+       "r": "Rigidités contractuelles (une forme d'assurance), salaire d'efficience, modèle insider-outsider.",
+       "explication": "« Salaire d'efficience » : payer un peu plus que le marché pour que les travailleurs soient plus motivés et restent. C'est une des raisons pour lesquelles les salaires ne baissent pas facilement, même avec du chômage."
       },
       {
        "id": "card:ecop:c9:017",
@@ -2700,7 +2762,8 @@
       {
        "id": "card:ecop:c10:003",
        "q": "Pourquoi payer par carte de crédit n'est-il pas utiliser de la monnaie ?",
-       "r": "C'est un prêt temporaire ; la transaction monétaire a lieu lors du remboursement depuis le compte courant."
+       "r": "C'est un prêt temporaire ; la transaction monétaire a lieu lors du remboursement depuis le compte courant.",
+       "explication": "Avec une carte de crédit, c'est la banque qui avance l'argent pour toi : tu as une dette envers elle. L'argent ne quitte vraiment ton compte que quand tu rembourses. Une carte de débit, elle, prend l'argent tout de suite."
       },
       {
        "id": "card:ecop:c10:004",
@@ -2710,17 +2773,20 @@
       {
        "id": "card:ecop:c10:005",
        "q": "Sur quoi repose la valeur de l'euro ?",
-       "r": "Sur la confiance : la certitude qu'il sera accepté en échange (monnaie fiduciaire)."
+       "r": "Sur la confiance : la certitude qu'il sera accepté en échange (monnaie fiduciaire).",
+       "explication": "« Fiduciaire » vient du latin « fides », la confiance. Un billet de 20 € n'est qu'un papier : il vaut 20 € parce que tout le monde est sûr qu'il sera accepté. Sans confiance, il ne vaut plus rien."
       },
       {
        "id": "card:ecop:c10:006",
        "q": "Différence entre monnaie fiduciaire et scripturale ?",
-       "r": "Fiduciaire : pièces et billets ; scripturale : sommes inscrites sur les comptes."
+       "r": "Fiduciaire : pièces et billets ; scripturale : sommes inscrites sur les comptes.",
+       "explication": "Fiduciaire = l'argent que tu touches (pièces, billets). Scriptural = l'argent « écrit » sur ton compte en banque (« scriptura » = écriture), que tu utilises avec ta carte ou un virement. C'est de loin la plus grande partie de la monnaie."
       },
       {
        "id": "card:ecop:c10:007",
        "q": "Que contiennent M1, M2 et M3 ?",
-       "r": "M1 : fiduciaire + dépôts à vue ; M2 : M1 + livrets et dépôts courts ; M3 : M2 + dépôts plus longs très liquides."
+       "r": "M1 : fiduciaire + dépôts à vue ; M2 : M1 + livrets et dépôts courts ; M3 : M2 + dépôts plus longs très liquides.",
+       "explication": "Pense à des poupées russes, de l'argent le plus disponible au moins disponible : M1 (cash + compte courant, utilisable tout de suite), M2 (M1 + livret d'épargne), M3 (M2 + placements un peu plus longs). Chaque M contient le précédent."
       },
       {
        "id": "card:ecop:c10:008",
@@ -2736,7 +2802,8 @@
       {
        "id": "card:ecop:c10:010",
        "q": "Avec 1 % de réserves obligatoires, combien de dépôts 1 € de réserves peut-il soutenir ?",
-       "r": "100 € en théorie ; en pratique, le rapport M1 / base monétaire est bien plus faible."
+       "r": "100 € en théorie ; en pratique, le rapport M1 / base monétaire est bien plus faible.",
+       "explication": "Le calcul : 1 % de réserve veut dire que pour 100 € de dépôts, la banque doit garder 1 €. Donc 1 € de réserve « soutient » 1 ÷ 0,01 = 100 € de dépôts. En réalité les banques ne vont pas aussi loin."
       },
       {
        "id": "card:ecop:c10:011",
@@ -2762,7 +2829,8 @@
       {
        "id": "card:ecop:c10:015",
        "q": "Quel est le mandat principal de la BCE ?",
-       "r": "La stabilité des prix (inflation proche de 2 %) ; ensuite seulement, soutenir les politiques économiques de l'Union."
+       "r": "La stabilité des prix (inflation proche de 2 %) ; ensuite seulement, soutenir les politiques économiques de l'Union.",
+       "explication": "Le métier principal de la BCE : que les prix restent stables (environ 2 % d'inflation par an). Ce n'est qu'en second qu'elle aide à la croissance et à l'emploi. Une hausse des taux sert donc à freiner l'inflation, même si ça ralentit l'économie."
       },
       {
        "id": "card:ecop:c10:016",
@@ -2772,27 +2840,32 @@
       {
        "id": "card:ecop:c10:017",
        "q": "Que fait la BCE si l'inflation augmente ?",
-       "r": "Elle relève ses taux : le refinancement coûte plus cher, les banques resserrent le crédit et augmentent leurs taux."
+       "r": "Elle relève ses taux : le refinancement coûte plus cher, les banques resserrent le crédit et augmentent leurs taux.",
+       "explication": "Monter les taux, c'est rendre l'argent plus cher : emprunter coûte plus, on achète moins à crédit, la demande baisse, et les prix montent moins vite. C'est comme appuyer sur le frein."
       },
       {
        "id": "card:ecop:c10:018",
        "q": "Quelle est la limite d'une baisse des taux de la BCE ?",
-       "r": "Elle ne peut pas forcer les banques à prêter ni les ménages et entreprises à emprunter."
+       "r": "Elle ne peut pas forcer les banques à prêter ni les ménages et entreprises à emprunter.",
+       "explication": "« On peut mener un cheval à l'abreuvoir, mais pas le forcer à boire. » La BCE peut rendre le crédit bon marché, mais si les entreprises et les ménages ont peur de l'avenir, ils n'empruntent pas quand même."
       },
       {
        "id": "card:ecop:c10:019",
        "q": "Qu'est-ce que le corridor des taux ?",
-       "r": "L'intervalle entre la facilité de dépôt (plancher) et la facilité de prêt marginal (plafond), dans lequel reste le taux du marché monétaire."
+       "r": "L'intervalle entre la facilité de dépôt (plancher) et la facilité de prêt marginal (plafond), dans lequel reste le taux du marché monétaire.",
+       "explication": "Imagine un couloir avec un sol et un plafond. Plancher : le taux que la BCE paie aux banques qui y déposent de l'argent. Plafond : le taux qu'elle demande quand elle leur prête en urgence. Les banques se prêtent entre elles à un taux qui reste entre les deux."
       },
       {
        "id": "card:ecop:c10:020",
        "q": "Quels nouveaux instruments la BCE utilise-t-elle depuis la crise de l'euro ?",
-       "r": "Prêts à très longue échéance, achats d'obligations (assouplissement quantitatif), taux de dépôt négatif."
+       "r": "Prêts à très longue échéance, achats d'obligations (assouplissement quantitatif), taux de dépôt négatif.",
+       "explication": "« Assouplissement quantitatif » (quantitative easing) : la BCE achète massivement des obligations (des titres de dette d'États ou d'entreprises), ce qui injecte de l'argent dans l'économie et fait baisser les taux à long terme. Un taux négatif fait payer les banques qui gardent leur argent à la BCE."
       },
       {
        "id": "card:ecop:c10:021",
        "q": "Différence entre politique monétaire expansionniste et restrictive ?",
-       "r": "Expansionniste : masse monétaire ↑, taux ↓, contre la récession ; restrictive : masse monétaire limitée, taux ↑, contre la surchauffe inflationniste."
+       "r": "Expansionniste : masse monétaire ↑, taux ↓, contre la récession ; restrictive : masse monétaire limitée, taux ↑, contre la surchauffe inflationniste.",
+       "explication": "Expansionniste = on appuie sur l'accélérateur (taux bas, beaucoup de monnaie) pour sortir d'une crise. Restrictive = on appuie sur le frein (taux hauts) pour calmer l'inflation."
       }
      ],
      "quiz": [
@@ -2992,22 +3065,26 @@
       {
        "id": "card:ecop:c11:002",
        "q": "Différence entre les approches de Coase et d'Ostrom ?",
-       "r": "Coase : définir clairement les droits de propriété et laisser négocier ; Ostrom : les usagers s'auto-gouvernent par des normes et des sanctions décentralisées."
+       "r": "Coase : définir clairement les droits de propriété et laisser négocier ; Ostrom : les usagers s'auto-gouvernent par des normes et des sanctions décentralisées.",
+       "explication": "Coase : donnez un propriétaire clair à chaque chose, et les gens négocieront entre eux. Ostrom : souvent, les communautés savent très bien gérer ensemble une ressource partagée (un lac, une forêt), avec leurs propres règles, sans privatiser ni appeler l'État."
       },
       {
        "id": "card:ecop:c11:003",
        "q": "Que dit Hardin en 1968 ?",
-       "r": "Une ressource partagée est surexploitée (tragédie des communs) ; seules la privatisation ou la régulation étatique l'évitent."
+       "r": "Une ressource partagée est surexploitée (tragédie des communs) ; seules la privatisation ou la régulation étatique l'évitent.",
+       "explication": "Exemple de Hardin : un pré ouvert à tous les bergers. Chacun gagne à ajouter une vache de plus, mais tous ensemble, ils épuisent l'herbe. Pour lui, il faut soit privatiser le pré, soit que l'État le gère."
       },
       {
        "id": "card:ecop:c11:004",
        "q": "Différence entre propriété commune et libre accès ?",
-       "r": "Propriété commune : communauté définie avec règles (pêcheries côtières, forêts) ; libre accès : exclusion impossible sans l'État (océans, atmosphère)."
+       "r": "Propriété commune : communauté définie avec règles (pêcheries côtières, forêts) ; libre accès : exclusion impossible sans l'État (océans, atmosphère).",
+       "explication": "Propriété commune : un groupe précis (les pêcheurs d'un village) utilise la ressource avec des règles. Libre accès : n'importe qui peut venir, sans règle (la haute mer). La tragédie des communs concerne surtout le libre accès."
       },
       {
        "id": "card:ecop:c11:005",
        "q": "Quels sont les principes d'Ostrom pour gérer durablement un commun ?",
-       "r": "Limites claires, règles explicites, surveillance efficace, sanctions graduelles, résolution des conflits, large participation, autonomie relative."
+       "r": "Limites claires, règles explicites, surveillance efficace, sanctions graduelles, résolution des conflits, large participation, autonomie relative.",
+       "explication": "Retiens l'esprit : qui a droit à la ressource est clair, les règles sont connues, quelqu'un surveille, et ceux qui trichent reçoivent des sanctions d'abord légères puis plus fortes (sanctions graduelles)."
       },
       {
        "id": "card:ecop:c11:006",
@@ -3017,7 +3094,8 @@
       {
        "id": "card:ecop:c11:007",
        "q": "Que représente le Donut de Kate Raworth ?",
-       "r": "Un anneau intérieur (plancher social) et un anneau extérieur (plafond environnemental), avec entre les deux l'espace sûr et juste pour l'humanité."
+       "r": "Un anneau intérieur (plancher social) et un anneau extérieur (plafond environnemental), avec entre les deux l'espace sûr et juste pour l'humanité.",
+       "explication": "Dessine un beignet : le trou au centre = les besoins humains non satisfaits (manquer d'eau, d'école, de soins) ; le bord extérieur = les limites de la planète (climat, biodiversité). Il faut rester dans la pâte : que personne ne manque de l'essentiel, sans dépasser ce que la Terre supporte."
       },
       {
        "id": "card:ecop:c11:008",
@@ -3052,7 +3130,8 @@
       {
        "id": "card:ecop:c11:014",
        "q": "Qu'est-ce que le limitarisme ?",
-       "r": "L'idée d'Ingrid Robeyns d'un plafond d'extrême richesse (10 millions de dollars) au-delà duquel la fortune devient injustifiable."
+       "r": "L'idée d'Ingrid Robeyns d'un plafond d'extrême richesse (10 millions de dollars) au-delà duquel la fortune devient injustifiable.",
+       "explication": "« Limitarisme » : comme il existe un seuil de pauvreté en dessous duquel on considère qu'on manque de l'essentiel, Robeyns propose un seuil de richesse au-dessus duquel la fortune n'est plus justifiable."
       },
       {
        "id": "card:ecop:c11:015",
@@ -3072,7 +3151,8 @@
       {
        "id": "card:ecop:c11:018",
        "q": "Quels sont les trois credos des TZCLD ?",
-       "r": "Personne n'est inemployable ; ce n'est pas le travail qui manque mais l'emploi ; ce n'est pas l'argent qui manque."
+       "r": "Personne n'est inemployable ; ce n'est pas le travail qui manque mais l'emploi ; ce n'est pas l'argent qui manque.",
+       "explication": "TZCLD = « Territoires zéro chômeur de longue durée » (France). L'idée : au lieu de payer des allocations, on utilise cet argent pour créer des emplois utiles adaptés aux personnes au chômage depuis longtemps."
       },
       {
        "id": "card:ecop:c11:019",
