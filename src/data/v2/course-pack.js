@@ -73,7 +73,8 @@ export function validatePack(pack, opts = {}) {
       if (!isStr(c.titre) || !c.titre.trim()) push(C, "titre manquant");
       if (c.resume !== undefined && !(isStr(c.resume) && c.resume.length <= LIMITS.text)) push(C, "résumé invalide ou trop long");
       for (const k of ["pointsCles"]) if (c[k] !== undefined && !(Array.isArray(c[k]) && c[k].every(isStr))) push(C, "points clés invalides");
-      for (const d of c.definitions || []) if (!isObj(d) || !isStr(d.terme) || !isStr(d.def)) push(C, "définition invalide");
+      for (const d of c.definitions || []) if (!isObj(d) || !isStr(d.terme) || !isStr(d.def) || (d.clair !== undefined && !isStr(d.clair))) push(C, "définition invalide");
+      if (c.aide !== undefined && !(Array.isArray(c.aide) && c.aide.every((a) => isObj(a) && isStr(a.terme) && isStr(a.clair)))) push(C, "mots expliqués invalides");
       const fiches = c.fiches || [];
       if (!Array.isArray(fiches) || fiches.length > LIMITS.cards) push(C, "fiches invalides");
       else fiches.forEach((f, fi) => {
@@ -115,7 +116,7 @@ export function validatePack(pack, opts = {}) {
 function normalizeSubject(s, meta) {
   const pick = (o, keys) => Object.fromEntries(keys.filter((k) => o[k] !== undefined).map((k) => [k, o[k]]));
   return Object.assign(pick(s, ["id", "nom", "prof", "credits", "quadrimestre", "couleur", "icone", "examen", "documents"]), {
-    chapitres: s.chapitres.map((c) => pick(c, ["id", "titre", "duree", "resume", "pointsCles", "definitions", "fiches", "quiz", "questionsExamen", "astuces", "sources"])),
+    chapitres: s.chapitres.map((c) => pick(c, ["id", "titre", "duree", "resume", "pointsCles", "definitions", "aide", "fiches", "quiz", "questionsExamen", "astuces", "sources"])),
     importedFrom: meta
   });
 }

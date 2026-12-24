@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "FILO1114 — Philosophie (Pascal Chabot)",
- "createdAt": "2026-12-21T20:00:00.000Z",
+ "createdAt": "2026-12-24T13:24:54.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du syllabus FILO1114 2026-2027 (Pascal Chabot) déposé dans le dossier Drive IHECS STUDY OS."
@@ -83,43 +83,53 @@
      "definitions": [
       {
        "terme": "Maïeutique",
-       "def": "Art d'« accoucher les esprits » par le questionnement, pratiqué par Socrate (étymologie : l'action d'accoucher)."
+       "def": "Art d'« accoucher les esprits » par le questionnement, pratiqué par Socrate (étymologie : l'action d'accoucher).",
+       "clair": "La méthode de Socrate : au lieu de donner la réponse, il pose des questions pour que l'autre trouve lui-même la vérité, comme une sage-femme aide à accoucher."
       },
       {
        "terme": "Doxa",
-       "def": "En grec, l'opinion : les pensées toutes faites et le « bon sens » que la philosophie cherche à dépasser."
+       "def": "En grec, l'opinion : les pensées toutes faites et le « bon sens » que la philosophie cherche à dépasser.",
+       "clair": "L'opinion courante, ce que « tout le monde pense » sans vraiment y avoir réfléchi. La philosophie veut aller plus loin."
       },
       {
        "terme": "Sophistes",
-       "def": "Maîtres qui se faisaient payer pour enseigner l'art de la parole ; adversaires intellectuels de Socrate, parfois vus comme les premiers professionnels de la communication."
+       "def": "Maîtres qui se faisaient payer pour enseigner l'art de la parole ; adversaires intellectuels de Socrate, parfois vus comme les premiers professionnels de la communication.",
+       "clair": "Des professeurs payés pour apprendre à bien parler et à convaincre, même sans chercher le vrai. Socrate s'opposait à eux."
       },
       {
        "terme": "Dialectique",
-       "def": "Méthode issue du dialogue : l'opposition des thèses est le moteur de la discussion et de la recherche de la vérité."
+       "def": "Méthode issue du dialogue : l'opposition des thèses est le moteur de la discussion et de la recherche de la vérité.",
+       "clair": "Chercher la vérité en confrontant des idées opposées dans un dialogue : chaque objection fait avancer la réflexion."
       },
       {
        "terme": "Essence",
-       "def": "Ce qui est commun et immuable dans une chose (l'idée), saisi par l'esprit, par opposition aux réalités changeantes saisies par les sens."
+       "def": "Ce qui est commun et immuable dans une chose (l'idée), saisi par l'esprit, par opposition aux réalités changeantes saisies par les sens.",
+       "clair": "Ce qu'une chose est vraiment, ce qui ne change pas en elle. Ex. tous les cercles sont différents, mais l'idée de cercle (l'essence) reste la même. On la saisit par l'esprit, pas par les yeux."
       },
       {
        "terme": "Allégorie",
-       "def": "Représentation d'une idée abstraite au moyen de symboles concrets (ex. la caverne de Platon)."
+       "def": "Représentation d'une idée abstraite au moyen de symboles concrets (ex. la caverne de Platon).",
+       "clair": "Expliquer une idée abstraite avec une histoire ou une image concrète. Ex. la caverne de Platon : des prisonniers qui prennent des ombres pour la réalité."
       },
       {
        "terme": "Syllogisme",
-       "def": "Raisonnement en trois propositions dont la conclusion découle nécessairement de deux prémisses (Aristote)."
+       "def": "Raisonnement en trois propositions dont la conclusion découle nécessairement de deux prémisses (Aristote).",
+       "clair": "Un raisonnement en 3 phrases où la conclusion découle forcément des deux premières. Ex. « Tous les hommes sont mortels ; Socrate est un homme ; donc Socrate est mortel »."
       },
       {
        "terme": "Empirisme",
-       "def": "Position selon laquelle la connaissance découle de l'observation et de l'expérience (Aristote), par opposition à l'idéalisme de Platon."
+       "def": "Position selon laquelle la connaissance découle de l'observation et de l'expérience (Aristote), par opposition à l'idéalisme de Platon.",
+       "clair": "L'idée qu'on connaît par l'expérience et l'observation (Aristote), au lieu de partir des idées pures comme Platon."
       },
       {
        "terme": "Métaphysique",
-       "def": "Science de l'être « en tant qu'être », des causes premières de ce qui est, inventée par Aristote."
+       "def": "Science de l'être « en tant qu'être », des causes premières de ce qui est, inventée par Aristote.",
+       "clair": "La partie de la philosophie qui se demande ce qu'est « être » et quelles sont les causes premières de tout ce qui existe."
       },
       {
        "terme": "Juste milieu",
-       "def": "Règle d'or de l'éthique d'Aristote : l'équilibre entre le trop et le trop peu."
+       "def": "Règle d'or de l'éthique d'Aristote : l'équilibre entre le trop et le trop peu.",
+       "clair": "Pour Aristote, la vertu est l'équilibre entre deux excès. Ex. le courage est entre la lâcheté (trop peu) et la témérité (trop)."
       }
      ],
      "astuces": [
@@ -411,51 +421,63 @@
      "definitions": [
       {
        "terme": "Cogito",
-       "def": "« Je pense » en latin ; désigne la certitude « Je pense donc je suis », vérité indubitable qui résiste au doute chez Descartes."
+       "def": "« Je pense » en latin ; désigne la certitude « Je pense donc je suis », vérité indubitable qui résiste au doute chez Descartes.",
+       "clair": "« Je pense, donc je suis » : même si je doute de tout, je ne peux pas douter que je suis en train de penser, donc que j'existe. C'est la première certitude de Descartes."
       },
       {
        "terme": "Point d'Archimède",
-       "def": "Point absolument fixe et assuré à partir duquel construire une philosophie."
+       "def": "Point absolument fixe et assuré à partir duquel construire une philosophie.",
+       "clair": "Un point de départ totalement sûr, sur lequel on peut tout construire. Pour Descartes, c'est le cogito."
       },
       {
        "terme": "Épistémologie",
-       "def": "Partie de la philosophie qui réfléchit sur les méthodes de connaissance."
+       "def": "Partie de la philosophie qui réfléchit sur les méthodes de connaissance.",
+       "clair": "La réflexion sur la connaissance : comment sait-on ce qu'on sait ? quelles méthodes sont fiables ?"
       },
       {
        "terme": "Entendement",
-       "def": "L'esprit en tant que faculté de connaître (chez Descartes)."
+       "def": "L'esprit en tant que faculté de connaître (chez Descartes).",
+       "clair": "Chez Descartes, l'esprit en tant qu'il sert à comprendre et à connaître."
       },
       {
        "terme": "Qualités secondes",
-       "def": "Qualités sensibles et changeantes d'une chose (odeur, goût, couleur), dont on ne peut former d'idées claires et distinctes."
+       "def": "Qualités sensibles et changeantes d'une chose (odeur, goût, couleur), dont on ne peut former d'idées claires et distinctes.",
+       "clair": "Ce que nos sens perçoivent d'une chose et qui change : son odeur, son goût, sa couleur. Ex. la cire chaude n'a plus la même odeur que froide."
       },
       {
        "terme": "Qualité première",
-       "def": "L'étendue géométrique d'une chose, que la science peut connaître."
+       "def": "L'étendue géométrique d'une chose, que la science peut connaître.",
+       "clair": "Ce qui reste d'une chose quand tout le reste change : sa forme, sa place dans l'espace (son « étendue »), que la science peut mesurer."
       },
       {
        "terme": "Res extensa / res cogitans",
-       "def": "Chose étendue (la matière, le corps) et chose pensante (l'esprit), distinguées par Descartes."
+       "def": "Chose étendue (la matière, le corps) et chose pensante (l'esprit), distinguées par Descartes.",
+       "clair": "Descartes sépare deux choses : la matière qui occupe l'espace (le corps, res extensa) et l'esprit qui pense (res cogitans)."
       },
       {
        "terme": "Modernité",
-       "def": "Période ouverte par Descartes : primauté de la méditation personnelle et du modèle scientifique, projet de maîtrise de la nature."
+       "def": "Période ouverte par Descartes : primauté de la méditation personnelle et du modèle scientifique, projet de maîtrise de la nature.",
+       "clair": "L'époque qui commence avec Descartes : on part de sa propre réflexion, on prend la science pour modèle et on veut maîtriser la nature."
       },
       {
        "terme": "Jansénisme",
-       "def": "Doctrine chrétienne rigoriste selon laquelle la grâce est un pur don divin, indépendant de la liberté humaine."
+       "def": "Doctrine chrétienne rigoriste selon laquelle la grâce est un pur don divin, indépendant de la liberté humaine.",
+       "clair": "Une doctrine chrétienne très stricte, suivie par Pascal : on n'est sauvé que si Dieu le veut (la grâce), pas grâce à ses propres efforts."
       },
       {
        "terme": "Divertissement",
-       "def": "Chez Pascal (du latin divertere, se détourner de) : tout ce par quoi nous fuyons le spectacle de notre condition faible et mortelle."
+       "def": "Chez Pascal (du latin divertere, se détourner de) : tout ce par quoi nous fuyons le spectacle de notre condition faible et mortelle.",
+       "clair": "Chez Pascal, tout ce qu'on fait pour ne pas penser qu'on est faible et qu'on va mourir. Ex. s'occuper sans arrêt, scroller, sortir… pour ne pas rester seul avec soi."
       },
       {
        "terme": "Esprit de finesse",
-       "def": "Capacité à saisir d'un seul regard des principes nombreux et délicats de l'usage commun, qu'on sent plus qu'on ne voit."
+       "def": "Capacité à saisir d'un seul regard des principes nombreux et délicats de l'usage commun, qu'on sent plus qu'on ne voit.",
+       "clair": "Savoir saisir d'un coup d'œil une situation compliquée, avec intuition, comme on « sent » l'ambiance d'une pièce."
       },
       {
        "terme": "Esprit de géométrie",
-       "def": "Capacité à raisonner à partir de principes éloignés de l'usage commun mais faciles à manier."
+       "def": "Capacité à raisonner à partir de principes éloignés de l'usage commun mais faciles à manier.",
+       "clair": "Savoir raisonner pas à pas à partir de principes clairs, comme en mathématiques."
       }
      ],
      "astuces": [
@@ -733,55 +755,68 @@
      "definitions": [
       {
        "terme": "Piétisme",
-       "def": "Courant luthérien qui insiste sur la piété personnelle et le sentiment religieux plus que sur l'orthodoxie doctrinale."
+       "def": "Courant luthérien qui insiste sur la piété personnelle et le sentiment religieux plus que sur l'orthodoxie doctrinale.",
+       "clair": "Un courant protestant (celui de la famille de Kant) qui met l'accent sur la foi vécue et sincère plus que sur les règles."
       },
       {
        "terme": "Révolution copernicienne (Kant)",
-       "def": "Renversement qui met la raison du sujet, et non l'objet, au centre de la connaissance."
+       "def": "Renversement qui met la raison du sujet, et non l'objet, au centre de la connaissance.",
+       "clair": "Copernic a mis le Soleil au centre à la place de la Terre. Kant fait pareil avec la connaissance : ce n'est pas notre esprit qui tourne autour des objets, ce sont les objets qui sont connus selon la façon dont notre esprit fonctionne."
       },
       {
        "terme": "Phénomène",
-       "def": "La chose telle qu'elle nous apparaît, objet d'expérience ; seule chose que nous puissions connaître."
+       "def": "La chose telle qu'elle nous apparaît, objet d'expérience ; seule chose que nous puissions connaître.",
+       "clair": "La chose telle qu'elle nous apparaît, à travers nos sens et notre esprit. C'est la seule chose qu'on puisse connaître."
       },
       {
        "terme": "Noumène",
-       "def": "La chose en soi, telle qu'elle est réellement, indépendamment de notre connaissance ; inconnaissable."
+       "def": "La chose en soi, telle qu'elle est réellement, indépendamment de notre connaissance ; inconnaissable.",
+       "clair": "La chose « en soi », telle qu'elle est vraiment sans nous. On ne peut jamais la connaître. Ex. on voit une pomme rouge, mais on ne sait pas comment elle est « vraiment »."
       },
       {
        "terme": "Idée régulatrice",
-       "def": "Idée (comme le Bien) qui oriente la pensée et l'action sans pouvoir fonder une science rigoureuse."
+       "def": "Idée (comme le Bien) qui oriente la pensée et l'action sans pouvoir fonder une science rigoureuse.",
+       "clair": "Une idée qu'on ne peut pas prouver scientifiquement, mais qui sert de boussole pour penser et agir. Ex. l'idée du Bien."
       },
       {
        "terme": "Critique",
-       "def": "Méthode qui réfléchit sur le fondement et les limites de notre connaissance, en analysant notre conscience du monde."
+       "def": "Méthode qui réfléchit sur le fondement et les limites de notre connaissance, en analysant notre conscience du monde.",
+       "clair": "Chez Kant, examiner ce que notre raison peut connaître et où sont ses limites."
       },
       {
        "terme": "Misologue",
-       "def": "Étymologiquement, celui qui n'aime pas le savoir : un philosophe déconnecté des sciences de son époque."
+       "def": "Étymologiquement, celui qui n'aime pas le savoir : un philosophe déconnecté des sciences de son époque.",
+       "clair": "Quelqu'un qui n'aime pas le savoir. Kant l'emploie pour un philosophe coupé des sciences de son temps."
       },
       {
        "terme": "Bonne volonté",
-       "def": "Volonté pure, bonne intention, seule chose bonne sans restriction selon Kant, indépendamment de ses effets."
+       "def": "Volonté pure, bonne intention, seule chose bonne sans restriction selon Kant, indépendamment de ses effets.",
+       "clair": "Pour Kant, la seule chose bonne en elle-même : vouloir bien faire, par devoir, quelles que soient les conséquences."
       },
       {
        "terme": "Impératif hypothétique",
-       "def": "Commandement conditionnel : une action comme moyen en vue d'une fin (ex. faire des gammes pour bien jouer du piano)."
+       "def": "Commandement conditionnel : une action comme moyen en vue d'une fin (ex. faire des gammes pour bien jouer du piano).",
+       "clair": "Un ordre « si… alors » : si tu veux tel but, fais ceci. Ex. « si tu veux bien jouer du piano, fais des gammes »."
       },
       {
        "terme": "Impératif catégorique",
-       "def": "Commandement moral inconditionnel : agir selon une maxime qu'on peut vouloir universelle."
+       "def": "Commandement moral inconditionnel : agir selon une maxime qu'on peut vouloir universelle.",
+       "clair": "Un ordre moral sans condition : agis seulement selon une règle que tu voudrais voir appliquée par tout le monde. Ex. mentir est mal, car si tout le monde mentait, plus personne ne croirait personne."
       },
       {
        "terme": "Maxime",
-       "def": "Principe subjectif ou motivation d'une action."
+       "def": "Principe subjectif ou motivation d'une action.",
+       "clair": "La règle personnelle qu'on suit en agissant, ce qui nous motive. Ex. « je mens quand ça m'arrange »."
       },
       {
        "terme": "Lumières (Aufklärung)",
-       "def": "Mouvement du XVIIIe siècle : foi dans la raison et le progrès, défiance envers la religion et la tradition."
+       "def": "Mouvement du XVIIIe siècle : foi dans la raison et le progrès, défiance envers la religion et la tradition.",
+       "clair": "Le mouvement du XVIIIe siècle qui fait confiance à la raison et au progrès, et se méfie de la religion et de la tradition."
       },
       {
        "terme": "Minorité",
-       "def": "Chez Kant, l'incapacité de se servir de son entendement sans être guidé par autrui, dont l'homme est lui-même responsable."
+       "def": "Chez Kant, l'incapacité de se servir de son entendement sans être guidé par autrui, dont l'homme est lui-même responsable.",
+       "clair": "Pour Kant, ne pas oser penser par soi-même et laisser les autres décider à sa place. On en est responsable : on pourrait s'en sortir avec du courage (« Ose penser ! »)."
       }
      ],
      "astuces": [
@@ -1045,39 +1080,48 @@
      "definitions": [
       {
        "terme": "Volonté (Schopenhauer)",
-       "def": "La chose en soi : vouloir-vivre aveugle et universel, essence intime de tout le réel."
+       "def": "La chose en soi : vouloir-vivre aveugle et universel, essence intime de tout le réel.",
+       "clair": "Pour Schopenhauer, le fond de tout ce qui existe est une force aveugle de « vouloir vivre », qui pousse tout être sans but ni raison."
       },
       {
        "terme": "Volonté de puissance",
-       "def": "Chez Nietzsche, force créatrice et destructrice qui meut l'univers, animée par la domination et l'accroissement de puissance."
+       "def": "Chez Nietzsche, force créatrice et destructrice qui meut l'univers, animée par la domination et l'accroissement de puissance.",
+       "clair": "Pour Nietzsche, la force qui pousse toute vie à grandir, à s'affirmer, à créer et à dominer."
       },
       {
        "terme": "Dionysiaque",
-       "def": "Qui relève de Dionysos : vitalité, ivresse, fureur qui brise les formes pour en créer de nouvelles (par opposition à l'apollinien)."
+       "def": "Qui relève de Dionysos : vitalité, ivresse, fureur qui brise les formes pour en créer de nouvelles (par opposition à l'apollinien).",
+       "clair": "Du dieu Dionysos : l'ivresse, l'énergie, la fête qui casse les formes pour en créer d'autres. L'opposé de l'apollinien (ordre, mesure)."
       },
       {
        "terme": "Nihilisme",
-       "def": "Du latin nihil (rien) : doctrine selon laquelle il n'existe rien d'absolu ; négation des valeurs et de leur hiérarchie."
+       "def": "Du latin nihil (rien) : doctrine selon laquelle il n'existe rien d'absolu ; négation des valeurs et de leur hiérarchie.",
+       "clair": "De nihil, « rien » : l'idée que rien n'a de valeur absolue. Les anciennes valeurs s'effondrent et plus rien ne semble valoir."
       },
       {
        "terme": "Ressentiment",
-       "def": "Réaction de jalousie, de rancœur et d'amertume face à la puissance d'autrui ; base de la « morale des esclaves »."
+       "def": "Réaction de jalousie, de rancœur et d'amertume face à la puissance d'autrui ; base de la « morale des esclaves ».",
+       "clair": "La rancœur et la jalousie envers ceux qui sont plus forts. Pour Nietzsche, c'est la source de la « morale des esclaves »."
       },
       {
        "terme": "Esclave / maître (Nietzsche)",
-       "def": "Catégories morales, non politiques : l'esclave réagit et nie, le maître (aristocrate, « pouvoir des meilleurs ») affirme et crée."
+       "def": "Catégories morales, non politiques : l'esclave réagit et nie, le maître (aristocrate, « pouvoir des meilleurs ») affirme et crée.",
+       "clair": "Pas des classes sociales mais des attitudes : l'esclave réagit contre les autres et dit « non » ; le maître affirme, crée ses propres valeurs et dit « oui »."
       },
       {
        "terme": "Surhomme",
-       "def": "Type supérieur d'humanité, individu souverain et créateur de valeurs affirmatives."
+       "def": "Type supérieur d'humanité, individu souverain et créateur de valeurs affirmatives.",
+       "clair": "L'idéal de Nietzsche : un humain qui dépasse les valeurs reçues et crée ses propres valeurs, positives."
       },
       {
        "terme": "Dernier homme",
-       "def": "Homme qui ne veut que la sécurité, le bien-être et l'absence de douleur ; contraire du surhomme."
+       "def": "Homme qui ne veut que la sécurité, le bien-être et l'absence de douleur ; contraire du surhomme.",
+       "clair": "L'opposé du surhomme : quelqu'un qui ne veut que le confort, la sécurité et ne surtout pas souffrir."
       },
       {
        "terme": "Réévaluation des valeurs",
-       "def": "Nouvelle manière, réclamée par Nietzsche, d'interpréter et de hiérarchiser les valeurs."
+       "def": "Nouvelle manière, réclamée par Nietzsche, d'interpréter et de hiérarchiser les valeurs.",
+       "clair": "Le projet de Nietzsche : revoir entièrement ce qu'on considère comme bien et mal, et dans quel ordre on place les valeurs."
       }
      ],
      "astuces": [
@@ -1318,43 +1362,53 @@
      "definitions": [
       {
        "terme": "Intuition (Bergson)",
-       "def": "« Vision directe de l'esprit par l'esprit » : connaissance immédiate qui coïncide avec ce qu'il y a d'unique et de fluide dans la vie intérieure."
+       "def": "« Vision directe de l'esprit par l'esprit » : connaissance immédiate qui coïncide avec ce qu'il y a d'unique et de fluide dans la vie intérieure.",
+       "clair": "Connaître de l'intérieur, directement, en « sentant » ce qu'une chose a d'unique, sans la découper en morceaux."
       },
       {
        "terme": "Intelligence (Bergson)",
-       "def": "Faculté fabricatrice adaptée à la matière brute, au solide et à l'action ; s'exprime par la science et la technique."
+       "def": "Faculté fabricatrice adaptée à la matière brute, au solide et à l'action ; s'exprime par la science et la technique.",
+       "clair": "La capacité à fabriquer et à agir sur la matière solide. Elle donne la science et la technique, mais découpe le réel."
       },
       {
        "terme": "Durée",
-       "def": "Temps vécu par la conscience : suite de moments fondus les uns dans les autres, qualitative et continue."
+       "def": "Temps vécu par la conscience : suite de moments fondus les uns dans les autres, qualitative et continue.",
+       "clair": "Le temps tel qu'on le vit, où les moments se fondent les uns dans les autres. Ex. 10 minutes d'attente paraissent longues, 10 minutes de jeu passent vite."
       },
       {
        "terme": "Spatialisation du temps",
-       "def": "Représentation du temps comme de l'espace (ligne, blocs juxtaposés), quantitative et discontinue."
+       "def": "Représentation du temps comme de l'espace (ligne, blocs juxtaposés), quantitative et discontinue.",
+       "clair": "Se représenter le temps comme de l'espace : une ligne, des cases, des heures qui se suivent. C'est le temps de l'horloge, pas celui qu'on vit."
       },
       {
        "terme": "Élan vital",
-       "def": "Exigence de création et impulsion originelle d'où est issue la vie, qui fait surgir des formes toujours plus complexes."
+       "def": "Exigence de création et impulsion originelle d'où est issue la vie, qui fait surgir des formes toujours plus complexes.",
+       "clair": "Pour Bergson, la force créatrice à l'origine de la vie, qui produit des formes de vie de plus en plus complexes."
       },
       {
        "terme": "Endosmose psychologique",
-       "def": "Influence réciproque et interpénétration des consciences, accessible par l'intuition (sympathie, empathie)."
+       "def": "Influence réciproque et interpénétration des consciences, accessible par l'intuition (sympathie, empathie).",
+       "clair": "Les consciences se mélangent et s'influencent, comme quand on ressent ce que l'autre ressent (empathie)."
       },
       {
        "terme": "Morale close",
-       "def": "Morale des sociétés closes, fondée sur un instinct qui unit les proches contre les autres ; sécrète la xénophobie."
+       "def": "Morale des sociétés closes, fondée sur un instinct qui unit les proches contre les autres ; sécrète la xénophobie.",
+       "clair": "La morale d'un groupe fermé : on est solidaire des siens contre les autres. Elle peut mener à la peur ou au rejet des étrangers."
       },
       {
        "terme": "Morale ouverte",
-       "def": "Morale qui s'adresse d'un bond à l'humanité entière (religions monothéistes, philosophie, droits de l'homme)."
+       "def": "Morale qui s'adresse d'un bond à l'humanité entière (religions monothéistes, philosophie, droits de l'homme).",
+       "clair": "Une morale qui s'adresse à tous les humains d'un coup, sans frontière. Ex. les droits de l'homme."
       },
       {
        "terme": "Supplément d'âme",
-       "def": "Ressources spirituelles et morales nouvelles nécessaires pour maîtriser une technique devenue démesurée."
+       "def": "Ressources spirituelles et morales nouvelles nécessaires pour maîtriser une technique devenue démesurée.",
+       "clair": "Pour Bergson, la technique est devenue énorme : l'humanité a besoin de plus de sagesse et de morale pour la maîtriser."
       },
       {
        "terme": "Deus sive Natura",
-       "def": "« Dieu, c'est-à-dire la Nature » (Spinoza) : Dieu comme puissance de création identique à la nature."
+       "def": "« Dieu, c'est-à-dire la Nature » (Spinoza) : Dieu comme puissance de création identique à la nature.",
+       "clair": "« Dieu, c'est-à-dire la Nature » (Spinoza) : Dieu n'est pas en dehors du monde, il est la nature elle-même et sa force de création."
       }
      ],
      "astuces": [
@@ -1557,43 +1611,53 @@
      "definitions": [
       {
        "terme": "Totalitarisme",
-       "def": "Système global qui vise la domination totale, détruit la réalité et les structures sociales et cherche à s'étendre sans limite."
+       "def": "Système global qui vise la domination totale, détruit la réalité et les structures sociales et cherche à s'étendre sans limite.",
+       "clair": "Un régime qui veut contrôler absolument tout, détruit les liens entre les gens et ne connaît pas de limites (nazisme, stalinisme)."
       },
       {
        "terme": "Banalité du mal",
-       "def": "Concept forgé à propos d'Eichmann : le mal accompli par un individu ordinaire qui a cessé de penser et applique les consignes."
+       "def": "Concept forgé à propos d'Eichmann : le mal accompli par un individu ordinaire qui a cessé de penser et applique les consignes.",
+       "clair": "Arendt, au procès d'Eichmann : le mal immense peut être fait par un homme ordinaire, pas un monstre, simplement parce qu'il a arrêté de penser et obéit aux ordres."
       },
       {
        "terme": "Vita activa",
-       "def": "Vie active, placée sous le signe de l'action, opposée à la vita contemplativa ; elle comprend le travail, l'œuvre et l'action."
+       "def": "Vie active, placée sous le signe de l'action, opposée à la vita contemplativa ; elle comprend le travail, l'œuvre et l'action.",
+       "clair": "La vie active, faite d'activités : travailler, fabriquer et agir. Elle s'oppose à la vie contemplative (penser, méditer)."
       },
       {
        "terme": "Animal laborans",
-       "def": "L'homme qui travaille, soumis à la nécessité de produire des biens de consommation qui ne durent pas."
+       "def": "L'homme qui travaille, soumis à la nécessité de produire des biens de consommation qui ne durent pas.",
+       "clair": "L'humain qui travaille pour survivre et produit des choses consommées tout de suite (nourriture…), sans fin."
       },
       {
        "terme": "Homo faber",
-       "def": "L'homme qui œuvre et fabrique des objets durables, édifiant un monde commun."
+       "def": "L'homme qui œuvre et fabrique des objets durables, édifiant un monde commun.",
+       "clair": "L'humain qui fabrique des objets durables (outils, maisons, œuvres) et construit ainsi un monde commun."
       },
       {
        "terme": "Réification",
-       "def": "Le fait de devenir chose ou objet ; résultat de l'œuvre."
+       "def": "Le fait de devenir chose ou objet ; résultat de l'œuvre.",
+       "clair": "Transformer en chose. Ex. le menuisier transforme une idée en table bien réelle."
       },
       {
        "terme": "Zoon politikon",
-       "def": "« Animal politique » (Aristote) : l'homme qui agit et parle dans l'espace public."
+       "def": "« Animal politique » (Aristote) : l'homme qui agit et parle dans l'espace public.",
+       "clair": "« Animal politique » (Aristote) : l'humain est fait pour vivre en société, parler et agir avec les autres."
       },
       {
        "terme": "Pluralité",
-       "def": "Condition humaine de vivre en être distinct et unique parmi des égaux, actualisée par l'action."
+       "def": "Condition humaine de vivre en être distinct et unique parmi des égaux, actualisée par l'action.",
+       "clair": "Nous sommes tous égaux mais chacun unique : c'est ce qui rend l'action et la politique possibles."
       },
       {
        "terme": "Natalité",
-       "def": "Capacité de l'action à faire naître une nouveauté imprévisible, irréductible à la causalité."
+       "def": "Capacité de l'action à faire naître une nouveauté imprévisible, irréductible à la causalité.",
+       "clair": "Comme chaque naissance apporte quelqu'un de nouveau, chaque action peut commencer quelque chose d'imprévisible."
       },
       {
        "terme": "Société de masse",
-       "def": "Société qui veut des loisirs plutôt que la culture et consomme les objets culturels comme les autres biens."
+       "def": "Société qui veut des loisirs plutôt que la culture et consomme les objets culturels comme les autres biens.",
+       "clair": "Une société qui veut se divertir plutôt que se cultiver, et consomme la culture comme n'importe quel produit."
       }
      ],
      "astuces": [
@@ -1801,35 +1865,43 @@
      "definitions": [
       {
        "terme": "Opération philosophique",
-       "def": "Désir de pensée et manière d'agir intellectuellement commune à des philosophes différents (Chabot)."
+       "def": "Désir de pensée et manière d'agir intellectuellement commune à des philosophes différents (Chabot).",
+       "clair": "Selon Chabot, une façon de penser que partagent des philosophes très différents. Le cours en présente sept (élucider, libérer, se connaître, transmettre, prospecter, transformer, réjouir)."
       },
       {
        "terme": "Ontologie",
-       "def": "Science de l'être en soi : qu'est-ce que l'être ? pourquoi y a-t-il de l'être plutôt que rien ?"
+       "def": "Science de l'être en soi : qu'est-ce que l'être ? pourquoi y a-t-il de l'être plutôt que rien ?",
+       "clair": "La partie de la philosophie qui étudie l'être : qu'est-ce qu'exister ? pourquoi y a-t-il quelque chose plutôt que rien ?"
       },
       {
        "terme": "Éthique / morale",
-       "def": "Disciplines pratiques et normatives qui cherchent la meilleure conduite et s'interrogent sur le bien, le mal, la vertu."
+       "def": "Disciplines pratiques et normatives qui cherchent la meilleure conduite et s'interrogent sur le bien, le mal, la vertu.",
+       "clair": "La réflexion sur la façon de bien agir : qu'est-ce que le bien, le mal, une bonne vie ?"
       },
       {
        "terme": "Esthétique",
-       "def": "Réflexion sur le beau et sur la manière dont l'art fait naître en nous un sentiment de beauté."
+       "def": "Réflexion sur le beau et sur la manière dont l'art fait naître en nous un sentiment de beauté.",
+       "clair": "La réflexion sur le beau et sur ce que l'art nous fait ressentir."
       },
       {
        "terme": "Élucider",
-       "def": "Du latin lux (lumière) : rendre clair ce qui était obscur, déplacer le regard et le cadre d'un problème."
+       "def": "Du latin lux (lumière) : rendre clair ce qui était obscur, déplacer le regard et le cadre d'un problème.",
+       "clair": "Rendre clair ce qui était obscur (lux = lumière), souvent en regardant le problème sous un autre angle."
       },
       {
        "terme": "Libérer",
-       "def": "Opération d'abord négative : dire non à ce qui nous enferme (croyance, idéologie, autorité) pour retrouver la possibilité de créer."
+       "def": "Opération d'abord négative : dire non à ce qui nous enferme (croyance, idéologie, autorité) pour retrouver la possibilité de créer.",
+       "clair": "D'abord dire « non » à ce qui nous enferme (croyances, idéologies, autorités) pour pouvoir ensuite penser et créer librement."
       },
       {
        "terme": "Stoïcisme (Épictète)",
-       "def": "Philosophie qui libère en distinguant ce qui dépend de nous (jugements, désirs) de ce qui n'en dépend pas (richesse, célébrité, pouvoir)."
+       "def": "Philosophie qui libère en distinguant ce qui dépend de nous (jugements, désirs) de ce qui n'en dépend pas (richesse, célébrité, pouvoir).",
+       "clair": "Être libre en distinguant ce qui dépend de nous (nos jugements, nos désirs) de ce qui n'en dépend pas (l'argent, la célébrité). Ne pas s'inquiéter de ce qu'on ne contrôle pas."
       },
       {
        "terme": "Moi profond",
-       "def": "Chez Bergson, le « moi d'en bas », sous la croûte des habitudes ; l'acte libre en émane."
+       "def": "Chez Bergson, le « moi d'en bas », sous la croûte des habitudes ; l'acte libre en émane.",
+       "clair": "Chez Bergson, notre vrai moi, caché sous la couche des habitudes. Un acte vraiment libre vient de lui."
       }
      ],
      "astuces": [
@@ -2048,27 +2120,33 @@
      "definitions": [
       {
        "terme": "Doxa",
-       "def": "L'opinion dominante, selon laquelle on risque de vivre si l'on ne se connaît pas."
+       "def": "L'opinion dominante, selon laquelle on risque de vivre si l'on ne se connaît pas.",
+       "clair": "L'opinion de la majorité. Si on ne se connaît pas soi-même, on risque de vivre selon ce que pensent les autres."
       },
       {
        "terme": "Philautie",
-       "def": "L'amour de soi ; Pascal s'en méfie (« Le moi est haïssable »)."
+       "def": "L'amour de soi ; Pascal s'en méfie (« Le moi est haïssable »).",
+       "clair": "L'amour de soi. Pascal s'en méfie : « Le moi est haïssable »."
       },
       {
        "terme": "Vérités de tête",
-       "def": "Vérités brillantes et savantes mais extérieures à celui qui les énonce, non vécues."
+       "def": "Vérités brillantes et savantes mais extérieures à celui qui les énonce, non vécues.",
+       "clair": "Des idées brillantes et savantes, mais qu'on récite sans les avoir vécues."
       },
       {
        "terme": "Vérités de ventre",
-       "def": "Vérités qui ont traversé une existence et deviennent les porte-parole d'une vie."
+       "def": "Vérités qui ont traversé une existence et deviennent les porte-parole d'une vie.",
+       "clair": "Des vérités qu'on a vraiment vécues et qui font partie de notre vie."
       },
       {
        "terme": "Philosophie (étymologie)",
-       "def": "Philein (aimer) + sophia (sagesse) : l'amour, le désir et la recherche de la sagesse, non sa possession."
+       "def": "Philein (aimer) + sophia (sagesse) : l'amour, le désir et la recherche de la sagesse, non sa possession.",
+       "clair": "Philein (aimer) + sophia (sagesse) : aimer et chercher la sagesse, pas la posséder."
       },
       {
        "terme": "Opération charnière",
-       "def": "Transmettre : entre les opérations qui mènent vers soi et celles qui reconduisent vers le monde."
+       "def": "Transmettre : entre les opérations qui mènent vers soi et celles qui reconduisent vers le monde.",
+       "clair": "Transmettre est au milieu des sept opérations : entre celles qui ramènent vers soi et celles qui renvoient vers le monde."
       }
      ],
      "astuces": [
@@ -2285,43 +2363,53 @@
      "definitions": [
       {
        "terme": "Prospecter",
-       "def": "Chercher des possibilités nouvelles d'existence ; non pas prédire, mais inventer une préférence et créer un monde par la pensée."
+       "def": "Chercher des possibilités nouvelles d'existence ; non pas prédire, mais inventer une préférence et créer un monde par la pensée.",
+       "clair": "Imaginer d'autres façons de vivre possibles. Pas prédire l'avenir, mais l'inventer par la pensée."
       },
       {
        "terme": "Utopie",
-       "def": "Mot forgé par Thomas More (1516) : ou-topos (lieu de nulle part) et eu-topos (lieu heureux) ; société imaginaire qui critique le monde réel."
+       "def": "Mot forgé par Thomas More (1516) : ou-topos (lieu de nulle part) et eu-topos (lieu heureux) ; société imaginaire qui critique le monde réel.",
+       "clair": "Mot inventé par Thomas More en 1516 : à la fois « lieu de nulle part » et « lieu heureux ». Une société imaginaire qui sert à critiquer la nôtre."
       },
       {
        "terme": "Idéal régulateur",
-       "def": "Chez Kant, un but (comme la paix perpétuelle) qui oriente l'action comme un devoir, qu'il soit ou non réalisable."
+       "def": "Chez Kant, un but (comme la paix perpétuelle) qui oriente l'action comme un devoir, qu'il soit ou non réalisable.",
+       "clair": "Pour Kant, un but qu'il faut viser comme un devoir, même s'il n'est peut-être jamais atteint. Ex. la paix perpétuelle."
       },
       {
        "terme": "Hospitalité universelle",
-       "def": "Droit de visite (Kant) : ne pas être traité en ennemi chez autrui et pouvoir demander à devenir membre d'une société, fondé sur la commune possession de la Terre."
+       "def": "Droit de visite (Kant) : ne pas être traité en ennemi chez autrui et pouvoir demander à devenir membre d'une société, fondé sur la commune possession de la Terre.",
+       "clair": "Pour Kant, le droit de chacun d'être accueilli chez les autres sans être traité en ennemi, parce que la Terre appartient à tous."
       },
       {
        "terme": "Technophilie",
-       "def": "Fort enthousiasme pour la technique, jugée capable de résoudre ce que les savoirs traditionnels ne résolvent pas."
+       "def": "Fort enthousiasme pour la technique, jugée capable de résoudre ce que les savoirs traditionnels ne résolvent pas.",
+       "clair": "Adorer la technique et croire qu'elle peut résoudre tous les problèmes."
       },
       {
        "terme": "Technophobie",
-       "def": "Méfiance ou hostilité envers certaines techniques ou le fait technologique, pour des raisons écologiques, éthiques ou de liberté."
+       "def": "Méfiance ou hostilité envers certaines techniques ou le fait technologique, pour des raisons écologiques, éthiques ou de liberté.",
+       "clair": "Se méfier de la technique ou la rejeter, pour des raisons écologiques, morales ou de liberté."
       },
       {
        "terme": "Pensée calculante",
-       "def": "Chez Heidegger, pensée pour laquelle tout devient calculable et la nature est sommée de livrer son énergie."
+       "def": "Chez Heidegger, pensée pour laquelle tout devient calculable et la nature est sommée de livrer son énergie.",
+       "clair": "Pour Heidegger, une pensée qui ne voit tout qu'en chiffres et en rendement, et traite la nature comme un simple réservoir d'énergie."
       },
       {
        "terme": "Système technicien",
-       "def": "Ellul (1977) : la technique forme un système autonome, unitaire, universel et total, en auto-accroissement, automatisation et accélération."
+       "def": "Ellul (1977) : la technique forme un système autonome, unitaire, universel et total, en auto-accroissement, automatisation et accélération.",
+       "clair": "Pour Ellul (1977), la technique est devenue un système qui fonctionne seul, partout, et qui grandit et accélère sans qu'on la contrôle."
       },
       {
        "terme": "Progrès utile",
-       "def": "Progrès matériel et technique (efficacité, confort) ; multilinéaire par capitalisation ; ne répond pas à la question du sens."
+       "def": "Progrès matériel et technique (efficacité, confort) ; multilinéaire par capitalisation ; ne répond pas à la question du sens.",
+       "clair": "Le progrès matériel : plus efficace, plus confortable. Il s'accumule (chaque génération ajoute au précédent), mais ne dit pas quel sens donner à sa vie."
       },
       {
        "terme": "Progrès subtil",
-       "def": "Progrès existentiel vers la formulation du sens de sa vie ; circulaire par initiation, non capitalisable, fragile."
+       "def": "Progrès existentiel vers la formulation du sens de sa vie ; circulaire par initiation, non capitalisable, fragile.",
+       "clair": "Le progrès intérieur : mieux comprendre le sens de sa vie. Il ne s'accumule pas : chacun doit le refaire pour lui-même, et il est fragile."
       }
      ],
      "astuces": [
@@ -2573,51 +2661,63 @@
      "definitions": [
       {
        "terme": "Transformer",
-       "def": "Sixième opération philosophique : transformer l'existence en sens en l'aidant à être sentie, comprise et orientée."
+       "def": "Sixième opération philosophique : transformer l'existence en sens en l'aidant à être sentie, comprise et orientée.",
+       "clair": "La 6e opération : aider à transformer ce qu'on vit en sens, pour que la vie soit ressentie, comprise et orientée."
       },
       {
        "terme": "Société du devoir",
-       "def": "Société où les institutions assignent les rôles ; contraignante, mais le devoir y donne du sens."
+       "def": "Société où les institutions assignent les rôles ; contraignante, mais le devoir y donne du sens.",
+       "clair": "Une société où les institutions disent à chacun son rôle : c'est contraignant, mais le devoir donne un sens à la vie."
       },
       {
        "terme": "Société de l'épanouissement",
-       "def": "Société issue de la contestation des normes (Mai 68) où l'individu doit choisir lui-même l'orientation de sa vie."
+       "def": "Société issue de la contestation des normes (Mai 68) où l'individu doit choisir lui-même l'orientation de sa vie.",
+       "clair": "Depuis Mai 68 et la remise en cause des normes, chacun doit choisir seul quel sens donner à sa vie."
       },
       {
        "terme": "Sens ouvert",
-       "def": "Question sans réponse unique mais non absurde (amour, vie réussie), domaine privilégié de la philosophie."
+       "def": "Question sans réponse unique mais non absurde (amour, vie réussie), domaine privilégié de la philosophie.",
+       "clair": "Une question qui n'a pas une seule bonne réponse, mais n'est pas absurde pour autant. Ex. qu'est-ce qu'une vie réussie ?"
       },
       {
        "terme": "Triangle du sens",
-       "def": "Sensation, signification, orientation : il y a du sens quand ces trois dimensions communiquent."
+       "def": "Sensation, signification, orientation : il y a du sens quand ces trois dimensions communiquent.",
+       "clair": "Pour qu'il y ait du sens, il faut trois choses reliées : ce qu'on ressent (sensation), ce que ça veut dire (signification) et où ça nous mène (orientation)."
       },
       {
        "terme": "Surconscient numérique",
-       "def": "Dôme d'informations, de communications et de réseaux numériques, transformé par les IA, auquel chaque conscience est différemment connectée."
+       "def": "Dôme d'informations, de communications et de réseaux numériques, transformé par les IA, auquel chaque conscience est différemment connectée.",
+       "clair": "L'énorme bulle d'informations, de réseaux et d'IA qui nous entoure et à laquelle chacun est connecté à sa façon."
       },
       {
        "terme": "Digitose",
-       "def": "Conflit entre la conscience et le surconscient numérique (fatigue, dépersonnalisation, désorientation, fonctionnement machinoïde)."
+       "def": "Conflit entre la conscience et le surconscient numérique (fatigue, dépersonnalisation, désorientation, fonctionnement machinoïde).",
+       "clair": "Le malaise qui naît du conflit entre nous et ce monde numérique : fatigue, sentiment de se perdre, de fonctionner comme une machine."
       },
       {
        "terme": "Absurde (Camus)",
-       "def": "Confrontation entre l'humain qui demande du sens et le monde qui reste silencieux."
+       "def": "Confrontation entre l'humain qui demande du sens et le monde qui reste silencieux.",
+       "clair": "Le choc entre l'humain qui cherche un sens et le monde qui ne lui répond pas."
       },
       {
        "terme": "Passion-raison",
-       "def": "Articulation entre l'intensité du ressenti et la possibilité de lui donner une signification ; relie sensation et signification."
+       "def": "Articulation entre l'intensité du ressenti et la possibilité de lui donner une signification ; relie sensation et signification.",
+       "clair": "Relier ce qu'on ressent fort et ce que ça signifie : relie sensation et signification."
       },
       {
        "terme": "Qualité",
-       "def": "Recherche de mieux faire ce que l'on fait ; relie sensation et orientation."
+       "def": "Recherche de mieux faire ce que l'on fait ; relie sensation et orientation.",
+       "clair": "Chercher à mieux faire ce qu'on fait : relie sensation et orientation."
       },
       {
        "terme": "Universel-singulier",
-       "def": "Expérience particulière qui relie à une dimension concernant tous les humains ; relie signification et orientation."
+       "def": "Expérience particulière qui relie à une dimension concernant tous les humains ; relie signification et orientation.",
+       "clair": "Une expérience personnelle qui nous relie à quelque chose qui concerne tous les humains : relie signification et orientation."
       },
       {
        "terme": "Essentialiser",
-       "def": "Distinguer ce qui est précieux de ce qui est secondaire, ce qui nous construit de ce qui nous occupe."
+       "def": "Distinguer ce qui est précieux de ce qui est secondaire, ce qui nous construit de ce qui nous occupe.",
+       "clair": "Faire le tri entre ce qui compte vraiment et ce qui est secondaire, entre ce qui nous construit et ce qui nous occupe seulement."
       }
      ],
      "astuces": [
@@ -2840,35 +2940,43 @@
      "definitions": [
       {
        "terme": "Réjouir",
-       "def": "Septième opération : rappeler que la pensée peut rendre l'existence plus intense, plus ouverte et parfois plus heureuse ; réjouir n'est pas divertir."
+       "def": "Septième opération : rappeler que la pensée peut rendre l'existence plus intense, plus ouverte et parfois plus heureuse ; réjouir n'est pas divertir.",
+       "clair": "La 7e opération : la pensée peut rendre la vie plus intense et plus heureuse. Ce n'est pas se divertir, c'est se réjouir."
       },
       {
        "terme": "Bonheur (Kant)",
-       "def": "État d'un être raisonnable à qui tout arrive selon ses souhaits ; concept indéterminé, idéal de l'imagination et non de la raison."
+       "def": "État d'un être raisonnable à qui tout arrive selon ses souhaits ; concept indéterminé, idéal de l'imagination et non de la raison.",
+       "clair": "Pour Kant, le bonheur serait que tout arrive comme on le souhaite. Mais on ne sait pas exactement ce qui nous rendrait heureux : c'est un rêve de l'imagination, pas un but de la raison."
       },
       {
        "terme": "Souverain bien",
-       "def": "Chez Aristote, la fin ultime recherchée pour elle-même : le bonheur."
+       "def": "Chez Aristote, la fin ultime recherchée pour elle-même : le bonheur.",
+       "clair": "Pour Aristote, ce qu'on cherche pour lui-même et pas pour autre chose : le bonheur."
       },
       {
        "terme": "Plaisir",
-       "def": "Satisfaction intense, brève, liée à un événement ; à distinguer du bonheur, qui implique la durée."
+       "def": "Satisfaction intense, brève, liée à un événement ; à distinguer du bonheur, qui implique la durée.",
+       "clair": "Une satisfaction forte mais courte, liée à un moment. Le bonheur, lui, dure."
       },
       {
        "terme": "Bon-heur",
-       "def": "Étymologie : la bonne fortune, la chance ; le bonheur est à la fois œuvre et chance."
+       "def": "Étymologie : la bonne fortune, la chance ; le bonheur est à la fois œuvre et chance.",
+       "clair": "À l'origine, « bonne chance » (heur = chance). Le bonheur dépend à la fois de nos efforts et de la chance."
       },
       {
        "terme": "Zest",
-       "def": "Chez Russell, l'enthousiasme, l'entrain, l'appétit des choses : une disponibilité au monde."
+       "def": "Chez Russell, l'enthousiasme, l'entrain, l'appétit des choses : une disponibilité au monde.",
+       "clair": "Chez Russell : l'enthousiasme, l'envie de découvrir et de profiter des choses, une ouverture au monde."
       },
       {
        "terme": "Intérêts impersonnels",
-       "def": "Chez Russell, ce qui nous intéresse sans concerner notre réussite (musique, astronomie, langues…) ; ils agrandissent le monde et diminuent la place du moi."
+       "def": "Chez Russell, ce qui nous intéresse sans concerner notre réussite (musique, astronomie, langues…) ; ils agrandissent le monde et diminuent la place du moi.",
+       "clair": "Chez Russell : des passions qui ne servent pas notre réussite (musique, étoiles, langues…). Elles ouvrent sur le monde et font moins penser à soi."
       },
       {
        "terme": "Décentrement",
-       "def": "Mouvement de La Conquête du bonheur : passer des passions autocentrées à l'appartenance au monde."
+       "def": "Mouvement de La Conquête du bonheur : passer des passions autocentrées à l'appartenance au monde.",
+       "clair": "Arrêter de tout ramener à soi pour s'ouvrir au monde et aux autres : le chemin vers le bonheur selon Russell."
       }
      ],
      "astuces": [

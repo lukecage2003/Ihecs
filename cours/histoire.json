@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "HIST1117 — Histoire (de 1789 à nos jours)",
- "createdAt": "2026-12-16T22:00:00.000Z",
+ "createdAt": "2026-12-24T13:24:54.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du syllabus d'Histoire 2026-2027 (Vincent Delcorps), du descriptif du cours, de la liste provisoire des dates et des slides déposés dans le dossier Drive IHECS STUDY OS."
@@ -82,35 +82,43 @@
      "definitions": [
       {
        "terme": "Histoire (science)",
-       "def": "Science qui étudie le passé selon une méthode : recherche, critique et confrontation des sources, visée d'objectivité."
+       "def": "Science qui étudie le passé selon une méthode : recherche, critique et confrontation des sources, visée d'objectivité.",
+       "clair": "Étudier le passé comme un enquêteur : on cherche des sources, on les vérifie, on les compare, pour être le plus objectif possible."
       },
       {
        "terme": "Révolution cognitive",
-       "def": "Évolution par laquelle Sapiens se met à parler de choses qui n'existent pas (mythes, États), ce qui lui permet de s'organiser collectivement."
+       "def": "Évolution par laquelle Sapiens se met à parler de choses qui n'existent pas (mythes, États), ce qui lui permet de s'organiser collectivement.",
+       "clair": "Le moment où les humains (Sapiens) se mettent à parler de choses imaginaires (mythes, dieux, États). Croire ensemble aux mêmes histoires permet de coopérer à très grande échelle."
       },
       {
        "terme": "Néolithique",
-       "def": "Période où le chasseur-cueilleur devient agriculteur et sédentaire (vers −10 000 / −8 000)."
+       "def": "Période où le chasseur-cueilleur devient agriculteur et sédentaire (vers −10 000 / −8 000).",
+       "clair": "Le moment où les humains arrêtent de chasser et cueillir en se déplaçant, et s'installent pour cultiver et élever des animaux."
       },
       {
        "terme": "Époque contemporaine",
-       "def": "Période de l'histoire qui commence en 1789 avec la Révolution française."
+       "def": "Période de l'histoire qui commence en 1789 avec la Révolution française.",
+       "clair": "La période de l'histoire dans laquelle on vit encore, qui commence en 1789 avec la Révolution française."
       },
       {
        "terme": "Anthropocène",
-       "def": "Concept débattu d'une nouvelle époque géologique marquée par l'impact de l'être humain sur la Terre."
+       "def": "Concept débattu d'une nouvelle époque géologique marquée par l'impact de l'être humain sur la Terre.",
+       "clair": "L'idée, discutée, qu'on serait entrés dans une nouvelle époque de la Terre où l'humain est devenu la principale force qui la transforme (climat, sols…)."
       },
       {
        "terme": "Histoire du temps présent",
-       "def": "Histoire de la période où vivent encore des témoins, jusqu'à la frontière de l'actualité ; elle étudie des phénomènes non clos."
+       "def": "Histoire de la période où vivent encore des témoins, jusqu'à la frontière de l'actualité ; elle étudie des phénomènes non clos.",
+       "clair": "L'histoire de périodes récentes dont il reste des témoins vivants, et dont les conséquences ne sont pas encore terminées."
       },
       {
        "terme": "Idéologie",
-       "def": "Ensemble cohérent d'idées, de valeurs et de principes proposant une vision globale de la société et dirigeant l'action."
+       "def": "Ensemble cohérent d'idées, de valeurs et de principes proposant une vision globale de la société et dirigeant l'action.",
+       "clair": "Un ensemble d'idées et de valeurs qui donne une vision complète de la société et dit comment agir. Ex. le libéralisme, le socialisme."
       },
       {
        "terme": "Démocratie représentative",
-       "def": "Forme de démocratie où le peuple gouverne par des représentants élus au suffrage."
+       "def": "Forme de démocratie où le peuple gouverne par des représentants élus au suffrage.",
+       "clair": "Le peuple ne vote pas lui-même chaque loi : il élit des représentants (députés) qui décident en son nom."
       }
      ],
      "astuces": [
@@ -279,39 +287,48 @@
      "definitions": [
       {
        "terme": "Ancien Régime",
-       "def": "En France, régime du XVIe siècle à 1789 : société d'ordres hiérarchisés et absolutisme royal."
+       "def": "En France, régime du XVIe siècle à 1789 : société d'ordres hiérarchisés et absolutisme royal.",
+       "clair": "La France avant 1789 : une société divisée en trois ordres (clergé, noblesse, tiers état) et un roi qui a tous les pouvoirs."
       },
       {
        "terme": "Absolutisme",
-       "def": "Régime où le roi, de droit divin, gouverne seul, ses ministres n'étant que des conseillers."
+       "def": "Régime où le roi, de droit divin, gouverne seul, ses ministres n'étant que des conseillers.",
+       "clair": "Le roi gouverne seul, au nom de Dieu ; ses ministres le conseillent mais c'est lui qui décide."
       },
       {
        "terme": "États généraux",
-       "def": "Assemblée extraordinaire des représentants des trois ordres, convoquée par le roi, seule habilitée à réformer l'impôt."
+       "def": "Assemblée extraordinaire des représentants des trois ordres, convoquée par le roi, seule habilitée à réformer l'impôt.",
+       "clair": "Une grande réunion exceptionnelle des représentants des trois ordres, que seul le roi peut convoquer, notamment pour changer les impôts."
       },
       {
        "terme": "Suffrage censitaire",
-       "def": "Droit de vote réservé aux citoyens payant un certain montant d'impôt (le cens)."
+       "def": "Droit de vote réservé aux citoyens payant un certain montant d'impôt (le cens).",
+       "clair": "Seuls ceux qui paient assez d'impôts (le « cens ») ont le droit de voter. Les pauvres sont donc exclus."
       },
       {
        "terme": "Souveraineté nationale",
-       "def": "Principe selon lequel le droit de faire et défaire la loi appartient à la nation, qui le délègue à des représentants."
+       "def": "Principe selon lequel le droit de faire et défaire la loi appartient à la nation, qui le délègue à des représentants.",
+       "clair": "Le pouvoir de faire les lois appartient à la nation (les citoyens), plus au roi. La nation confie ce pouvoir à des représentants."
       },
       {
        "terme": "Séparation des pouvoirs",
-       "def": "Principe de Montesquieu (« seul le pouvoir arrête le pouvoir ») qui distingue législatif, exécutif et judiciaire."
+       "def": "Principe de Montesquieu (« seul le pouvoir arrête le pouvoir ») qui distingue législatif, exécutif et judiciaire.",
+       "clair": "Pour éviter les abus, on sépare le pouvoir de faire les lois (législatif), de les appliquer (exécutif) et de juger (judiciaire). Idée de Montesquieu."
       },
       {
        "terme": "Code civil",
-       "def": "Texte juridique de référence réglant le statut des personnes, des biens privés et des relations entre personnes."
+       "def": "Texte juridique de référence réglant le statut des personnes, des biens privés et des relations entre personnes.",
+       "clair": "Le grand recueil de lois (Napoléon, 1804) qui règle la vie des personnes : mariage, famille, propriété, contrats."
       },
       {
        "terme": "État-providence",
-       "def": "État qui intervient pour corriger les injustices en redistribuant les impôts (allocations, soins, enseignement)."
+       "def": "État qui intervient pour corriger les injustices en redistribuant les impôts (allocations, soins, enseignement).",
+       "clair": "Un État qui prend une partie des impôts pour aider les gens : allocations, soins de santé, écoles."
       },
       {
        "terme": "Blocus continental",
-       "def": "Politique de Napoléon visant à isoler économiquement la Grande-Bretagne en dominant l'Europe."
+       "def": "Politique de Napoléon visant à isoler économiquement la Grande-Bretagne en dominant l'Europe.",
+       "clair": "Napoléon interdit à l'Europe qu'il domine de commercer avec la Grande-Bretagne, pour l'affaiblir économiquement."
       }
      ],
      "astuces": [
@@ -515,39 +532,48 @@
      "definitions": [
       {
        "terme": "Congrès de Vienne",
-       "def": "Réunion des vainqueurs de Napoléon (1814-1815) qui réorganise l'Europe selon l'équilibre des puissances et le retour des dynasties."
+       "def": "Réunion des vainqueurs de Napoléon (1814-1815) qui réorganise l'Europe selon l'équilibre des puissances et le retour des dynasties.",
+       "clair": "Après la chute de Napoléon, les pays vainqueurs se réunissent (1814-1815) pour redessiner l'Europe et remettre les anciens rois en place."
       },
       {
        "terme": "Sainte-Alliance",
-       "def": "Alliance de la Russie, de la Prusse et de l'Autriche (1815) pour assurer la paix puis se protéger des révolutions."
+       "def": "Alliance de la Russie, de la Prusse et de l'Autriche (1815) pour assurer la paix puis se protéger des révolutions.",
+       "clair": "L'alliance de la Russie, de la Prusse et de l'Autriche (1815) pour garder la paix et surtout empêcher de nouvelles révolutions."
       },
       {
        "terme": "Restauration",
-       "def": "Retour des dynasties chassées par la Révolution ; en France, régime de 1815 à 1830."
+       "def": "Retour des dynasties chassées par la Révolution ; en France, régime de 1815 à 1830.",
+       "clair": "Le retour au pouvoir des familles royales chassées par la Révolution. En France, de 1815 à 1830."
       },
       {
        "terme": "Monarchie de Juillet",
-       "def": "Règne de Louis-Philippe, « roi des Français », de 1830 à 1848."
+       "def": "Règne de Louis-Philippe, « roi des Français », de 1830 à 1848.",
+       "clair": "Le règne de Louis-Philippe (1830-1848), appelé « roi des Français » et non plus « roi de France »."
       },
       {
        "terme": "Printemps des peuples",
-       "def": "Vague révolutionnaire européenne de 1848, plus radicale et populaire que celle de 1830."
+       "def": "Vague révolutionnaire européenne de 1848, plus radicale et populaire que celle de 1830.",
+       "clair": "En 1848, des révolutions éclatent dans presque toute l'Europe, plus populaires et plus radicales qu'en 1830."
       },
       {
        "terme": "Unionisme",
-       "def": "Alliance des catholiques et des libéraux belges contre Guillaume d'Orange, à l'origine de la révolution de 1830."
+       "def": "Alliance des catholiques et des libéraux belges contre Guillaume d'Orange, à l'origine de la révolution de 1830.",
+       "clair": "En Belgique, catholiques et libéraux, pourtant opposés, s'unissent contre le roi hollandais Guillaume d'Orange. Ça mène à la révolution de 1830."
       },
       {
        "terme": "Nation (sens politique)",
-       "def": "Collectivité de citoyens fondée sur la volonté d'appartenir à l'ensemble national, source de la souveraineté (modèle français)."
+       "def": "Collectivité de citoyens fondée sur la volonté d'appartenir à l'ensemble national, source de la souveraineté (modèle français).",
+       "clair": "Une nation formée de citoyens qui veulent vivre ensemble (modèle français), et non définie seulement par la langue ou l'origine."
       },
       {
        "terme": "Vote plural",
-       "def": "Système belge de 1893 où certains électeurs (pères de famille, propriétaires, diplômés) disposent de 2 ou 3 voix."
+       "def": "Système belge de 1893 où certains électeurs (pères de famille, propriétaires, diplômés) disposent de 2 ou 3 voix.",
+       "clair": "En Belgique en 1893 : tout homme vote, mais certains (pères de famille, propriétaires, diplômés) ont 2 ou 3 voix."
       },
       {
        "terme": "Libéralisme",
-       "def": "Philosophie politique globale fondée sur la liberté individuelle, la raison et la limitation du pouvoir de l'État."
+       "def": "Philosophie politique globale fondée sur la liberté individuelle, la raison et la limitation du pouvoir de l'État.",
+       "clair": "Une pensée qui met en avant la liberté de chaque individu et veut limiter le pouvoir de l'État."
       }
      ],
      "astuces": [
@@ -757,39 +783,48 @@
      "definitions": [
       {
        "terme": "Révolution industrielle",
-       "def": "Transition, à partir de 1750, d'un travail manuel, dispersé et artisanal vers un travail concentré et mécanisé."
+       "def": "Transition, à partir de 1750, d'un travail manuel, dispersé et artisanal vers un travail concentré et mécanisé.",
+       "clair": "À partir de 1750, on passe du travail à la main, à la maison ou à l'atelier, au travail avec des machines, dans des usines."
       },
       {
        "terme": "Libre-échange",
-       "def": "Politique visant à abolir les entraves au commerce (droits de douane), par des traités commerciaux."
+       "def": "Politique visant à abolir les entraves au commerce (droits de douane), par des traités commerciaux.",
+       "clair": "Faire du commerce entre pays sans barrières, en supprimant les taxes à la frontière (droits de douane)."
       },
       {
        "terme": "Transition démographique",
-       "def": "Passage d'une forte natalité et mortalité à une faible natalité et mortalité, la mortalité baissant la première (Europe, 1750-1950)."
+       "def": "Passage d'une forte natalité et mortalité à une faible natalité et mortalité, la mortalité baissant la première (Europe, 1750-1950).",
+       "clair": "La population passe de « beaucoup de naissances et beaucoup de morts » à « peu de naissances et peu de morts ». Les morts baissent d'abord, donc la population augmente fortement entre les deux."
       },
       {
        "terme": "Prolétariat",
-       "def": "Classe ouvrière urbaine, misérable et sans droits, née de la révolution industrielle."
+       "def": "Classe ouvrière urbaine, misérable et sans droits, née de la révolution industrielle.",
+       "clair": "Les ouvriers des villes nés de l'industrialisation, très pauvres et sans droits, qui n'ont que leur travail pour vivre."
       },
       {
        "terme": "Paternalisme",
-       "def": "Attitude patronale qui encadre l'ouvrier « du berceau à la tombe », entre charité chrétienne et domination."
+       "def": "Attitude patronale qui encadre l'ouvrier « du berceau à la tombe », entre charité chrétienne et domination.",
+       "clair": "Le patron « prend en charge » ses ouvriers toute leur vie (logement, école, soins), par charité mais aussi pour mieux les contrôler."
       },
       {
        "terme": "Protectorat",
-       "def": "Forme de colonisation où la souveraineté nationale est maintenue en apparence, rien ne se faisant sans l'accord de la puissance."
+       "def": "Forme de colonisation où la souveraineté nationale est maintenue en apparence, rien ne se faisant sans l'accord de la puissance.",
+       "clair": "Une forme de colonisation où le pays garde en apparence son gouvernement, mais où la puissance étrangère décide de tout."
       },
       {
        "terme": "Zone d'influence",
-       "def": "Territoire placé dans un certain degré de dépendance vis-à-vis d'une puissance."
+       "def": "Territoire placé dans un certain degré de dépendance vis-à-vis d'une puissance.",
+       "clair": "Un territoire qui n'est pas une colonie, mais qui dépend en partie d'une grande puissance."
       },
       {
        "terme": "État indépendant du Congo",
-       "def": "État fondé en 1885, propriété personnelle de Léopold II jusqu'à sa reprise par la Belgique en 1908."
+       "def": "État fondé en 1885, propriété personnelle de Léopold II jusqu'à sa reprise par la Belgique en 1908.",
+       "clair": "Le Congo de 1885 à 1908 : il appartient personnellement au roi Léopold II, pas à la Belgique. La Belgique le reprend en 1908."
       },
       {
        "terme": "Crime contre l'humanité",
-       "def": "Qualification morale plus juste que génocide pour l'EIC, vu l'ampleur du système et des morts."
+       "def": "Qualification morale plus juste que génocide pour l'EIC, vu l'ampleur du système et des morts.",
+       "clair": "Pour le Congo de Léopold II, le cours juge ce terme plus juste que « génocide », vu l'ampleur du système d'exploitation et le nombre de morts."
       }
      ],
      "astuces": [
@@ -1005,55 +1040,68 @@
      "definitions": [
       {
        "terme": "Concert des nations",
-       "def": "Équilibre européen du XIXe siècle après 1815, marqué par des conflits limités."
+       "def": "Équilibre européen du XIXe siècle après 1815, marqué par des conflits limités.",
+       "clair": "Après 1815, les grandes puissances européennes s'équilibrent et évitent les grandes guerres : il n'y a que des conflits limités."
       },
       {
        "terme": "Guerre totale",
-       "def": "Guerre qui mobilise toutes les ressources, touche les civils et vise la destruction de l'adversaire."
+       "def": "Guerre qui mobilise toutes les ressources, touche les civils et vise la destruction de l'adversaire.",
+       "clair": "Une guerre où tout le pays est mobilisé (usines, économie, population), où les civils sont touchés et où l'on veut détruire l'ennemi."
       },
       {
        "terme": "Weltpolitik",
-       "def": "Politique mondiale expansionniste de Guillaume II à partir de 1888."
+       "def": "Politique mondiale expansionniste de Guillaume II à partir de 1888.",
+       "clair": "La « politique mondiale » de l'empereur allemand Guillaume II : l'Allemagne veut s'étendre et devenir une puissance mondiale."
       },
       {
        "terme": "Triple Entente",
-       "def": "Alliance de la France, de l'Angleterre et de la Russie (1907), face à la Triplice."
+       "def": "Alliance de la France, de l'Angleterre et de la Russie (1907), face à la Triplice.",
+       "clair": "L'alliance de la France, de l'Angleterre et de la Russie (1907), face à la Triple Alliance (Triplice)."
       },
       {
        "terme": "Plan Schlieffen",
-       "def": "Plan allemand de contournement des armées françaises par la Belgique, mis en échec en 1914."
+       "def": "Plan allemand de contournement des armées françaises par la Belgique, mis en échec en 1914.",
+       "clair": "Le plan allemand de 1914 : passer par la Belgique pour contourner l'armée française et la battre vite. Il échoue."
       },
       {
        "terme": "Convertibilité",
-       "def": "Possibilité d'échanger un billet contre de l'or, suspendue pendant la guerre pour financer les dépenses."
+       "def": "Possibilité d'échanger un billet contre de l'or, suspendue pendant la guerre pour financer les dépenses.",
+       "clair": "Pouvoir échanger un billet de banque contre de l'or. Pendant la guerre, on la suspend pour pouvoir imprimer plus de billets."
       },
       {
        "terme": "Doctrine Monroe",
-       "def": "Principe américain de non-ingérence dans les affaires européennes."
+       "def": "Principe américain de non-ingérence dans les affaires européennes.",
+       "clair": "Les États-Unis ne se mêlent pas des affaires de l'Europe (et veulent que l'Europe ne se mêle pas des leurs)."
       },
       {
        "terme": "Droit des peuples à disposer d'eux-mêmes",
-       "def": "Principe défendu par Wilson pour redessiner l'Europe après 1918."
+       "def": "Principe défendu par Wilson pour redessiner l'Europe après 1918.",
+       "clair": "Chaque peuple doit pouvoir choisir lui-même son gouvernement et son pays. Le président Wilson le défend pour redessiner l'Europe après 1918."
       },
       {
        "terme": "Société des Nations",
-       "def": "Première organisation internationale moderne de sécurité collective, créée après 1918, sans pouvoir contraignant."
+       "def": "Première organisation internationale moderne de sécurité collective, créée après 1918, sans pouvoir contraignant.",
+       "clair": "La première organisation internationale pour garder la paix, créée après 1918. Elle n'avait pas les moyens d'imposer ses décisions."
       },
       {
        "terme": "Génocide arménien",
-       "def": "Extermination organisée de 1 à 1,5 million d'Arméniens par l'Empire ottoman à partir de 1915."
+       "def": "Extermination organisée de 1 à 1,5 million d'Arméniens par l'Empire ottoman à partir de 1915.",
+       "clair": "À partir de 1915, l'Empire ottoman organise l'extermination de 1 à 1,5 million d'Arméniens."
       },
       {
        "terme": "Soviet",
-       "def": "Conseil de délégués (ouvriers, soldats) apparu en Russie en 1905 puis en 1917."
+       "def": "Conseil de délégués (ouvriers, soldats) apparu en Russie en 1905 puis en 1917.",
+       "clair": "En Russie, un conseil formé de délégués des ouvriers et des soldats, qui prend du pouvoir pendant les révolutions de 1905 et 1917."
       },
       {
        "terme": "Bolcheviks / mencheviks",
-       "def": "Courants marxistes russes : révolution immédiate (bolcheviks) ou étape de démocratie bourgeoise d'abord (mencheviks)."
+       "def": "Courants marxistes russes : révolution immédiate (bolcheviks) ou étape de démocratie bourgeoise d'abord (mencheviks).",
+       "clair": "Deux groupes marxistes russes : les bolcheviks (Lénine) veulent la révolution tout de suite ; les mencheviks veulent d'abord passer par une démocratie."
       },
       {
        "terme": "NEP",
-       "def": "Nouvelle politique économique de Lénine (1921) : vente libre des produits agricoles et petites entreprises privées."
+       "def": "Nouvelle politique économique de Lénine (1921) : vente libre des produits agricoles et petites entreprises privées.",
+       "clair": "La « nouvelle politique économique » de Lénine (1921) : il autorise à nouveau un peu de commerce libre et de petites entreprises privées."
       }
      ],
      "astuces": [
@@ -1289,43 +1337,53 @@
      "definitions": [
       {
        "terme": "Jeudi noir",
-       "def": "24 octobre 1929 : jour de panique à la Bourse de New York, début du krach."
+       "def": "24 octobre 1929 : jour de panique à la Bourse de New York, début du krach.",
+       "clair": "Le 24 octobre 1929, panique à la Bourse de New York : tout le monde vend ses actions, c'est le début du krach."
       },
       {
        "terme": "New Deal",
-       "def": "Politique du président Roosevelt fondée sur un fort interventionnisme de l'État pour relancer l'économie."
+       "def": "Politique du président Roosevelt fondée sur un fort interventionnisme de l'État pour relancer l'économie.",
+       "clair": "La politique de Roosevelt pour sortir de la crise : l'État intervient beaucoup (grands travaux, aides) pour relancer l'économie."
       },
       {
        "terme": "Totalitarisme",
-       "def": "Régime qui gouverne par la terreur, le monopole et l'idéologie, en cherchant à contrôler toute la société."
+       "def": "Régime qui gouverne par la terreur, le monopole et l'idéologie, en cherchant à contrôler toute la société.",
+       "clair": "Un régime qui veut contrôler toute la société et même la pensée des gens, par la terreur, un parti unique et une idéologie."
       },
       {
        "terme": "Collectivisation",
-       "def": "Politique stalinienne de confiscation des terres et de regroupement des fermes en kolkhozes, avec liquidation des koulaks."
+       "def": "Politique stalinienne de confiscation des terres et de regroupement des fermes en kolkhozes, avec liquidation des koulaks.",
+       "clair": "Staline confisque les terres des paysans et les regroupe dans de grandes fermes d'État (kolkhozes) ; les paysans aisés (koulaks) sont éliminés."
       },
       {
        "terme": "Goulag",
-       "def": "Direction principale des camps de travail soviétiques, fournissant au régime une main-d'œuvre gratuite."
+       "def": "Direction principale des camps de travail soviétiques, fournissant au régime une main-d'œuvre gratuite.",
+       "clair": "Le système des camps de travail forcé en URSS, où les prisonniers travaillaient gratuitement pour le régime."
       },
       {
        "terme": "Procès de Moscou",
-       "def": "Procès truqués ouverts en 1936 pour éliminer la vieille garde révolutionnaire par des aveux forcés."
+       "def": "Procès truqués ouverts en 1936 pour éliminer la vieille garde révolutionnaire par des aveux forcés.",
+       "clair": "Des procès truqués (à partir de 1936) où Staline fait condamner d'anciens révolutionnaires en les forçant à avouer des crimes inventés."
       },
       {
        "terme": "Marche sur Rome",
-       "def": "Démonstration fasciste du 28 octobre 1922 symbolisant la prise du pouvoir par Mussolini."
+       "def": "Démonstration fasciste du 28 octobre 1922 symbolisant la prise du pouvoir par Mussolini.",
+       "clair": "Le 28 octobre 1922, les fascistes marchent sur Rome : ce coup de force symbolise l'arrivée de Mussolini au pouvoir."
       },
       {
        "terme": "Gleichschaltung",
-       "def": "Mise au pas de l'Allemagne par les nazis à partir de 1933."
+       "def": "Mise au pas de l'Allemagne par les nazis à partir de 1933.",
+       "clair": "La « mise au pas » : à partir de 1933, les nazis prennent le contrôle de toute la société allemande (partis, syndicats, presse…)."
       },
       {
        "terme": "Lois de Nuremberg",
-       "def": "Lois antisémites proclamées par Hitler en septembre 1935."
+       "def": "Lois antisémites proclamées par Hitler en septembre 1935.",
+       "clair": "Des lois de 1935 qui retirent leurs droits aux Juifs en Allemagne."
       },
       {
        "terme": "Traité de Locarno",
-       "def": "Accord de 1925 garantissant les frontières allemandes et réintégrant l'Allemagne dans le concert des nations."
+       "def": "Accord de 1925 garantissant les frontières allemandes et réintégrant l'Allemagne dans le concert des nations.",
+       "clair": "Un accord de 1925 qui garantit les frontières de l'Allemagne avec ses voisins de l'ouest et la fait revenir parmi les grandes nations."
       }
      ],
      "astuces": [
@@ -1520,39 +1578,48 @@
      "definitions": [
       {
        "terme": "Accords de Munich",
-       "def": "Accords du 29 septembre 1938 cédant les Sudètes à Hitler, sans les Tchécoslovaques, pour gagner du temps."
+       "def": "Accords du 29 septembre 1938 cédant les Sudètes à Hitler, sans les Tchécoslovaques, pour gagner du temps.",
+       "clair": "En 1938, la France et l'Angleterre laissent Hitler prendre les Sudètes (une région de Tchécoslovaquie), sans demander l'avis des Tchécoslovaques, pour éviter la guerre."
       },
       {
        "terme": "Drôle de guerre",
-       "def": "Période sans combats à l'Ouest entre le 3 septembre 1939 et le 10 mai 1940."
+       "def": "Période sans combats à l'Ouest entre le 3 septembre 1939 et le 10 mai 1940.",
+       "clair": "La guerre est déclarée en septembre 1939, mais à l'ouest il ne se passe presque rien jusqu'à l'attaque allemande du 10 mai 1940."
       },
       {
        "terme": "Isolationnisme",
-       "def": "Politique américaine de non-engagement dans les conflits extérieurs, abandonnée après Pearl Harbor."
+       "def": "Politique américaine de non-engagement dans les conflits extérieurs, abandonnée après Pearl Harbor.",
+       "clair": "Les États-Unis refusent de se mêler des guerres des autres. Ils changent après l'attaque de Pearl Harbor (1941)."
       },
       {
        "terme": "Question royale",
-       "def": "Crise belge (1940-1951) née du désaccord entre Léopold III et le gouvernement, close par l'abdication du roi."
+       "def": "Crise belge (1940-1951) née du désaccord entre Léopold III et le gouvernement, close par l'abdication du roi.",
+       "clair": "La crise belge autour de Léopold III : le gouvernement lui reproche son attitude pendant la guerre. Elle se termine par son abdication (1951)."
       },
       {
        "terme": "Politique du moindre mal",
-       "def": "Doctrine du comité Galopin : maintenir la production sous l'occupation pour nourrir la population et éviter les déportations."
+       "def": "Doctrine du comité Galopin : maintenir la production sous l'occupation pour nourrir la population et éviter les déportations.",
+       "clair": "Pendant l'occupation, des responsables belges (comité Galopin) choisissent de continuer à faire tourner l'économie pour nourrir la population et éviter que les travailleurs soient déportés."
       },
       {
        "terme": "Régence",
-       "def": "Exercice des prérogatives royales par le prince Charles de 1944 à 1950."
+       "def": "Exercice des prérogatives royales par le prince Charles de 1944 à 1950.",
+       "clair": "Quand le roi ne peut pas régner, quelqu'un le remplace : le prince Charles de 1944 à 1950."
       },
       {
        "terme": "Crime contre l'humanité",
-       "def": "Concept invoqué pour la première fois au procès de Nuremberg."
+       "def": "Concept invoqué pour la première fois au procès de Nuremberg.",
+       "clair": "Une notion utilisée pour la première fois au procès de Nuremberg pour juger les crimes nazis."
       },
       {
        "terme": "Conseil de sécurité",
-       "def": "Organe de l'ONU chargé de la paix, avec 5 membres permanents dotés d'un droit de veto ; ses résolutions sont contraignantes."
+       "def": "Organe de l'ONU chargé de la paix, avec 5 membres permanents dotés d'un droit de veto ; ses résolutions sont contraignantes.",
+       "clair": "L'organe de l'ONU chargé de la paix. 5 pays y sont membres permanents et peuvent tout bloquer avec leur veto. Ses décisions sont obligatoires."
       },
       {
        "terme": "Bretton Woods",
-       "def": "Conférence de 1944 (44 pays) qui crée le FMI et la BIRD pour organiser le système monétaire et la reconstruction."
+       "def": "Conférence de 1944 (44 pays) qui crée le FMI et la BIRD pour organiser le système monétaire et la reconstruction.",
+       "clair": "Une conférence de 1944 où 44 pays organisent l'argent et les échanges mondiaux d'après-guerre. Elle crée le FMI et la Banque mondiale (BIRD)."
       }
      ],
      "astuces": [
@@ -1779,51 +1846,63 @@
      "definitions": [
       {
        "terme": "Guerre froide",
-       "def": "Conflit (1947-1989) entre blocs occidental et soviétique sans affrontement direct, sous la menace nucléaire."
+       "def": "Conflit (1947-1989) entre blocs occidental et soviétique sans affrontement direct, sous la menace nucléaire.",
+       "clair": "Une longue opposition entre les États-Unis et l'URSS, avec leurs alliés, sans guerre directe entre eux, à cause de la peur de la bombe atomique."
       },
       {
        "terme": "Rideau de fer",
-       "def": "Image de Churchill (Fulton, 1946) pour la coupure entre l'Europe de l'Ouest et l'Europe de l'Est."
+       "def": "Image de Churchill (Fulton, 1946) pour la coupure entre l'Europe de l'Ouest et l'Europe de l'Est.",
+       "clair": "L'image de Churchill (1946) pour la frontière qui coupe l'Europe en deux : l'Ouest d'un côté, l'Est communiste de l'autre."
       },
       {
        "terme": "Plan Marshall",
-       "def": "Aide américaine à la reconstruction européenne (1947), visant aussi à endiguer le communisme."
+       "def": "Aide américaine à la reconstruction européenne (1947), visant aussi à endiguer le communisme.",
+       "clair": "L'aide américaine (1947) pour reconstruire l'Europe, qui vise aussi à empêcher le communisme de s'étendre."
       },
       {
        "terme": "Containment",
-       "def": "Politique américaine d'endiguement de l'expansion communiste."
+       "def": "Politique américaine d'endiguement de l'expansion communiste.",
+       "clair": "« Endiguement » : la politique américaine pour empêcher le communisme de s'étendre, comme on contient une inondation."
       },
       {
        "terme": "Rollback",
-       "def": "Politique promise par Eisenhower visant à reprendre des territoires communistes, peu mise en œuvre."
+       "def": "Politique promise par Eisenhower visant à reprendre des territoires communistes, peu mise en œuvre.",
+       "clair": "« Refoulement » : la promesse d'Eisenhower de reprendre des pays au communisme. Elle n'a presque pas été appliquée."
       },
       {
        "terme": "Coup de Prague",
-       "def": "Prise du pouvoir par les communistes tchécoslovaques en février 1948, sous une apparence légale."
+       "def": "Prise du pouvoir par les communistes tchécoslovaques en février 1948, sous une apparence légale.",
+       "clair": "En février 1948, les communistes prennent le pouvoir en Tchécoslovaquie, tout en faisant croire que c'est légal."
       },
       {
        "terme": "Équilibre de la terreur",
-       "def": "Dissuasion nucléaire réciproque rendant la guerre improbable entre les deux Grands."
+       "def": "Dissuasion nucléaire réciproque rendant la guerre improbable entre les deux Grands.",
+       "clair": "Les deux camps ont la bombe atomique : chacun sait qu'attaquer l'autre serait une destruction totale. Personne n'ose, donc pas de guerre directe."
       },
       {
        "terme": "Déstalinisation",
-       "def": "Rupture de Khrouchtchev (1956) avec le culte de la personnalité de Staline."
+       "def": "Rupture de Khrouchtchev (1956) avec le culte de la personnalité de Staline.",
+       "clair": "En 1956, Khrouchtchev dénonce les crimes de Staline et le culte qu'on lui vouait."
       },
       {
        "terme": "Détente",
-       "def": "Période de dialogue et de premiers accords de désarmement (1963-1975)."
+       "def": "Période de dialogue et de premiers accords de désarmement (1963-1975).",
+       "clair": "Une période (1963-1975) où les deux camps se parlent davantage et signent les premiers accords pour réduire les armes."
       },
       {
        "terme": "Double décision",
-       "def": "Décision de l'OTAN (1979) de déployer des missiles en Europe tout en négociant avec l'URSS."
+       "def": "Décision de l'OTAN (1979) de déployer des missiles en Europe tout en négociant avec l'URSS.",
+       "clair": "En 1979, l'OTAN décide à la fois d'installer des missiles en Europe et de négocier avec l'URSS."
       },
       {
        "terme": "Perestroïka",
-       "def": "« Reconstruction » : réformes économiques et sociales de Gorbatchev."
+       "def": "« Reconstruction » : réformes économiques et sociales de Gorbatchev.",
+       "clair": "« Reconstruction » : les réformes de Gorbatchev pour moderniser l'économie et la société soviétiques."
       },
       {
        "terme": "Glasnost",
-       "def": "« Transparence » : levée de la censure et liberté d'expression sous Gorbatchev."
+       "def": "« Transparence » : levée de la censure et liberté d'expression sous Gorbatchev.",
+       "clair": "« Transparence » : sous Gorbatchev, la censure est levée et on peut parler plus librement."
       }
      ],
      "astuces": [
@@ -2058,67 +2137,83 @@
      "definitions": [
       {
        "terme": "Supranationalisme",
-       "def": "Système dans lequel des États acceptent librement de déléguer certains pouvoirs décisionnels à une autorité supérieure et de se soumettre à ses décisions."
+       "def": "Système dans lequel des États acceptent librement de déléguer certains pouvoirs décisionnels à une autorité supérieure et de se soumettre à ses décisions.",
+       "clair": "Des pays acceptent de confier une partie de leurs pouvoirs à une autorité au-dessus d'eux, et d'obéir à ses décisions. Ex. l'Union européenne."
       },
       {
        "terme": "Paneurope",
-       "def": "Mouvement fondé en 1923 par Richard de Coudenhove-Kalergi pour unir les États européens."
+       "def": "Mouvement fondé en 1923 par Richard de Coudenhove-Kalergi pour unir les États européens.",
+       "clair": "Un mouvement fondé en 1923 par Coudenhove-Kalergi pour unir les pays européens."
       },
       {
        "terme": "Conseil de l'Europe",
-       "def": "Organisation créée le 5 mai 1949 par dix pays, spécialisée dans la démocratie et les droits de l'homme ; distincte de l'UE."
+       "def": "Organisation créée le 5 mai 1949 par dix pays, spécialisée dans la démocratie et les droits de l'homme ; distincte de l'UE.",
+       "clair": "Une organisation créée en 1949 par dix pays pour défendre la démocratie et les droits de l'homme. Attention : ce n'est pas l'Union européenne."
       },
       {
        "terme": "CECA",
-       "def": "Communauté européenne du charbon et de l'acier, née du traité de Paris (1951), siégeant à Luxembourg."
+       "def": "Communauté européenne du charbon et de l'acier, née du traité de Paris (1951), siégeant à Luxembourg.",
+       "clair": "La Communauté européenne du charbon et de l'acier (1951) : six pays mettent en commun ces deux industries clés de la guerre. C'est le début de l'Europe unie."
       },
       {
        "terme": "Haute Autorité",
-       "def": "Organe supranational de la CECA, dont les décisions lient les États membres."
+       "def": "Organe supranational de la CECA, dont les décisions lient les États membres.",
+       "clair": "L'organe qui dirige la CECA, au-dessus des États : ses décisions s'imposent aux pays membres."
       },
       {
        "terme": "CED",
-       "def": "Communauté européenne de défense (plan Pleven), traité signé en 1952, rejeté par la France le 30 août 1954."
+       "def": "Communauté européenne de défense (plan Pleven), traité signé en 1952, rejeté par la France le 30 août 1954.",
+       "clair": "Un projet d'armée européenne commune (1952), rejeté par la France en 1954."
       },
       {
        "terme": "CEE",
-       "def": "Communauté économique européenne créée par les traités de Rome (1957) pour établir un marché commun."
+       "def": "Communauté économique européenne créée par les traités de Rome (1957) pour établir un marché commun.",
+       "clair": "La Communauté économique européenne, créée par les traités de Rome (1957) pour faire un marché commun."
       },
       {
        "terme": "Euratom",
-       "def": "Communauté européenne de l'énergie atomique, créée par les traités de Rome."
+       "def": "Communauté européenne de l'énergie atomique, créée par les traités de Rome.",
+       "clair": "La Communauté européenne de l'énergie atomique, créée en même temps que la CEE (traités de Rome)."
       },
       {
        "terme": "Marché commun",
-       "def": "Zone de politique économique commune reposant sur la fusion des marchés nationaux et la suppression des entraves au libre commerce."
+       "def": "Zone de politique économique commune reposant sur la fusion des marchés nationaux et la suppression des entraves au libre commerce.",
+       "clair": "Les marchés des pays membres fusionnent : les marchandises circulent sans barrières entre eux, avec une politique économique commune."
       },
       {
        "terme": "PAC",
-       "def": "Politique agricole commune, très favorable à la France, que De Gaulle voulait protéger."
+       "def": "Politique agricole commune, très favorable à la France, que De Gaulle voulait protéger.",
+       "clair": "La politique agricole commune : l'Europe aide ses agriculteurs. Elle était très avantageuse pour la France."
       },
       {
        "terme": "Conseil européen",
-       "def": "Réunion des chefs d'État et de gouvernement, créée de manière informelle par Giscard d'Estaing en 1974."
+       "def": "Réunion des chefs d'État et de gouvernement, créée de manière informelle par Giscard d'Estaing en 1974.",
+       "clair": "La réunion des chefs d'État et de gouvernement européens, lancée en 1974 par Giscard d'Estaing."
       },
       {
        "terme": "Subsidiarité",
-       "def": "Principe selon lequel la Communauté n'intervient pas dans tous les domaines, seulement là où son action est plus efficace."
+       "def": "Principe selon lequel la Communauté n'intervient pas dans tous les domaines, seulement là où son action est plus efficace.",
+       "clair": "L'Europe n'agit que là où elle fait mieux que les pays seuls. Le reste est décidé par chaque pays."
       },
       {
        "terme": "PESC",
-       "def": "Politique étrangère et de sécurité commune, deuxième pilier (intergouvernemental) de Maastricht."
+       "def": "Politique étrangère et de sécurité commune, deuxième pilier (intergouvernemental) de Maastricht.",
+       "clair": "La politique étrangère et de sécurité commune : le 2e pilier du traité de Maastricht, où les pays décident ensemble, à l'unanimité."
       },
       {
        "terme": "JAI",
-       "def": "Justice et affaires intérieures, troisième pilier (intergouvernemental) de Maastricht."
+       "def": "Justice et affaires intérieures, troisième pilier (intergouvernemental) de Maastricht.",
+       "clair": "Justice et affaires intérieures : le 3e pilier du traité de Maastricht, lui aussi décidé entre gouvernements."
       },
       {
        "terme": "Critères de Copenhague",
-       "def": "Conditions d'adhésion fixées en 1993 : institutions démocratiques, économie de marché viable, acquis communautaire, objectifs de l'Union."
+       "def": "Conditions d'adhésion fixées en 1993 : institutions démocratiques, économie de marché viable, acquis communautaire, objectifs de l'Union.",
+       "clair": "Les conditions pour entrer dans l'Union européenne (1993) : être une démocratie, avoir une économie de marché qui fonctionne, et accepter les règles de l'Union."
       },
       {
        "terme": "Règlement de Dublin",
-       "def": "Règle selon laquelle le pays de premier accueil examine la demande d'asile."
+       "def": "Règle selon laquelle le pays de premier accueil examine la demande d'asile.",
+       "clair": "Une règle européenne : c'est le premier pays où arrive un demandeur d'asile qui doit examiner sa demande."
       }
      ],
      "astuces": [
@@ -2461,35 +2556,43 @@
      "definitions": [
       {
        "terme": "Décolonisation",
-       "def": "Processus par lequel les colonies accèdent à l'indépendance, en deux vagues après 1945."
+       "def": "Processus par lequel les colonies accèdent à l'indépendance, en deux vagues après 1945.",
+       "clair": "Les colonies deviennent des pays indépendants, en deux grandes vagues après 1945."
       },
       {
        "terme": "Tiers-monde",
-       "def": "Troisième groupe d'acteurs (pays décolonisés ou pauvres) qui s'affirme notamment à Bandoeng en 1955, hors de l'affrontement bipolaire."
+       "def": "Troisième groupe d'acteurs (pays décolonisés ou pauvres) qui s'affirme notamment à Bandoeng en 1955, hors de l'affrontement bipolaire.",
+       "clair": "Les pays pauvres ou nouvellement indépendants qui ne veulent être ni du camp américain ni du camp soviétique. Ils s'affirment à Bandoeng en 1955."
       },
       {
        "terme": "Conférence de Bandoeng",
-       "def": "Conférence d'avril 1955 où des « peuples de couleur » refusent d'être « agis » par les grandes puissances."
+       "def": "Conférence d'avril 1955 où des « peuples de couleur » refusent d'être « agis » par les grandes puissances.",
+       "clair": "En 1955, des pays d'Asie et d'Afrique se réunissent et refusent de se laisser diriger par les grandes puissances."
       },
       {
        "terme": "Marche du sel",
-       "def": "Marche non violente menée par Gandhi en 1930 (24 jours, 350 km) contre le monopole colonial du sel."
+       "def": "Marche non violente menée par Gandhi en 1930 (24 jours, 350 km) contre le monopole colonial du sel.",
+       "clair": "En 1930, Gandhi marche 24 jours et 350 km pour protester sans violence contre l'interdiction coloniale de produire son propre sel."
       },
       {
        "terme": "Table ronde belgo-congolaise",
-       "def": "Réunion de début 1960 à Bruxelles qui fixe l'indépendance du Congo au 30 juin 1960."
+       "def": "Réunion de début 1960 à Bruxelles qui fixe l'indépendance du Congo au 30 juin 1960.",
+       "clair": "Une réunion à Bruxelles début 1960 entre Belges et Congolais, qui fixe l'indépendance du Congo au 30 juin 1960."
       },
       {
        "terme": "Quatre dragons",
-       "def": "Hong Kong, Taïwan, Singapour et la Corée du Sud, anciennes économies pauvres qui s'industrialisent."
+       "def": "Hong Kong, Taïwan, Singapour et la Corée du Sud, anciennes économies pauvres qui s'industrialisent.",
+       "clair": "Hong Kong, Taïwan, Singapour et la Corée du Sud : des pays pauvres qui se sont industrialisés très vite."
       },
       {
        "terme": "Droit d'ingérence",
-       "def": "Admis par l'ONU en 1991 quand la violation des droits de l'homme menace la paix et la sécurité internationales."
+       "def": "Admis par l'ONU en 1991 quand la violation des droits de l'homme menace la paix et la sécurité internationales.",
+       "clair": "Le droit, admis par l'ONU en 1991, d'intervenir dans un pays quand il viole gravement les droits de l'homme au point de menacer la paix."
       },
       {
        "terme": "OMC",
-       "def": "Organisation mondiale du commerce, qui remplace le GATT en 1995 ; symbole de l'unification économique."
+       "def": "Organisation mondiale du commerce, qui remplace le GATT en 1995 ; symbole de l'unification économique.",
+       "clair": "L'Organisation mondiale du commerce (1995), qui fixe les règles des échanges entre les pays. Elle remplace le GATT."
       }
      ],
      "astuces": [
@@ -2713,51 +2816,63 @@
      "definitions": [
       {
        "terme": "Trente Glorieuses",
-       "def": "Les trois décennies de croissance exceptionnelle et d'entrée dans la société de consommation qui suivent 1945 en Occident."
+       "def": "Les trois décennies de croissance exceptionnelle et d'entrée dans la société de consommation qui suivent 1945 en Occident.",
+       "clair": "Les 30 années après 1945 en Occident : forte croissance, plein emploi et entrée dans la société de consommation."
       },
       {
        "terme": "Stagflation",
-       "def": "Combinaison de stagnation de la croissance et d'inflation des prix et des salaires (fin des années 1960)."
+       "def": "Combinaison de stagnation de la croissance et d'inflation des prix et des salaires (fin des années 1960).",
+       "clair": "Le pire mélange : l'économie ne grandit plus (stagnation) mais les prix montent quand même (inflation)."
       },
       {
        "terme": "Fordisme",
-       "def": "Organisation du travail liée à la production de masse, notamment automobile."
+       "def": "Organisation du travail liée à la production de masse, notamment automobile.",
+       "clair": "Une façon d'organiser le travail en usine pour produire en masse, en chaîne, comme les voitures Ford."
       },
       {
        "terme": "Club de Rome",
-       "def": "Groupe de réflexion international qui publie en 1972 Les limites à la croissance."
+       "def": "Groupe de réflexion international qui publie en 1972 Les limites à la croissance.",
+       "clair": "Un groupe de réflexion qui publie en 1972 Les limites à la croissance : on ne peut pas grandir sans fin sur une planète aux ressources limitées."
       },
       {
        "terme": "Choc pétrolier de 1973",
-       "def": "Hausse brutale du prix du pétrole décidée par les pays arabes de l'OPEP après la guerre du Kippour."
+       "def": "Hausse brutale du prix du pétrole décidée par les pays arabes de l'OPEP après la guerre du Kippour.",
+       "clair": "Les pays arabes producteurs de pétrole (OPEP) font brutalement monter son prix après la guerre du Kippour, ce qui frappe les économies occidentales."
       },
       {
        "terme": "Aggiornamento",
-       "def": "Mise à jour de l'Église voulue par Jean XXIII avec Vatican II pour renouer avec le monde contemporain."
+       "def": "Mise à jour de l'Église voulue par Jean XXIII avec Vatican II pour renouer avec le monde contemporain.",
+       "clair": "La « mise à jour » de l'Église catholique avec le concile Vatican II, pour se rapprocher du monde moderne."
       },
       {
        "terme": "Rerum Novarum",
-       "def": "Encyclique de 1891 qui ouvre l'enseignement social de l'Église."
+       "def": "Encyclique de 1891 qui ouvre l'enseignement social de l'Église.",
+       "clair": "Un texte du pape en 1891 où l'Église prend position sur la condition des ouvriers : le début de sa doctrine sociale."
       },
       {
        "terme": "Féminisme égalitariste / dualiste",
-       "def": "Le premier met hommes et femmes sur pied d'égalité ; le second insiste sur les spécificités féminines (maternité) qui justifient des mesures propres."
+       "def": "Le premier met hommes et femmes sur pied d'égalité ; le second insiste sur les spécificités féminines (maternité) qui justifient des mesures propres.",
+       "clair": "Égalitariste : hommes et femmes doivent avoir exactement les mêmes droits. Dualiste : les femmes ont des spécificités (comme la maternité) qui demandent des mesures à part."
       },
       {
        "terme": "Suffragettes",
-       "def": "Militantes britanniques du droit de vote des femmes, aux méthodes souvent spectaculaires."
+       "def": "Militantes britanniques du droit de vote des femmes, aux méthodes souvent spectaculaires.",
+       "clair": "Des militantes anglaises qui se battaient pour le droit de vote des femmes, avec des actions spectaculaires."
       },
       {
        "terme": "Puissance maritale",
-       "def": "Autorité légale du mari sur l'épouse, abolie en Belgique en 1958."
+       "def": "Autorité légale du mari sur l'épouse, abolie en Belgique en 1958.",
+       "clair": "Le pouvoir légal du mari sur sa femme (elle ne pouvait pas tout décider seule). Supprimé en Belgique en 1958."
       },
       {
        "terme": "Néoféminisme",
-       "def": "Féminisme des années 1970, héritier de Mai 68, lié à la lutte des classes (Dolle Mina, Marie Mineur)."
+       "def": "Féminisme des années 1970, héritier de Mai 68, lié à la lutte des classes (Dolle Mina, Marie Mineur).",
+       "clair": "Le féminisme des années 1970, après Mai 68, lié aux luttes sociales (Dolle Mina, Marie Mineur)."
       },
       {
        "terme": "Impossibilité de régner",
-       "def": "Procédure constitutionnelle utilisée en 1990 pour que la loi sur l'avortement soit promulguée sans le roi Baudouin."
+       "def": "Procédure constitutionnelle utilisée en 1990 pour que la loi sur l'avortement soit promulguée sans le roi Baudouin.",
+       "clair": "En 1990, le roi Baudouin refuse de signer la loi sur l'avortement. On le déclare « dans l'impossibilité de régner » pendant 36 heures, pour que la loi passe sans lui."
       }
      ],
      "astuces": [

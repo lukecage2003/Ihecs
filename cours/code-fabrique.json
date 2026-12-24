@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "CODE1101 — Code & langages médiatiques (dont La Fabrique d'images)",
- "createdAt": "2026-12-21T18:00:00.000Z",
+ "createdAt": "2026-12-24T13:24:54.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du descriptif de l'UE, de la présentation du 15/09, des pages Learn, des slides Code #0 à #8 (D. Leynen), du syllabus « Essence et sens de l'image » (M. Bries, 2026-27), du syllabus « Essence et Sens du Son » (S. Schmitz, 2026-27), de la croix d'analyse, des exemples de rhétorique de Noël, de l'exercice 04 d'image et de la simulation d'examen d'image avec leurs correctifs. Les slides d'image très illustrées (02 à 12) n'ont pas été transcrites : leur texte suit le syllabus."
@@ -90,27 +90,33 @@
      "definitions": [
       {
        "terme": "Algorithme",
-       "def": "Ensemble fini d'opérations structurées et hiérarchisées, exécutées pour résoudre un problème à partir de données en entrée."
+       "def": "Ensemble fini d'opérations structurées et hiérarchisées, exécutées pour résoudre un problème à partir de données en entrée.",
+       "clair": "Une recette : une liste d'étapes précises, dans un ordre précis, qui mène à un résultat. Ex. la recette du quatre-quarts : les ingrédients sont les données, le gâteau est le résultat."
       },
       {
        "terme": "Sketch",
-       "def": "Un programme p5.js."
+       "def": "Un programme p5.js.",
+       "clair": "Le nom qu'on donne à un programme écrit avec p5.js, comme un « croquis » de dessinateur."
       },
       {
        "terme": "Fonction",
-       "def": "Commande qui demande à l'ordinateur d'accomplir une action précise ; elle reçoit des paramètres entre parenthèses."
+       "def": "Commande qui demande à l'ordinateur d'accomplir une action précise ; elle reçoit des paramètres entre parenthèses.",
+       "clair": "Un ordre donné à l'ordinateur, avec ses réglages entre parenthèses. Ex. circle(200, 200, 50) : « dessine un cercle au point (200, 200), de 50 de diamètre »."
       },
       {
        "terme": "Primitive",
-       "def": "Forme géométrique de base dessinée par une fonction prête à l'emploi (circle, rect, line…)."
+       "def": "Forme géométrique de base dessinée par une fonction prête à l'emploi (circle, rect, line…).",
+       "clair": "Une forme de base que p5 sait déjà dessiner, sans rien programmer : cercle, rectangle, ligne, point… Ex. rect(10, 10, 100, 50)."
       },
       {
        "terme": "Variable système",
-       "def": "Valeur fournie par p5 sous un nom (mouseX, mouseY, width, height)."
+       "def": "Valeur fournie par p5 sous un nom (mouseX, mouseY, width, height).",
+       "clair": "Une valeur que p5 tient à jour tout seul et que tu peux lire. Ex. mouseX = la position horizontale de la souris en ce moment ; width = la largeur de la zone de dessin."
       },
       {
        "terme": "Synthèse additive",
-       "def": "À l'écran, les lumières R, V et B s'additionnent ; les trois à 255 donnent du blanc."
+       "def": "À l'écran, les lumières R, V et B s'additionnent ; les trois à 255 donnent du blanc.",
+       "clair": "À l'écran, la couleur vient de 3 lampes (rouge, vert, bleu). Plus on les allume, plus c'est clair : les trois à fond (255) donnent du blanc, toutes éteintes (0) du noir. Ex. rouge + vert = jaune."
       }
      ],
      "astuces": [
@@ -364,6 +370,80 @@
        "document": "CIS - Code - code2627_1_28septembre2026_updated011026-V2.pdf",
        "pages": "slides Code #1"
       }
+     ],
+     "aide": [
+      {
+       "terme": "Paramètre",
+       "clair": "Un réglage qu'on donne à une fonction, entre ses parenthèses, séparé des autres par des virgules. Ex. dans circle(200, 150, 50), il y a 3 paramètres : x, y et le diamètre."
+      },
+      {
+       "terme": "Instruction",
+       "clair": "Une phrase du programme : un ordre donné à l'ordinateur, terminé par un point-virgule. Ex. background(220);"
+      },
+      {
+       "terme": "setup()",
+       "clair": "Le bloc de démarrage : il s'exécute une seule fois, au lancement. On y met createCanvas() par exemple."
+      },
+      {
+       "terme": "draw()",
+       "clair": "Le bloc qui tourne en boucle, 60 fois par seconde par défaut. Tout ce qui bouge ou change se met ici."
+      },
+      {
+       "terme": "Console",
+       "clair": "Une zone de texte, sous ou à côté du code, où print() écrit des messages. Sert à vérifier une valeur. Ex. print(mouseX)."
+      },
+      {
+       "terme": "Pixel",
+       "clair": "Un des minuscules carrés lumineux qui forment l'écran. Un écran Full HD en a 1920 sur la largeur et 1080 sur la hauteur."
+      },
+      {
+       "terme": "RVB",
+       "clair": "Rouge, Vert, Bleu : chaque couleur à l'écran est un mélange des trois, chacune réglée de 0 (éteinte) à 255 (à fond). Ex. fill(255, 0, 0) = rouge."
+      },
+      {
+       "terme": "Canvas",
+       "clair": "La zone de dessin, comme une toile de peintre. On la crée avec createCanvas(400, 400)."
+      },
+      {
+       "terme": "Coordonnées",
+       "clair": "L'adresse d'un point sur la zone de dessin : x pour la position horizontale, y pour la verticale. Attention : (0, 0) est en haut à gauche et y augmente vers le bas."
+      },
+      {
+       "terme": "Point-virgule",
+       "clair": "Le « point » de fin de phrase en code : il termine chaque instruction."
+      },
+      {
+       "terme": "Commentaire",
+       "clair": "Une note pour l'humain, que l'ordinateur ignore : après // sur une ligne, ou entre /* et */. Sert aussi à « désactiver » une ligne sans l'effacer."
+      },
+      {
+       "terme": "Bloc",
+       "clair": "Un groupe d'instructions entre accolades { }, qui vont ensemble. Ex. tout ce qui est entre les accolades de draw()."
+      },
+      {
+       "terme": "Accolades",
+       "clair": "Les signes { et } qui ouvrent et ferment un bloc. Chaque accolade ouverte doit être refermée."
+      },
+      {
+       "terme": "Casse",
+       "clair": "Le fait d'écrire en majuscules ou en minuscules. En code, la casse compte : createCanvas n'est pas Createcanvas."
+      },
+      {
+       "terme": "Alpha",
+       "clair": "L'opacité d'une couleur, en dernier paramètre : 0 = invisible, 255 = complètement opaque. Ex. fill(255, 0, 0, 100) = rouge transparent."
+      },
+      {
+       "terme": "Octet",
+       "clair": "Une petite unité de mémoire de 8 bits, qui permet 256 valeurs (de 0 à 255). C'est pour ça que chaque couleur RVB va de 0 à 255."
+      },
+      {
+       "terme": "Recherche dichotomique",
+       "clair": "Chercher en coupant en deux à chaque fois. Ex. pour deviner un nombre entre 1 et 100 : « plus grand que 50 ? », puis « que 75 ? »… On trouve en 7 essais maximum."
+      },
+      {
+       "terme": "Explicite / implicite",
+       "clair": "Un algorithme explicite suit des règles écrites par un humain (ceux du cours). Un algorithme implicite trouve ses règles tout seul dans des données (apprentissage automatique)."
+      }
      ]
     },
     {
@@ -380,19 +460,23 @@
      "definitions": [
       {
        "terme": "Variable",
-       "def": "Nom associé à une valeur qui peut changer pendant l'exécution."
+       "def": "Nom associé à une valeur qui peut changer pendant l'exécution.",
+       "clair": "Une boîte avec une étiquette : le nom reste le même, ce qu'il y a dedans peut changer. Ex. let x = 10; puis x = x + 5; → la boîte x contient 15."
       },
       {
        "terme": "Déclarer / affecter",
-       "def": "Créer la variable avec let / y ranger une valeur avec =."
+       "def": "Créer la variable avec let / y ranger une valeur avec =.",
+       "clair": "Déclarer = créer la boîte (let x;). Affecter = mettre quelque chose dedans (x = 10;). Souvent les deux en une fois : let x = 10;"
       },
       {
        "terme": "camelCase",
-       "def": "Convention : mots collés avec une capitale au début de chaque mot sauf le premier (positionX)."
+       "def": "Convention : mots collés avec une capitale au début de chaque mot sauf le premier (positionX).",
+       "clair": "Une façon d'écrire un nom de plusieurs mots sans espace : on colle les mots et chaque mot sauf le premier commence par une majuscule, comme des bosses de chameau. Ex. positionX, vitesseBalle."
       },
       {
        "terme": "Portée",
-       "def": "Zone du code où une variable peut être utilisée : globale (partout) ou locale (dans son bloc)."
+       "def": "Zone du code où une variable peut être utilisée : globale (partout) ou locale (dans son bloc).",
+       "clair": "L'endroit du programme où une variable « existe ». Déclarée tout en haut, hors des blocs : visible partout (globale). Déclarée dans un bloc { } : visible seulement dans ce bloc (locale)."
       }
      ],
      "astuces": [
@@ -564,6 +648,24 @@
        "document": "CIS - Code - code2627_2_05octobre2026.pdf",
        "pages": "slides Code #2"
       }
+     ],
+     "aide": [
+      {
+       "terme": "HSB",
+       "clair": "Une autre façon de choisir une couleur : la teinte (Hue, 0 à 360, comme un tour de cercle), la saturation (0 à 100, terne à vive) et la luminosité (Brightness, 0 à 100, noir à pleine lumière). Activée par colorMode(HSB)."
+      },
+      {
+       "terme": "Teinte",
+       "clair": "La « famille » de la couleur sur le cercle des couleurs : rouge 0, jaune 60, vert 120, cyan 180, bleu 240, magenta 300."
+      },
+      {
+       "terme": "Saturation",
+       "clair": "L'intensité de la couleur : 0 = gris, 100 = couleur bien vive."
+      },
+      {
+       "terme": "Incrémenter",
+       "clair": "Ajouter 1 à une variable : x++ revient à écrire x = x + 1. Décrémenter (x--), c'est enlever 1."
+      }
      ]
     },
     {
@@ -581,19 +683,23 @@
      "definitions": [
       {
        "terme": "Condition",
-       "def": "Structure qui associe un test à un bloc d'instructions exécuté seulement si le test est vrai."
+       "def": "Structure qui associe un test à un bloc d'instructions exécuté seulement si le test est vrai.",
+       "clair": "Un « si… alors… » : on pose une question, et le bloc n'est exécuté que si la réponse est oui. Ex. if (mouseX > 200) { fill(255, 0, 0); } → « si la souris est à droite, colorie en rouge »."
       },
       {
        "terme": "Booléen",
-       "def": "Valeur qui ne peut être que true ou false (de George Boole)."
+       "def": "Valeur qui ne peut être que true ou false (de George Boole).",
+       "clair": "Une valeur qui n'a que deux possibilités : true (vrai) ou false (faux), comme un interrupteur allumé ou éteint. Ex. mouseIsPressed vaut true quand on clique."
       },
       {
        "terme": "Opérateur logique",
-       "def": "Signe qui combine deux tests en un seul : || (ou), && (et)."
+       "def": "Signe qui combine deux tests en un seul : || (ou), && (et).",
+       "clair": "Pour poser deux questions en une : && veut dire « et » (les deux doivent être vraies), || veut dire « ou » (une seule suffit). Ex. if (x > 0 && x < 400) → « si x est entre 0 et 400 »."
       },
       {
        "terme": "Condition imbriquée",
-       "def": "Condition écrite dans le bloc d'une autre condition."
+       "def": "Condition écrite dans le bloc d'une autre condition.",
+       "clair": "Un « si » à l'intérieur d'un autre « si ». Ex. « si on clique, alors : si la souris est à gauche, rouge ; sinon, bleu »."
       }
      ],
      "astuces": [
@@ -809,6 +915,16 @@
        "document": "CIS - Code - code2627_4_19octobre2026_V2.pdf",
        "pages": "slides Code #4"
       }
+     ],
+     "aide": [
+      {
+       "terme": "Test",
+       "clair": "La question posée entre les parenthèses d'un if, à laquelle la réponse est vrai ou faux. Ex. (x < 400) : « x est-il plus petit que 400 ? »."
+      },
+      {
+       "terme": "Opérateur de comparaison",
+       "clair": "Les signes pour comparer deux valeurs : < plus petit, > plus grand, <= plus petit ou égal, >= plus grand ou égal, == égal, != différent."
+      }
      ]
     },
     {
@@ -826,19 +942,23 @@
      "definitions": [
       {
        "terme": "Boucle",
-       "def": "Structure qui répète un bloc d'instructions."
+       "def": "Structure qui répète un bloc d'instructions.",
+       "clair": "Une instruction qui fait répéter un bloc plusieurs fois, au lieu de le recopier. Ex. for (let i = 0; i < 10; i++) { circle(i * 40, 200, 30); } dessine 10 cercles."
       },
       {
        "terme": "Compteur",
-       "def": "Variable de boucle qui compte les tours, par convention i, partant de 0."
+       "def": "Variable de boucle qui compte les tours, par convention i, partant de 0.",
+       "clair": "La variable qui compte les tours de la boucle, appelée i par habitude, et qui commence à 0. Au 1er tour i = 0, au 2e i = 1, etc."
       },
       {
        "terme": "Tableau (array)",
-       "def": "Liste de valeurs rangées dans un ordre fixe et numérotées à partir de 0."
+       "def": "Liste de valeurs rangées dans un ordre fixe et numérotées à partir de 0.",
+       "clair": "Une liste rangée dans un ordre fixe, où chaque case a un numéro qui commence à 0. Ex. let notes = [12, 15, 9]; → notes[0] vaut 12, notes[2] vaut 9."
       },
       {
        "terme": "Indice",
-       "def": "Numéro de la place d'un élément dans un tableau."
+       "def": "Numéro de la place d'un élément dans un tableau.",
+       "clair": "Le numéro de la case dans le tableau (sa place), à ne pas confondre avec ce qu'il y a dedans (sa valeur). Ex. dans [12, 15, 9], l'indice 1 contient la valeur 15."
       }
      ],
      "astuces": [
@@ -1029,6 +1149,16 @@
        "document": "CIS - Code - code2627_6_12novembre2026.pdf",
        "pages": "slides Code #6"
       }
+     ],
+     "aide": [
+      {
+       "terme": ".length",
+       "clair": "Le nombre d'éléments d'un tableau. Ex. si tab = [4, 8, 2], tab.length vaut 3 (mais le dernier indice est 2)."
+      },
+      {
+       "terme": "push()",
+       "clair": "Ajoute un élément à la fin d'un tableau. Ex. pointsX.push(100); ajoute 100 au bout de la liste."
+      }
      ]
     },
     {
@@ -1047,19 +1177,23 @@
      "definitions": [
       {
        "terme": "Événement",
-       "def": "Bloc que p5 exécute quand quelque chose se produit (clic, touche, redimensionnement)."
+       "def": "Bloc que p5 exécute quand quelque chose se produit (clic, touche, redimensionnement).",
+       "clair": "Un bloc que p5 lance tout seul quand quelque chose se passe. Ex. function mousePressed() { … } s'exécute à chaque clic ; keyPressed() à chaque touche."
       },
       {
        "terme": "random()",
-       "def": "Fonction qui tire un nombre au hasard ; chaque appel est un nouveau tirage."
+       "def": "Fonction qui tire un nombre au hasard ; chaque appel est un nouveau tirage.",
+       "clair": "Lance un dé : donne un nombre au hasard, différent à chaque fois. Ex. random(0, 400) donne un nombre entre 0 et 400."
       },
       {
        "terme": "noise()",
-       "def": "Fonction qui donne des valeurs changeant progressivement, entre 0 et 1."
+       "def": "Fonction qui donne des valeurs changeant progressivement, entre 0 et 1.",
+       "clair": "Un hasard « doux » : la valeur change petit à petit au lieu de sauter n'importe où, entre 0 et 1. Pratique pour un mouvement naturel (un nuage, une vague)."
       },
       {
        "terme": "Pavage de Truchet",
-       "def": "Motif obtenu en tirant à pile ou face une des deux diagonales dans chaque case d'une grille."
+       "def": "Motif obtenu en tirant à pile ou face une des deux diagonales dans chaque case d'une grille.",
+       "clair": "On découpe l'écran en cases et, dans chaque case, on tire à pile ou face pour tracer une diagonale ou l'autre. Avec ce simple hasard, on obtient un labyrinthe."
       }
      ],
      "astuces": [
@@ -1414,39 +1548,48 @@
      "definitions": [
       {
        "terme": "Géophonie",
-       "def": "Sons naturels non biologiques (vent, eau, terre, feu)."
+       "def": "Sons naturels non biologiques (vent, eau, terre, feu).",
+       "clair": "Les sons de la nature qui ne viennent pas d'êtres vivants : le vent, la pluie, une rivière, le feu."
       },
       {
        "terme": "Biophonie",
-       "def": "Sons de sources biologiques non humaines."
+       "def": "Sons de sources biologiques non humaines.",
+       "clair": "Les sons des êtres vivants autres que l'humain : chants d'oiseaux, aboiements, bourdonnement d'insectes."
       },
       {
        "terme": "Anthropophonie",
-       "def": "Sons produits par l'homme."
+       "def": "Sons produits par l'homme.",
+       "clair": "Tous les sons produits par les humains : voix, voitures, machines, musique."
       },
       {
        "terme": "Effet de masque",
-       "def": "Un son qui, par son niveau ou ses fréquences, recouvre totalement ou partiellement un autre son."
+       "def": "Un son qui, par son niveau ou ses fréquences, recouvre totalement ou partiellement un autre son.",
+       "clair": "Un son en cache un autre, parce qu'il est plus fort ou dans les mêmes fréquences. Ex. dans le métro, le bruit du train couvre la voix de ton voisin."
       },
       {
        "terme": "Effet de créneau",
-       "def": "Émission sonore au moment où le contexte lui ménage une place adaptée (intensité, hauteur, timbre, rythme)."
+       "def": "Émission sonore au moment où le contexte lui ménage une place adaptée (intensité, hauteur, timbre, rythme).",
+       "clair": "Un son « trouve sa place » quand il y a de la place pour lui. Ex. un oiseau chante dans un moment de calme, ou dans une hauteur que les autres sons n'occupent pas."
       },
       {
        "terme": "Acousmatique",
-       "def": "Situation d'écoute où l'on entend sans voir la source (disciples de Pythagore derrière un voile)."
+       "def": "Situation d'écoute où l'on entend sans voir la source (disciples de Pythagore derrière un voile).",
+       "clair": "Entendre un son sans voir d'où il vient. Ex. la radio, une voix off. Le mot vient des élèves de Pythagore, qui l'écoutaient caché derrière un rideau."
       },
       {
        "terme": "Image-de-son (i-son)",
-       "def": "Son capté et retransmis, coupé de sa cause (Bayle) : une représentation."
+       "def": "Son capté et retransmis, coupé de sa cause (Bayle) : une représentation.",
+       "clair": "Un son enregistré puis rejoué n'est plus le vrai son : c'est une image du son, séparée de ce qui l'a produit. Ex. l'aboiement dans un film n'est pas un chien présent."
       },
       {
        "terme": "Paraverbal",
-       "def": "Ce qui est relatif à la voix hors sémantique : ton, intonation, rythme, pauses, latence."
+       "def": "Ce qui est relatif à la voix hors sémantique : ton, intonation, rythme, pauses, latence.",
+       "clair": "Tout ce que la voix transmet en plus des mots : le ton, la mélodie, le rythme, les pauses. Ex. « C'est bien » dit gaiement ou ironiquement ne veut pas dire la même chose."
       },
       {
        "terme": "Effet Doppler",
-       "def": "La fréquence perçue dépend de la vitesse de la source : une sirène est plus aiguë en approchant."
+       "def": "La fréquence perçue dépend de la vitesse de la source : une sirène est plus aiguë en approchant.",
+       "clair": "Un son qui s'approche paraît plus aigu, et plus grave quand il s'éloigne. Ex. la sirène d'une ambulance qui passe."
       }
      ],
      "astuces": [
@@ -1721,31 +1864,38 @@
      "definitions": [
       {
        "terme": "Fréquence",
-       "def": "Nombre de périodes par seconde, en hertz ; détermine la hauteur."
+       "def": "Nombre de périodes par seconde, en hertz ; détermine la hauteur.",
+       "clair": "Le nombre de vibrations par seconde, mesuré en hertz (Hz). Beaucoup de vibrations = son aigu ; peu = son grave."
       },
       {
        "terme": "Timbre",
-       "def": "Couleur du son, due à la configuration des harmoniques propres à chaque source."
+       "def": "Couleur du son, due à la configuration des harmoniques propres à chaque source.",
+       "clair": "Ce qui fait qu'on reconnaît un instrument ou une voix, même sur la même note. Ex. un Do au piano et un Do à la clarinette n'ont pas le même timbre."
       },
       {
        "terme": "Anamnèse",
-       "def": "Effet de réminiscence : un son fait revenir une situation passée (Augoyard)."
+       "def": "Effet de réminiscence : un son fait revenir une situation passée (Augoyard).",
+       "clair": "Quand un son fait revenir un souvenir. Ex. une sonnerie d'école qui te ramène à ton enfance."
       },
       {
        "terme": "Ergo-audition",
-       "def": "Écoute de celui qui est à la fois émetteur et auditeur du son."
+       "def": "Écoute de celui qui est à la fois émetteur et auditeur du son.",
+       "clair": "S'écouter soi-même pendant qu'on fait du bruit. Ex. entendre ses pas, sa voix, le bruit de ses clés."
       },
       {
        "terme": "Boucle audio-phonatoire",
-       "def": "Rétroaction qui permet d'ajuster sa voix en l'entendant."
+       "def": "Rétroaction qui permet d'ajuster sa voix en l'entendant.",
+       "clair": "On s'entend parler et on corrige sa voix en direct. Ex. avec un casque sur les oreilles, on parle trop fort parce qu'on ne s'entend plus."
       },
       {
        "terme": "Effet cocktail party",
-       "def": "Capacité à se concentrer sur un interlocuteur dans un environnement bruyant."
+       "def": "Capacité à se concentrer sur un interlocuteur dans un environnement bruyant.",
+       "clair": "La capacité à suivre une seule conversation au milieu d'une fête bruyante, en « filtrant » le reste."
       },
       {
        "terme": "Effet McGurk",
-       "def": "Ce que l'on voit des lèvres modifie le son que l'on croit entendre."
+       "def": "Ce que l'on voit des lèvres modifie le son que l'on croit entendre.",
+       "clair": "Ce que tu vois change ce que tu entends. Ex. un son « ba » montré avec des lèvres qui disent « ga » est entendu « da »."
       }
      ],
      "astuces": [
@@ -2006,6 +2156,28 @@
        "document": "CIS - Son - Essence et Sens du Son_S.SCHMITZ_2026-27.pdf",
        "pages": "chapitre 2, pp. 25-44"
       }
+     ],
+     "aide": [
+      {
+       "terme": "Hertz / Hz",
+       "clair": "L'unité de la fréquence : 1 Hz = une vibration par seconde. L'oreille humaine entend de 20 Hz (très grave) à 20 000 Hz (très aigu)."
+      },
+      {
+       "terme": "Décibel / dB",
+       "clair": "L'unité de l'intensité, c'est-à-dire du volume. Chambre la nuit : 30 dB ; aspirateur : 70 ; seuil de la douleur : 130."
+      },
+      {
+       "terme": "Amplitude",
+       "clair": "La « taille » de la vibration : plus elle est grande, plus le son est fort."
+      },
+      {
+       "terme": "Harmoniques",
+       "clair": "Les petits sons qui accompagnent la note principale et lui donnent sa couleur (son timbre). C'est pour ça qu'un piano et une clarinette sonnent différemment."
+      },
+      {
+       "terme": "Acoustique",
+       "clair": "La partie de la physique qui étudie le son. La psychoacoustique étudie, elle, comment on perçoit le son."
+      }
      ]
     },
     {
@@ -2024,31 +2196,38 @@
      "definitions": [
       {
        "terme": "Sonorisation",
-       "def": "Ajouter une bande-son à une image ou à un lieu (Bobrie)."
+       "def": "Ajouter une bande-son à une image ou à un lieu (Bobrie).",
+       "clair": "Mettre des sons sur une image ou dans un lieu. Ex. la musique d'une pub, l'ambiance sonore d'un magasin."
       },
       {
        "terme": "Sonification",
-       "def": "Exploiter ou concevoir les propriétés sonores d'un objet pour lui donner une signification (Bobrie)."
+       "def": "Exploiter ou concevoir les propriétés sonores d'un objet pour lui donner une signification (Bobrie).",
+       "clair": "Donner un sens à un objet par le son qu'il fait. Ex. le « clic » d'une portière de voiture, travaillé pour faire « solide »."
       },
       {
        "terme": "Sonal",
-       "def": "Logo sonore : signature acoustique brève et reconnaissable d'une marque."
+       "def": "Logo sonore : signature acoustique brève et reconnaissable d'une marque.",
+       "clair": "Le logo d'une marque, mais en son : quelques notes qu'on reconnaît tout de suite. Ex. le petit jingle d'une marque à la fin d'une pub."
       },
       {
        "terme": "Identité sonore",
-       "def": "Ensemble des caractéristiques sonores récurrentes associées à une marque."
+       "def": "Ensemble des caractéristiques sonores récurrentes associées à une marque.",
+       "clair": "L'ensemble des sons qu'une marque utilise toujours (sonal, musique, voix), pour qu'on la reconnaisse à l'oreille."
       },
       {
        "terme": "Design sonore",
-       "def": "Prise en compte de la dimension sonore d'un objet, d'une interface ou d'un lieu pendant sa conception."
+       "def": "Prise en compte de la dimension sonore d'un objet, d'une interface ou d'un lieu pendant sa conception.",
+       "clair": "Penser au son d'un objet, d'une appli ou d'un lieu dès sa conception. Ex. le bruit d'envoi d'un message, le son d'une voiture électrique."
       },
       {
        "terme": "Soundscape",
-       "def": "Paysage sonore : environnement considéré à partir de ses manifestations acoustiques (Schafer)."
+       "def": "Paysage sonore : environnement considéré à partir de ses manifestations acoustiques (Schafer).",
+       "clair": "Le paysage sonore : tous les sons d'un endroit, vus comme un paysage. Ex. une gare = annonces, trains, pas, conversations."
       },
       {
        "terme": "Muzak",
-       "def": "Entreprise de musique fonctionnelle (années 1930) pour les lieux de travail puis de commerce."
+       "def": "Entreprise de musique fonctionnelle (années 1930) pour les lieux de travail puis de commerce.",
+       "clair": "Une entreprise des années 1930 qui diffusait une musique de fond pensée pour les bureaux puis les magasins : la « musique d'ascenseur »."
       }
      ],
      "astuces": [
@@ -2247,35 +2426,43 @@
      "definitions": [
       {
        "terme": "Sémiotique",
-       "def": "Discipline qui étudie la sémiose, le fonctionnement de la communication par signes."
+       "def": "Discipline qui étudie la sémiose, le fonctionnement de la communication par signes.",
+       "clair": "L'étude des signes : comment une image, un mot ou un son arrive à transmettre un message."
       },
       {
        "terme": "Signifiant",
-       "def": "Expression perçue comme entité physique (son, lettre, couleur, forme)."
+       "def": "Expression perçue comme entité physique (son, lettre, couleur, forme).",
+       "clair": "La partie qu'on perçoit avec les sens : le son, les lettres, la forme, la couleur. Ex. les lettres A-R-B-R-E."
       },
       {
        "terme": "Signifié",
-       "def": "Ce qui est exprimé, le contenu : une entité psychique."
+       "def": "Ce qui est exprimé, le contenu : une entité psychique.",
+       "clair": "L'idée qui se forme dans la tête quand on perçoit le signifiant. Ex. l'idée d'un arbre."
       },
       {
        "terme": "Référent",
-       "def": "Objet réel (ou événement, concept) auquel le signe se réfère."
+       "def": "Objet réel (ou événement, concept) auquel le signe se réfère.",
+       "clair": "La chose réelle dont on parle. Ex. le vrai arbre dans le parc."
       },
       {
        "terme": "Iconicité",
-       "def": "Degré de ressemblance d'une image avec son référent (échelle de Moles)."
+       "def": "Degré de ressemblance d'une image avec son référent (échelle de Moles).",
+       "clair": "À quel point une image ressemble à la chose. Une photo est très iconique ; un pictogramme l'est peu. L'échelle de Moles classe ces degrés."
       },
       {
        "terme": "Schématisation",
-       "def": "Simplification des formes qui composent une figure."
+       "def": "Simplification des formes qui composent une figure.",
+       "clair": "Simplifier une forme en gardant l'essentiel. Ex. passer d'une photo de personne à un bonhomme bâton."
       },
       {
        "terme": "Signe plastique",
-       "def": "Signe dont le lien avec le référent est rompu : libre et polysémique."
+       "def": "Signe dont le lien avec le référent est rompu : libre et polysémique.",
+       "clair": "Une forme ou une couleur qui ne représente plus rien de réel : chacun peut y voir des sens différents. Ex. une peinture abstraite de Kandinsky."
       },
       {
        "terme": "Pictogramme",
-       "def": "Signe très schématisé au sens partagé et univoque, pour une lecture instantanée."
+       "def": "Signe très schématisé au sens partagé et univoque, pour une lecture instantanée.",
+       "clair": "Un dessin très simplifié que tout le monde comprend tout de suite et de la même façon. Ex. le bonhomme des toilettes, la flèche « sortie »."
       }
      ],
      "astuces": [
@@ -2475,6 +2662,16 @@
        "document": "CIS - Image - ESSENCE et SENS IMAGE 05 iconicité et schématisation .pdf",
        "pages": "slides (non transcrites)"
       }
+     ],
+     "aide": [
+      {
+       "terme": "Polysémique / univoque",
+       "clair": "Polysémique : qui peut avoir plusieurs sens. Univoque (ou monosémique) : qui n'a qu'un seul sens possible. Ex. un pictogramme est univoque ; une peinture abstraite est polysémique."
+      },
+      {
+       "terme": "Symbole",
+       "clair": "Un signe dont le sens est fixé par une convention que les gens partagent, et qui ne ressemble pas forcément à la chose. Ex. la colombe pour la paix."
+      }
      ]
     },
     {
@@ -2492,19 +2689,23 @@
      "definitions": [
       {
        "terme": "Gestalt",
-       "def": "Théorie de la forme : lois qui organisent la perception physique et objective d'une image."
+       "def": "Théorie de la forme : lois qui organisent la perception physique et objective d'une image.",
+       "clair": "« Forme » en allemand : des lois qui expliquent comment notre œil regroupe ce qu'il voit en formes, avant même qu'on réfléchisse."
       },
       {
        "terme": "Prégnance",
-       "def": "Clarté et force avec lesquelles une structure visuelle s'impose ; une figure simple et stable est identifiée facilement."
+       "def": "Clarté et force avec lesquelles une structure visuelle s'impose ; une figure simple et stable est identifiée facilement.",
+       "clair": "La force avec laquelle une forme saute aux yeux. Une forme simple et stable (un cercle) s'impose plus qu'une forme compliquée."
       },
       {
        "terme": "Invariance",
-       "def": "Une même forme déformée ou de taille variable est perçue comme identique."
+       "def": "Une même forme déformée ou de taille variable est perçue comme identique.",
+       "clair": "On reconnaît une forme même si elle est plus grande, plus petite ou un peu déformée. Ex. un logo reste reconnaissable en tout petit."
       },
       {
        "terme": "Continuité / fermeture",
-       "def": "Capacité à relier des formes par une logique et à fermer virtuellement une figure incomplète."
+       "def": "Capacité à relier des formes par une logique et à fermer virtuellement une figure incomplète.",
+       "clair": "L'œil prolonge les lignes et « ferme » une forme incomplète. Ex. un cercle avec un trou est quand même vu comme un cercle."
       }
      ],
      "astuces": [
@@ -2711,35 +2912,43 @@
      "definitions": [
       {
        "terme": "Dénotation",
-       "def": "Sens littéral d'une image : la représentation descriptive de la chose vue."
+       "def": "Sens littéral d'une image : la représentation descriptive de la chose vue.",
+       "clair": "Ce qu'on voit, au premier degré, sans interpréter. Ex. « une femme tient une tasse de café »."
       },
       {
        "terme": "Connotation",
-       "def": "Ensemble des sens qui s'ajoutent au sens littéral ; dépend du contexte et du lecteur."
+       "def": "Ensemble des sens qui s'ajoutent au sens littéral ; dépend du contexte et du lecteur.",
+       "clair": "Ce que l'image suggère en plus, selon le contexte et la personne qui regarde. Ex. la même tasse évoque le confort, le matin, la pause."
       },
       {
        "terme": "Mise en abyme",
-       "def": "Image dans l'image ; l'effet de cadre dans le cadre."
+       "def": "Image dans l'image ; l'effet de cadre dans le cadre.",
+       "clair": "Une image qui contient une image d'elle-même ou un cadre dans le cadre. Ex. un écran filmé qui montre l'écran."
       },
       {
        "terme": "Redondance",
-       "def": "Texte et image dispensent le même message."
+       "def": "Texte et image dispensent le même message.",
+       "clair": "Le texte et l'image disent la même chose. Ex. une photo de pomme avec écrit « pomme »."
       },
       {
        "terme": "Complémentarité",
-       "def": "Texte et image se complètent et se connotent mutuellement."
+       "def": "Texte et image se complètent et se connotent mutuellement.",
+       "clair": "Le texte et l'image apportent chacun une partie du message ; ensemble, ils en disent plus."
       },
       {
        "terme": "Discordance",
-       "def": "Texte et image ont des sens discordants, voire opposés."
+       "def": "Texte et image ont des sens discordants, voire opposés.",
+       "clair": "Le texte dit autre chose que l'image, ou même le contraire, souvent pour surprendre ou faire de l'humour."
       },
       {
        "terme": "Logotype",
-       "def": "Nom typographié d'une marque, d'une société ou d'un produit."
+       "def": "Nom typographié d'une marque, d'une société ou d'un produit.",
+       "clair": "Le nom de la marque écrit dans une typographie bien à elle. Ex. le nom d'une marque écrit toujours de la même façon."
       },
       {
        "terme": "Emblème",
-       "def": "Figure ou couleur représentant, incarnant une marque, un pays, une ville, une équipe."
+       "def": "Figure ou couleur représentant, incarnant une marque, un pays, une ville, une équipe.",
+       "clair": "Une figure ou une couleur qui représente une marque, un pays, une ville ou une équipe. Ex. un animal ou une couleur associés à un club."
       }
      ],
      "astuces": [
@@ -2952,39 +3161,48 @@
      "definitions": [
       {
        "terme": "Allégorie",
-       "def": "Représentation indirecte d'une idée abstraite par une image, souvent personnifiée et symbolique."
+       "def": "Représentation indirecte d'une idée abstraite par une image, souvent personnifiée et symbolique.",
+       "clair": "Montrer une idée abstraite par une image concrète, souvent un personnage. Ex. la Justice montrée comme une femme avec une balance."
       },
       {
        "terme": "Vanité",
-       "def": "Type précis de représentation allégorique (réponse du correctif de la simulation d'examen)."
+       "def": "Type précis de représentation allégorique (réponse du correctif de la simulation d'examen).",
+       "clair": "Une sorte d'allégorie qui rappelle que la vie est courte et que tout passe (traditionnellement : crâne, bougie, fleur fanée). C'est le mot attendu dans le correctif de la simulation d'examen."
       },
       {
        "terme": "Métaphore",
-       "def": "Association de deux univers de champs sémantiques différents."
+       "def": "Association de deux univers de champs sémantiques différents.",
+       "clair": "Rapprocher deux choses qui n'ont rien à voir pour en dire une à travers l'autre. Ex. « déclarer sa flamme » ; un code-barres dessiné comme des troncs d'arbres."
       },
       {
        "terme": "Analogie formelle",
-       "def": "Ressemblance de forme entre deux choses associées."
+       "def": "Ressemblance de forme entre deux choses associées.",
+       "clair": "Deux choses rapprochées parce qu'elles ont la même forme. Ex. une goutte d'eau qui a la forme d'une ampoule."
       },
       {
        "terme": "Métonymie",
-       "def": "Remplacement d'un terme par un autre qui lui est logiquement proche (cause, possession, effet, partie…)."
+       "def": "Remplacement d'un terme par un autre qui lui est logiquement proche (cause, possession, effet, partie…).",
+       "clair": "Remplacer une chose par une autre qui lui est liée (sa cause, son effet, son propriétaire…). Ex. « boire un verre » : on boit le contenu, pas le verre."
       },
       {
        "terme": "Synecdoque",
-       "def": "Métonymie qui prend la partie pour le tout (ou l'inverse)."
+       "def": "Métonymie qui prend la partie pour le tout (ou l'inverse).",
+       "clair": "Une métonymie particulière : montrer une partie pour parler du tout (ou l'inverse). Ex. « une voile à l'horizon » pour un bateau."
       },
       {
        "terme": "Litote",
-       "def": "Figure d'atténuation : dire moins pour suggérer davantage."
+       "def": "Figure d'atténuation : dire moins pour suggérer davantage.",
+       "clair": "Dire moins pour faire comprendre plus. Ex. « Ce n'est pas mauvais » pour dire « c'est très bon »."
       },
       {
        "terme": "Oxymore",
-       "def": "Alliance de deux réalités contradictoires dans un seul énoncé ou une seule image."
+       "def": "Alliance de deux réalités contradictoires dans un seul énoncé ou une seule image.",
+       "clair": "Mettre ensemble deux choses contraires. Ex. « une obscure clarté », ou une image qui associe le feu et la glace."
       },
       {
        "terme": "Mystification",
-       "def": "Trompe-l'œil fondé sur une analogie formelle, qui crée une confusion."
+       "def": "Trompe-l'œil fondé sur une analogie formelle, qui crée une confusion.",
+       "clair": "Tromper l'œil avec une ressemblance de forme : on croit voir une chose, c'en est une autre."
       }
      ],
      "astuces": [
@@ -3208,6 +3426,16 @@
        "document": "CIS - Image - Sens et Essence 11 exemples Rhetorique christmas OK.pdf",
        "pages": "document complet"
       }
+     ],
+     "aide": [
+      {
+       "terme": "Champ sémantique",
+       "clair": "L'ensemble des mots et des idées liés à un même thème. Ex. feu, flamme, brûler, chaleur appartiennent au même champ sémantique."
+      },
+      {
+       "terme": "Rhétorique",
+       "clair": "L'art de convaincre ou de frapper l'esprit par la façon de dire ou de montrer. Les figures de rhétorique (métaphore, litote…) en sont les outils."
+      }
      ]
     },
     {
@@ -3225,23 +3453,28 @@
      "definitions": [
       {
        "terme": "Porte d'entrée",
-       "def": "Élément par lequel le regard entre dans l'image."
+       "def": "Élément par lequel le regard entre dans l'image.",
+       "clair": "L'endroit de l'image où ton regard arrive en premier (un visage, une couleur vive, un contraste), avant de parcourir le reste."
       },
       {
        "terme": "Égérie",
-       "def": "Personne, souvent célèbre, choisie pour incarner une marque et ses valeurs."
+       "def": "Personne, souvent célèbre, choisie pour incarner une marque et ses valeurs.",
+       "clair": "Une personne, souvent célèbre, choisie pour représenter une marque et ses valeurs. Ex. une actrice dans toutes les pubs d'un parfum."
       },
       {
        "terme": "Variables visuelles",
-       "def": "Les 7 variables rétiniennes de Bertin pour coder l'information, plus le temps."
+       "def": "Les 7 variables rétiniennes de Bertin pour coder l'information, plus le temps.",
+       "clair": "Les outils pour coder une information dans un graphique : la forme, la couleur, la taille, la valeur (clair-foncé), la texture (grain), l'orientation et la position (Bertin), plus une 8e : le temps (Bonin)."
       },
       {
        "terme": "La graphique",
-       "def": "Système de signes monosémique qui transcrit des relations entre données (information design)."
+       "def": "Système de signes monosémique qui transcrit des relations entre données (information design).",
+       "clair": "Les graphiques qui transmettent des données avec un seul sens possible, grâce à un code partagé (légende, unités). Ex. un diagramme, une carte, un plan."
       },
       {
        "terme": "Topologie",
-       "def": "Configuration de signes sans tenir compte de la taille, de l'échelle ni des distances (plan de métro)."
+       "def": "Configuration de signes sans tenir compte de la taille, de l'échelle ni des distances (plan de métro).",
+       "clair": "Un schéma qui garde seulement les liens et l'ordre entre les éléments, pas les vraies distances. Ex. le plan du métro."
       }
      ],
      "astuces": [
@@ -3461,11 +3694,13 @@
      "definitions": [
       {
        "terme": "Métonymie de possession (ex. 04)",
-       "def": "La cigarette schématique suggère l'action de fumer."
+       "def": "La cigarette schématique suggère l'action de fumer.",
+       "clair": "Dans l'exercice 04 : on montre la cigarette (ce que la personne possède) pour faire comprendre l'action de fumer."
       },
       {
        "terme": "Métonymie d'effet (ex. 04)",
-       "def": "La forme schématique de la fumée illustre le concept de fumer."
+       "def": "La forme schématique de la fumée illustre le concept de fumer.",
+       "clair": "Dans l'exercice 04 : on montre la fumée (l'effet) pour faire comprendre l'action de fumer."
       }
      ],
      "astuces": [

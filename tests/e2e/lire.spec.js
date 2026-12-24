@@ -22,7 +22,7 @@ test("mots expliqués : un terme du cours ouvre sa définition", async ({ page }
   await expect(t).toBeVisible();
   await t.click();
   await expect(page.locator("#term-pop")).toBeVisible();
-  await expect(page.locator("#term-pop p")).not.toBeEmpty();
+  await expect(page.locator("#term-pop .term-clair")).toContainText("En clair");
   await page.keyboard.press("Escape");
   await expect(page.locator("#term-pop")).toBeHidden();
   await page.click("#gloss-toggle");

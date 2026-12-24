@@ -9,7 +9,7 @@ import { inline, md } from "../../core/markdown.js";
 import { fmtMin } from "../../domain/audio.js";
 import { glossary, searchGlossary } from "../../domain/glossary.js";
 import { app } from "../app.js";
-import { bindGlossary, glossToggle } from "../components/glossary.js";
+import { bindGlossary, glossToggle, termBody } from "../components/glossary.js";
 import { $, $$, toast } from "../dom.js";
 
 const crumbs = (m, label) => '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + '<a href="#m-' + m.id + '">' + esc(m.nom) + "</a>" + ic("chev", 12) + "<span>" + label + "</span></nav>";
@@ -54,13 +54,13 @@ function bindLire(m) {
 let lexQ = "";
 export function lexiqueView(m) {
   const all = glossary(m);
-  const html = crumbs(m, "Lexique") + '<header class="page-head"><div><div class="eyebrow" style="color:' + safeColor(m.couleur) + '">' + esc(m.nom) + '</div><h1 class="h-large">Lexique</h1><p class="lead">Les ' + all.length + " mots définis dans le cours, de A à Z. Pour retenir un mot : redis sa définition de mémoire, puis donne un exemple.</p></div></header>" +
+  const html = crumbs(m, "Lexique") + '<header class="page-head"><div><div class="eyebrow" style="color:' + safeColor(m.couleur) + '">' + esc(m.nom) + '</div><h1 class="h-large">Lexique</h1><p class="lead">Les ' + all.length + " mots du cours, de A à Z, chacun expliqué simplement (« En clair »), puis avec la définition du cours, celle à savoir pour l'examen. Pour retenir un mot : comprends-le d'abord, redis la définition de mémoire, puis donne un exemple à toi.</p></div></header>" +
     '<label class="sr-only" for="lex-q">Chercher un mot</label><input id="lex-q" class="input lex-q" type="search" placeholder="Chercher un mot ou une idée…" value="' + esc(lexQ) + '">' +
     '<div class="card"><dl class="defs" id="lex-list"></dl><p class="small muted" id="lex-n"></p></div>';
   return { html, bind: () => {
     const draw = () => {
       const r = searchGlossary(all, lexQ);
-      $("#lex-list").innerHTML = r.map((e) => '<div class="def"><dt>' + esc(e.terme) + "</dt><dd>" + inline(e.def) + ' <a class="small" href="#c-' + m.id + "-" + e.c.id + '-essentiel">' + esc(e.c.titre) + "</a></dd></div>").join("");
+      $("#lex-list").innerHTML = r.map((e) => '<div class="def"><dt>' + esc(e.terme) + "</dt><dd>" + termBody(e) + '<a class="small" href="#c-' + m.id + "-" + e.c.id + '-essentiel">' + esc(e.c.titre) + "</a></dd></div>").join("");
       $("#lex-n").textContent = r.length + " mot" + (r.length > 1 ? "s" : "");
     };
     $("#lex-q").oninput = (e) => { lexQ = e.target.value; draw(); };

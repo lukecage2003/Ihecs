@@ -1042,3 +1042,8 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 .blk summary { cursor: pointer; }
 .blk-list { margin: 8px 0 10px; }
 .blk.hide .blk-list b { color: transparent; background: var(--surface-2); border-radius: 4px; }
+.term-pop .eyebrow, .defs .eyebrow { display: block; margin-bottom: 2px; }
+.term-clair { margin: 8px 0 6px; }
+.term-def { margin: 0 0 8px; padding-top: 6px; border-top: 1px dashed var(--line); font-size: 14px; color: var(--fg-2); }
+.def-clair { display: block; margin-top: 6px; padding: 6px 10px; border-radius: 8px; background: var(--accent-soft); font-size: 14px; }
+.term-pop { max-height: 60vh; overflow: auto; }

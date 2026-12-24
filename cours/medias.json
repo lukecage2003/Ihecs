@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "MEDI1113 — Introduction aux médias numériques et sociologie des médias",
- "createdAt": "2026-12-16T22:00:00.000Z",
+ "createdAt": "2026-12-24T13:24:54.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir des cours IAMN (Bonvoisin, Orban) et du syllabus de sociologie des médias (Raskin) 2026-2027 déposés dans le dossier Drive IHECS STUDY OS."
@@ -98,63 +98,78 @@
      "definitions": [
       {
        "terme": "Informatique",
-       "def": "Traitement automatique des données."
+       "def": "Traitement automatique des données.",
+       "clair": "Faire traiter des informations par une machine, automatiquement. Le mot vient de « information » + « automatique »."
       },
       {
        "terme": "Numérique",
-       "def": "Encodage d'une donnée en une suite de chiffres décodable pour reproduire l'information ; s'oppose à l'analogique (équivalence physique)."
+       "def": "Encodage d'une donnée en une suite de chiffres décodable pour reproduire l'information ; s'oppose à l'analogique (équivalence physique).",
+       "clair": "Transformer une information (son, image, texte) en une suite de chiffres que la machine peut relire pour la reproduire. Le vinyle est analogique (le sillon « imite » le son) ; le MP3 est numérique (des 0 et des 1)."
       },
       {
        "terme": "Algorithme",
-       "def": "Série d'opérations qui calculent les données numériques pour produire un résultat."
+       "def": "Série d'opérations qui calculent les données numériques pour produire un résultat.",
+       "clair": "Une suite d'étapes de calcul que la machine applique aux données pour obtenir un résultat. Ex. l'algorithme qui choisit les vidéos de ton fil."
       },
       {
        "terme": "Bit",
-       "def": "Unité de base de la numérisation (0 ou 1) ; les débits se mesurent en bits par seconde."
+       "def": "Unité de base de la numérisation (0 ou 1) ; les débits se mesurent en bits par seconde.",
+       "clair": "La plus petite unité d'information : un 0 ou un 1. La vitesse d'une connexion se compte en bits par seconde."
       },
       {
        "terme": "Octet",
-       "def": "8 bits ; unité de taille des fichiers et des disques (ko, Mo, Go)."
+       "def": "8 bits ; unité de taille des fichiers et des disques (ko, Mo, Go).",
+       "clair": "Un paquet de 8 bits. La taille des fichiers se compte en octets : ko (mille), Mo (million), Go (milliard)."
       },
       {
        "terme": "Adresse IP",
-       "def": "Numéro unique attribué à une machine connectée à Internet par son fournisseur d'accès."
+       "def": "Numéro unique attribué à une machine connectée à Internet par son fournisseur d'accès.",
+       "clair": "Le « numéro de téléphone » d'un appareil connecté à Internet, donné par ton fournisseur d'accès."
       },
       {
        "terme": "Socket",
-       "def": "Combinaison de l'adresse IP et du port qui identifie la machine et le programme concernés."
+       "def": "Combinaison de l'adresse IP et du port qui identifie la machine et le programme concernés.",
+       "clair": "Adresse IP + numéro de « porte » (port) : ça indique à la fois quelle machine et quel programme sur cette machine doit recevoir les données."
       },
       {
        "terme": "DNS",
-       "def": "Système qui traduit un nom de domaine intelligible en adresse IP."
+       "def": "Système qui traduit un nom de domaine intelligible en adresse IP.",
+       "clair": "L'annuaire d'Internet : il traduit un nom facile (exemple.be) en adresse IP chiffrée que les machines comprennent."
       },
       {
        "terme": "Neutralité du Net",
-       "def": "Principe selon lequel aucun paquet n'est discriminé quels que soient sa source, sa destination, son contenu ou son protocole."
+       "def": "Principe selon lequel aucun paquet n'est discriminé quels que soient sa source, sa destination, son contenu ou son protocole.",
+       "clair": "Internet doit traiter toutes les données de la même façon, sans ralentir ou favoriser un site, un contenu ou un service plutôt qu'un autre."
       },
       {
        "terme": "Cookie",
-       "def": "Petit fichier texte déposé par un site sur la machine de l'internaute pour le reconnaître et retenir ses choix."
+       "def": "Petit fichier texte déposé par un site sur la machine de l'internaute pour le reconnaître et retenir ses choix.",
+       "clair": "Un petit fichier qu'un site laisse sur ton appareil pour te reconnaître la fois suivante (ton panier, ta langue, mais aussi pour te suivre et cibler la pub)."
       },
       {
        "terme": "Métadonnées",
-       "def": "Données sur les données (heure, format, logiciel) qui, recoupées, révèlent des comportements."
+       "def": "Données sur les données (heure, format, logiciel) qui, recoupées, révèlent des comportements.",
+       "clair": "Des informations sur une donnée : quand, où, avec quel appareil… Ex. une photo contient l'heure et parfois le lieu. Recoupées, elles en disent beaucoup sur ta vie."
       },
       {
        "terme": "Donnée personnelle",
-       "def": "Toute information se rapportant à une personne physique identifiée ou identifiable (RGPD)."
+       "def": "Toute information se rapportant à une personne physique identifiée ou identifiable (RGPD).",
+       "clair": "Toute information qui permet de savoir qui tu es, directement (nom) ou indirectement (adresse IP, photo, numéro). Le RGPD la protège."
       },
       {
        "terme": "Big Data",
-       "def": "Volume de données si important qu'il ne peut être exploité que par des logiciels spécialisés, notamment pour le profilage."
+       "def": "Volume de données si important qu'il ne peut être exploité que par des logiciels spécialisés, notamment pour le profilage.",
+       "clair": "Des quantités de données tellement énormes qu'il faut des logiciels spéciaux pour les analyser, souvent pour dresser le profil des gens."
       },
       {
        "terme": "Doxxing",
-       "def": "Divulgation des coordonnées personnelles de quelqu'un pour encourager son harcèlement."
+       "def": "Divulgation des coordonnées personnelles de quelqu'un pour encourager son harcèlement.",
+       "clair": "Publier les infos privées de quelqu'un (adresse, téléphone) pour que d'autres le harcèlent."
       },
       {
        "terme": "Hypermnésie numérique",
-       "def": "Cohabitation du passé et du présent dans les bases de données numériques, comme une mémoire totale."
+       "def": "Cohabitation du passé et du présent dans les bases de données numériques, comme une mémoire totale.",
+       "clair": "Internet n'oublie rien : ce que tu as posté il y a 10 ans reste à côté de ce que tu postes aujourd'hui, comme une mémoire totale."
       }
      ],
      "astuces": [
@@ -440,67 +455,83 @@
      "definitions": [
       {
        "terme": "Annuaire",
-       "def": "Index de sites classés par catégorie, alimenté et vérifié par des humains ; incomplet."
+       "def": "Index de sites classés par catégorie, alimenté et vérifié par des humains ; incomplet.",
+       "clair": "Une liste de sites classés par thèmes, faite et vérifiée par des humains. Fiable, mais jamais complète."
       },
       {
        "terme": "Portail",
-       "def": "Page qui propose des contenus classés selon les préoccupations supposées des utilisateurs, pour les fidéliser."
+       "def": "Page qui propose des contenus classés selon les préoccupations supposées des utilisateurs, pour les fidéliser.",
+       "clair": "Une page d'accueil qui rassemble des contenus (actus, météo, mails) pour que tu reviennes toujours chez elle."
       },
       {
        "terme": "Web crawler",
-       "def": "Programme (bot) qui navigue de lien en lien et enregistre chaque page pour l'indexer."
+       "def": "Programme (bot) qui navigue de lien en lien et enregistre chaque page pour l'indexer.",
+       "clair": "Un robot qui passe de lien en lien sur le web et enregistre chaque page, pour que le moteur de recherche puisse la retrouver."
       },
       {
        "terme": "Cache",
-       "def": "Copie des pages enregistrées par les crawlers, stockée sur les serveurs du moteur."
+       "def": "Copie des pages enregistrées par les crawlers, stockée sur les serveurs du moteur.",
+       "clair": "La copie des pages que le moteur de recherche garde sur ses propres serveurs."
       },
       {
        "terme": "Ranking",
-       "def": "Algorithme qui classe les résultats d'un moteur selon plusieurs critères."
+       "def": "Algorithme qui classe les résultats d'un moteur selon plusieurs critères.",
+       "clair": "Le classement des résultats d'un moteur de recherche : l'algorithme décide quel site apparaît en premier."
       },
       {
        "terme": "Google Bombing",
-       "def": "Détournement du ranking en associant massivement un mot-clé à un lien vers un site."
+       "def": "Détournement du ranking en associant massivement un mot-clé à un lien vers un site.",
+       "clair": "Truquer le classement de Google en associant massivement un mot à un site, pour qu'il sorte en premier sur ce mot."
       },
       {
        "terme": "SEO",
-       "def": "Search Engine Optimization : techniques pour faire monter un site dans les résultats."
+       "def": "Search Engine Optimization : techniques pour faire monter un site dans les résultats.",
+       "clair": "Les techniques pour qu'un site remonte dans les résultats de recherche (« référencement »)."
       },
       {
        "terme": "Longue traîne",
-       "def": "Ensemble des contenus peu consultés dont le total dépasse ou équilibre celui des best-sellers."
+       "def": "Ensemble des contenus peu consultés dont le total dépasse ou équilibre celui des best-sellers.",
+       "clair": "Les milliers de contenus peu demandés qui, additionnés, pèsent autant ou plus que les quelques grands succès. Ex. tous les livres rares vendus en ligne."
       },
       {
        "terme": "Sérendipité",
-       "def": "Le fait de trouver par hasard des choses intéressantes."
+       "def": "Le fait de trouver par hasard des choses intéressantes.",
+       "clair": "Trouver par hasard quelque chose d'intéressant qu'on ne cherchait pas."
       },
       {
        "terme": "Recherche sémantique",
-       "def": "Recherche qui relie le sens des mots et non seulement les signes (Knowledge Graph)."
+       "def": "Recherche qui relie le sens des mots et non seulement les signes (Knowledge Graph).",
+       "clair": "Une recherche qui comprend le sens des mots, pas seulement les lettres. Ex. chercher « capitale de la Belgique » et obtenir directement « Bruxelles »."
       },
       {
        "terme": "LLM",
-       "def": "Large modèle de langage : génère des contenus par modélisation statistique d'énormes quantités de données."
+       "def": "Large modèle de langage : génère des contenus par modélisation statistique d'énormes quantités de données.",
+       "clair": "Un grand modèle de langage (comme les IA de conversation) : il produit du texte en prédisant statistiquement les mots, après avoir été entraîné sur d'énormes quantités de textes."
       },
       {
        "terme": "Buzz",
-       "def": "Circulation exponentielle d'une information relayée par les internautes à leurs proches."
+       "def": "Circulation exponentielle d'une information relayée par les internautes à leurs proches.",
+       "clair": "Une info qui se répand très vite parce que chacun la partage à ses proches, qui la partagent à leur tour."
       },
       {
        "terme": "Homophilie",
-       "def": "Tendance à se lier à ses semblables, sur des bases affinitaires."
+       "def": "Tendance à se lier à ses semblables, sur des bases affinitaires.",
+       "clair": "On a tendance à se lier avec des gens qui nous ressemblent (mêmes goûts, mêmes idées)."
       },
       {
        "terme": "Bulle de filtres",
-       "def": "Enfermement dans des contenus conformes à nos goûts, renforcé par les algorithmes."
+       "def": "Enfermement dans des contenus conformes à nos goûts, renforcé par les algorithmes.",
+       "clair": "À force de te montrer ce que tu aimes déjà, les algorithmes t'enferment dans une bulle où tu ne vois plus d'autres points de vue."
       },
       {
        "terme": "Liens faibles",
-       "def": "Relations distantes, peu intenses, pas forcément réciproques, qui apportent des informations nouvelles (Granovetter)."
+       "def": "Relations distantes, peu intenses, pas forcément réciproques, qui apportent des informations nouvelles (Granovetter).",
+       "clair": "Les connaissances lointaines (pas tes amis proches). Selon Granovetter, ce sont elles qui t'apportent le plus d'informations nouvelles, par exemple pour trouver un emploi."
       },
       {
        "terme": "EdgeRank",
-       "def": "Algorithme de Facebook classant le fil selon l'affinité, le poids et la date."
+       "def": "Algorithme de Facebook classant le fil selon l'affinité, le poids et la date.",
+       "clair": "L'ancien algorithme de Facebook qui choisissait l'ordre du fil selon ta proximité avec la personne, le type de contenu et sa date."
       }
      ],
      "astuces": [
@@ -754,55 +785,68 @@
      "definitions": [
       {
        "terme": "Quatrième pouvoir",
-       "def": "Les médias traditionnels, sphère identifiée aux côtés du politique et de l'économique, qui avaient le monopole de l'information."
+       "def": "Les médias traditionnels, sphère identifiée aux côtés du politique et de l'économique, qui avaient le monopole de l'information.",
+       "clair": "Les médias traditionnels (presse, radio, télé), vus comme un pouvoir à côté de la politique et de l'économie. Avant Internet, ils contrôlaient presque seuls l'information."
       },
       {
        "terme": "Zone de correspondance",
-       "def": "Contenu personnel qui attend une réaction de proches (Skyblog, photo d'enfant sur Facebook)."
+       "def": "Contenu personnel qui attend une réaction de proches (Skyblog, photo d'enfant sur Facebook).",
+       "clair": "Un contenu personnel posté pour ses proches, qui attend leur réaction. Ex. une photo de famille sur Facebook."
       },
       {
        "terme": "Zone d'interpellation",
-       "def": "Contenu objectivé conçu pour faire réagir le public (sondage, pétition, Wikipédia)."
+       "def": "Contenu objectivé conçu pour faire réagir le public (sondage, pétition, Wikipédia).",
+       "clair": "Un contenu fait pour faire réagir le public. Ex. un sondage, une pétition."
       },
       {
        "terme": "Zone du témoignage",
-       "def": "L'auteur s'affirme et porte à la connaissance de tous un fait qu'il certifie par son témoignage."
+       "def": "L'auteur s'affirme et porte à la connaissance de tous un fait qu'il certifie par son témoignage.",
+       "clair": "L'auteur raconte publiquement quelque chose qu'il a vu ou vécu, et le garantit par son témoignage."
       },
       {
        "terme": "Zone de l'information",
-       "def": "L'auteur s'efface devant son sujet et s'adresse à tous sans attendre de réaction (article de presse)."
+       "def": "L'auteur s'efface devant son sujet et s'adresse à tous sans attendre de réaction (article de presse).",
+       "clair": "L'auteur s'efface derrière son sujet et informe tout le monde, sans attendre de réaction. Ex. un article de presse."
       },
       {
        "terme": "CMS",
-       "def": "Content Managing System : outil qui permet de publier facilement sans compétences de webmaster."
+       "def": "Content Managing System : outil qui permet de publier facilement sans compétences de webmaster.",
+       "clair": "Un outil pour publier sur le web sans savoir coder. Ex. WordPress."
       },
       {
        "terme": "Modération a posteriori",
-       "def": "Tout est publié, puis les contenus problématiques sont modérés en cas d'alerte (Indymedia)."
+       "def": "Tout est publié, puis les contenus problématiques sont modérés en cas d'alerte (Indymedia).",
+       "clair": "On publie tout d'abord, et on retire ensuite seulement ce qui pose problème quand quelqu'un le signale."
       },
       {
        "terme": "Pro-am",
-       "def": "Amateur éclairé qui produit des contenus prétendant rivaliser avec les professionnels."
+       "def": "Amateur éclairé qui produit des contenus prétendant rivaliser avec les professionnels.",
+       "clair": "Un amateur passionné qui produit des contenus de qualité presque professionnelle."
       },
       {
        "terme": "Fact-checking",
-       "def": "Vérification de la communication publique en la confrontant à des données vérifiables."
+       "def": "Vérification de la communication publique en la confrontant à des données vérifiables.",
+       "clair": "Vérifier si ce que disent les politiques ou les médias est vrai, en le comparant à des faits et des chiffres vérifiables."
       },
       {
        "terme": "OSINT",
-       "def": "Open Source Intelligence : enquête par recoupement de données ouvertes (images, GPS, métadonnées)."
+       "def": "Open Source Intelligence : enquête par recoupement de données ouvertes (images, GPS, métadonnées).",
+       "clair": "Enquêter avec des informations publiques : photos, vidéos, cartes, données GPS… Ex. retrouver le lieu d'une vidéo grâce aux bâtiments visibles."
       },
       {
        "terme": "Droits voisins",
-       "def": "Rémunération due aux éditeurs quand un extrait de leur contenu est repris par un agrégateur (directive européenne 2019)."
+       "def": "Rémunération due aux éditeurs quand un extrait de leur contenu est repris par un agrégateur (directive européenne 2019).",
+       "clair": "Une règle européenne (2019) : quand un site comme Google reprend un extrait d'article, il doit payer l'éditeur du journal."
       },
       {
        "terme": "Pure player",
-       "def": "Média diffusé exclusivement en ligne (ex. Mediapart)."
+       "def": "Média diffusé exclusivement en ligne (ex. Mediapart).",
+       "clair": "Un média qui n'existe qu'en ligne, sans version papier ou télé. Ex. Mediapart."
       },
       {
        "terme": "Piège à clics",
-       "def": "Article conçu uniquement pour attirer le lecteur et générer des revenus publicitaires."
+       "def": "Article conçu uniquement pour attirer le lecteur et générer des revenus publicitaires.",
+       "clair": "Un article avec un titre accrocheur fait seulement pour te faire cliquer et rapporter de la pub. Ex. « Vous ne croirez jamais ce qui s'est passé… »."
       }
      ],
      "astuces": [
@@ -1033,55 +1077,68 @@
      "definitions": [
       {
        "terme": "Réseau social numérique",
-       "def": "Service web permettant de construire un profil public ou non et de l'articuler avec d'autres (Boyd & Ellison, 2007)."
+       "def": "Service web permettant de construire un profil public ou non et de l'articuler avec d'autres (Boyd & Ellison, 2007).",
+       "clair": "Un site ou une appli où tu crées un profil (public ou non) et où tu te relies à d'autres profils."
       },
       {
        "terme": "Hébergeur",
-       "def": "Statut juridique des plateformes qui ne fournissent pas de contenus : responsabilité allégée s'ils restent neutres et réagissent vite aux signalements."
+       "def": "Statut juridique des plateformes qui ne fournissent pas de contenus : responsabilité allégée s'ils restent neutres et réagissent vite aux signalements.",
+       "clair": "Le statut des plateformes qui ne créent pas elles-mêmes les contenus : elles sont moins responsables de ce qu'on y publie, à condition de rester neutres et de retirer vite ce qui est illégal quand on le leur signale."
       },
       {
        "terme": "Oligopolisation",
-       "def": "Concentration du marché des réseaux sociaux par rachats et effet de réseau."
+       "def": "Concentration du marché des réseaux sociaux par rachats et effet de réseau.",
+       "clair": "Quelques grandes entreprises finissent par contrôler les réseaux sociaux, en rachetant leurs concurrents et grâce à l'effet de réseau."
       },
       {
        "terme": "Social commerce",
-       "def": "Intégration de l'achat et du paiement directement dans les interfaces des réseaux sociaux."
+       "def": "Intégration de l'achat et du paiement directement dans les interfaces des réseaux sociaux.",
+       "clair": "Acheter et payer directement dans un réseau social, sans le quitter. Ex. acheter depuis une pub Instagram."
       },
       {
        "terme": "Affordance",
-       "def": "Possibilités d'action suggérées ou permises par un environnement ou un objet."
+       "def": "Possibilités d'action suggérées ou permises par un environnement ou un objet.",
+       "clair": "Ce qu'un objet ou une interface te suggère de faire. Ex. une poignée invite à tirer ; un bouton « J'aime » invite à cliquer."
       },
       {
        "terme": "Effondrement des contextes",
-       "def": "Réunion sur une même plateforme de sphères sociales autrefois séparées (famille, amis, employeurs)."
+       "def": "Réunion sur une même plateforme de sphères sociales autrefois séparées (famille, amis, employeurs).",
+       "clair": "Sur un réseau social, ta famille, tes amis et ton patron voient le même contenu, alors qu'avant on ne leur parlait pas de la même façon."
       },
       {
        "terme": "Culture de la chambre",
-       "def": "Déplacement de la vie médiatique des jeunes du salon familial vers leur chambre équipée de médias (Livingstone)."
+       "def": "Déplacement de la vie médiatique des jeunes du salon familial vers leur chambre équipée de médias (Livingstone).",
+       "clair": "Les jeunes ne regardent plus les médias au salon en famille, mais seuls dans leur chambre, avec leurs propres écrans (Livingstone)."
       },
       {
        "terme": "Économie de l'attention",
-       "def": "Système où l'attention, ressource rare, est captée et marchandisée par les plateformes."
+       "def": "Système où l'attention, ressource rare, est captée et marchandisée par les plateformes.",
+       "clair": "Ton attention est rare et a de la valeur : les plateformes cherchent à la capter le plus longtemps possible pour la vendre aux annonceurs."
       },
       {
        "terme": "Dark pattern",
-       "def": "Interface conçue pour orienter subtilement les décisions de l'utilisateur."
+       "def": "Interface conçue pour orienter subtilement les décisions de l'utilisateur.",
+       "clair": "Une interface conçue pour te pousser discrètement à faire ce que l'entreprise veut. Ex. un bouton « Accepter » énorme et « Refuser » caché."
       },
       {
        "terme": "FOMO",
-       "def": "Fear of missing out : peur de rater quelque chose, exploitée par les contenus éphémères."
+       "def": "Fear of missing out : peur de rater quelque chose, exploitée par les contenus éphémères.",
+       "clair": "La peur de rater quelque chose. Les stories qui disparaissent en 24 h jouent là-dessus."
       },
       {
        "terme": "Identité numérique",
-       "def": "Ensemble des traces laissées en ligne, volontairement ou non, qui permettent de caractériser quelqu'un ; construction dynamique et négociée."
+       "def": "Ensemble des traces laissées en ligne, volontairement ou non, qui permettent de caractériser quelqu'un ; construction dynamique et négociée.",
+       "clair": "Tout ce qu'on peut savoir de toi grâce aux traces que tu laisses en ligne, volontairement ou non. Elle change en permanence."
       },
       {
        "terme": "Identité déclarative / agissante / calculée",
-       "def": "Modèle de Fanny Georges : ce que l'utilisateur déclare, ce que le système rapporte de ses activités, et ce qu'il calcule (compteurs)."
+       "def": "Modèle de Fanny Georges : ce que l'utilisateur déclare, ce que le système rapporte de ses activités, et ce qu'il calcule (compteurs).",
+       "clair": "Selon Fanny Georges : ce que tu dis de toi (ta bio), ce que tu fais (tes posts, tes likes) et ce que la plateforme calcule sur toi (nombre d'abonnés, d'amis)."
       },
       {
        "terme": "Extimité",
-       "def": "Exposition choisie de certains aspects de son intimité pour obtenir validation et reconnaissance (Tisseron)."
+       "def": "Exposition choisie de certains aspects de son intimité pour obtenir validation et reconnaissance (Tisseron).",
+       "clair": "Montrer volontairement une partie de son intimité en ligne pour être reconnu et apprécié (Tisseron). Ex. partager ses émotions en story."
       }
      ],
      "astuces": [
@@ -1318,59 +1375,73 @@
      "definitions": [
       {
        "terme": "Gouvernance de l'Internet",
-       "def": "Élaboration et application par les États, le secteur privé et la société civile de principes, normes, règles et procédures qui modèlent l'évolution et l'utilisation d'Internet (ONU)."
+       "def": "Élaboration et application par les États, le secteur privé et la société civile de principes, normes, règles et procédures qui modèlent l'évolution et l'utilisation d'Internet (ONU).",
+       "clair": "Qui fixe les règles d'Internet ? Les États, les entreprises et la société civile, ensemble, à travers des normes et des procédures."
       },
       {
        "terme": "Modèle multi-acteurs",
-       "def": "Partage de la gouvernance entre de nombreuses parties prenantes, en évitant qu'une seule monopolise les décisions."
+       "def": "Partage de la gouvernance entre de nombreuses parties prenantes, en évitant qu'une seule monopolise les décisions.",
+       "clair": "Les décisions sur Internet sont partagées entre beaucoup d'acteurs, pour qu'aucun ne décide seul."
       },
       {
        "terme": "W3C",
-       "def": "World Wide Web Consortium, fondé en 1994 par Tim Berners-Lee ; normalise les technologies du Web par consensus."
+       "def": "World Wide Web Consortium, fondé en 1994 par Tim Berners-Lee ; normalise les technologies du Web par consensus.",
+       "clair": "L'organisation fondée en 1994 par Tim Berners-Lee (l'inventeur du Web) qui fixe les standards techniques du Web, par accord entre ses membres."
       },
       {
        "terme": "PEGI",
-       "def": "Système de classification des jeux vidéo par âge, mis en place par l'industrie elle-même."
+       "def": "Système de classification des jeux vidéo par âge, mis en place par l'industrie elle-même.",
+       "clair": "Les logos d'âge sur les jeux vidéo (3, 7, 12, 16, 18), créés par l'industrie du jeu elle-même."
       },
       {
        "terme": "COPPA",
-       "def": "Loi américaine (1998) interdisant de collecter les données d'enfants de moins de 13 ans sans consentement parental."
+       "def": "Loi américaine (1998) interdisant de collecter les données d'enfants de moins de 13 ans sans consentement parental.",
+       "clair": "Une loi américaine (1998) : interdit de collecter les données d'un enfant de moins de 13 ans sans l'accord de ses parents. C'est pour ça que beaucoup de réseaux sociaux demandent 13 ans minimum."
       },
       {
        "terme": "Territorialité du droit",
-       "def": "Les lois d'un État ne s'appliquent que sur son territoire, sauf conventions internationales."
+       "def": "Les lois d'un État ne s'appliquent que sur son territoire, sauf conventions internationales.",
+       "clair": "Les lois d'un pays ne s'appliquent que chez lui, sauf accord entre pays. Un problème pour Internet, qui n'a pas de frontières."
       },
       {
        "terme": "Primauté du droit de l'UE",
-       "def": "Le droit de l'Union prévaut sur le droit national, y compris les constitutions."
+       "def": "Le droit de l'Union prévaut sur le droit national, y compris les constitutions.",
+       "clair": "Si une loi européenne et une loi belge se contredisent, c'est la loi européenne qui l'emporte, même sur la Constitution."
       },
       {
        "terme": "RGPD",
-       "def": "Règlement général sur la protection des données, applicable depuis le 25 mai 2018."
+       "def": "Règlement général sur la protection des données, applicable depuis le 25 mai 2018.",
+       "clair": "La loi européenne qui protège tes données personnelles depuis le 25 mai 2018. Ex. le droit de savoir ce qu'on sait de toi et de demander qu'on l'efface."
       },
       {
        "terme": "DSA",
-       "def": "Digital Services Act : règlement européen sur les services intermédiaires en ligne, pleinement en vigueur depuis février 2024."
+       "def": "Digital Services Act : règlement européen sur les services intermédiaires en ligne, pleinement en vigueur depuis février 2024.",
+       "clair": "Le Digital Services Act : une loi européenne (pleinement appliquée depuis février 2024) qui oblige les plateformes à lutter contre les contenus illégaux et à être plus transparentes."
       },
       {
        "terme": "VLOP",
-       "def": "Very Large Online Platform : plateforme d'au moins 45 millions d'utilisateurs, soumise à des obligations renforcées."
+       "def": "Very Large Online Platform : plateforme d'au moins 45 millions d'utilisateurs, soumise à des obligations renforcées.",
+       "clair": "Une « très grande plateforme » (au moins 45 millions d'utilisateurs en Europe), qui a des obligations plus strictes avec le DSA."
       },
       {
        "terme": "Trusted flagger",
-       "def": "Signaleur de confiance dont les alertes sur des contenus illégaux sont traitées en priorité."
+       "def": "Signaleur de confiance dont les alertes sur des contenus illégaux sont traitées en priorité.",
+       "clair": "Un « signaleur de confiance » (une association spécialisée, par exemple) dont les signalements de contenus illégaux sont traités en priorité."
       },
       {
        "terme": "Creative Commons",
-       "def": "Licences (2001) par lesquelles l'auteur renonce à certains droits selon son intention (copyleft)."
+       "def": "Licences (2001) par lesquelles l'auteur renonce à certains droits selon son intention (copyleft).",
+       "clair": "Des licences (2001) qui permettent à un auteur de dire à l'avance ce qu'on a le droit de faire avec son œuvre (la partager, la modifier, l'utiliser commercialement ou non)."
       },
       {
        "terme": "Netiquette",
-       "def": "Ensemble de règles informelles de comportement entre internautes (1995)."
+       "def": "Ensemble de règles informelles de comportement entre internautes (1995).",
+       "clair": "Les règles de politesse sur Internet, non écrites dans la loi (1995). Ex. ne pas écrire tout en majuscules, ce qui revient à crier."
       },
       {
        "terme": "Ostracisme",
-       "def": "Régulation communautaire informelle qui isole les utilisateurs déviants (Casilli)."
+       "def": "Régulation communautaire informelle qui isole les utilisateurs déviants (Casilli).",
+       "clair": "Une communauté en ligne qui met à l'écart quelqu'un qui ne respecte pas ses règles, sans passer par une sanction officielle (Casilli)."
       }
      ],
      "astuces": [
@@ -1597,63 +1668,78 @@
      "definitions": [
       {
        "terme": "TIC",
-       "def": "Technologies de l'information et de la communication."
+       "def": "Technologies de l'information et de la communication.",
+       "clair": "Technologies de l'information et de la communication : ordinateurs, téléphones, Internet…"
       },
       {
        "terme": "Nasdaq",
-       "def": "Indice boursier électronique américain (1971) des entreprises du numérique."
+       "def": "Indice boursier électronique américain (1971) des entreprises du numérique.",
+       "clair": "L'indice boursier américain (1971) des grandes entreprises technologiques."
       },
       {
        "terme": "Bulle Internet",
-       "def": "Chute brutale en 2000 des cours des start-up Internet aux modèles de rentabilité trop faibles."
+       "def": "Chute brutale en 2000 des cours des start-up Internet aux modèles de rentabilité trop faibles.",
+       "clair": "En 2000, le prix des actions des jeunes entreprises Internet s'effondre : on les avait surévaluées alors qu'elles ne gagnaient presque pas d'argent."
       },
       {
        "terme": "Open source",
-       "def": "Logiciel dont le code n'est pas privatisé et peut être librement utilisé et modifié."
+       "def": "Logiciel dont le code n'est pas privatisé et peut être librement utilisé et modifié.",
+       "clair": "Un logiciel dont le code est ouvert : tout le monde peut le lire, l'utiliser et le modifier librement. Ex. Firefox."
       },
       {
        "terme": "Rendements croissants",
-       "def": "« L'échelle sans la masse » : la copie d'un produit numérique étant gratuite, la croissance coûte peu."
+       "def": "« L'échelle sans la masse » : la copie d'un produit numérique étant gratuite, la croissance coûte peu.",
+       "clair": "Dans le numérique, copier un produit ne coûte rien : servir 1 ou 1 million de clients coûte presque pareil, donc grandir coûte peu."
       },
       {
        "terme": "Effet de réseau",
-       "def": "Plus un service compte d'utilisateurs, plus il a de valeur."
+       "def": "Plus un service compte d'utilisateurs, plus il a de valeur.",
+       "clair": "Plus il y a d'utilisateurs, plus le service est utile. Ex. une messagerie ne sert à rien si tes amis n'y sont pas."
       },
       {
        "terme": "Gatekeeper",
-       "def": "Entreprise dominante qui contrôle l'accès au marché et bloque la concurrence."
+       "def": "Entreprise dominante qui contrôle l'accès au marché et bloque la concurrence.",
+       "clair": "Une entreprise si dominante qu'elle contrôle l'accès au marché et peut bloquer ses concurrents. Ex. un magasin d'applications."
       },
       {
        "terme": "Hyper-scaler",
-       "def": "Entreprise disposant d'une infrastructure technique dominante capable d'une croissance d'échelle massive."
+       "def": "Entreprise disposant d'une infrastructure technique dominante capable d'une croissance d'échelle massive.",
+       "clair": "Une entreprise qui possède d'énormes infrastructures (data centers, cloud) et peut grandir à une échelle gigantesque."
       },
       {
        "terme": "DMA",
-       "def": "Digital Markets Act : règlement européen (2023) qui impose des obligations aux contrôleurs d'accès."
+       "def": "Digital Markets Act : règlement européen (2023) qui impose des obligations aux contrôleurs d'accès.",
+       "clair": "Le Digital Markets Act (2023) : une loi européenne qui impose des règles aux géants du numérique (« contrôleurs d'accès ») pour préserver la concurrence."
       },
       {
        "terme": "Freemium",
-       "def": "Modèle où une partie du service est gratuite et le reste payant."
+       "def": "Modèle où une partie du service est gratuite et le reste payant.",
+       "clair": "Gratuit pour la base, payant pour le reste. Ex. une appli de musique gratuite avec pubs, sans pub si tu paies."
       },
       {
        "terme": "Enshittification",
-       "def": "Dégradation progressive d'une plateforme pour maximiser la captation de revenus (Cory Doctorow)."
+       "def": "Dégradation progressive d'une plateforme pour maximiser la captation de revenus (Cory Doctorow).",
+       "clair": "Une plateforme devient de pire en pire, parce qu'elle cherche à tirer toujours plus d'argent de ses utilisateurs et de ses clients (Cory Doctorow)."
       },
       {
        "terme": "Économie collaborative",
-       "def": "Plateformes créant un marché pour l'usage temporaire de biens et services fournis souvent par des particuliers."
+       "def": "Plateformes créant un marché pour l'usage temporaire de biens et services fournis souvent par des particuliers.",
+       "clair": "Des plateformes qui mettent en relation des particuliers pour louer ou prêter des biens et services. Ex. louer son appartement, partager une voiture."
       },
       {
        "terme": "Communs",
-       "def": "Biens à valeur collective qui échappent à la propriété privée."
+       "def": "Biens à valeur collective qui échappent à la propriété privée.",
+       "clair": "Des biens qui appartiennent à tous et pas à une entreprise. Ex. Wikipédia, les logiciels libres."
       },
       {
        "terme": "Digital labor",
-       "def": "Ensemble du travail effectué à travers les services en ligne, rémunéré ou non."
+       "def": "Ensemble du travail effectué à travers les services en ligne, rémunéré ou non.",
+       "clair": "Tout le travail fait à travers les plateformes, payé ou non. Ex. tes likes et tes données qui enrichissent la plateforme, ou les micro-tâches payées quelques centimes."
       },
       {
        "terme": "Taylorisme numérique",
-       "def": "Transfert des savoir-faire des travailleurs cognitifs vers l'IA, au risque de les déqualifier."
+       "def": "Transfert des savoir-faire des travailleurs cognitifs vers l'IA, au risque de les déqualifier.",
+       "clair": "Les savoir-faire des travailleurs « intellectuels » sont transférés à l'IA, ce qui risque de les rendre moins qualifiés ou inutiles."
       }
      ],
      "astuces": [
@@ -1894,67 +1980,83 @@
      "definitions": [
       {
        "terme": "Mème",
-       "def": "Schème culturel qui se transmet par imitation et reproduction (Dawkins, 1976) ; sur Internet, contenu réapproprié et modifié en circulant."
+       "def": "Schème culturel qui se transmet par imitation et reproduction (Dawkins, 1976) ; sur Internet, contenu réapproprié et modifié en circulant.",
+       "clair": "Une idée, une image ou une blague qui se transmet en étant copiée et modifiée. Sur Internet : une image détournée que chacun réutilise à sa sauce."
       },
       {
        "terme": "Neurchi",
-       "def": "Groupe de réseau social qui fédère une communauté autour du partage de mèmes spécifiques."
+       "def": "Groupe de réseau social qui fédère une communauté autour du partage de mèmes spécifiques.",
+       "clair": "Un groupe sur un réseau social où une communauté partage des mèmes sur un thème précis."
       },
       {
        "terme": "Geek",
-       "def": "Consommateur revendiqué de culture populaire et amoureux des nouvelles technologies."
+       "def": "Consommateur revendiqué de culture populaire et amoureux des nouvelles technologies.",
+       "clair": "Un passionné de culture populaire (jeux vidéo, séries, mangas) et de nouvelles technologies, qui l'assume."
       },
       {
        "terme": "Subbing",
-       "def": "Sous-titrage bénévole d'œuvres par des fans."
+       "def": "Sous-titrage bénévole d'œuvres par des fans.",
+       "clair": "Des fans qui font gratuitement les sous-titres d'une série ou d'un film."
       },
       {
        "terme": "Flash mob",
-       "def": "Foule éclair mobilisée en ligne qui adopte une attitude commune à un moment et un lieu précis."
+       "def": "Foule éclair mobilisée en ligne qui adopte une attitude commune à un moment et un lieu précis.",
+       "clair": "Des inconnus qui se donnent rendez-vous en ligne pour faire ensemble quelque chose de surprenant, au même endroit, au même moment (une danse, se figer…)."
       },
       {
        "terme": "Situation construite",
-       "def": "Moment de vie délibérément construit par l'organisation collective d'une ambiance (situationnisme, Guy Debord)."
+       "def": "Moment de vie délibérément construit par l'organisation collective d'une ambiance (situationnisme, Guy Debord).",
+       "clair": "Un moment créé exprès, collectivement, pour vivre une ambiance particulière (idée des situationnistes, Guy Debord)."
       },
       {
        "terme": "Peer to peer (P2P)",
-       "def": "Téléchargement de données directement depuis les ordinateurs d'autres internautes."
+       "def": "Téléchargement de données directement depuis les ordinateurs d'autres internautes.",
+       "clair": "Télécharger directement depuis les ordinateurs d'autres internautes, sans passer par un serveur central."
       },
       {
        "terme": "Streaming",
-       "def": "Réception d'un flux continu de données permettant une consultation quasi directe ; une forme de téléchargement."
+       "def": "Réception d'un flux continu de données permettant une consultation quasi directe ; une forme de téléchargement.",
+       "clair": "Regarder ou écouter en direct pendant que ça se télécharge, sans garder le fichier. Ex. Netflix, Spotify."
       },
       {
        "terme": "Contrefaçon",
-       "def": "Toute atteinte méchante ou frauduleuse portée au droit d'auteur et aux droits voisins (loi belge du 15 mai 2007)."
+       "def": "Toute atteinte méchante ou frauduleuse portée au droit d'auteur et aux droits voisins (loi belge du 15 mai 2007).",
+       "clair": "Toute atteinte volontaire au droit d'auteur : copier ou diffuser une œuvre sans autorisation (loi belge de 2007)."
       },
       {
        "terme": "Chaîne de valeur",
-       "def": "Ensemble des ayants droit d'une œuvre : auteurs, interprètes, producteurs, éditeurs, distributeurs."
+       "def": "Ensemble des ayants droit d'une œuvre : auteurs, interprètes, producteurs, éditeurs, distributeurs.",
+       "clair": "Tous ceux qui ont des droits sur une œuvre et doivent être payés : auteurs, interprètes, producteurs, éditeurs, distributeurs."
       },
       {
        "terme": "Copie privée",
-       "def": "Exception au droit d'auteur autorisant la reproduction non commerciale dans le cercle familial."
+       "def": "Exception au droit d'auteur autorisant la reproduction non commerciale dans le cercle familial.",
+       "clair": "Le droit de copier une œuvre pour soi et sa famille, sans la vendre."
       },
       {
        "terme": "Réponse graduée",
-       "def": "Système Hadopi : avertissements successifs puis possible coupure d'Internet."
+       "def": "Système Hadopi : avertissements successifs puis possible coupure d'Internet.",
+       "clair": "Le système français Hadopi contre le piratage : d'abord des avertissements, puis une possible coupure d'Internet."
       },
       {
        "terme": "Licence globale",
-       "def": "Taxe sur les abonnements redistribuée aux ayants droit en échange de la légalisation du téléchargement."
+       "def": "Taxe sur les abonnements redistribuée aux ayants droit en échange de la légalisation du téléchargement.",
+       "clair": "Une idée : tout le monde paie un petit supplément sur son abonnement Internet, reversé aux artistes, et en échange le téléchargement devient légal."
       },
       {
        "terme": "Fair use",
-       "def": "Usage loyal : principe américain suspendant en partie le droit d'auteur pour des usages pédagogiques, critiques, journalistiques."
+       "def": "Usage loyal : principe américain suspendant en partie le droit d'auteur pour des usages pédagogiques, critiques, journalistiques.",
+       "clair": "« Usage loyal » aux États-Unis : on peut utiliser une partie d'une œuvre protégée sans autorisation pour enseigner, critiquer ou informer."
       },
       {
        "terme": "Content ID",
-       "def": "Système de YouTube qui détecte les contenus protégés et permet aux ayants droit de bloquer, suivre ou monétiser."
+       "def": "Système de YouTube qui détecte les contenus protégés et permet aux ayants droit de bloquer, suivre ou monétiser.",
+       "clair": "Le système de YouTube qui reconnaît automatiquement les musiques ou vidéos protégées ; l'ayant droit peut alors bloquer, suivre ou gagner de l'argent avec la vidéo."
       },
       {
        "terme": "Machinima",
-       "def": "Film tourné au sein d'un jeu vidéo grâce à son moteur graphique."
+       "def": "Film tourné au sein d'un jeu vidéo grâce à son moteur graphique.",
+       "clair": "Un film tourné à l'intérieur d'un jeu vidéo, avec ses décors et ses personnages."
       }
      ],
      "astuces": [
@@ -2198,39 +2300,48 @@
      "definitions": [
       {
        "terme": "Fracture numérique",
-       "def": "Ensemble des inégalités liées à la diffusion et à l'appropriation des technologies numériques ; d'abord pensée comme inégalité d'accès."
+       "def": "Ensemble des inégalités liées à la diffusion et à l'appropriation des technologies numériques ; d'abord pensée comme inégalité d'accès.",
+       "clair": "Toutes les inégalités face au numérique. Au début, on pensait surtout à qui a accès ou non à Internet ; aujourd'hui on regarde aussi comment on s'en sert."
       },
       {
        "terme": "Fracture verticale",
-       "def": "Inégalités numériques entre pays industriels (Nord) et pays en développement (Sud)."
+       "def": "Inégalités numériques entre pays industriels (Nord) et pays en développement (Sud).",
+       "clair": "Les inégalités numériques entre pays riches (Nord) et pays en développement (Sud)."
       },
       {
        "terme": "Taux de pénétration",
-       "def": "Pourcentage de la population qui a accès à Internet."
+       "def": "Pourcentage de la population qui a accès à Internet.",
+       "clair": "Le pourcentage de la population qui a accès à Internet."
       },
       {
        "terme": "Fracture de 1er degré",
-       "def": "Écarts d'accès et d'équipement, y compris leur qualité."
+       "def": "Écarts d'accès et d'équipement, y compris leur qualité.",
+       "clair": "Avoir ou non le matériel et la connexion, et de quelle qualité."
       },
       {
        "terme": "Fracture de 2e degré",
-       "def": "Disparités de compétences et de nature des usages."
+       "def": "Disparités de compétences et de nature des usages.",
+       "clair": "Savoir ou non s'en servir, et pour quoi faire (compétences, types d'usages)."
       },
       {
        "terme": "Fracture de 3e degré",
-       "def": "Écarts dans les retombées des usages sur la participation sociale (éducation, emploi, administration, citoyenneté)."
+       "def": "Écarts dans les retombées des usages sur la participation sociale (éducation, emploi, administration, citoyenneté).",
+       "clair": "Ce que le numérique t'apporte vraiment dans la vie : trouver un emploi, faire ses démarches, s'informer, participer."
       },
       {
        "terme": "Services essentiels",
-       "def": "Services numériques dont le non-usage peut discriminer l'accès aux droits, aux soins ou à la consommation."
+       "def": "Services numériques dont le non-usage peut discriminer l'accès aux droits, aux soins ou à la consommation.",
+       "clair": "Des services en ligne dont on ne peut presque plus se passer (banque, administration, santé). Ne pas savoir les utiliser peut priver de ses droits."
       },
       {
        "terme": "EPN",
-       "def": "Espace public numérique : lieu communal ou associatif offrant ordinateurs et formations aux publics fragilisés."
+       "def": "Espace public numérique : lieu communal ou associatif offrant ordinateurs et formations aux publics fragilisés.",
+       "clair": "Un espace public numérique : un lieu (commune, association) avec des ordinateurs et des formations pour ceux qui en ont besoin."
       },
       {
        "terme": "Accessibilité numérique",
-       "def": "Adaptation de l'environnement numérique pour que chacun, quelles que soient ses capacités, accède aux contenus de manière équitable et autonome."
+       "def": "Adaptation de l'environnement numérique pour que chacun, quelles que soient ses capacités, accède aux contenus de manière équitable et autonome.",
+       "clair": "Rendre les sites et applis utilisables par tout le monde, y compris les personnes handicapées. Ex. un site lisible par un logiciel pour malvoyants."
       }
      ],
      "astuces": [
@@ -2406,35 +2517,43 @@
      "definitions": [
       {
        "terme": "Neutralité du Net",
-       "def": "Principe selon lequel le réseau ne discrimine pas les informations selon leur contenu."
+       "def": "Principe selon lequel le réseau ne discrimine pas les informations selon leur contenu.",
+       "clair": "Le réseau ne doit pas trier ni ralentir les informations selon leur contenu."
       },
       {
        "terme": "Filtrage préventif",
-       "def": "Contrôle de tous les échanges avant publication pour bloquer les contenus illégaux ; jugé contraire aux droits fondamentaux par la CJUE."
+       "def": "Contrôle de tous les échanges avant publication pour bloquer les contenus illégaux ; jugé contraire aux droits fondamentaux par la CJUE.",
+       "clair": "Vérifier tout ce qui est échangé avant publication pour bloquer ce qui est illégal. La justice européenne l'a jugé contraire aux droits fondamentaux."
       },
       {
        "terme": "E-administration",
-       "def": "Transformation des services publics vers des formes numériques (Tax-on-Web, e-ID, e-voting)."
+       "def": "Transformation des services publics vers des formes numériques (Tax-on-Web, e-ID, e-voting).",
+       "clair": "Les services publics en ligne. Ex. Tax-on-Web pour les impôts, la carte d'identité électronique."
       },
       {
        "terme": "Data mining",
-       "def": "Traitement informatique de grandes masses de données pour y repérer des schémas (fraude fiscale, renseignement)."
+       "def": "Traitement informatique de grandes masses de données pour y repérer des schémas (fraude fiscale, renseignement).",
+       "clair": "Fouiller d'énormes masses de données avec l'ordinateur pour y trouver des schémas. Ex. repérer des fraudes fiscales."
       },
       {
        "terme": "Policeware",
-       "def": "Logiciel espion utilisé par la police pour capter les données d'un ordinateur à l'insu de l'utilisateur."
+       "def": "Logiciel espion utilisé par la police pour capter les données d'un ordinateur à l'insu de l'utilisateur.",
+       "clair": "Un logiciel espion que la police installe sur un ordinateur pour en récupérer les données sans que l'utilisateur le sache."
       },
       {
        "terme": "Sousveillance",
-       "def": "Surveillance du pouvoir par les citoyens grâce au numérique (Wikileaks, Copwatch, open data)."
+       "def": "Surveillance du pouvoir par les citoyens grâce au numérique (Wikileaks, Copwatch, open data).",
+       "clair": "L'inverse de la surveillance : les citoyens surveillent le pouvoir grâce au numérique. Ex. filmer la police, publier des documents secrets (Wikileaks)."
       },
       {
        "terme": "Hacktivisme",
-       "def": "Activisme politique par le piratage informatique (Anonymous, Telecomix)."
+       "def": "Activisme politique par le piratage informatique (Anonymous, Telecomix).",
+       "clair": "Faire de l'activisme politique en piratant des sites ou des systèmes. Ex. Anonymous."
       },
       {
        "terme": "Panoptique",
-       "def": "Dispositif de Bentham analysé par Foucault : voir sans être vu, ce qui pousse chacun à s'autodiscipliner."
+       "def": "Dispositif de Bentham analysé par Foucault : voir sans être vu, ce qui pousse chacun à s'autodiscipliner.",
+       "clair": "Une prison imaginée par Bentham où un gardien peut voir tous les prisonniers sans être vu. Ne sachant jamais s'ils sont observés, ils se surveillent eux-mêmes (analyse de Foucault)."
       }
      ],
      "astuces": [
@@ -2780,23 +2899,28 @@
      "definitions": [
       {
        "terme": "DigComp",
-       "def": "Cadre européen de référence des compétences numériques : 5 domaines, 21 compétences, 4 niveaux."
+       "def": "Cadre européen de référence des compétences numériques : 5 domaines, 21 compétences, 4 niveaux.",
+       "clair": "Le cadre européen qui décrit les compétences numériques : 5 domaines, 21 compétences, 4 niveaux."
       },
       {
        "terme": "Littératie médiatique",
-       "def": "Connaissances, compétences et pratiques qui rendent actif, autonome, critique, réflexif et créatif face aux médias."
+       "def": "Connaissances, compétences et pratiques qui rendent actif, autonome, critique, réflexif et créatif face aux médias.",
+       "clair": "Savoir utiliser et comprendre les médias de façon active, autonome et critique, et savoir créer avec eux."
       },
       {
        "terme": "Panique morale",
-       "def": "Réaction collective exagérée face à un phénomène perçu comme menaçant (Cohen, 1972)."
+       "def": "Réaction collective exagérée face à un phénomène perçu comme menaçant (Cohen, 1972).",
+       "clair": "Une peur collective exagérée face à quelque chose de nouveau, vu comme une menace (Cohen, 1972). Ex. « les jeux vidéo rendent violents »."
       },
       {
        "terme": "Risque",
-       "def": "Probabilité qu'un événement indésirable se produise (à préférer à la notion de danger)."
+       "def": "Probabilité qu'un événement indésirable se produise (à préférer à la notion de danger).",
+       "clair": "La probabilité qu'un problème arrive. Le cours préfère ce mot à « danger », qui fait peur sans mesurer."
       },
       {
        "terme": "Controverses fécondes",
-       "def": "Selon Gonnet, tensions qui obligent chaque acteur à expliciter ses pratiques éducatives."
+       "def": "Selon Gonnet, tensions qui obligent chaque acteur à expliciter ses pratiques éducatives.",
+       "clair": "Selon Gonnet, des désaccords utiles : ils obligent chacun (parents, profs…) à expliquer comment il éduque au numérique."
       }
      ],
      "astuces": [
@@ -3073,11 +3197,13 @@
      "definitions": [
       {
        "terme": "Audience imaginée",
-       "def": "Public qu'on ne connaît pas précisément et qu'on vise en publiant (danah boyd)."
+       "def": "Public qu'on ne connaît pas précisément et qu'on vise en publiant (danah boyd).",
+       "clair": "Le public qu'on imagine quand on publie, sans savoir exactement qui va lire (danah boyd)."
       },
       {
        "terme": "Power users",
-       "def": "Très gros comptes qui suffisent à dicter l'agenda discursif d'une plateforme."
+       "def": "Très gros comptes qui suffisent à dicter l'agenda discursif d'une plateforme.",
+       "clair": "Les très gros comptes qui, à eux seuls, décident de quoi on parle sur une plateforme."
       }
      ],
      "astuces": [
@@ -3226,47 +3352,58 @@
      "definitions": [
       {
        "terme": "Typographie",
-       "def": "Procédé d'impression par caractères mobiles métalliques en relief et presse, mis au point vers 1450 par Gutenberg."
+       "def": "Procédé d'impression par caractères mobiles métalliques en relief et presse, mis au point vers 1450 par Gutenberg.",
+       "clair": "L'imprimerie de Gutenberg (vers 1450) : on assemble des lettres en métal mobiles pour imprimer des pages avec une presse."
       },
       {
        "terme": "Presse de masse",
-       "def": "Presse à large diffusion née au XIXe siècle, financée par la publicité qui en baisse le prix (Girardin, 1836)."
+       "def": "Presse à large diffusion née au XIXe siècle, financée par la publicité qui en baisse le prix (Girardin, 1836).",
+       "clair": "Au XIXe siècle, les journaux deviennent bon marché grâce à la publicité, et touchent un énorme public (Girardin, 1836)."
       },
       {
        "terme": "Roman-feuilleton",
-       "def": "Roman publié en épisodes dans un journal pour fidéliser les lecteurs (Le Siècle, Dumas)."
+       "def": "Roman publié en épisodes dans un journal pour fidéliser les lecteurs (Le Siècle, Dumas).",
+       "clair": "Un roman publié un épisode à la fois dans un journal, pour donner envie d'acheter le numéro suivant. Ex. Dumas."
       },
       {
        "terme": "Utopie communicationnelle",
-       "def": "Idée que les conflits viennent d'un défaut de communication et que la technique suffirait à les apaiser."
+       "def": "Idée que les conflits viennent d'un défaut de communication et que la technique suffirait à les apaiser.",
+       "clair": "Croire que les conflits viennent d'un manque de communication, et que la technique suffirait à les régler."
       },
       {
        "terme": "Service universel",
-       "def": "Obligation de raccorder tous les clients et toutes les zones, contrepartie d'un monopole (téléphone aux États-Unis)."
+       "def": "Obligation de raccorder tous les clients et toutes les zones, contrepartie d'un monopole (téléphone aux États-Unis).",
+       "clair": "L'obligation de connecter tout le monde, même les zones éloignées, en échange d'un monopole. Ex. le téléphone aux États-Unis."
       },
       {
        "terme": "Diffusion",
-       "def": "Logique de communication de la radio : un message envoyé à un public indistinct, au-delà des limites d'espace et de temps."
+       "def": "Logique de communication de la radio : un message envoyé à un public indistinct, au-delà des limites d'espace et de temps.",
+       "clair": "La logique de la radio : un même message envoyé à un public large et inconnu, qui peut être loin."
       },
       {
        "terme": "Radios noires",
-       "def": "Stations de propagande camouflées utilisées pendant la Seconde Guerre mondiale pour démoraliser l'ennemi."
+       "def": "Stations de propagande camouflées utilisées pendant la Seconde Guerre mondiale pour démoraliser l'ennemi.",
+       "clair": "Pendant la Seconde Guerre mondiale, de fausses radios de propagande qui se faisaient passer pour d'autres, pour démoraliser l'ennemi."
       },
       {
        "terme": "Vedettisation",
-       "def": "Transformation des journalistes et des hommes politiques en vedettes par les médias audiovisuels."
+       "def": "Transformation des journalistes et des hommes politiques en vedettes par les médias audiovisuels.",
+       "clair": "Avec la radio et la télé, les journalistes et les politiques deviennent des stars."
       },
       {
        "terme": "Convergence",
-       "def": "Interpénétration de l'informatique, des télécommunications, de l'électronique grand public et des médias grâce au numérique."
+       "def": "Interpénétration de l'informatique, des télécommunications, de l'électronique grand public et des médias grâce au numérique.",
+       "clair": "Grâce au numérique, l'informatique, le téléphone, l'électronique et les médias se mélangent. Ex. ton smartphone fait tout à la fois."
       },
       {
        "terme": "Village global",
-       "def": "Concept de McLuhan : l'audiovisuel réhabilite l'oral et recrée à l'échelle planétaire un village tribal."
+       "def": "Concept de McLuhan : l'audiovisuel réhabilite l'oral et recrée à l'échelle planétaire un village tribal.",
+       "clair": "Pour McLuhan, la radio et la télé redonnent de l'importance à la parole et relient toute la planète, comme un grand village."
       },
       {
        "terme": "Exception culturelle",
-       "def": "Principe défendu par l'Europe pour que la culture ne soit pas traitée comme une marchandise ordinaire dans les accords commerciaux."
+       "def": "Principe défendu par l'Europe pour que la culture ne soit pas traitée comme une marchandise ordinaire dans les accords commerciaux.",
+       "clair": "Pour l'Europe, la culture n'est pas une marchandise comme les autres : on peut la protéger et l'aider dans les accords commerciaux."
       }
      ],
      "astuces": [
@@ -3506,31 +3643,38 @@
      "definitions": [
       {
        "terme": "Fonctionnalisme",
-       "def": "Approche qui voit les médias comme des institutions contribuant à l'ordre social, à la cohésion et à la satisfaction des besoins de la société."
+       "def": "Approche qui voit les médias comme des institutions contribuant à l'ordre social, à la cohésion et à la satisfaction des besoins de la société.",
+       "clair": "Une approche qui voit les médias comme utiles à la société : ils aident à garder l'ordre et l'unité, et répondent aux besoins des gens."
       },
       {
        "terme": "Modèle de Lasswell",
-       "def": "Qui dit quoi, par quels canaux, à qui, avec quels effets ? (émetteur, message, canal, récepteur, effets)."
+       "def": "Qui dit quoi, par quels canaux, à qui, avec quels effets ? (émetteur, message, canal, récepteur, effets).",
+       "clair": "Les 5 questions pour analyser une communication : qui dit quoi, par quel canal, à qui, avec quels effets ?"
       },
       {
        "terme": "Propagande",
-       "def": "Ensemble de techniques éprouvées visant à manipuler l'opinion publique en faveur d'une idéologie ou d'une cause."
+       "def": "Ensemble de techniques éprouvées visant à manipuler l'opinion publique en faveur d'une idéologie ou d'une cause.",
+       "clair": "Des techniques connues pour manipuler l'opinion publique au profit d'une idée ou d'une cause."
       },
       {
        "terme": "Chiens de garde",
-       "def": "Rôle de surveillance des pouvoirs par les médias ; aussi titre critique de Serge Halimi sur leur connivence (1997)."
+       "def": "Rôle de surveillance des pouvoirs par les médias ; aussi titre critique de Serge Halimi sur leur connivence (1997).",
+       "clair": "Les médias devraient surveiller les pouvoirs, comme des chiens de garde. Serge Halimi a repris l'expression (1997) pour critiquer leur trop grande proximité avec le pouvoir."
       },
       {
        "terme": "Industrie culturelle",
-       "def": "Chez Adorno et Horkheimer, production standardisée de la culture de masse qui manipule et conformise."
+       "def": "Chez Adorno et Horkheimer, production standardisée de la culture de masse qui manipule et conformise.",
+       "clair": "Pour Adorno et Horkheimer, la culture de masse est produite à la chaîne comme des objets, et rend les gens passifs et tous pareils."
       },
       {
        "terme": "Société unidimensionnelle",
-       "def": "Chez Marcuse, société où les individus sont enfermés dans une pensée conformiste incapable de s'opposer au pouvoir."
+       "def": "Chez Marcuse, société où les individus sont enfermés dans une pensée conformiste incapable de s'opposer au pouvoir.",
+       "clair": "Pour Marcuse, une société où tout le monde pense pareil et n'est plus capable de s'opposer au pouvoir."
       },
       {
        "terme": "Interactionnisme symbolique",
-       "def": "Approche (École de Chicago) pour laquelle les significations se construisent dans les interactions et l'interprétation des symboles."
+       "def": "Approche (École de Chicago) pour laquelle les significations se construisent dans les interactions et l'interprétation des symboles.",
+       "clair": "L'idée (École de Chicago) que le sens des choses se construit dans nos échanges avec les autres, par la façon dont on interprète les signes."
       }
      ],
      "astuces": [
@@ -3687,47 +3831,58 @@
      "definitions": [
       {
        "terme": "Opinion publique (Stoetzel)",
-       "def": "Le sentiment dominant au sein d'une communauté sociale, accompagné de l'impression que ce sentiment est commun."
+       "def": "Le sentiment dominant au sein d'une communauté sociale, accompagné de l'impression que ce sentiment est commun.",
+       "clair": "Ce que pense la majorité d'un groupe, avec en plus l'impression que tout le monde pense comme ça."
       },
       {
        "terme": "Opinion (Lalande)",
-       "def": "État d'esprit consistant à penser qu'une assertion est vraie en admettant qu'on se trompe peut-être."
+       "def": "État d'esprit consistant à penser qu'une assertion est vraie en admettant qu'on se trompe peut-être.",
+       "clair": "Penser que quelque chose est vrai, tout en acceptant qu'on se trompe peut-être."
       },
       {
        "terme": "Two-step flow",
-       "def": "Communication en deux temps : les médias touchent les leaders d'opinion, qui relaient l'information dans leurs groupes (Katz et Lazarsfeld)."
+       "def": "Communication en deux temps : les médias touchent les leaders d'opinion, qui relaient l'information dans leurs groupes (Katz et Lazarsfeld).",
+       "clair": "La communication en deux étapes : les médias touchent d'abord des « leaders d'opinion », qui transmettent ensuite à leur entourage (Katz et Lazarsfeld)."
       },
       {
        "terme": "Leader d'opinion",
-       "def": "Personne qui, par son comportement ou sa position, a une emprise sur son entourage et relaie les messages des médias."
+       "def": "Personne qui, par son comportement ou sa position, a une emprise sur son entourage et relaie les messages des médias.",
+       "clair": "Quelqu'un qui influence son entourage et lui relaie ce que disent les médias. Ex. l'ami qu'on écoute toujours avant de voter."
       },
       {
        "terme": "Agenda setting",
-       "def": "Capacité des médias à déterminer les sujets auxquels le public pense, en les sélectionnant et hiérarchisant (McCombs et Shaw, 1972)."
+       "def": "Capacité des médias à déterminer les sujets auxquels le public pense, en les sélectionnant et hiérarchisant (McCombs et Shaw, 1972).",
+       "clair": "Les médias ne disent pas forcément quoi penser, mais à quoi penser : les sujets qu'ils choisissent deviennent ceux dont tout le monde parle (McCombs et Shaw)."
       },
       {
        "terme": "Agenda building",
-       "def": "Processus de définition des enjeux sociaux dans les rapports entre sources, médias et public."
+       "def": "Processus de définition des enjeux sociaux dans les rapports entre sources, médias et public.",
+       "clair": "La façon dont les sujets importants d'une société se construisent, entre les sources, les médias et le public."
       },
       {
        "terme": "Spirale du silence",
-       "def": "Processus par lequel les minoritaires se taisent par peur de l'isolement, renforçant l'opinion dominante (Noelle-Neumann)."
+       "def": "Processus par lequel les minoritaires se taisent par peur de l'isolement, renforçant l'opinion dominante (Noelle-Neumann).",
+       "clair": "Ceux qui pensent comme la minorité se taisent par peur d'être mis à l'écart ; l'opinion majoritaire paraît encore plus forte (Noelle-Neumann)."
       },
       {
        "terme": "Fast thinking",
-       "def": "Pensée rapide imposée par l'urgence télévisuelle, produisant du fast-food culturel (Bourdieu)."
+       "def": "Pensée rapide imposée par l'urgence télévisuelle, produisant du fast-food culturel (Bourdieu).",
+       "clair": "Pour Bourdieu, la télé oblige à penser et parler vite, ce qui donne des idées toutes faites, comme du fast-food."
       },
       {
        "terme": "Manifestation médiatique",
-       "def": "Manifestation conçue pour attirer l'attention des journalistes plus que pour être vue dans la rue (Champagne)."
+       "def": "Manifestation conçue pour attirer l'attention des journalistes plus que pour être vue dans la rue (Champagne).",
+       "clair": "Une manifestation organisée surtout pour passer à la télé et dans les journaux, plus que pour être vue dans la rue (Champagne)."
       },
       {
        "terme": "Pseudo-environnement",
-       "def": "Images du monde dans nos têtes, issues des médias, qui s'interposent entre nous et la réalité (Lippmann)."
+       "def": "Images du monde dans nos têtes, issues des médias, qui s'interposent entre nous et la réalité (Lippmann).",
+       "clair": "Pour Lippmann, l'image du monde que les médias mettent dans nos têtes, et qui s'interpose entre nous et la réalité."
       },
       {
        "terme": "Communication politique (Wolton)",
-       "def": "Espace où s'échangent les discours contradictoires des hommes politiques, des journalistes et de l'opinion publique via les sondages."
+       "def": "Espace où s'échangent les discours contradictoires des hommes politiques, des journalistes et de l'opinion publique via les sondages.",
+       "clair": "L'espace où se répondent trois voix : les politiques, les journalistes et l'opinion publique (à travers les sondages)."
       }
      ],
      "astuces": [
@@ -3959,51 +4114,63 @@
      "definitions": [
       {
        "terme": "Publics pluriels",
-       "def": "Diversité des audiences selon des facteurs socioculturels, économiques et démographiques."
+       "def": "Diversité des audiences selon des facteurs socioculturels, économiques et démographiques.",
+       "clair": "Il n'y a pas un seul public mais beaucoup, qui varient selon l'âge, le milieu social, la culture, le revenu…"
       },
       {
        "terme": "Focus group",
-       "def": "Méthode qualitative de discussion en groupe pour explorer les opinions et motivations des publics."
+       "def": "Méthode qualitative de discussion en groupe pour explorer les opinions et motivations des publics.",
+       "clair": "Réunir un petit groupe de personnes et les faire discuter pour comprendre ce qu'elles pensent et pourquoi."
       },
       {
        "terme": "C3 (Nielsen)",
-       "def": "Mesure d'audience incluant le direct et les visionnages dans les trois jours suivant la diffusion."
+       "def": "Mesure d'audience incluant le direct et les visionnages dans les trois jours suivant la diffusion.",
+       "clair": "Une mesure d'audience qui compte ceux qui regardent en direct + ceux qui regardent dans les trois jours suivants."
       },
       {
        "terme": "Publicité suggestive",
-       "def": "Publicité fondée sur Freud : l'achat est aussi un acte symbolique lié aux désirs et fantasmes."
+       "def": "Publicité fondée sur Freud : l'achat est aussi un acte symbolique lié aux désirs et fantasmes.",
+       "clair": "Une pub inspirée de Freud : on n'achète pas seulement un produit, on achète un rêve, un désir (être séduisant, admiré…)."
       },
       {
        "terme": "Marketing tribal",
-       "def": "Publicité sociologique qui découpe l'espace social en petits groupes (niches)."
+       "def": "Publicité sociologique qui découpe l'espace social en petits groupes (niches).",
+       "clair": "Découper la société en petits groupes (« tribus », niches) et leur parler à chacun avec une pub adaptée."
       },
       {
        "terme": "Propagande sociologique",
-       "def": "Persuasion douce par laquelle une société diffuse un style de vie et des valeurs, notamment via la publicité."
+       "def": "Persuasion douce par laquelle une société diffuse un style de vie et des valeurs, notamment via la publicité.",
+       "clair": "Une persuasion douce, partout, par laquelle la société diffuse un mode de vie et des valeurs, surtout par la pub."
       },
       {
        "terme": "Manipulation",
-       "def": "Action contraignante, non physique mais cognitive ou psychologique, qui vise à tromper et prive de liberté."
+       "def": "Action contraignante, non physique mais cognitive ou psychologique, qui vise à tromper et prive de liberté.",
+       "clair": "Forcer quelqu'un sans violence physique, en jouant sur sa pensée ou ses émotions, pour le tromper et le priver de sa liberté de choisir."
       },
       {
        "terme": "Cadrage manipulateur",
-       "def": "Réorganiser des éléments connus et acceptés pour orienter le jugement."
+       "def": "Réorganiser des éléments connus et acceptés pour orienter le jugement.",
+       "clair": "Réorganiser des faits connus et acceptés pour orienter le jugement dans un sens."
       },
       {
        "terme": "Amalgame cognitif",
-       "def": "Mêler une opinion, sans discuter son contenu, à un élément extérieur sans rapport."
+       "def": "Mêler une opinion, sans discuter son contenu, à un élément extérieur sans rapport.",
+       "clair": "Associer une opinion à quelque chose qui n'a rien à voir, pour la discréditer sans en discuter le contenu."
       },
       {
        "terme": "Âme collective",
-       "def": "Chez Le Bon, la foule n'est pas la somme des individus : elle acquiert une psychologie propre, impulsive et suggestible."
+       "def": "Chez Le Bon, la foule n'est pas la somme des individus : elle acquiert une psychologie propre, impulsive et suggestible.",
+       "clair": "Pour Le Bon, une foule a sa propre psychologie, différente de celle des individus : elle est impulsive et facile à influencer."
       },
       {
        "terme": "Transfusion",
-       "def": "Procédé de propagande qui adopte d'abord l'opinion publique pour mieux la détourner."
+       "def": "Procédé de propagande qui adopte d'abord l'opinion publique pour mieux la détourner.",
+       "clair": "Une technique de propagande : d'abord dire ce que le public pense déjà, pour gagner sa confiance, puis l'emmener ailleurs."
       },
       {
        "terme": "Désinformation",
-       "def": "Faire valider par un récepteur qu'on veut tromper une description du réel favorable à l'émetteur, présentée comme sûre."
+       "def": "Faire valider par un récepteur qu'on veut tromper une description du réel favorable à l'émetteur, présentée comme sûre.",
+       "clair": "Faire croire à quelqu'un une version de la réalité qui arrange celui qui la diffuse, en la présentant comme sûre."
       }
      ],
      "astuces": [
@@ -4187,51 +4354,63 @@
      "definitions": [
       {
        "terme": "Canard",
-       "def": "Brochure du XVIe siècle racontant des événements extraordinaires, vendue à la criée, finissant par une morale."
+       "def": "Brochure du XVIe siècle racontant des événements extraordinaires, vendue à la criée, finissant par une morale.",
+       "clair": "Au XVIe siècle, une petite brochure vendue dans la rue qui racontait des faits extraordinaires et finissait par une morale. D'où « canard » pour un journal."
       },
       {
        "terme": "Agence de presse",
-       "def": "Entreprise de collecte et de vente de nouvelles aux journaux (Havas, Associated Press, Reuter)."
+       "def": "Entreprise de collecte et de vente de nouvelles aux journaux (Havas, Associated Press, Reuter).",
+       "clair": "Une entreprise qui collecte des nouvelles partout et les vend aux journaux. Ex. Associated Press, Reuters."
       },
       {
        "terme": "Médium chaud",
-       "def": "Chez McLuhan, médium de haute définition qui prolonge un seul sens et décourage la participation (radio, cinéma)."
+       "def": "Chez McLuhan, médium de haute définition qui prolonge un seul sens et décourage la participation (radio, cinéma).",
+       "clair": "Pour McLuhan, un média très « rempli », qui sollicite un seul sens et laisse peu de place à la participation. Ex. la radio, le cinéma."
       },
       {
        "terme": "Médium froid",
-       "def": "Médium de faible définition que le public doit compléter, favorisant la participation (téléphone, parole, télévision)."
+       "def": "Médium de faible définition que le public doit compléter, favorisant la participation (téléphone, parole, télévision).",
+       "clair": "Pour McLuhan, un média « pauvre » en détails, que le public doit compléter lui-même, donc plus participatif. Ex. le téléphone, la télévision."
       },
       {
        "terme": "Gatekeeper",
-       "def": "Portier : le journaliste qui laisse passer certaines nouvelles et en écarte d'autres (Lewin, White)."
+       "def": "Portier : le journaliste qui laisse passer certaines nouvelles et en écarte d'autres (Lewin, White).",
+       "clair": "Le « portier » : le journaliste qui choisit quelles nouvelles passent et lesquelles sont écartées."
       },
       {
        "terme": "Framing (cadrage)",
-       "def": "Sélection d'éléments de la réalité pour promouvoir un aspect particulier et induire un jugement."
+       "def": "Sélection d'éléments de la réalité pour promouvoir un aspect particulier et induire un jugement.",
+       "clair": "Choisir certains éléments d'un fait et en laisser d'autres, pour le montrer sous un angle et orienter le jugement. Ex. parler de « réfugiés » ou de « migrants »."
       },
       {
        "terme": "Priming (amorçage)",
-       "def": "Influence des médias sur les critères que le public utilise pour juger les acteurs et les thèmes."
+       "def": "Influence des médias sur les critères que le public utilise pour juger les acteurs et les thèmes.",
+       "clair": "Les médias influencent les critères avec lesquels on juge. Ex. s'ils parlent beaucoup d'insécurité, on juge les politiques sur ce thème."
       },
       {
        "terme": "IA faible / IA forte",
-       "def": "IA conçue pour une tâche spécifique / IA hypothétique capable de toutes les tâches intellectuelles humaines."
+       "def": "IA conçue pour une tâche spécifique / IA hypothétique capable de toutes les tâches intellectuelles humaines.",
+       "clair": "IA faible : faite pour une tâche précise (traduire, reconnaître des visages). IA forte : une IA imaginée qui saurait tout faire comme un humain ; elle n'existe pas."
       },
       {
        "terme": "IA générative",
-       "def": "IA qui utilise des réseaux de neurones pour produire de façon autonome textes, images ou musique."
+       "def": "IA qui utilise des réseaux de neurones pour produire de façon autonome textes, images ou musique.",
+       "clair": "Une IA qui crée elle-même du texte, des images ou de la musique, grâce à des réseaux de neurones."
       },
       {
        "terme": "Moteur de réponse",
-       "def": "Service qui donne directement l'essentiel d'une réponse, sans visite du site qui a produit l'information."
+       "def": "Service qui donne directement l'essentiel d'une réponse, sans visite du site qui a produit l'information.",
+       "clair": "Un service qui te donne directement la réponse, si bien que tu ne vas plus sur le site qui a produit l'information."
       },
       {
        "terme": "Destruction créatrice",
-       "def": "Économies réalisées grâce à l'IA sur certaines tâches, réinvesties dans d'autres postes (développeurs, journalistes)."
+       "def": "Économies réalisées grâce à l'IA sur certaines tâches, réinvesties dans d'autres postes (développeurs, journalistes).",
+       "clair": "L'IA fait économiser sur certaines tâches, et cet argent est réinvesti dans d'autres postes."
       },
       {
        "terme": "Opinion publique comme artefact",
-       "def": "Chez Champagne, représentation produite par des acteurs et des techniques (sondages) qui devient elle-même un élément du jeu politique."
+       "def": "Chez Champagne, représentation produite par des acteurs et des techniques (sondages) qui devient elle-même un élément du jeu politique.",
+       "clair": "Pour Champagne, l'« opinion publique » est en partie fabriquée par les sondages et ceux qui les commandent, et elle devient elle-même un acteur du jeu politique."
       }
      ],
      "astuces": [

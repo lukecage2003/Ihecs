@@ -1,5 +1,11 @@
 # Journal des modifications
 
+## 0.35.0
+
+- **« En clair » pour tous les cours** : chacune des 817 définitions a maintenant une explication simple avec un exemple, à côté de la définition du cours (inchangée, celle à savoir pour l'examen). Elle apparaît en touchant un mot, dans le Lexique et sous les définitions de chaque chapitre.
+- **35 mots ajoutés** que le cours de Code & langages médiatiques emploie sans les définir (paramètre, pixel, setup(), draw(), hertz, décibel, symbole…), marqués comme explications ajoutées.
+- Les pluriels sont reconnus (« commentaires » renvoie à « Commentaire »).
+
 ## 0.34.0
 
 - **Lire tout le cours** (`#lire-<matière>`) : tous les chapitres d'une matière à la suite, avec sommaire, temps de lecture et « Marquer comme lu » chapitre par chapitre.

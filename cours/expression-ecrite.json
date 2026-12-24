@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "ECRI1118 — Expression écrite I, partie langue (Jonathan Buscarlet)",
- "createdAt": "2026-12-21T18:00:00.000Z",
+ "createdAt": "2026-12-24T13:24:54.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir des documents Learn d'Expression écrite I déposés dans le dossier Drive IHECS STUDY OS : présentation EE1-2026-2027, descriptif de l'UE, document « Fautes courantes », fiches mémo des semaines 1 à 4, documents Fautomaton, règles de la nouvelle orthographe et exercices CCDMD avec corrigés. La fiche image « accord du participe passé » ne contient pas de texte lisible."
@@ -97,23 +97,28 @@
      "definitions": [
       {
        "terme": "Situation initiale",
-       "def": "Point de départ de l'histoire (première étape du schéma de préparation)."
+       "def": "Point de départ de l'histoire (première étape du schéma de préparation).",
+       "clair": "Le début de l'histoire, avant que quelque chose ne se passe : qui, où, que fait-il ?"
       },
       {
        "terme": "Élément perturbateur",
-       "def": "Événement qui lance l'action (le vase brisé dans l'exemple)."
+       "def": "Événement qui lance l'action (le vase brisé dans l'exemple).",
+       "clair": "L'événement qui casse le calme du début et lance l'histoire. Ex. le vase qui se brise."
       },
       {
        "terme": "Coup de théâtre",
-       "def": "Retournement de situation (le chat fait accuser l'oiseau)."
+       "def": "Retournement de situation (le chat fait accuser l'oiseau).",
+       "clair": "Un retournement inattendu. Ex. le chat s'arrange pour que ce soit l'oiseau qui soit accusé."
       },
       {
        "terme": "Reprise anaphorique",
-       "def": "Reprise d'un élément déjà cité par un pronom ou un autre mot (le chat → le félin, il) ; critère de fond de la BD."
+       "def": "Reprise d'un élément déjà cité par un pronom ou un autre mot (le chat → le félin, il) ; critère de fond de la BD.",
+       "clair": "Au lieu de répéter le même mot, on le reprend par un pronom ou un autre nom. Ex. « le chat… le félin… il ». Le correcteur la regarde."
       },
       {
        "terme": "Connecteur logique",
-       "def": "Mot qui articule les phrases (alors, ensuite, finalement…) ; critère de fond de la BD."
+       "def": "Mot qui articule les phrases (alors, ensuite, finalement…) ; critère de fond de la BD.",
+       "clair": "Un petit mot qui relie les phrases et montre l'ordre ou la logique : d'abord, alors, ensuite, mais, finalement…"
       }
      ],
      "astuces": [
@@ -265,15 +270,18 @@
      "definitions": [
       {
        "terme": "Faute impardonnable",
-       "def": "Faute marquée en jaune dans le document : celles qu'on ne pardonne pas à l'examen."
+       "def": "Faute marquée en jaune dans le document : celles qu'on ne pardonne pas à l'examen.",
+       "clair": "Les fautes surlignées en jaune dans le document du cours : à l'examen, elles coûtent cher, il faut absolument les éviter."
       },
       {
        "terme": "Accord logique",
-       "def": "Accord commandé par le sens (prises de sang à répétition ; on est prêts)."
+       "def": "Accord commandé par le sens (prises de sang à répétition ; on est prêts).",
+       "clair": "On accorde selon le sens, pas seulement selon les mots. Ex. « on est prêts » si « on » désigne plusieurs personnes."
       },
       {
        "terme": "Inversion sujet-verbe",
-       "def": "Le sujet est placé après le verbe (S'y ajoutaient de légers vertiges) : piège d'accord."
+       "def": "Le sujet est placé après le verbe (S'y ajoutaient de légers vertiges) : piège d'accord.",
+       "clair": "Le sujet arrive après le verbe, ce qui fait oublier d'accorder. Ex. « S'y ajoutaient de légers vertiges » : le sujet est « vertiges », donc le verbe est au pluriel."
       }
      ],
      "astuces": [
@@ -616,19 +624,23 @@
      "definitions": [
       {
        "terme": "Syllabe féminine",
-       "def": "Syllabe qui contient un e muet (bou-le-ver-se-ment)."
+       "def": "Syllabe qui contient un e muet (bou-le-ver-se-ment).",
+       "clair": "Une syllabe avec un e muet, qu'on ne prononce presque pas. Ex. bou-le-ver-se-ment."
       },
       {
        "terme": "Tréma",
-       "def": "Deux points sur e, i, u indiquant que la voyelle se prononce séparément de la précédente (naïf)."
+       "def": "Deux points sur e, i, u indiquant que la voyelle se prononce séparément de la précédente (naïf).",
+       "clair": "Les deux points sur une voyelle (ë, ï, ü), pour dire qu'elle se prononce à part de celle d'avant. Ex. naïf se dit « na-if »."
       },
       {
        "terme": "Préfixe savant",
-       "def": "Préfixe d'origine grecque ou latine (anti, auto, micro, télé…) qui se soude sans trait d'union."
+       "def": "Préfixe d'origine grecque ou latine (anti, auto, micro, télé…) qui se soude sans trait d'union.",
+       "clair": "Un début de mot venu du grec ou du latin (anti, auto, micro, télé…) qui se colle au mot sans trait d'union. Ex. autoroute, microcrédit."
       },
       {
        "terme": "Nom générique / spécifique",
-       "def": "Le générique (rue, mer, mont) prend la minuscule, le spécifique (Lepic, Rouge, Blanc) la majuscule."
+       "def": "Le générique (rue, mer, mont) prend la minuscule, le spécifique (Lepic, Rouge, Blanc) la majuscule.",
+       "clair": "Dans un nom de lieu, le mot qui dit ce que c'est (rue, mer, mont) prend une minuscule ; le nom propre qui le précise prend une majuscule. Ex. la rue Lepic, la mer Rouge."
       }
      ],
      "astuces": [
@@ -875,15 +887,18 @@
      "definitions": [
       {
        "terme": "Consonne intervocalique",
-       "def": "Consonne placée entre deux voyelles : seules celles-ci peuvent doubler."
+       "def": "Consonne placée entre deux voyelles : seules celles-ci peuvent doubler.",
+       "clair": "Une consonne entre deux voyelles. Seules ces consonnes-là peuvent être doublées. Ex. le « l » de « aller »."
       },
       {
        "terme": "Préfixe privatif a-",
-       "def": "Préfixe négatif qui ne double pas le p (apolitique, apatride)."
+       "def": "Préfixe négatif qui ne double pas le p (apolitique, apatride).",
+       "clair": "Le « a- » qui veut dire « sans » ou « pas ». Devant lui, on ne double pas la consonne. Ex. apolitique, apatride."
       },
       {
        "terme": "Dérivé",
-       "def": "Mot de la même famille qui révèle la lettre muette (sang → sanguin)."
+       "def": "Mot de la même famille qui révèle la lettre muette (sang → sanguin).",
+       "clair": "Un mot de la même famille qui aide à trouver la lettre muette. Ex. « sanguin » montre le g de « sang »."
       }
      ],
      "astuces": [
@@ -1140,15 +1155,18 @@
      "definitions": [
       {
        "terme": "Accord distributif",
-       "def": "Le pluriel du nom se répartit sur plusieurs adjectifs au singulier (les codes civil et pénal)."
+       "def": "Le pluriel du nom se répartit sur plusieurs adjectifs au singulier (les codes civil et pénal).",
+       "clair": "Un nom au pluriel suivi de plusieurs adjectifs au singulier, chacun pour un élément. Ex. « les codes civil et pénal » = un code civil + un code pénal."
       },
       {
        "terme": "Adjectif adverbialisé",
-       "def": "Adjectif employé avec la valeur d'un adverbe, donc invariable (nouveau-nés = nouvellement nés)."
+       "def": "Adjectif employé avec la valeur d'un adverbe, donc invariable (nouveau-nés = nouvellement nés).",
+       "clair": "Un adjectif utilisé comme un adverbe : il ne s'accorde pas. Ex. « des nouveau-nés » = des enfants nouvellement nés."
       },
       {
        "terme": "Sens ordinal",
-       "def": "Le numéral indique un rang (page quatre-vingt) : il reste invariable."
+       "def": "Le numéral indique un rang (page quatre-vingt) : il reste invariable.",
+       "clair": "Quand un nombre sert à indiquer un rang (une place) et pas une quantité : il ne s'accorde pas. Ex. « page quatre-vingt » (sans s)."
       }
      ],
      "astuces": [
@@ -1427,15 +1445,18 @@
      "definitions": [
       {
        "terme": "Indéfini",
-       "def": "Classe de déterminants et pronoms (tout, chaque, plusieurs, quelque, même…)."
+       "def": "Classe de déterminants et pronoms (tout, chaque, plusieurs, quelque, même…).",
+       "clair": "Des petits mots qui désignent une quantité ou une identité vague : tout, chaque, plusieurs, quelque, même…"
       },
       {
        "terme": "Homonymes",
-       "def": "Mots qui se prononcent de la même façon mais s'écrivent différemment (vin, vingt, vain…)."
+       "def": "Mots qui se prononcent de la même façon mais s'écrivent différemment (vin, vingt, vain…).",
+       "clair": "Des mots qui se prononcent pareil mais s'écrivent différemment et n'ont pas le même sens. Ex. vin, vingt, vain."
       },
       {
        "terme": "H aspiré",
-       "def": "H devant lequel on ne fait ni élision ni liaison (la honte) ; s'oppose au h muet (l'herbe)."
+       "def": "H devant lequel on ne fait ni élision ni liaison (la honte) ; s'oppose au h muet (l'herbe).",
+       "clair": "Un h qui empêche de faire la liaison ou de remplacer « le/la » par « l' ». Ex. « la honte » (et pas « l'honte »). Au contraire du h muet : « l'herbe »."
       }
      ],
      "astuces": [
@@ -1673,15 +1694,18 @@
      "definitions": [
       {
        "terme": "Radical / terminaison",
-       "def": "Le radical porte le sens (chant-), la terminaison la personne et le temps (-ons)."
+       "def": "Le radical porte le sens (chant-), la terminaison la personne et le temps (-ons).",
+       "clair": "Le radical est le début du verbe, qui donne le sens (chant-). La terminaison est la fin, qui change selon la personne et le temps (-ons, -ez)."
       },
       {
        "terme": "Conditionnel de politesse",
-       "def": "Emploi du conditionnel pour atténuer une demande (je voudrais, pourriez-vous)."
+       "def": "Emploi du conditionnel pour atténuer une demande (je voudrais, pourriez-vous).",
+       "clair": "Utiliser le conditionnel pour demander plus poliment. Ex. « je voudrais » au lieu de « je veux »."
       },
       {
        "terme": "Proposition complétive",
-       "def": "Subordonnée introduite par que, complément d'un verbe (je veux que…), qui impose souvent le subjonctif."
+       "def": "Subordonnée introduite par que, complément d'un verbe (je veux que…), qui impose souvent le subjonctif.",
+       "clair": "Une partie de phrase qui commence par « que » et complète un verbe. Après certains verbes, elle demande le subjonctif. Ex. « je veux que tu viennes »."
       }
      ],
      "astuces": [
@@ -1929,19 +1953,23 @@
      "definitions": [
       {
        "terme": "COD",
-       "def": "Complément d'objet direct : répond à « qui ? / quoi ? » sans préposition."
+       "def": "Complément d'objet direct : répond à « qui ? / quoi ? » sans préposition.",
+       "clair": "Complément d'objet direct : il répond à « qui ? » ou « quoi ? » juste après le verbe, sans petit mot entre. Ex. « Je mange une pomme » → je mange quoi ? une pomme."
       },
       {
        "terme": "COI",
-       "def": "Complément d'objet indirect : introduit par une préposition (penser à quelque chose)."
+       "def": "Complément d'objet indirect : introduit par une préposition (penser à quelque chose).",
+       "clair": "Complément d'objet indirect : il est relié au verbe par une préposition (à, de…). Ex. « Je pense à toi » → je pense à qui ? à toi."
       },
       {
        "terme": "Verbe essentiellement pronominal",
-       "def": "Verbe qui n'existe qu'à la forme pronominale (s'évanouir, s'enfuir, s'absenter, se souvenir)."
+       "def": "Verbe qui n'existe qu'à la forme pronominale (s'évanouir, s'enfuir, s'absenter, se souvenir).",
+       "clair": "Un verbe qui n'existe qu'avec « se ». Ex. s'évanouir, s'enfuir, se souvenir (on ne peut pas dire « évanouir quelqu'un »)."
       },
       {
        "terme": "Verbe occasionnellement pronominal",
-       "def": "Verbe qui existe aussi sans se (se laver, se parler) : il suit la règle du COD placé avant."
+       "def": "Verbe qui existe aussi sans se (se laver, se parler) : il suit la règle du COD placé avant.",
+       "clair": "Un verbe qui existe avec ou sans « se ». Ex. laver / se laver. Pour l'accord, on cherche s'il y a un COD placé avant."
       }
      ],
      "astuces": [
@@ -2191,31 +2219,38 @@
      "definitions": [
       {
        "terme": "Impropriété",
-       "def": "Emploi d'un mot à la place d'un autre."
+       "def": "Emploi d'un mot à la place d'un autre.",
+       "clair": "Utiliser un mot à la place d'un autre qui ne veut pas dire la même chose. Ex. « conséquent » pour dire « important »."
       },
       {
        "terme": "Diatopisme",
-       "def": "Mot propre à une région : belgicisme (brol, nonante), québécisme, suissisme."
+       "def": "Mot propre à une région : belgicisme (brol, nonante), québécisme, suissisme.",
+       "clair": "Un mot utilisé seulement dans une région. Ex. en Belgique : « nonante », « brol »."
       },
       {
        "terme": "Syllepse",
-       "def": "Accord selon le sens plutôt que selon la grammaire."
+       "def": "Accord selon le sens plutôt que selon la grammaire.",
+       "clair": "Accorder selon le sens plutôt que selon la règle de grammaire."
       },
       {
        "terme": "Zeugme syntaxique",
-       "def": "Coordination de deux éléments qui ne se construisent pas de la même façon (détester qqn / divorcer de qqn)."
+       "def": "Coordination de deux éléments qui ne se construisent pas de la même façon (détester qqn / divorcer de qqn).",
+       "clair": "Relier deux verbes qui ne se construisent pas de la même façon avec le même complément. Ex. « Il a détesté et divorcé de sa femme » est faux : on déteste quelqu'un mais on divorce de quelqu'un."
       },
       {
        "terme": "Anacoluthe",
-       "def": "Rupture de construction : le sujet sous-entendu de la première partie n'est pas celui de la seconde."
+       "def": "Rupture de construction : le sujet sous-entendu de la première partie n'est pas celui de la seconde.",
+       "clair": "Une phrase qui change de sujet en cours de route. Ex. « En sortant, la pluie m'a surpris » : ce n'est pas la pluie qui sort."
       },
       {
        "terme": "Pléonasme",
-       "def": "Répétition inutile d'une idée déjà exprimée (bruit sonore)."
+       "def": "Répétition inutile d'une idée déjà exprimée (bruit sonore).",
+       "clair": "Dire deux fois la même chose sans le vouloir. Ex. « monter en haut », « un bruit sonore »."
       },
       {
        "terme": "Adjectif verbal",
-       "def": "Forme en -ant/-ent employée comme adjectif, variable (une personne fatigante)."
+       "def": "Forme en -ant/-ent employée comme adjectif, variable (une personne fatigante).",
+       "clair": "Un mot en -ant ou -ent qui décrit un nom comme un adjectif, et donc s'accorde. Ex. « une personne fatigante »."
       }
      ],
      "astuces": [
@@ -2446,11 +2481,13 @@
      "definitions": [
       {
        "terme": "Rectifications orthographiques",
-       "def": "Propositions de 1990 (dont l'Académie française) simplifiant certaines graphies ; recommandées, non imposées."
+       "def": "Propositions de 1990 (dont l'Académie française) simplifiant certaines graphies ; recommandées, non imposées.",
+       "clair": "Une réforme de 1990 qui simplifie l'orthographe de certains mots. Elle est recommandée mais pas obligatoire : les deux façons sont acceptées."
       },
       {
        "terme": "Soudure",
-       "def": "Écriture en un seul mot d'un ancien composé (weekend, extraterrestre)."
+       "def": "Écriture en un seul mot d'un ancien composé (weekend, extraterrestre).",
+       "clair": "Écrire en un seul mot ce qui s'écrivait en plusieurs. Ex. weekend, extraterrestre."
       }
      ],
      "astuces": [

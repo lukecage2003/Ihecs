@@ -19,7 +19,7 @@ test("glossary dédoublonne et trie, termMatcher trouve les mots entiers, sans t
   assert.deepEqual(g.map((e) => e.terme), ["Booléen", "Variable", "Variable système"]);
   const mt = termMatcher(g);
   const found = [...("Une variable système, un BOOLÉEN, des variables.").matchAll(mt.re)].map((x) => x[2]);
-  assert.deepEqual(found, ["variable système", "BOOLÉEN"]);
+  assert.deepEqual(found, ["variable système", "BOOLÉEN", "variables"]);
   assert.equal(searchGlossary(g, "mousex").length, 1);
 });
 
@@ -33,4 +33,25 @@ test("dateHooks : même jour, écarts ronds, années chargées ; dateBlocks : bl
   const b = dateBlocks(Array.from({ length: 71 }, (_, i) => i));
   assert.equal(b.length, 12);
   assert.equal(b.flat().length, 71);
+});
+
+test("explications « En clair » : chaque définition des cours intégrés en a une, et les mots ajoutés sont marqués", async () => {
+  const { readFileSync, readdirSync } = await import("node:fs");
+  let n = 0;
+  for (const f of readdirSync("cours").filter((x) => x.endsWith(".json"))) {
+    const d = JSON.parse(readFileSync("cours/" + f, "utf8"));
+    for (const s of d.subjects) for (const c of s.chapitres) {
+      for (const x of c.definitions || []) { assert.ok(x.clair && x.clair.length > 15, f + " " + c.id + " " + x.terme); n++; }
+      for (const a of c.aide || []) assert.ok(a.terme && a.clair, f + " aide");
+    }
+  }
+  assert.ok(n >= 800);
+  const g = glossary({ chapitres: [{ id: "c1", definitions: [{ terme: "Commentaire", def: "d", clair: "simple" }], aide: [{ terme: "Pixel", clair: "carré" }] }] });
+  assert.equal(g.find((e) => e.terme === "Pixel").ajout, true);
+  assert.equal(g.find((e) => e.terme === "Commentaire").clair, "simple");
+  const mt = termMatcher(g);
+  const w = [...("Des commentaires et des pixels.").matchAll(mt.re)].map((x) => x[2]);
+  assert.deepEqual(w, ["commentaires", "pixels"]);
+  assert.equal(mt.find("pixels").terme, "Pixel");
+  assert.equal(searchGlossary(g, "carré").length, 1);
 });

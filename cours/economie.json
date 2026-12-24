@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "ECOP1126 — Économie politique",
- "createdAt": "2026-12-21T18:00:00.000Z",
+ "createdAt": "2026-12-24T13:24:54.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir des slides d'économie politique (Coralie Muylaert, chapitres 0 à 9) et des lectures obligatoires déposés dans le dossier Drive IHECS STUDY OS. Les slides indiquent l'année 2025-2026, Q2."
@@ -113,79 +113,98 @@
      "definitions": [
       {
        "terme": "Économie",
-       "def": "Science qui étudie comment des ressources rares sont employées pour satisfaire les besoins des hommes vivant en société."
+       "def": "Science qui étudie comment des ressources rares sont employées pour satisfaire les besoins des hommes vivant en société.",
+       "clair": "On n'a pas assez de tout pour tout le monde (temps, argent, matières). L'économie étudie comment une société fait ses choix avec ces ressources limitées."
       },
       {
        "terme": "Politique économique",
-       "def": "Ensemble des moyens mis en œuvre par l'État pour atteindre ses objectifs d'amélioration de la situation économique générale du pays."
+       "def": "Ensemble des moyens mis en œuvre par l'État pour atteindre ses objectifs d'amélioration de la situation économique générale du pays.",
+       "clair": "Ce que fait l'État pour améliorer l'économie du pays : impôts, dépenses, aides, règles…"
       },
       {
        "terme": "Normatif / empirique",
-       "def": "Un énoncé normatif exprime un jugement de valeur ; un énoncé empirique est un constat fondé sur des données."
+       "def": "Un énoncé normatif exprime un jugement de valeur ; un énoncé empirique est un constat fondé sur des données.",
+       "clair": "Normatif = un avis, ce qui « devrait » être (« les impôts devraient baisser »). Empirique = un constat vérifiable avec des chiffres (« le chômage a baissé de 1 % »)."
       },
       {
        "terme": "Hégémonie culturelle",
-       "def": "Notion de Gramsci : le pouvoir s'exerce aussi par le contrôle des discours et des représentations."
+       "def": "Notion de Gramsci : le pouvoir s'exerce aussi par le contrôle des discours et des représentations.",
+       "clair": "Selon Gramsci, on domine aussi en imposant sa façon de voir le monde : les idées d'un groupe finissent par paraître « normales » pour tous."
       },
       {
        "terme": "Économie politique de la communication (EPC)",
-       "def": "Champ qui étudie la concentration et la propriété des médias, leurs financements et l'influence des marchés sur les contenus."
+       "def": "Champ qui étudie la concentration et la propriété des médias, leurs financements et l'influence des marchés sur les contenus.",
+       "clair": "Étudier les médias comme une économie : à qui appartiennent-ils, qui les finance, et comment l'argent influence ce qu'ils publient."
       },
       {
        "terme": "Coût d'opportunité",
-       "def": "Valeur de la meilleure alternative à laquelle on renonce pour obtenir un bien."
+       "def": "Valeur de la meilleure alternative à laquelle on renonce pour obtenir un bien.",
+       "clair": "Ce que tu perds en choisissant une chose : la meilleure option que tu abandonnes. Ex. réviser ce soir = renoncer à la soirée avec tes amis."
       },
       {
        "terme": "Marginalisme",
-       "def": "Raisonnement sur une unité supplémentaire (un peu plus ou un peu moins) plutôt que tout ou rien."
+       "def": "Raisonnement sur une unité supplémentaire (un peu plus ou un peu moins) plutôt que tout ou rien.",
+       "clair": "Raisonner sur « un de plus » ou « un de moins » plutôt que sur tout ou rien. Ex. « est-ce que ça vaut le coup d'étudier une heure de plus ? »."
       },
       {
        "terme": "Incitation",
-       "def": "Ce qui pousse un individu à agir : récompense (prime) ou sanction (taxe, amende)."
+       "def": "Ce qui pousse un individu à agir : récompense (prime) ou sanction (taxe, amende).",
+       "clair": "Ce qui pousse à agir d'une certaine façon : une récompense (prime) ou une punition (taxe, amende). Ex. une taxe sur le sucre pousse à en consommer moins."
       },
       {
        "terme": "Valeur ajoutée",
-       "def": "Valeur de la production diminuée de la consommation intermédiaire."
+       "def": "Valeur de la production diminuée de la consommation intermédiaire.",
+       "clair": "La richesse créée par une entreprise : ce qu'elle vend moins ce qu'elle a acheté pour produire. Ex. un boulanger vend 100 € de pain avec 30 € de farine → 70 € de valeur ajoutée."
       },
       {
        "terme": "Croissance",
-       "def": "Évolution du PIB d'un pays sur une période donnée."
+       "def": "Évolution du PIB d'un pays sur une période donnée.",
+       "clair": "L'augmentation de la production d'un pays (son PIB) d'une période à l'autre."
       },
       {
        "terme": "Compétitivité",
-       "def": "Aptitude d'une entreprise, d'un secteur ou d'un pays à faire face à la concurrence."
+       "def": "Aptitude d'une entreprise, d'un secteur ou d'un pays à faire face à la concurrence.",
+       "clair": "La capacité à résister à la concurrence : vendre aussi bien ou mieux que les autres, par le prix ou la qualité."
       },
       {
        "terme": "Spéculation",
-       "def": "Pari sur des événements à venir susceptibles d'influencer le prix de produits financiers ou de matières premières."
+       "def": "Pari sur des événements à venir susceptibles d'influencer le prix de produits financiers ou de matières premières.",
+       "clair": "Parier sur l'évolution d'un prix pour gagner de l'argent. Ex. acheter du blé en pensant qu'il coûtera plus cher demain."
       },
       {
        "terme": "Bien économique",
-       "def": "Bien à la fois utile, disponible et rare."
+       "def": "Bien à la fois utile, disponible et rare.",
+       "clair": "Une chose qui est utile, qu'on peut obtenir, et qui est rare (donc qui a un prix). L'air n'en est pas un ; une pomme oui."
       },
       {
        "terme": "Rivalité",
-       "def": "Un bien est rival si son usage par une personne empêche d'autres de l'utiliser."
+       "def": "Un bien est rival si son usage par une personne empêche d'autres de l'utiliser.",
+       "clair": "Un bien est rival si quand je l'utilise, toi tu ne peux plus. Ex. ma pomme : si je la mange, tu ne peux pas la manger."
       },
       {
        "terme": "Exclusivité",
-       "def": "Un bien est exclusif si son accès est restreint, par exemple en devant payer."
+       "def": "Un bien est exclusif si son accès est restreint, par exemple en devant payer.",
+       "clair": "Un bien est exclusif si on peut empêcher quelqu'un d'y accéder, par exemple en le faisant payer. Ex. une place de cinéma."
       },
       {
        "terme": "Bien commun",
-       "def": "Bien rival mais non exclusif (forêt sauvage, climat)."
+       "def": "Bien rival mais non exclusif (forêt sauvage, climat).",
+       "clair": "Rival mais pas exclusif : tout le monde peut s'en servir, mais il s'épuise. Ex. les poissons de la mer, une forêt sauvage."
       },
       {
        "terme": "Bien public",
-       "def": "Bien non rival et non exclusif (Wikipédia, armée)."
+       "def": "Bien non rival et non exclusif (Wikipédia, armée).",
+       "clair": "Ni rival ni exclusif : tout le monde en profite et ça ne s'épuise pas. Ex. Wikipédia, l'éclairage public, l'armée."
       },
       {
        "terme": "Bien club",
-       "def": "Bien non rival mais exclusif (autoroute à péage, club de golf)."
+       "def": "Bien non rival mais exclusif (autoroute à péage, club de golf).",
+       "clair": "Pas rival mais exclusif : il faut payer pour entrer, mais l'utilisation des uns ne gêne pas les autres. Ex. Netflix, une autoroute à péage."
       },
       {
        "terme": "Bien privé",
-       "def": "Bien rival et exclusif (ordinateur personnel, pomme)."
+       "def": "Bien rival et exclusif (ordinateur personnel, pomme).",
+       "clair": "Rival et exclusif : il faut le payer, et une fois utilisé par toi, personne d'autre ne peut. Ex. une pomme, ton ordinateur."
       }
      ],
      "astuces": [
@@ -416,51 +435,63 @@
      "definitions": [
       {
        "terme": "Oïkos / nomos / politikos",
-       "def": "Maison / règle de conduite / citoyen : les racines grecques de « économie politique »."
+       "def": "Maison / règle de conduite / citoyen : les racines grecques de « économie politique ».",
+       "clair": "Les mots grecs d'où vient « économie politique » : oïkos = la maison, nomos = la règle, politikos = qui concerne les citoyens. L'économie, c'est à l'origine « bien gérer la maison »."
       },
       {
        "terme": "Mercantilisme",
-       "def": "Courant (16e-18e s.) qui vise la puissance des nations par l'accumulation de métaux précieux et l'intervention de l'État dans le commerce extérieur."
+       "def": "Courant (16e-18e s.) qui vise la puissance des nations par l'accumulation de métaux précieux et l'intervention de l'État dans le commerce extérieur.",
+       "clair": "Une idée des 16e-18e siècles : un pays est puissant s'il accumule beaucoup d'or et d'argent, donc il faut exporter beaucoup et l'État doit diriger le commerce."
       },
       {
        "terme": "Physiocratie",
-       "def": "« Gouvernement de la nature » : seule la terre produit la richesse ; l'État ne doit pas intervenir (Quesnay)."
+       "def": "« Gouvernement de la nature » : seule la terre produit la richesse ; l'État ne doit pas intervenir (Quesnay).",
+       "clair": "Pour Quesnay, seule la terre (l'agriculture) crée de la vraie richesse, et l'État doit laisser faire."
       },
       {
        "terme": "Avantage absolu",
-       "def": "Théorie de Smith : un pays se spécialise dans ce qu'il produit mieux que les autres."
+       "def": "Théorie de Smith : un pays se spécialise dans ce qu'il produit mieux que les autres.",
+       "clair": "Pour Smith, chaque pays doit produire ce qu'il fait mieux que tous les autres, et l'échanger."
       },
       {
        "terme": "Avantages comparatifs",
-       "def": "Théorie de Ricardo fondée sur le coût d'opportunité : chacun se spécialise là où il est relativement le plus efficace."
+       "def": "Théorie de Ricardo fondée sur le coût d'opportunité : chacun se spécialise là où il est relativement le plus efficace.",
+       "clair": "Pour Ricardo, même si un pays est moins bon partout, il a intérêt à se spécialiser là où il est « le moins mauvais » et à échanger : tout le monde y gagne."
       },
       {
        "terme": "Loi de Malthus",
-       "def": "La population progresse plus vite que les subsistances."
+       "def": "La population progresse plus vite que les subsistances.",
+       "clair": "La population augmente plus vite que la nourriture disponible, ce qui mènerait à des famines."
       },
       {
        "terme": "Matérialisme historique",
-       "def": "Analyse marxiste : ce sont les conditions matérielles et les modes de production, non les idées, qui font l'histoire."
+       "def": "Analyse marxiste : ce sont les conditions matérielles et les modes de production, non les idées, qui font l'histoire.",
+       "clair": "Pour Marx, ce sont les conditions matérielles (comment on produit, qui possède les usines…) qui font avancer l'histoire, pas les idées."
       },
       {
        "terme": "Esprit animal",
-       "def": "Notion keynésienne : les comportements économiques sont guidés par des émotions, pas par la seule rationalité."
+       "def": "Notion keynésienne : les comportements économiques sont guidés par des émotions, pas par la seule rationalité.",
+       "clair": "Pour Keynes, les gens n'agissent pas seulement par calcul : leurs émotions (confiance, peur) guident aussi leurs décisions économiques."
       },
       {
        "terme": "Demande effective",
-       "def": "Chez Keynes, la demande globale qui détermine à court terme la production et les revenus."
+       "def": "Chez Keynes, la demande globale qui détermine à court terme la production et les revenus.",
+       "clair": "Pour Keynes, c'est la quantité totale que les gens et les entreprises vont réellement acheter qui décide de combien on produit, à court terme."
       },
       {
        "terme": "Monétarisme",
-       "def": "Courant de Friedman : l'inflation est un phénomène monétaire ; la masse monétaire doit croître comme l'économie."
+       "def": "Courant de Friedman : l'inflation est un phénomène monétaire ; la masse monétaire doit croître comme l'économie.",
+       "clair": "Pour Friedman, si les prix montent (inflation), c'est parce qu'il y a trop de monnaie en circulation. La quantité de monnaie doit augmenter au même rythme que l'économie."
       },
       {
        "terme": "Anticipations rationnelles",
-       "def": "Postulat des nouveaux classiques : les agents utilisent toute l'information disponible et anticipent l'avenir avant d'agir."
+       "def": "Postulat des nouveaux classiques : les agents utilisent toute l'information disponible et anticipent l'avenir avant d'agir.",
+       "clair": "L'idée que les gens utilisent toutes les informations disponibles pour prévoir l'avenir, et agissent en conséquence."
       },
       {
        "terme": "Effet Cantillon",
-       "def": "Une injection de monnaie a un effet progressif et différencié sur les prix."
+       "def": "Une injection de monnaie a un effet progressif et différencié sur les prix.",
+       "clair": "Quand on crée de la monnaie, les prix ne montent pas tous en même temps : ceux qui reçoivent l'argent en premier en profitent plus."
       }
      ],
      "astuces": [
@@ -667,75 +698,93 @@
      "definitions": [
       {
        "terme": "PIB",
-       "def": "Valeur marchande totale des biens et services finaux nouvellement produits à l'intérieur des frontières d'un pays pendant une période donnée."
+       "def": "Valeur marchande totale des biens et services finaux nouvellement produits à l'intérieur des frontières d'un pays pendant une période donnée.",
+       "clair": "La valeur de tout ce qui a été produit dans un pays en un an (biens et services finaux), mesurée en argent. C'est la taille de son économie."
       },
       {
        "terme": "ISBLSM",
-       "def": "Institutions sans but lucratif au service des ménages (églises, clubs de sport, syndicats), classées avec les ménages."
+       "def": "Institutions sans but lucratif au service des ménages (églises, clubs de sport, syndicats), classées avec les ménages.",
+       "clair": "Les organisations sans but lucratif au service des gens : églises, clubs de sport, syndicats. Dans les statistiques, on les range avec les ménages."
       },
       {
        "terme": "Bien final / intermédiaire",
-       "def": "Un bien final est prêt à l'usage ; un bien intermédiaire subira une transformation ultérieure."
+       "def": "Un bien final est prêt à l'usage ; un bien intermédiaire subira une transformation ultérieure.",
+       "clair": "Final : prêt à être utilisé (le pain). Intermédiaire : qui va encore être transformé (la farine). On ne compte que les biens finaux dans le PIB, pour ne pas compter deux fois."
       },
       {
        "terme": "Balance commerciale",
-       "def": "Exportations moins importations (X − M)."
+       "def": "Exportations moins importations (X − M).",
+       "clair": "Ce qu'un pays vend à l'étranger moins ce qu'il achète à l'étranger (X − M). Positive = excédent ; négative = déficit."
       },
       {
        "terme": "Récession",
-       "def": "Période de croissance négative du PIB."
+       "def": "Période de croissance négative du PIB.",
+       "clair": "Une période où la production du pays baisse (le PIB recule)."
       },
       {
        "terme": "Dépression",
-       "def": "Baisse forte et durable de la production et de la consommation, sur plusieurs années."
+       "def": "Baisse forte et durable de la production et de la consommation, sur plusieurs années.",
+       "clair": "Une récession très forte et très longue, qui dure plusieurs années. Ex. la crise des années 1930."
       },
       {
        "terme": "PIB nominal / réel",
-       "def": "Le nominal est mesuré à prix courants ; le réel est corrigé de l'inflation (effet-quantité seul)."
+       "def": "Le nominal est mesuré à prix courants ; le réel est corrigé de l'inflation (effet-quantité seul).",
+       "clair": "Nominal : calculé avec les prix de l'année. Réel : on enlève l'effet de la hausse des prix, pour voir si on produit vraiment plus."
       },
       {
        "terme": "Inflation",
-       "def": "Hausse entretenue du niveau général des prix."
+       "def": "Hausse entretenue du niveau général des prix.",
+       "clair": "Les prix augmentent en général et durablement : avec le même argent, on achète moins."
       },
       {
        "terme": "Déflation",
-       "def": "Baisse du niveau général des prix."
+       "def": "Baisse du niveau général des prix.",
+       "clair": "Les prix baissent en général. Ça peut sembler bien, mais les gens attendent pour acheter et l'économie ralentit."
       },
       {
        "terme": "Désinflation",
-       "def": "Ralentissement du rythme de l'inflation."
+       "def": "Ralentissement du rythme de l'inflation.",
+       "clair": "Les prix montent toujours, mais moins vite qu'avant. Ex. de 5 % par an à 2 %."
       },
       {
        "terme": "Parité de pouvoir d'achat (PPA)",
-       "def": "Taux qui égalise le pouvoir d'achat des monnaies en éliminant les différences de niveaux de prix entre pays."
+       "def": "Taux qui égalise le pouvoir d'achat des monnaies en éliminant les différences de niveaux de prix entre pays.",
+       "clair": "Une façon de comparer les pays en tenant compte du fait que la vie ne coûte pas pareil partout. Ex. avec 10 €, on achète plus de choses dans certains pays qu'en Belgique."
       },
       {
        "terme": "Pouvoir d'achat",
-       "def": "Quantité de biens et services qu'un revenu permet d'acheter."
+       "def": "Quantité de biens et services qu'un revenu permet d'acheter.",
+       "clair": "Ce que ton revenu te permet réellement d'acheter. Si ton salaire monte de 2 % mais les prix de 5 %, ton pouvoir d'achat baisse."
       },
       {
        "terme": "Économie souterraine",
-       "def": "Activités engendrant des revenus non déclarés, légaux ou illégaux."
+       "def": "Activités engendrant des revenus non déclarés, légaux ou illégaux.",
+       "clair": "Les activités qui rapportent de l'argent sans être déclarées : travail au noir (légal mais caché) ou trafic (illégal)."
       },
       {
        "terme": "Méthode du coût de remplacement",
-       "def": "Valoriser le travail domestique au prix qu'il faudrait payer à quelqu'un pour le faire."
+       "def": "Valoriser le travail domestique au prix qu'il faudrait payer à quelqu'un pour le faire.",
+       "clair": "Pour donner une valeur au travail fait à la maison : combien coûterait une personne payée pour le faire (aide-ménagère, nounou)."
       },
       {
        "terme": "Méthode du coût d'opportunité",
-       "def": "Valoriser le travail domestique au salaire que la personne aurait pu gagner en emploi rémunéré."
+       "def": "Valoriser le travail domestique au salaire que la personne aurait pu gagner en emploi rémunéré.",
+       "clair": "Pour donner une valeur au travail fait à la maison : combien la personne aurait gagné en travaillant à la place pendant ce temps."
       },
       {
        "terme": "IDH",
-       "def": "Indicateur de développement humain du PNUD : espérance de vie, éducation, PIB par habitant en PPA."
+       "def": "Indicateur de développement humain du PNUD : espérance de vie, éducation, PIB par habitant en PPA.",
+       "clair": "L'indicateur de développement humain : il mesure le développement par l'espérance de vie, l'éducation et le revenu par habitant, pas seulement par l'argent."
       },
       {
        "terme": "Épargne véritable",
-       "def": "Épargne nette ajustée des dommages environnementaux, publiée par la Banque mondiale depuis 1999."
+       "def": "Épargne nette ajustée des dommages environnementaux, publiée par la Banque mondiale depuis 1999.",
+       "clair": "Ce qu'un pays met vraiment de côté, une fois qu'on retire les dégâts faits à l'environnement (Banque mondiale)."
       },
       {
        "terme": "Bonheur national brut",
-       "def": "Indicateur du Bhoutan fondé sur des seuils de suffisance, inscrit dans la Constitution en 2008."
+       "def": "Indicateur du Bhoutan fondé sur des seuils de suffisance, inscrit dans la Constitution en 2008.",
+       "clair": "L'indicateur du Bhoutan, qui mesure le bien-être de la population plutôt que la richesse ; il est inscrit dans sa Constitution (2008)."
       }
      ],
      "astuces": [
@@ -970,59 +1019,73 @@
      "definitions": [
       {
        "terme": "Inégalité",
-       "def": "Différence entre individus ou groupes qui se traduit en avantages ou désavantages et fonde une hiérarchie."
+       "def": "Différence entre individus ou groupes qui se traduit en avantages ou désavantages et fonde une hiérarchie.",
+       "clair": "Une différence entre personnes ou groupes qui donne des avantages aux uns et des désavantages aux autres, et crée une hiérarchie."
       },
       {
        "terme": "Privation matérielle et sociale",
-       "def": "Ménage qui ne peut se permettre 5 des 13 dépenses de référence pour raisons financières (sévère : 7 sur 13)."
+       "def": "Ménage qui ne peut se permettre 5 des 13 dépenses de référence pour raisons financières (sévère : 7 sur 13).",
+       "clair": "Un ménage est « en privation » s'il ne peut pas se payer au moins 5 des 13 dépenses de base de la liste (7 sur 13 = privation sévère)."
       },
       {
        "terme": "Revenus primaires",
-       "def": "Revenus du travail, du capital ou revenus mixtes, avant impôts et allocations."
+       "def": "Revenus du travail, du capital ou revenus mixtes, avant impôts et allocations.",
+       "clair": "Ce qu'on gagne avant impôts et aides : salaire, loyers ou intérêts reçus, revenus d'indépendant."
       },
       {
        "terme": "Revenu disponible",
-       "def": "Revenus primaires moins impôts et cotisations plus prestations sociales."
+       "def": "Revenus primaires moins impôts et cotisations plus prestations sociales.",
+       "clair": "Ce qui reste vraiment pour vivre : les revenus primaires, moins les impôts et cotisations, plus les aides (allocations…)."
       },
       {
        "terme": "Richesse nette",
-       "def": "Actifs moins dettes."
+       "def": "Actifs moins dettes.",
+       "clair": "Tout ce qu'on possède (maison, épargne…) moins ce qu'on doit (dettes)."
       },
       {
        "terme": "Inégalité catégorielle",
-       "def": "Différences économiques entre des personnes traitées comme des catégories différentes, souvent liées aux hasards de la naissance."
+       "def": "Différences économiques entre des personnes traitées comme des catégories différentes, souvent liées aux hasards de la naissance.",
+       "clair": "Des écarts entre groupes traités différemment (selon le sexe, l'origine…), souvent liés au hasard de la naissance."
       },
       {
        "terme": "Inégalité globale",
-       "def": "Inégalité entre tous les individus du monde : somme des inégalités à l'intérieur des pays et entre pays."
+       "def": "Inégalité entre tous les individus du monde : somme des inégalités à l'intérieur des pays et entre pays.",
+       "clair": "Les inégalités entre tous les habitants du monde : celles à l'intérieur de chaque pays + celles entre les pays."
       },
       {
        "terme": "Inégalité intergénérationnelle",
-       "def": "Mesure dans laquelle les différences entre parents sont transmises à la génération suivante."
+       "def": "Mesure dans laquelle les différences entre parents sont transmises à la génération suivante.",
+       "clair": "À quel point les avantages ou désavantages des parents se transmettent aux enfants. Ex. des parents riches ont plus souvent des enfants riches."
       },
       {
        "terme": "Égalité des chances",
-       "def": "Situation où chacun reçoit les mêmes ressources au départ."
+       "def": "Situation où chacun reçoit les mêmes ressources au départ.",
+       "clair": "Tout le monde reçoit les mêmes ressources au départ ; ensuite, les résultats peuvent différer."
       },
       {
        "terme": "Milieu manquant",
-       "def": "Raréfaction des emplois à revenus moyens au profit des emplois à bas et hauts salaires."
+       "def": "Raréfaction des emplois à revenus moyens au profit des emplois à bas et hauts salaires.",
+       "clair": "Les emplois moyennement payés disparaissent, au profit des emplois très mal payés et très bien payés : le « milieu » se vide."
       },
       {
        "terme": "Courbe de Lorenz",
-       "def": "Courbe qui associe à chaque part de la population la part de richesse qu'elle détient."
+       "def": "Courbe qui associe à chaque part de la population la part de richesse qu'elle détient.",
+       "clair": "Une courbe qui montre quelle part de la richesse possède chaque part de la population. Ex. « les 50 % les plus pauvres ont 10 % de la richesse ». Plus elle s'éloigne de la diagonale, plus c'est inégal."
       },
       {
        "terme": "Coefficient de Gini",
-       "def": "Indicateur d'inégalité de 0 (égalité parfaite) à 1 (inégalité extrême), calculé à partir de la courbe de Lorenz."
+       "def": "Indicateur d'inégalité de 0 (égalité parfaite) à 1 (inégalité extrême), calculé à partir de la courbe de Lorenz.",
+       "clair": "Un chiffre entre 0 et 1 qui mesure l'inégalité : 0 = tout le monde a pareil ; 1 = une seule personne a tout."
       },
       {
        "terme": "Segmentation du marché du travail",
-       "def": "Coexistence d'un marché primaire (bons salaires, sécurité) et d'un marché secondaire (contrats courts, salaires moyens)."
+       "def": "Coexistence d'un marché primaire (bons salaires, sécurité) et d'un marché secondaire (contrats courts, salaires moyens).",
+       "clair": "Il y a deux mondes du travail : un avec de bons salaires et des emplois stables, un autre avec des contrats courts et précaires."
       },
       {
        "terme": "Capture politique",
-       "def": "Situation où les politiques publiques reflètent surtout les préférences des groupes les plus riches."
+       "def": "Situation où les politiques publiques reflètent surtout les préférences des groupes les plus riches.",
+       "clair": "Quand les décisions politiques suivent surtout ce que veulent les plus riches."
       }
      ],
      "astuces": [
@@ -1228,31 +1291,38 @@
      "definitions": [
       {
        "terme": "Autarcie",
-       "def": "Situation où chacun consomme uniquement ce qu'il produit, sans échange."
+       "def": "Situation où chacun consomme uniquement ce qu'il produit, sans échange.",
+       "clair": "Vivre en ne consommant que ce qu'on produit soi-même, sans échanger avec personne."
       },
       {
        "terme": "Gain à l'échange",
-       "def": "Supplément de biens obtenu en se spécialisant dans une production et en échangeant."
+       "def": "Supplément de biens obtenu en se spécialisant dans une production et en échangeant.",
+       "clair": "Ce qu'on gagne en plus quand chacun se spécialise dans ce qu'il fait le mieux et qu'on échange ensuite."
       },
       {
        "terme": "Frontière des possibilités de production",
-       "def": "Courbe des combinaisons de deux biens qu'on peut produire avec une même ressource finie."
+       "def": "Courbe des combinaisons de deux biens qu'on peut produire avec une même ressource finie.",
+       "clair": "Une courbe qui montre toutes les combinaisons de deux biens qu'on peut produire avec les mêmes ressources. Produire plus de l'un oblige à produire moins de l'autre."
       },
       {
        "terme": "Avantage absolu",
-       "def": "Capacité de produire un bien en plus grande quantité que les autres avec autant ou moins de facteurs de production."
+       "def": "Capacité de produire un bien en plus grande quantité que les autres avec autant ou moins de facteurs de production.",
+       "clair": "Produire plus d'un bien que les autres avec autant ou moins de moyens."
       },
       {
        "terme": "Coût d'opportunité",
-       "def": "Ce à quoi il faut renoncer pour obtenir quelque chose."
+       "def": "Ce à quoi il faut renoncer pour obtenir quelque chose.",
+       "clair": "Ce qu'il faut abandonner pour obtenir quelque chose."
       },
       {
        "terme": "Avantage comparatif",
-       "def": "Le fait d'avoir le coût d'opportunité le plus faible pour produire un bien."
+       "def": "Le fait d'avoir le coût d'opportunité le plus faible pour produire un bien.",
+       "clair": "Être celui à qui produire un bien « coûte » le moins en renoncements. Ex. un avocat qui tape plus vite que sa secrétaire a quand même intérêt à plaider et à la laisser taper."
       },
       {
        "terme": "Tarif douanier",
-       "def": "Taxe qui rend les importations plus chères et réduit les gains à l'échange."
+       "def": "Taxe qui rend les importations plus chères et réduit les gains à l'échange.",
+       "clair": "Une taxe sur les produits importés : ils deviennent plus chers, et on profite moins des avantages de l'échange."
       }
      ],
      "astuces": [
@@ -1394,47 +1464,58 @@
      "definitions": [
       {
        "terme": "Demande",
-       "def": "Quantité d'un bien que les agents sont disposés à acquérir à un niveau de prix déterminé."
+       "def": "Quantité d'un bien que les agents sont disposés à acquérir à un niveau de prix déterminé.",
+       "clair": "Combien les acheteurs veulent acheter d'un bien à un prix donné."
       },
       {
        "terme": "Loi de la demande",
-       "def": "Toutes choses égales par ailleurs, quand le prix d'un bien augmente, la quantité demandée diminue."
+       "def": "Toutes choses égales par ailleurs, quand le prix d'un bien augmente, la quantité demandée diminue.",
+       "clair": "Si le prix monte (et que rien d'autre ne change), les gens achètent moins. Ex. si le cinéma passe à 20 €, moins de monde y va."
       },
       {
        "terme": "Substituts",
-       "def": "Biens tels que la baisse du prix de l'un réduit la demande de l'autre."
+       "def": "Biens tels que la baisse du prix de l'un réduit la demande de l'autre.",
+       "clair": "Des biens qui peuvent se remplacer. Ex. si le prix du thé baisse, on achète moins de café."
       },
       {
        "terme": "Offre",
-       "def": "Relation entre les prix possibles et les quantités que les vendeurs veulent et peuvent vendre."
+       "def": "Relation entre les prix possibles et les quantités que les vendeurs veulent et peuvent vendre.",
+       "clair": "Combien les vendeurs veulent et peuvent vendre, selon le prix."
       },
       {
        "terme": "Loi de l'offre",
-       "def": "Toutes choses égales par ailleurs, quand le prix d'un bien augmente, la quantité offerte augmente."
+       "def": "Toutes choses égales par ailleurs, quand le prix d'un bien augmente, la quantité offerte augmente.",
+       "clair": "Si le prix monte (et que rien d'autre ne change), les vendeurs veulent vendre plus, car ça rapporte plus."
       },
       {
        "terme": "Équilibre",
-       "def": "Situation où le prix est tel que la quantité offerte égale la quantité demandée."
+       "def": "Situation où le prix est tel que la quantité offerte égale la quantité demandée.",
+       "clair": "Le prix où ce que les vendeurs proposent est exactement égal à ce que les acheteurs veulent : là où les courbes d'offre et de demande se croisent."
       },
       {
        "terme": "Surplus (offre excédentaire)",
-       "def": "Quantité offerte supérieure à la quantité demandée, quand le prix dépasse l'équilibre."
+       "def": "Quantité offerte supérieure à la quantité demandée, quand le prix dépasse l'équilibre.",
+       "clair": "Le prix est trop haut : il y a plus de marchandise à vendre que d'acheteurs. Ex. des invendus en fin de saison."
       },
       {
        "terme": "Pénurie (demande excédentaire)",
-       "def": "Quantité demandée supérieure à la quantité offerte, quand le prix est sous l'équilibre."
+       "def": "Quantité demandée supérieure à la quantité offerte, quand le prix est sous l'équilibre.",
+       "clair": "Le prix est trop bas : plus de gens veulent acheter qu'il n'y a de marchandise. Ex. des files pour un concert pas cher."
       },
       {
        "terme": "Accise",
-       "def": "Taxe qui porte sur la quantité et non sur le prix (ex. tabac)."
+       "def": "Taxe qui porte sur la quantité et non sur le prix (ex. tabac).",
+       "clair": "Une taxe fixe par unité vendue, peu importe le prix. Ex. tant d'euros par paquet de cigarettes."
       },
       {
        "terme": "Prix plafond",
-       "def": "Prix maximum légal ; contraignant s'il est inférieur au prix d'équilibre, il crée une pénurie."
+       "def": "Prix maximum légal ; contraignant s'il est inférieur au prix d'équilibre, il crée une pénurie.",
+       "clair": "Un prix maximum fixé par la loi. S'il est plus bas que le prix d'équilibre, il crée une pénurie. Ex. des loyers bloqués trop bas → pas assez de logements à louer."
       },
       {
        "terme": "Prix plancher",
-       "def": "Prix minimum légal ; contraignant s'il est supérieur au prix d'équilibre, il crée un excédent."
+       "def": "Prix minimum légal ; contraignant s'il est supérieur au prix d'équilibre, il crée un excédent.",
+       "clair": "Un prix minimum fixé par la loi. S'il est plus haut que le prix d'équilibre, il crée un surplus. Ex. le salaire minimum."
       }
      ],
      "astuces": [
@@ -1636,75 +1717,93 @@
      "definitions": [
       {
        "terme": "Économie du bien-être",
-       "def": "Étude de la façon dont l'allocation des ressources affecte le bien-être économique."
+       "def": "Étude de la façon dont l'allocation des ressources affecte le bien-être économique.",
+       "clair": "L'étude de la façon dont la répartition des ressources rend les gens plus ou moins satisfaits."
       },
       {
        "terme": "Efficacité allocative",
-       "def": "Allocation où la valeur de la production des vendeurs correspond à la valeur que lui confèrent les acheteurs."
+       "def": "Allocation où la valeur de la production des vendeurs correspond à la valeur que lui confèrent les acheteurs.",
+       "clair": "Les ressources vont là où elles ont le plus de valeur : on produit ce que les acheteurs apprécient au moins autant que ça coûte."
       },
       {
        "terme": "Volonté de payer",
-       "def": "Montant maximum qu'un acheteur est prêt à payer pour un bien (prix de réserve)."
+       "def": "Montant maximum qu'un acheteur est prêt à payer pour un bien (prix de réserve).",
+       "clair": "Le prix maximum que tu es prêt à payer pour quelque chose. Ex. tu es prêt à payer jusqu'à 15 € pour un livre."
       },
       {
        "terme": "Surplus du consommateur",
-       "def": "Volonté de payer moins montant effectivement payé."
+       "def": "Volonté de payer moins montant effectivement payé.",
+       "clair": "Ce que tu « gagnes » en achetant : la différence entre ce que tu étais prêt à payer et ce que tu as payé. Ex. prêt à payer 15 €, payé 10 € → surplus de 5 €."
       },
       {
        "terme": "Acheteur marginal",
-       "def": "L'acheteur qui quitterait le premier le marché si le prix augmentait."
+       "def": "L'acheteur qui quitterait le premier le marché si le prix augmentait.",
+       "clair": "L'acheteur qui partirait le premier si le prix augmentait un peu : celui qui est tout juste prêt à payer ce prix."
       },
       {
        "terme": "Volonté de vendre",
-       "def": "Montant minimum auquel un vendeur accepte de vendre (prix de réserve)."
+       "def": "Montant minimum auquel un vendeur accepte de vendre (prix de réserve).",
+       "clair": "Le prix minimum auquel un vendeur accepte de vendre."
       },
       {
        "terme": "Surplus du producteur",
-       "def": "Montant reçu de la vente moins coûts de production."
+       "def": "Montant reçu de la vente moins coûts de production.",
+       "clair": "Ce que le vendeur gagne : ce qu'il reçoit moins ce que ça lui a coûté de produire."
       },
       {
        "terme": "Surplus total",
-       "def": "Somme des surplus du consommateur et du producteur = valeur pour les acheteurs − coûts."
+       "def": "Somme des surplus du consommateur et du producteur = valeur pour les acheteurs − coûts.",
+       "clair": "Le surplus du consommateur + celui du producteur : le gain total de l'échange pour la société."
       },
       {
        "terme": "Efficience",
-       "def": "Rapport entre les résultats obtenus et les ressources utilisées ; une allocation qui maximise le surplus total est efficiente."
+       "def": "Rapport entre les résultats obtenus et les ressources utilisées ; une allocation qui maximise le surplus total est efficiente.",
+       "clair": "Obtenir le meilleur résultat avec le moins de ressources. Un marché est efficient quand il rend le surplus total le plus grand possible."
       },
       {
        "terme": "Efficacité",
-       "def": "Le fait que les résultats obtenus correspondent aux objectifs fixés."
+       "def": "Le fait que les résultats obtenus correspondent aux objectifs fixés.",
+       "clair": "Atteindre l'objectif fixé, peu importe les moyens utilisés. (Efficace = on atteint le but ; efficient = on l'atteint sans gaspiller.)"
       },
       {
        "terme": "Pouvoir de marché",
-       "def": "Situation permettant à une entreprise de dominer un marché grâce à ses avantages sur la concurrence."
+       "def": "Situation permettant à une entreprise de dominer un marché grâce à ses avantages sur la concurrence.",
+       "clair": "Quand une entreprise est assez forte pour influencer les prix ou dominer son marché."
       },
       {
        "terme": "Déficience de marché",
-       "def": "Incapacité d'un marché livré à lui-même d'allouer les ressources efficacement."
+       "def": "Incapacité d'un marché livré à lui-même d'allouer les ressources efficacement.",
+       "clair": "Quand le marché, laissé seul, n'arrive pas à bien répartir les ressources. Ex. la pollution n'est pas payée par ceux qui polluent."
       },
       {
        "terme": "Perte sèche",
-       "def": "Baisse du surplus total causée par une taxe, au-delà des recettes fiscales."
+       "def": "Baisse du surplus total causée par une taxe, au-delà des recettes fiscales.",
+       "clair": "Ce que la société perd à cause d'une taxe, en plus de ce que l'État encaisse : des échanges qui auraient profité à tous n'ont plus lieu."
       },
       {
        "terme": "Externalité",
-       "def": "Effet direct d'une transaction entre un acheteur et un vendeur sur des tiers."
+       "def": "Effet direct d'une transaction entre un acheteur et un vendeur sur des tiers.",
+       "clair": "Un effet d'un échange sur quelqu'un qui n'y participe pas. Négative : la pollution d'une usine pour les voisins. Positive : tes voisins profitent de ton beau jardin."
       },
       {
        "terme": "Optimum social",
-       "def": "Quantité qu'il serait bon d'échanger compte tenu des externalités (notion normative)."
+       "def": "Quantité qu'il serait bon d'échanger compte tenu des externalités (notion normative).",
+       "clair": "La quantité qu'il serait bon de produire pour la société une fois qu'on tient compte des externalités."
       },
       {
        "terme": "Taxe pigouvienne",
-       "def": "Taxe sur une activité génératrice d'externalités négatives, destinée à corriger un résultat de marché inefficace (pollueur-payeur)."
+       "def": "Taxe sur une activité génératrice d'externalités négatives, destinée à corriger un résultat de marché inefficace (pollueur-payeur).",
+       "clair": "Une taxe sur une activité qui fait du tort aux autres, pour qu'elle en tienne compte : le principe « pollueur-payeur »."
       },
       {
        "terme": "Subvention pigouvienne",
-       "def": "Aide de l'État pour valoriser une externalité positive."
+       "def": "Aide de l'État pour valoriser une externalité positive.",
+       "clair": "Une aide de l'État pour encourager une activité bénéfique aux autres. Ex. une prime pour isoler sa maison."
       },
       {
        "terme": "Marché des droits à polluer",
-       "def": "Marché où s'échangent des quotas d'émission, dont la confrontation de l'offre et de la demande fixe le prix."
+       "def": "Marché où s'échangent des quotas d'émission, dont la confrontation de l'offre et de la demande fixe le prix.",
+       "clair": "Les entreprises reçoivent ou achètent des « permis de polluer » (quotas) qu'elles peuvent revendre. Leur prix dépend de l'offre et de la demande."
       }
      ],
      "astuces": [
@@ -1911,63 +2010,78 @@
      "definitions": [
       {
        "terme": "Profit",
-       "def": "Chiffre d'affaires moins coûts de production ; correspond au surplus du producteur."
+       "def": "Chiffre d'affaires moins coûts de production ; correspond au surplus du producteur.",
+       "clair": "Ce que l'entreprise gagne : ce qu'elle vend (chiffre d'affaires) moins ce que ça lui coûte de produire."
       },
       {
        "terme": "Coûts fixes",
-       "def": "Coûts indépendants du niveau de production."
+       "def": "Coûts indépendants du niveau de production.",
+       "clair": "Les coûts qu'on paie même si on ne produit rien. Ex. le loyer de l'usine."
       },
       {
        "terme": "Coûts variables",
-       "def": "Coûts qui évoluent avec la quantité produite."
+       "def": "Coûts qui évoluent avec la quantité produite.",
+       "clair": "Les coûts qui augmentent quand on produit plus. Ex. les matières premières."
       },
       {
        "terme": "Coût moyen",
-       "def": "Totalité des coûts divisée par la production totale."
+       "def": "Totalité des coûts divisée par la production totale.",
+       "clair": "Le coût par unité : tous les coûts divisés par le nombre d'unités produites."
       },
       {
        "terme": "Coût marginal",
-       "def": "Variation du coût total générée par la production d'une unité supplémentaire."
+       "def": "Variation du coût total générée par la production d'une unité supplémentaire.",
+       "clair": "Ce que coûte une unité de plus. Ex. produire la 101e pizza coûte 3 € de plus."
       },
       {
        "terme": "Marché",
-       "def": "Groupe d'acheteurs et de vendeurs d'un bien ou d'un service particulier."
+       "def": "Groupe d'acheteurs et de vendeurs d'un bien ou d'un service particulier.",
+       "clair": "Le « lieu » (réel ou non) où se rencontrent ceux qui vendent et ceux qui achètent un même bien ou service."
       },
       {
        "terme": "Concurrence pure et parfaite",
-       "def": "Marché avec de très nombreux acheteurs et vendeurs, des biens identiques et (souvent) une libre entrée, où chacun est preneur de prix."
+       "def": "Marché avec de très nombreux acheteurs et vendeurs, des biens identiques et (souvent) une libre entrée, où chacun est preneur de prix.",
+       "clair": "Un marché idéal : énormément de vendeurs et d'acheteurs, des produits identiques, et personne n'est assez gros pour décider du prix."
       },
       {
        "terme": "Preneur de prix",
-       "def": "Agent trop petit pour influencer le prix du marché."
+       "def": "Agent trop petit pour influencer le prix du marché.",
+       "clair": "Quelqu'un de trop petit pour changer le prix : il doit accepter le prix du marché. Ex. un petit agriculteur qui vend du blé."
       },
       {
        "terme": "Monopole",
-       "def": "Marché sur lequel il n'y a qu'un seul vendeur, faiseur de prix."
+       "def": "Marché sur lequel il n'y a qu'un seul vendeur, faiseur de prix.",
+       "clair": "Un seul vendeur sur un marché : il peut fixer le prix lui-même."
       },
       {
        "terme": "Barrière à l'entrée",
-       "def": "Obstacle qui empêche de nouvelles entreprises d'entrer sur un marché (ressource essentielle, droit exclusif, coûts)."
+       "def": "Obstacle qui empêche de nouvelles entreprises d'entrer sur un marché (ressource essentielle, droit exclusif, coûts).",
+       "clair": "Ce qui empêche une nouvelle entreprise d'arriver sur un marché : une ressource rare, un brevet, des coûts de départ énormes."
       },
       {
        "terme": "Monopole naturel",
-       "def": "Situation où un producteur unique est plus efficace qu'une multitude de producteurs."
+       "def": "Situation où un producteur unique est plus efficace qu'une multitude de producteurs.",
+       "clair": "Un marché où une seule entreprise est plus efficace que plusieurs. Ex. un seul réseau d'eau ou de chemin de fer plutôt que plusieurs côte à côte."
       },
       {
        "terme": "Lois antitrust",
-       "def": "Lois qui préservent la concurrence : opposition aux fusions, démantèlement, interdiction des pratiques anticoncurrentielles."
+       "def": "Lois qui préservent la concurrence : opposition aux fusions, démantèlement, interdiction des pratiques anticoncurrentielles.",
+       "clair": "Des lois qui protègent la concurrence : elles peuvent interdire une fusion, couper une trop grosse entreprise ou punir les ententes."
       },
       {
        "terme": "Oligopole",
-       "def": "Marché avec quelques vendeurs proposant des produits proches."
+       "def": "Marché avec quelques vendeurs proposant des produits proches.",
+       "clair": "Un marché dominé par quelques gros vendeurs qui proposent des produits proches. Ex. les opérateurs de téléphonie."
       },
       {
        "terme": "Cartel",
-       "def": "Groupe d'entreprises liées par une entente sur les prix et les quantités, qui se comporte comme un monopole."
+       "def": "Groupe d'entreprises liées par une entente sur les prix et les quantités, qui se comporte comme un monopole.",
+       "clair": "Des entreprises qui s'entendent en secret sur les prix et les quantités, pour agir comme un seul monopole."
       },
       {
        "terme": "Concurrence monopolistique",
-       "def": "Marché avec plusieurs entreprises, des produits différenciés et une libre entrée."
+       "def": "Marché avec plusieurs entreprises, des produits différenciés et une libre entrée.",
+       "clair": "Beaucoup d'entreprises, mais chacune a un produit un peu différent (marque, style). Ex. les restaurants, les marques de vêtements."
       }
      ],
      "astuces": [
@@ -2170,55 +2284,68 @@
      "definitions": [
       {
        "terme": "Chômeur",
-       "def": "Personne sans emploi salarié ou indépendant, disponible pour travailler et cherchant activement un emploi."
+       "def": "Personne sans emploi salarié ou indépendant, disponible pour travailler et cherchant activement un emploi.",
+       "clair": "Une personne sans travail, disponible pour travailler et qui cherche activement un emploi. Les trois conditions sont nécessaires."
       },
       {
        "terme": "Population active",
-       "def": "Personnes en emploi et chômeurs."
+       "def": "Personnes en emploi et chômeurs.",
+       "clair": "Ceux qui travaillent + les chômeurs : toutes les personnes qui ont ou cherchent un emploi."
       },
       {
        "terme": "Inactifs",
-       "def": "Personnes en âge de travailler ni en emploi ni à la recherche d'un emploi (étudiants, retraités, parents au foyer…)."
+       "def": "Personnes en âge de travailler ni en emploi ni à la recherche d'un emploi (étudiants, retraités, parents au foyer…).",
+       "clair": "Les personnes en âge de travailler qui n'ont pas d'emploi et n'en cherchent pas : étudiants, retraités, parents au foyer…"
       },
       {
        "terme": "Taux de chômage",
-       "def": "Proportion de la population active au chômage."
+       "def": "Proportion de la population active au chômage.",
+       "clair": "Le pourcentage de chômeurs dans la population active (pas dans la population totale)."
       },
       {
        "terme": "Taux d'activité",
-       "def": "Proportion de la population en âge de travailler qui est active ; indique la volonté de travailler."
+       "def": "Proportion de la population en âge de travailler qui est active ; indique la volonté de travailler.",
+       "clair": "Le pourcentage de personnes en âge de travailler qui travaillent ou cherchent du travail."
       },
       {
        "terme": "Taux d'emploi",
-       "def": "Proportion de la population en âge de travailler effectivement employée ou indépendante."
+       "def": "Proportion de la population en âge de travailler effectivement employée ou indépendante.",
+       "clair": "Le pourcentage de personnes en âge de travailler qui ont vraiment un emploi."
       },
       {
        "terme": "Travailleur découragé",
-       "def": "Personne qui veut un emploi mais a renoncé à en chercher ; comptée comme inactive."
+       "def": "Personne qui veut un emploi mais a renoncé à en chercher ; comptée comme inactive.",
+       "clair": "Quelqu'un qui voudrait travailler mais a arrêté de chercher. Il ne compte plus comme chômeur, mais comme inactif."
       },
       {
        "terme": "Chômage frictionnel",
-       "def": "Chômage de transition entre deux emplois."
+       "def": "Chômage de transition entre deux emplois.",
+       "clair": "Le chômage « de passage », le temps de trouver un nouvel emploi après en avoir quitté un."
       },
       {
        "terme": "Chômage structurel",
-       "def": "Chômage dû à l'inadéquation des compétences, de la formation ou de la localisation aux besoins des employeurs."
+       "def": "Chômage dû à l'inadéquation des compétences, de la formation ou de la localisation aux besoins des employeurs.",
+       "clair": "Le chômage parce que les compétences ou l'endroit où vivent les chômeurs ne correspondent pas aux emplois disponibles."
       },
       {
        "terme": "Chômage cyclique",
-       "def": "Chômage causé par une baisse de la demande globale, surtout en récession."
+       "def": "Chômage causé par une baisse de la demande globale, surtout en récession.",
+       "clair": "Le chômage qui augmente pendant une crise, parce qu'on achète moins et que les entreprises produisent moins."
       },
       {
        "terme": "Expérience naturelle",
-       "def": "Situation réelle comparable à une expérience contrôlée, utilisée par Card et Krueger pour étudier le salaire minimum."
+       "def": "Situation réelle comparable à une expérience contrôlée, utilisée par Card et Krueger pour étudier le salaire minimum.",
+       "clair": "Une situation réelle qui ressemble à une expérience de laboratoire. Ex. Card et Krueger comparent deux États voisins dont un seul a augmenté le salaire minimum."
       },
       {
        "terme": "Salaire d'efficience",
-       "def": "Salaire supérieur à l'équilibre, versé pour motiver les travailleurs."
+       "def": "Salaire supérieur à l'équilibre, versé pour motiver les travailleurs.",
+       "clair": "Un salaire payé plus haut que le marché, pour que les travailleurs soient plus motivés et restent."
       },
       {
        "terme": "Modèle insider-outsider",
-       "def": "Les salariés en place forment les nouveaux ; baisser leurs salaires nuit à la productivité, d'où des salaires rigides."
+       "def": "Les salariés en place forment les nouveaux ; baisser leurs salaires nuit à la productivité, d'où des salaires rigides.",
+       "clair": "Les salariés en place (insiders) forment les nouveaux. Baisser leurs salaires les démotiverait, donc les salaires baissent difficilement, même avec du chômage (les outsiders restent dehors)."
       }
      ],
      "astuces": [
@@ -2422,71 +2549,88 @@
      "definitions": [
       {
        "terme": "Double coïncidence des désirs",
-       "def": "Condition du troc : trouver quelqu'un qui veut exactement l'échange inverse du sien."
+       "def": "Condition du troc : trouver quelqu'un qui veut exactement l'échange inverse du sien.",
+       "clair": "Le problème du troc : il faut trouver quelqu'un qui a ce que tu veux ET qui veut ce que tu as. La monnaie règle ce problème."
       },
       {
        "terme": "Monnaie fiduciaire",
-       "def": "Pièces et billets dont la valeur repose sur la confiance et le cours légal fixé par l'État."
+       "def": "Pièces et billets dont la valeur repose sur la confiance et le cours légal fixé par l'État.",
+       "clair": "Les billets et les pièces : ils n'ont pas de valeur en eux-mêmes, on les accepte par confiance (fides = confiance) et parce que l'État l'impose."
       },
       {
        "terme": "Monnaie scripturale",
-       "def": "Sommes inscrites sur les comptes bancaires par jeu d'écriture."
+       "def": "Sommes inscrites sur les comptes bancaires par jeu d'écriture.",
+       "clair": "L'argent qui n'existe que comme un chiffre écrit sur ton compte en banque. Ex. un virement."
       },
       {
        "terme": "Masse monétaire",
-       "def": "Quantité de monnaie en circulation dans une zone économique."
+       "def": "Quantité de monnaie en circulation dans une zone économique.",
+       "clair": "Toute la monnaie qui circule dans une zone (billets, pièces, argent sur les comptes)."
       },
       {
        "terme": "Base monétaire",
-       "def": "Billets et pièces en circulation et avoirs des banques commerciales auprès de la banque centrale."
+       "def": "Billets et pièces en circulation et avoirs des banques commerciales auprès de la banque centrale.",
+       "clair": "La monnaie « de base » créée par la banque centrale : billets et pièces + l'argent que les banques ont sur leur compte à la banque centrale."
       },
       {
        "terme": "M1",
-       "def": "Monnaie fiduciaire et dépôts à vue : actifs immédiatement utilisables pour payer."
+       "def": "Monnaie fiduciaire et dépôts à vue : actifs immédiatement utilisables pour payer.",
+       "clair": "La monnaie qu'on peut utiliser tout de suite pour payer : billets, pièces et argent sur le compte courant."
       },
       {
        "terme": "Réserves obligatoires",
-       "def": "Part des dépôts que les banques commerciales doivent détenir à la banque centrale."
+       "def": "Part des dépôts que les banques commerciales doivent détenir à la banque centrale.",
+       "clair": "Une partie de l'argent des clients que les banques doivent laisser à la banque centrale, par sécurité."
       },
       {
        "terme": "Multiplicateur monétaire",
-       "def": "Rapport entre l'offre monétaire et la base monétaire."
+       "def": "Rapport entre l'offre monétaire et la base monétaire.",
+       "clair": "Combien de monnaie au total est créée à partir de la monnaie de base. Les banques prêtent, l'argent prêté est redéposé et reprêté…"
       },
       {
        "terme": "Bulle spéculative",
-       "def": "Hausse rapide du prix d'un actif alimentée par l'anticipation de nouvelles hausses plutôt que par sa valeur fondamentale."
+       "def": "Hausse rapide du prix d'un actif alimentée par l'anticipation de nouvelles hausses plutôt que par sa valeur fondamentale.",
+       "clair": "Le prix de quelque chose monte très vite parce que tout le monde pense qu'il montera encore, pas parce qu'il vaut vraiment ça. Un jour, la bulle éclate."
       },
       {
        "terme": "Grande Modération",
-       "def": "Plus grande stabilité des économies occidentales depuis les années 1980, accompagnée d'une hausse des dettes et des inégalités."
+       "def": "Plus grande stabilité des économies occidentales depuis les années 1980, accompagnée d'une hausse des dettes et des inégalités.",
+       "clair": "Depuis les années 1980, les économies occidentales sont plus stables, mais les dettes et les inégalités ont augmenté."
       },
       {
        "terme": "Eurosystème",
-       "def": "Ensemble formé par la BCE et les banques centrales nationales de la zone euro."
+       "def": "Ensemble formé par la BCE et les banques centrales nationales de la zone euro.",
+       "clair": "La Banque centrale européenne (BCE) + les banques centrales des pays de la zone euro."
       },
       {
        "terme": "Taux de refinancement principal",
-       "def": "Taux auquel les banques commerciales empruntent des liquidités à la BCE ; principal taux directeur."
+       "def": "Taux auquel les banques commerciales empruntent des liquidités à la BCE ; principal taux directeur.",
+       "clair": "Le taux d'intérêt auquel les banques empruntent de l'argent à la BCE. C'est le principal levier de la BCE."
       },
       {
        "terme": "Facilité de prêt marginal",
-       "def": "Prêt de la BCE aux banques à un taux légèrement supérieur au refinancement : plafond du corridor."
+       "def": "Prêt de la BCE aux banques à un taux légèrement supérieur au refinancement : plafond du corridor.",
+       "clair": "Un prêt de dernière minute de la BCE aux banques, un peu plus cher : c'est le taux le plus haut du « couloir »."
       },
       {
        "terme": "Facilité de dépôt",
-       "def": "Dépôt rémunéré des réserves excédentaires des banques à la BCE : plancher du corridor."
+       "def": "Dépôt rémunéré des réserves excédentaires des banques à la BCE : plancher du corridor.",
+       "clair": "Les banques peuvent déposer leur argent en trop à la BCE contre un petit intérêt : c'est le taux le plus bas du « couloir »."
       },
       {
        "terme": "Assouplissement quantitatif (QE)",
-       "def": "Achat d'actifs financiers par la BCE, qui crée des réserves et abaisse les taux à long terme."
+       "def": "Achat d'actifs financiers par la BCE, qui crée des réserves et abaisse les taux à long terme.",
+       "clair": "La BCE achète en masse des titres financiers. Ça met plus d'argent en circulation et fait baisser les taux d'intérêt à long terme."
       },
       {
        "terme": "Politique monétaire expansionniste",
-       "def": "Augmenter la masse monétaire et baisser les taux pour stimuler l'activité."
+       "def": "Augmenter la masse monétaire et baisser les taux pour stimuler l'activité.",
+       "clair": "Rendre l'argent plus facile à emprunter (taux bas, plus de monnaie) pour relancer l'économie."
       },
       {
        "terme": "Politique monétaire restrictive",
-       "def": "Limiter la masse monétaire et augmenter les taux pour freiner l'activité et l'inflation."
+       "def": "Limiter la masse monétaire et augmenter les taux pour freiner l'activité et l'inflation.",
+       "clair": "Rendre l'argent plus cher à emprunter (taux hauts, moins de monnaie) pour freiner l'économie et l'inflation."
       }
      ],
      "astuces": [
@@ -2720,55 +2864,68 @@
      "definitions": [
       {
        "terme": "Théorème de Coase",
-       "def": "Si les droits de propriété sont clairement définis et les coûts de transaction négligeables, la négociation aboutit à une allocation efficace, quel que soit le détenteur du droit."
+       "def": "Si les droits de propriété sont clairement définis et les coûts de transaction négligeables, la négociation aboutit à une allocation efficace, quel que soit le détenteur du droit.",
+       "clair": "Si on sait clairement qui possède quoi et que négocier ne coûte presque rien, les gens trouveront eux-mêmes un accord efficace, sans l'État."
       },
       {
        "terme": "Tragédie des communs",
-       "def": "Thèse de Hardin (1968) : une ressource partagée est surexploitée car chacun maximise son intérêt personnel."
+       "def": "Thèse de Hardin (1968) : une ressource partagée est surexploitée car chacun maximise son intérêt personnel.",
+       "clair": "Pour Hardin (1968), une ressource partagée par tous finit épuisée, car chacun en prend le plus possible pour lui. Ex. la surpêche."
       },
       {
        "terme": "Auto-gouvernance",
-       "def": "Gestion d'une ressource commune par ses usagers grâce à des règles et des normes qu'ils font respecter eux-mêmes (Ostrom)."
+       "def": "Gestion d'une ressource commune par ses usagers grâce à des règles et des normes qu'ils font respecter eux-mêmes (Ostrom).",
+       "clair": "Pour Ostrom, les utilisateurs d'une ressource commune peuvent la gérer eux-mêmes, avec leurs propres règles qu'ils font respecter."
       },
       {
        "terme": "Propriété commune / libre accès",
-       "def": "Propriété commune : communauté définie d'usagers avec des règles ; libre accès : ressource dont l'exclusion est impossible sans l'État."
+       "def": "Propriété commune : communauté définie d'usagers avec des règles ; libre accès : ressource dont l'exclusion est impossible sans l'État.",
+       "clair": "Propriété commune : un groupe précis d'utilisateurs avec des règles. Libre accès : n'importe qui peut se servir, et seul l'État pourrait l'empêcher."
       },
       {
        "terme": "Gouvernance polycentrique",
-       "def": "Système de décisions à plusieurs niveaux emboîtés : règles de routine, décisions collectives, choix constitutionnels."
+       "def": "Système de décisions à plusieurs niveaux emboîtés : règles de routine, décisions collectives, choix constitutionnels.",
+       "clair": "Des décisions prises à plusieurs niveaux, emboîtés les uns dans les autres : les règles de tous les jours, les décisions collectives, et les grandes règles de base."
       },
       {
        "terme": "Plancher social",
-       "def": "Anneau intérieur du Donut : ce qui est essentiel pour une vie digne (alimentation, santé, éducation…)."
+       "def": "Anneau intérieur du Donut : ce qui est essentiel pour une vie digne (alimentation, santé, éducation…).",
+       "clair": "Dans le modèle du Donut, l'anneau intérieur : le minimum pour vivre dignement (nourriture, santé, éducation…). Ne pas l'atteindre, c'est la pauvreté."
       },
       {
        "terme": "Plafond environnemental",
-       "def": "Anneau extérieur du Donut : la pression maximale que l'humanité peut exercer sur les systèmes vitaux de la Terre."
+       "def": "Anneau extérieur du Donut : la pression maximale que l'humanité peut exercer sur les systèmes vitaux de la Terre.",
+       "clair": "Dans le modèle du Donut, l'anneau extérieur : la limite de ce que la planète peut supporter. Le dépasser, c'est détruire l'environnement."
       },
       {
        "terme": "Espace sûr et juste",
-       "def": "Zone entre plancher social et plafond environnemental où l'humanité devrait se situer."
+       "def": "Zone entre plancher social et plafond environnemental où l'humanité devrait se situer.",
+       "clair": "Dans le Donut, la zone entre les deux anneaux : assez pour que tous vivent dignement, sans abîmer la planète."
       },
       {
        "terme": "Limitarisme",
-       "def": "Idée d'Ingrid Robeyns : au-delà d'un plafond, la richesse privée est moralement injustifiable et politiquement dangereuse."
+       "def": "Idée d'Ingrid Robeyns : au-delà d'un plafond, la richesse privée est moralement injustifiable et politiquement dangereuse.",
+       "clair": "L'idée d'Ingrid Robeyns : au-delà d'un certain niveau, être aussi riche n'est pas justifiable moralement et devient dangereux pour la démocratie."
       },
       {
        "terme": "Demande agrégée",
-       "def": "Volume total de consommation d'une économie ou d'un secteur, que la publicité fait augmenter."
+       "def": "Volume total de consommation d'une économie ou d'un secteur, que la publicité fait augmenter.",
+       "clair": "La quantité totale de choses achetées dans une économie. La publicité la fait augmenter."
       },
       {
        "terme": "Obsolescence marketing",
-       "def": "Selon la lecture, obsolescence suscitée par la publicité et le marketing qui nous convainquent de remplacer des biens encore fonctionnels."
+       "def": "Selon la lecture, obsolescence suscitée par la publicité et le marketing qui nous convainquent de remplacer des biens encore fonctionnels.",
+       "clair": "Remplacer des objets qui marchent encore parce que la pub nous convainc qu'ils sont dépassés. Ex. changer de téléphone pour le nouveau modèle."
       },
       {
        "terme": "Sobriété (GIEC)",
-       "def": "Mesures qui évitent l'utilisation d'énergie, de matériaux, de terres et d'eau tout en garantissant le bien-être de tous dans les limites planétaires."
+       "def": "Mesures qui évitent l'utilisation d'énergie, de matériaux, de terres et d'eau tout en garantissant le bien-être de tous dans les limites planétaires.",
+       "clair": "Consommer moins d'énergie, de matières, de terres et d'eau, tout en permettant à chacun de bien vivre, dans les limites de la planète."
       },
       {
        "terme": "Entreprise à but d'emploi (EBE)",
-       "def": "Employeur créé dans les TZCLD pour engager en CDI les chômeurs de longue durée volontaires d'un territoire."
+       "def": "Employeur créé dans les TZCLD pour engager en CDI les chômeurs de longue durée volontaires d'un territoire.",
+       "clair": "Une entreprise créée dans un « territoire zéro chômeur » pour engager en CDI les chômeurs de longue durée qui le veulent."
       }
      ],
      "astuces": [

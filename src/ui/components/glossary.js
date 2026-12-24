@@ -37,7 +37,7 @@ export function bindGlossary(root, m, onToggle) {
     mt.re.lastIndex = 0;
     let m2, last = 0, frag = null;
     while ((m2 = mt.re.exec(text))) {
-      const word = m2[2], k = mt.norm(word), e = mt.index[k];
+      const word = m2[2], e = mt.find(word);
       if (!e || done.has(e)) continue;
       done.add(e);
       frag = frag || document.createDocumentFragment();
@@ -68,7 +68,13 @@ function show(e, m, from) {
     document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") pop.hidden = true; });
     window.addEventListener("hashchange", () => { pop.hidden = true; });
   }
-  pop.innerHTML = '<div class="term-pop-head"><b>' + inline(e.terme) + '</b><button type="button" class="term-x" aria-label="Fermer">×</button></div><p>' + inline(e.def) + '</p><a class="small" href="#c-' + esc(m.id) + "-" + esc(e.c.id) + '-essentiel">' + esc(e.c.titre) + "</a>";
+  pop.innerHTML = '<div class="term-pop-head"><b>' + inline(e.terme) + '</b><button type="button" class="term-x" aria-label="Fermer">×</button></div>' + termBody(e) + '<a class="small" href="#c-' + esc(m.id) + "-" + esc(e.c.id) + '-essentiel">' + esc(e.c.titre) + "</a>";
   pop.hidden = false;
   pop.querySelector(".term-x").onclick = () => { pop.hidden = true; if (from) from.focus(); };
+}
+
+/** Corps d'une entrée : l'explication simple d'abord, puis la définition du cours (celle à savoir pour l'examen). */
+export function termBody(e) {
+  return (e.clair ? '<p class="term-clair"><span class="eyebrow">En clair</span>' + inline(e.clair) + "</p>" : "") +
+    (e.def ? '<p class="term-def"><span class="eyebrow">Définition du cours · à savoir</span>' + inline(e.def) + "</p>" : '<p class="small muted term-def">Mot employé dans le cours sans y être défini : explication ajoutée pour comprendre.</p>');
 }

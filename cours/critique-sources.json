@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "ECRI1108 — Critique des sources (Gilles Dal)",
- "createdAt": "2026-12-19T23:30:00.000Z",
+ "createdAt": "2026-12-24T13:24:54.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du support de cours CRIT-S001 2026-2027 (Gilles Dal) déposé dans le dossier Drive IHECS STUDY OS. Le PDF fait 48 Mo : seules ses 338 premières pages ont pu être lues. Les annexes sont des vidéos et ne sont pas résumées."
@@ -46,27 +46,33 @@
      "definitions": [
       {
        "terme": "Critique",
-       "def": "Évaluation vigilante et ouverte ; critiquer n'est pas rejeter."
+       "def": "Évaluation vigilante et ouverte ; critiquer n'est pas rejeter.",
+       "clair": "Critiquer, ce n'est pas dire du mal : c'est examiner avec attention, en restant ouvert, pour juger ce qui tient et ce qui ne tient pas."
       },
       {
        "terme": "Dogmatisme",
-       "def": "Attitude fermée, opposée à la vigilance critique."
+       "def": "Attitude fermée, opposée à la vigilance critique.",
+       "clair": "Croire qu'on a raison sans jamais accepter de se remettre en question : le contraire de l'esprit critique."
       },
       {
        "terme": "Source",
-       "def": "Le média, et ce sur quoi le média se base."
+       "def": "Le média, et ce sur quoi le média se base.",
+       "clair": "D'où vient l'information : le média qui la donne, et ce sur quoi ce média s'appuie (un témoin, un rapport, une agence…)."
       },
       {
        "terme": "Critique des sources",
-       "def": "Évaluation de la fiabilité d'une information."
+       "def": "Évaluation de la fiabilité d'une information.",
+       "clair": "Se demander « est-ce que je peux faire confiance à cette information ? » en regardant qui la donne et sur quoi elle repose."
       },
       {
        "terme": "Labellisation des médias",
-       "def": "Idée d'attribuer un label (de fiabilité) aux médias ; elle soulève la question de qui labellise (l'État ?) et du conflit d'intérêts."
+       "def": "Idée d'attribuer un label (de fiabilité) aux médias ; elle soulève la question de qui labellise (l'État ?) et du conflit d'intérêts.",
+       "clair": "L'idée de donner un « label de confiance » aux médias. Le problème : qui décide du label ? Si c'est l'État, il peut favoriser les médias qui l'arrangent."
       },
       {
        "terme": "Infotainment",
-       "def": "Mélange d'information et de divertissement (cité à propos du Huffington Post)."
+       "def": "Mélange d'information et de divertissement (cité à propos du Huffington Post).",
+       "clair": "De l'info présentée comme un divertissement (info + entertainment). Ex. une actu sérieuse traitée comme un spectacle pour faire des clics."
       }
      ],
      "astuces": [
@@ -202,23 +208,28 @@
      "definitions": [
       {
        "terme": "Effet Dunning-Kruger",
-       "def": "Effet de surconfiance ; une des explications des paradoxes des discours critiques."
+       "def": "Effet de surconfiance ; une des explications des paradoxes des discours critiques.",
+       "clair": "Moins on connaît un sujet, plus on a tendance à se croire compétent. Ça explique que certains « critiques » soient très sûrs d'eux… à tort."
       },
       {
        "terme": "Désinfox",
-       "def": "Rubrique du site du gouvernement français censée « informer sur la désinformation », très critiquée par les journalistes."
+       "def": "Rubrique du site du gouvernement français censée « informer sur la désinformation », très critiquée par les journalistes.",
+       "clair": "Une rubrique du site du gouvernement français censée expliquer la désinformation. Les journalistes l'ont critiquée : ce n'est pas à l'État de dire ce qui est vrai."
       },
       {
        "terme": "Mythe (Barthes)",
-       "def": "Ce qui change un signe en vérité ; fabriqué par les médias et la publicité, il véhicule des valeurs comme des évidences."
+       "def": "Ce qui change un signe en vérité ; fabriqué par les médias et la publicité, il véhicule des valeurs comme des évidences.",
+       "clair": "Pour Barthes, un mythe transforme une idée en « évidence naturelle ». Les médias et la pub font passer des valeurs comme si elles allaient de soi."
       },
       {
        "terme": "Mythologies",
-       "def": "Ouvrage de Roland Barthes (1957)."
+       "def": "Ouvrage de Roland Barthes (1957).",
+       "clair": "Le livre de Roland Barthes (1957) qui analyse ces « mythes » du quotidien."
       },
       {
        "terme": "L'Opium des intellectuels",
-       "def": "Ouvrage de Raymond Aron (1955) contre la crédulité et le dogmatisme communiste des intellectuels français."
+       "def": "Ouvrage de Raymond Aron (1955) contre la crédulité et le dogmatisme communiste des intellectuels français.",
+       "clair": "Le livre de Raymond Aron (1955) qui reproche aux intellectuels français de croire aveuglément au communisme."
       }
      ],
      "astuces": [
@@ -375,27 +386,33 @@
      "definitions": [
       {
        "terme": "Pensée magique",
-       "def": "Croire qu'une question complexe peut être résolue en quelques minutes par une explication simple."
+       "def": "Croire qu'une question complexe peut être résolue en quelques minutes par une explication simple.",
+       "clair": "Croire qu'un problème compliqué peut s'expliquer ou se régler en deux minutes avec une explication simple."
       },
       {
        "terme": "Culture du raccourci",
-       "def": "Présentation dichotomique et basique, avec les très gentils et les très méchants."
+       "def": "Présentation dichotomique et basique, avec les très gentils et les très méchants.",
+       "clair": "Présenter les choses en noir et blanc : les très gentils d'un côté, les très méchants de l'autre, sans nuance."
       },
       {
        "terme": "Déconstruction (Derrida)",
-       "def": "Méfiance vis-à-vis des mots, des concepts et des certitudes ; « une certaine attention aux structures »."
+       "def": "Méfiance vis-à-vis des mots, des concepts et des certitudes ; « une certaine attention aux structures ».",
+       "clair": "Se méfier des mots, des idées et des certitudes, et regarder comment ils sont construits au lieu de les prendre pour acquis."
       },
       {
        "terme": "Doxa",
-       "def": "Ensemble des opinions, croyances et préjugés communs partagés et admis comme évidents dans une société."
+       "def": "Ensemble des opinions, croyances et préjugés communs partagés et admis comme évidents dans une société.",
+       "clair": "Ce que « tout le monde pense » dans une société, et qu'on ne remet pas en question parce que ça paraît évident."
       },
       {
        "terme": "Langue de bois",
-       "def": "Discours fait de tics et de formules qui ont l'apparence d'un sens mais dissimulent le vide."
+       "def": "Discours fait de tics et de formules qui ont l'apparence d'un sens mais dissimulent le vide.",
+       "clair": "Parler beaucoup pour ne rien dire, avec des formules toutes faites qui ont l'air sérieuses. Ex. « Nous allons mettre en place des mesures adaptées »."
       },
       {
        "terme": "Propagande inversée",
-       "def": "La langue de bois démocratique, qui répète chaque jour que rien ne va."
+       "def": "La langue de bois démocratique, qui répète chaque jour que rien ne va.",
+       "clair": "La langue de bois des démocraties, qui consiste à répéter tous les jours que tout va mal."
       }
      ],
      "astuces": [
@@ -568,39 +585,48 @@
      "definitions": [
       {
        "terme": "Propagande",
-       "def": "Diffusion en masse d'une idéologie par tous les moyens disponibles pour influencer l'opinion publique sur un sujet politique, social ou religieux."
+       "def": "Diffusion en masse d'une idéologie par tous les moyens disponibles pour influencer l'opinion publique sur un sujet politique, social ou religieux.",
+       "clair": "Faire passer en masse une idéologie, par tous les moyens possibles (affiches, films, discours…), pour influencer l'opinion des gens."
       },
       {
        "terme": "Idéologie",
-       "def": "Système prédéfini d'idées à partir duquel la réalité est analysée."
+       "def": "Système prédéfini d'idées à partir duquel la réalité est analysée.",
+       "clair": "Un ensemble d'idées déjà toutes prêtes, à travers lequel on regarde et explique toute la réalité."
       },
       {
        "terme": "Lyssenkisme",
-       "def": "Science corrompue par l'idéologie (de Trofim Lyssenko, technicien agricole soviétique)."
+       "def": "Science corrompue par l'idéologie (de Trofim Lyssenko, technicien agricole soviétique).",
+       "clair": "Quand la science est truquée pour coller à une idéologie. Vient de Lyssenko, en URSS, dont les théories agricoles fausses étaient imposées par le régime."
       },
       {
        "terme": "Euphémisme",
-       "def": "Formule atténuée (ex. « dommages collatéraux » pour victimes civiles)."
+       "def": "Formule atténuée (ex. « dommages collatéraux » pour victimes civiles).",
+       "clair": "Une façon adoucie de dire quelque chose de dur. Ex. « dommages collatéraux » au lieu de « civils tués »."
       },
       {
        "terme": "Apparat",
-       "def": "Faste monarchique qui manifeste la splendeur d'un souverain auquel les sujets sont présumés croire d'avance ; il ne dit rien, il se fait voir."
+       "def": "Faste monarchique qui manifeste la splendeur d'un souverain auquel les sujets sont présumés croire d'avance ; il ne dit rien, il se fait voir.",
+       "clair": "Le grand luxe, la mise en scène d'un roi pour montrer sa puissance. L'apparat ne cherche pas à convaincre : il impressionne."
       },
       {
        "terme": "Incurie",
-       "def": "État de dénuement et d'abandon."
+       "def": "État de dénuement et d'abandon.",
+       "clair": "Un état d'abandon et de manque total, faute de soins."
       },
       {
        "terme": "Ésotérique",
-       "def": "Réservé à un petit nombre d'initiés."
+       "def": "Réservé à un petit nombre d'initiés.",
+       "clair": "Compréhensible seulement par quelques initiés. Ex. un vocabulaire que seuls les spécialistes comprennent."
       },
       {
        "terme": "Unité mentale (Le Bon)",
-       "def": "La foule forme une âme collective transitoire, distincte de la somme des individus."
+       "def": "La foule forme une âme collective transitoire, distincte de la somme des individus.",
+       "clair": "Selon Le Bon, une foule pense et réagit comme une seule personne, différente des individus qui la composent, et pour un moment seulement."
       },
       {
        "terme": "Suggestionné",
-       "def": "À qui on a inspiré une croyance sans qu'il en ait conscience."
+       "def": "À qui on a inspiré une croyance sans qu'il en ait conscience.",
+       "clair": "Quelqu'un à qui on a mis une idée en tête sans qu'il s'en rende compte."
       }
      ],
      "astuces": [
@@ -773,47 +799,58 @@
      "definitions": [
       {
        "terme": "Totalitarisme (Arendt)",
-       "def": "Catégorie unique regroupant nazisme et stalinisme, fondée sur les masses, un parti, la terreur et l'idéologie."
+       "def": "Catégorie unique regroupant nazisme et stalinisme, fondée sur les masses, un parti, la terreur et l'idéologie.",
+       "clair": "Pour Arendt, nazisme et stalinisme sont un même type de régime : un parti unique, des masses, la terreur et une idéologie qui contrôle tout."
       },
       {
        "terme": "Désolation (Arendt)",
-       "def": "Conjonction de la terreur, de l'idéologie et des masses ; essence du totalitarisme."
+       "def": "Conjonction de la terreur, de l'idéologie et des masses ; essence du totalitarisme.",
+       "clair": "Le cœur du totalitarisme selon Arendt : terreur + idéologie + masses d'individus isolés."
       },
       {
        "terme": "Ennemis objectifs",
-       "def": "Catégories d'hommes condamnées par l'idéologie totalitaire."
+       "def": "Catégories d'hommes condamnées par l'idéologie totalitaire.",
+       "clair": "Des groupes de personnes déclarés ennemis par l'idéologie, pour ce qu'ils sont et non pour ce qu'ils ont fait."
       },
       {
        "terme": "LTI",
-       "def": "Lingua Tertii Imperii : la langue du IIIe Reich étudiée par Victor Klemperer."
+       "def": "Lingua Tertii Imperii : la langue du IIIe Reich étudiée par Victor Klemperer.",
+       "clair": "La « langue du Troisième Reich » : Klemperer a étudié comment les nazis ont transformé les mots allemands."
       },
       {
        "terme": "Inversion sémantique",
-       "def": "Inversion du sens des mots."
+       "def": "Inversion du sens des mots.",
+       "clair": "Faire dire aux mots le contraire de leur sens. Ex. appeler « protection » une mesure de répression."
       },
       {
        "terme": "Déclamatoire",
-       "def": "Qui cherche à impressionner, à émouvoir, pas à argumenter."
+       "def": "Qui cherche à impressionner, à émouvoir, pas à argumenter.",
+       "clair": "Un style qui cherche à impressionner ou à émouvoir, pas à donner des arguments."
       },
       {
        "terme": "Stéréotype",
-       "def": "Formule toute faite, conventionnelle, nécessaire au langage."
+       "def": "Formule toute faite, conventionnelle, nécessaire au langage.",
+       "clair": "Une formule toute faite, déjà utilisée par tout le monde. On en a besoin pour parler, mais elle peut remplacer la réflexion."
       },
       {
        "terme": "Duckspeak",
-       "def": "« Canelangue » chez Orwell : parole qui sort du larynx et non du cerveau."
+       "def": "« Canelangue » chez Orwell : parole qui sort du larynx et non du cerveau.",
+       "clair": "Chez Orwell (« canelangue ») : parler comme un canard qui cancane, sans réfléchir, en répétant des formules."
       },
       {
        "terme": "Reductio ad hitlerum",
-       "def": "Disqualifier un phénomène en raison de l'affinité qu'on lui prête avec le nazisme."
+       "def": "Disqualifier un phénomène en raison de l'affinité qu'on lui prête avec le nazisme.",
+       "clair": "Discréditer une idée en disant qu'elle ressemble au nazisme. Ex. « Hitler aussi était végétarien »."
       },
       {
        "terme": "Management",
-       "def": "Mise en œuvre des moyens humains et matériels d'une entreprise pour atteindre ses objectifs."
+       "def": "Mise en œuvre des moyens humains et matériels d'une entreprise pour atteindre ses objectifs.",
+       "clair": "L'organisation des personnes et des moyens d'une entreprise pour atteindre ses objectifs."
       },
       {
        "terme": "Nudge",
-       "def": "Méthode douce de persuasion par suggestion indirecte."
+       "def": "Méthode douce de persuasion par suggestion indirecte.",
+       "clair": "Un « coup de coude » : pousser les gens à faire un choix sans les obliger, en arrangeant la situation. Ex. mettre les fruits à hauteur des yeux à la cantine."
       }
      ],
      "astuces": [
@@ -996,27 +1033,33 @@
      "definitions": [
       {
        "terme": "Contre-propagande",
-       "def": "Propagande qui dénonce les méthodes de l'adversaire (ex. Reason and Emotion)."
+       "def": "Propagande qui dénonce les méthodes de l'adversaire (ex. Reason and Emotion).",
+       "clair": "Une propagande qui répond à celle de l'adversaire en dénonçant ses méthodes. Ex. le dessin animé Disney Reason and Emotion."
       },
       {
        "terme": "Montage des attractions",
-       "def": "Chez Eisenstein, assemblage de scènes à fort impact visuel pour provoquer l'émotion."
+       "def": "Chez Eisenstein, assemblage de scènes à fort impact visuel pour provoquer l'émotion.",
+       "clair": "Chez Eisenstein : enchaîner des images chocs pour provoquer une émotion forte chez le spectateur."
       },
       {
        "terme": "Soft power",
-       "def": "Influence par la culture et l'attraction (Hollywood au service de l'hégémonie américaine selon Alford)."
+       "def": "Influence par la culture et l'attraction (Hollywood au service de l'hégémonie américaine selon Alford).",
+       "clair": "Influencer le monde sans la force, par la culture et l'envie qu'on donne. Ex. les films d'Hollywood qui rendent le mode de vie américain attirant."
       },
       {
        "terme": "Relations publiques",
-       "def": "Industrie de la gestion de l'opinion dont Edward Bernays est considéré comme le père."
+       "def": "Industrie de la gestion de l'opinion dont Edward Bernays est considéré comme le père.",
+       "clair": "Le métier qui consiste à gérer l'image d'une organisation et l'opinion du public. Edward Bernays en est vu comme le père."
       },
       {
        "terme": "Consumérisme",
-       "def": "Idée selon laquelle le bonheur passe par l'accumulation de biens matériels."
+       "def": "Idée selon laquelle le bonheur passe par l'accumulation de biens matériels.",
+       "clair": "L'idée que le bonheur vient du fait d'acheter et d'avoir toujours plus d'objets."
       },
       {
        "terme": "Commission Creel",
-       "def": "Commission créée en 1917 par le gouvernement américain pour faire basculer l'opinion en faveur de la guerre."
+       "def": "Commission créée en 1917 par le gouvernement américain pour faire basculer l'opinion en faveur de la guerre.",
+       "clair": "Un organisme créé en 1917 par le gouvernement américain pour convaincre la population d'entrer en guerre."
       }
      ],
      "astuces": [
@@ -1194,31 +1237,38 @@
      "definitions": [
       {
        "terme": "Effet d'illusion de vérité",
-       "def": "La répétition d'une information la rend plus crédible, car elle facilite son accès à la mémoire."
+       "def": "La répétition d'une information la rend plus crédible, car elle facilite son accès à la mémoire.",
+       "clair": "Plus on entend une info, plus on la croit vraie, même si elle est fausse, simplement parce qu'elle nous semble familière."
       },
       {
        "terme": "Raisonnement motivé",
-       "def": "Théorie selon laquelle l'effort intellectuel sert à justifier nos croyances plutôt qu'à les questionner."
+       "def": "Théorie selon laquelle l'effort intellectuel sert à justifier nos croyances plutôt qu'à les questionner.",
+       "clair": "On réfléchit souvent pour défendre ce qu'on croit déjà, et pas pour vérifier si c'est vrai."
       },
       {
        "terme": "Debunkage",
-       "def": "Démystification : démonter une fausse information."
+       "def": "Démystification : démonter une fausse information.",
+       "clair": "Démonter une fausse information en montrant, preuves à l'appui, pourquoi elle est fausse."
       },
       {
        "terme": "Agnotologie",
-       "def": "Science de la production d'ignorance."
+       "def": "Science de la production d'ignorance.",
+       "clair": "L'étude de la façon dont on fabrique volontairement de l'ignorance ou du doute. Ex. une industrie qui finance des études pour semer le doute sur les dangers de son produit."
       },
       {
        "terme": "Procédure-bâillon",
-       "def": "Procès intenté pour intimider des journalistes qui enquêtent."
+       "def": "Procès intenté pour intimider des journalistes qui enquêtent.",
+       "clair": "Un procès lancé surtout pour faire peur aux journalistes et les faire taire (« bâillon »), même s'il a peu de chances d'être gagné."
       },
       {
        "terme": "Fondamentalisme",
-       "def": "Conviction qu'il existe une seule vérité absolue et intangible, à suivre à la lettre."
+       "def": "Conviction qu'il existe une seule vérité absolue et intangible, à suivre à la lettre.",
+       "clair": "La conviction qu'il n'existe qu'une seule vérité, absolue, qu'il faut suivre à la lettre sans discussion."
       },
       {
        "terme": "Perturbateurs endocriniens",
-       "def": "Substances chimiques néfastes pour la santé."
+       "def": "Substances chimiques néfastes pour la santé.",
+       "clair": "Des substances chimiques qui dérèglent le fonctionnement des hormones et sont mauvaises pour la santé."
       }
      ],
      "astuces": [

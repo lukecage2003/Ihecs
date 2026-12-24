@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "NARA1129 — Narration",
- "createdAt": "2026-11-16T02:18:21.049Z",
+ "createdAt": "2026-12-24T13:24:54.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du syllabus de narration 2026 de Thomas Lavachery (13 chapitres et conclusion), du plan du cours et du support « Formes littéraires » déposés dans le dossier Drive IHECS STUDY OS. Les slides NARRATION 1 à 6 (plus de 10 Mo) n'ont pas été lues."
@@ -75,27 +75,33 @@
      "definitions": [
       {
        "terme": "Vision romantique",
-       "def": "Conception de l'écriture comme dictée par l'inspiration, sans contrôle (Paul Auster)."
+       "def": "Conception de l'écriture comme dictée par l'inspiration, sans contrôle (Paul Auster).",
+       "clair": "L'idée que l'écrivain écrit « porté par l'inspiration », comme si l'histoire lui était dictée, sans vraiment la contrôler (Paul Auster)."
       },
       {
        "terme": "Vision pragmatique",
-       "def": "Conception de l'écriture comme entreprise délibérée et consciente, l'inspiration n'étant qu'un point de départ (William Boyd)."
+       "def": "Conception de l'écriture comme entreprise délibérée et consciente, l'inspiration n'étant qu'un point de départ (William Boyd).",
+       "clair": "L'idée qu'écrire est un travail réfléchi et organisé : l'inspiration donne le départ, ensuite on construit (William Boyd)."
       },
       {
        "terme": "Idée de départ formelle",
-       "def": "Idée de roman qui part d'une contrainte de forme, comme les quatre vies d'un même personnage dans 4 3 2 1 d'Auster."
+       "def": "Idée de roman qui part d'une contrainte de forme, comme les quatre vies d'un même personnage dans 4 3 2 1 d'Auster.",
+       "clair": "Un roman qui naît d'une règle de forme plutôt que d'une histoire. Ex. Auster raconte quatre vies possibles d'un même personnage dans 4 3 2 1."
       },
       {
        "terme": "Facteur déclencheur",
-       "def": "Lecture, film, rencontre ou lieu qui fait naître une idée d'histoire."
+       "def": "Lecture, film, rencontre ou lieu qui fait naître une idée d'histoire.",
+       "clair": "Ce qui fait naître l'idée d'une histoire : un livre, un film, une rencontre, un lieu…"
       },
       {
        "terme": "Synopsis",
-       "def": "Résumé de quelques pages posant les grands jalons du récit avant l'écriture."
+       "def": "Résumé de quelques pages posant les grands jalons du récit avant l'écriture.",
+       "clair": "Un court résumé de l'histoire, écrit avant de commencer, qui pose les grandes étapes."
       },
       {
        "terme": "Thème",
-       "def": "Sujet profond d'une œuvre, parfois connu d'avance, parfois découvert pendant ou après l'écriture."
+       "def": "Sujet profond d'une œuvre, parfois connu d'avance, parfois découvert pendant ou après l'écriture.",
+       "clair": "Le sujet profond du livre (la solitude, la vengeance…), qu'on connaît parfois dès le début et qu'on découvre parfois en écrivant."
       }
      ],
      "fiches": [
@@ -250,27 +256,33 @@
      "definitions": [
       {
        "terme": "Écrivain à processus",
-       "def": "Improvisateur qui écrit sans plan préalable."
+       "def": "Improvisateur qui écrit sans plan préalable.",
+       "clair": "Un écrivain qui improvise : il écrit sans plan et découvre l'histoire en avançant."
       },
       {
        "terme": "Écrivain à programme",
-       "def": "Auteur qui prépare des plans détaillés avant d'écrire (Flaubert)."
+       "def": "Auteur qui prépare des plans détaillés avant d'écrire (Flaubert).",
+       "clair": "Un écrivain qui prépare tout à l'avance avec des plans détaillés avant d'écrire, comme Flaubert."
       },
       {
        "terme": "Synopsis",
-       "def": "Résumé de 3 000 à 5 000 signes présentant brièvement personnages et univers, puis l'intrigue jusqu'au dénouement."
+       "def": "Résumé de 3 000 à 5 000 signes présentant brièvement personnages et univers, puis l'intrigue jusqu'au dénouement.",
+       "clair": "Un résumé de 3 000 à 5 000 signes (1 à 2 pages) : d'abord les personnages et l'univers, puis l'histoire jusqu'à la fin."
       },
       {
        "terme": "Intrigue",
-       "def": "Ensemble des événements qui forment le nœud d'un récit : chaîne logique dont on ne peut ôter un maillon sans perturber l'action."
+       "def": "Ensemble des événements qui forment le nœud d'un récit : chaîne logique dont on ne peut ôter un maillon sans perturber l'action.",
+       "clair": "La suite des événements qui forment l'histoire, liés entre eux comme une chaîne : si on enlève un maillon, l'histoire ne tient plus."
       },
       {
        "terme": "Trame",
-       "def": "Autre nom de l'intrigue d'un roman ou d'une pièce."
+       "def": "Autre nom de l'intrigue d'un roman ou d'une pièce.",
+       "clair": "Un autre mot pour l'intrigue."
       },
       {
        "terme": "Dénouement",
-       "def": "Résolution finale de l'intrigue."
+       "def": "Résolution finale de l'intrigue.",
+       "clair": "La fin de l'intrigue, quand le problème principal est résolu."
       }
      ],
      "astuces": [
@@ -423,55 +435,68 @@
      "definitions": [
       {
        "terme": "Dramaturgie",
-       "def": "Ensemble des mécanismes et règles du récit, décrits notamment par Yves Lavandier."
+       "def": "Ensemble des mécanismes et règles du récit, décrits notamment par Yves Lavandier.",
+       "clair": "Les règles et mécanismes qui font qu'une histoire fonctionne et nous tient en haleine (étudiés par Yves Lavandier)."
       },
       {
        "terme": "Conflit",
-       "def": "Toute situation ou tout sentiment conflictuels qui provoquent des sensations et sentiments désagréables, surtout l'anxiété et la frustration."
+       "def": "Toute situation ou tout sentiment conflictuels qui provoquent des sensations et sentiments désagréables, surtout l'anxiété et la frustration.",
+       "clair": "Tout ce qui crée une difficulté et des émotions désagréables (peur, frustration) chez un personnage. Sans conflit, pas d'histoire."
       },
       {
        "terme": "Identification",
-       "def": "Le fait, pour le lecteur ou le spectateur, de se fondre partiellement dans un personnage."
+       "def": "Le fait, pour le lecteur ou le spectateur, de se fondre partiellement dans un personnage.",
+       "clair": "Quand le lecteur se met un peu à la place d'un personnage et vit les choses avec lui."
       },
       {
        "terme": "Protagoniste",
-       "def": "Personnage d'une œuvre dramatique qui vit le plus de conflit."
+       "def": "Personnage d'une œuvre dramatique qui vit le plus de conflit.",
+       "clair": "Le personnage principal, celui qui vit le plus de conflits."
       },
       {
        "terme": "Objectif général",
-       "def": "Volonté du protagoniste qui rencontre le plus d'obstacles ; objectif de l'œuvre."
+       "def": "Volonté du protagoniste qui rencontre le plus d'obstacles ; objectif de l'œuvre.",
+       "clair": "Ce que le personnage principal veut tout au long de l'histoire, et qui rencontre le plus d'obstacles. Ex. dans Le Fugitif, Kimble veut prouver son innocence."
       },
       {
        "terme": "Objectif local",
-       "def": "Objectif ponctuel lié à l'objectif général (Kimble et l'ordinateur des prothèses)."
+       "def": "Objectif ponctuel lié à l'objectif général (Kimble et l'ordinateur des prothèses).",
+       "clair": "Un petit but de passage, au service de l'objectif général. Ex. Kimble veut accéder à l'ordinateur des prothèses pour trouver le coupable."
       },
       {
        "terme": "Objectif secondaire",
-       "def": "Objectif indépendant de l'objectif général (Kimble aide un garçon en maths)."
+       "def": "Objectif indépendant de l'objectif général (Kimble aide un garçon en maths).",
+       "clair": "Un but sans lien avec l'objectif général. Ex. Kimble aide au passage un garçon en maths."
       },
       {
        "terme": "Obstacle",
-       "def": "Élément (objet, personnage, hasard, sentiment) qui s'oppose à un objectif et produit du conflit."
+       "def": "Élément (objet, personnage, hasard, sentiment) qui s'oppose à un objectif et produit du conflit.",
+       "clair": "Tout ce qui empêche le personnage d'atteindre son but (une personne, un objet, le hasard, un sentiment). Il crée le conflit."
       },
       {
        "terme": "Obstacle interne",
-       "def": "Obstacle qui vient du personnage lui-même (timidité, phobie) ; il a plus d'impact."
+       "def": "Obstacle qui vient du personnage lui-même (timidité, phobie) ; il a plus d'impact.",
+       "clair": "Un obstacle qui vient du personnage lui-même (sa timidité, une peur). Il touche plus le lecteur."
       },
       {
        "terme": "Obstacle externe d'origine interne",
-       "def": "Obstacle extérieur dont le personnage est en partie responsable (le policier jadis harcelé)."
+       "def": "Obstacle extérieur dont le personnage est en partie responsable (le policier jadis harcelé).",
+       "clair": "Un obstacle extérieur dont le personnage est en partie responsable. Ex. un policier qu'il a harcelé autrefois et qui se venge."
       },
       {
        "terme": "Schéma narratif",
-       "def": "Protagoniste – objectif – obstacles : un protagoniste poursuit un objectif fort contre de nombreux obstacles."
+       "def": "Protagoniste – objectif – obstacles : un protagoniste poursuit un objectif fort contre de nombreux obstacles.",
+       "clair": "Un personnage principal veut fortement quelque chose et rencontre beaucoup d'obstacles. C'est le moteur de l'histoire."
       },
       {
        "terme": "Schéma classique",
-       "def": "Incipit, élément déclencheur, péripéties, dénouement, situation finale : outil d'analyse."
+       "def": "Incipit, élément déclencheur, péripéties, dénouement, situation finale : outil d'analyse.",
+       "clair": "Les étapes d'un récit : début, élément déclencheur, péripéties, dénouement, situation finale. Utile pour analyser une histoire."
       },
       {
        "terme": "Hareng rouge",
-       "def": "Fausse piste destinée à égarer le lecteur ou le spectateur."
+       "def": "Fausse piste destinée à égarer le lecteur ou le spectateur.",
+       "clair": "Une fausse piste, mise exprès pour tromper le lecteur. Ex. un suspect qui n'est pas le coupable."
       }
      ],
      "astuces": [
@@ -648,15 +673,18 @@
      "definitions": [
       {
        "terme": "Ironie dramatique",
-       "def": "Procédé qui donne au lecteur ou au spectateur une information qu'au moins un personnage ignore, donc une avance sur lui."
+       "def": "Procédé qui donne au lecteur ou au spectateur une information qu'au moins un personnage ignore, donc une avance sur lui.",
+       "clair": "Le lecteur sait quelque chose qu'un personnage ignore. Ex. on sait que le meurtrier est derrière la porte, mais pas l'héroïne : ça crée du suspense."
       },
       {
        "terme": "Installation, exploitation, résolution",
-       "def": "Les trois phases de l'ironie dramatique : on donne l'information, on en tire des scènes, puis le personnage découvre la vérité."
+       "def": "Les trois phases de l'ironie dramatique : on donne l'information, on en tire des scènes, puis le personnage découvre la vérité.",
+       "clair": "Les 3 temps de l'ironie dramatique : on donne l'information au lecteur, on en tire des scènes, puis le personnage finit par découvrir la vérité."
       },
       {
        "terme": "Ironie dramatique diffuse",
-       "def": "Ironie dramatique implicite : le lecteur devine une information sans que le narrateur la lui ait donnée."
+       "def": "Ironie dramatique implicite : le lecteur devine une information sans que le narrateur la lui ait donnée.",
+       "clair": "Le lecteur devine quelque chose sans que l'auteur le lui ait dit clairement."
       }
      ],
      "astuces": [
@@ -776,27 +804,33 @@
      "definitions": [
       {
        "terme": "Crédibilité",
-       "def": "Qualité d'un récit qui n'alerte pas l'intelligence du lecteur et le fait croire à l'histoire."
+       "def": "Qualité d'un récit qui n'alerte pas l'intelligence du lecteur et le fait croire à l'histoire.",
+       "clair": "Une histoire est crédible quand le lecteur y croit sans se dire « ça, c'est impossible »."
       },
       {
        "terme": "Deus ex machina",
-       "def": "Intervention providentielle et artificielle qui résout une situation."
+       "def": "Intervention providentielle et artificielle qui résout une situation.",
+       "clair": "Une solution qui tombe du ciel pour sauver le héros, de façon trop pratique et artificielle. Ex. la cavalerie qui arrive pile au bon moment sans raison."
       },
       {
        "terme": "Faux mémoires",
-       "def": "Mode du 18e siècle consistant à présenter un roman comme un récit vrai écrit par son héros."
+       "def": "Mode du 18e siècle consistant à présenter un roman comme un récit vrai écrit par son héros.",
+       "clair": "Au 18e siècle, présenter un roman comme un vrai récit écrit par son héros, pour faire croire que c'est vrai."
       },
       {
        "terme": "Fausses limites du narrateur",
-       "def": "Procédé où le narrateur avoue ignorer certains faits, ce qui renforce la confiance du lecteur."
+       "def": "Procédé où le narrateur avoue ignorer certains faits, ce qui renforce la confiance du lecteur.",
+       "clair": "Le narrateur avoue qu'il ne sait pas tout (« je ne sais pas ce qu'il lui dit ») : paradoxalement, le lecteur lui fait plus confiance."
       },
       {
        "terme": "Préparation",
-       "def": "Élément placé en amont dans l'histoire pour rendre logique, vraisemblable ou prévisible un événement ultérieur."
+       "def": "Élément placé en amont dans l'histoire pour rendre logique, vraisemblable ou prévisible un événement ultérieur.",
+       "clair": "Placer un élément plus tôt dans l'histoire pour que ce qui arrive plus tard paraisse logique. Ex. montrer au début que le héros sait nager."
       },
       {
        "terme": "Explication a posteriori",
-       "def": "Information donnée après coup qui rend crédible un événement qui avait d'abord gêné le lecteur."
+       "def": "Information donnée après coup qui rend crédible un événement qui avait d'abord gêné le lecteur.",
+       "clair": "Expliquer après coup un événement qui avait paru étrange, pour qu'il devienne crédible."
       }
      ],
      "fiches": [
@@ -929,19 +963,23 @@
      "definitions": [
       {
        "terme": "Cliché",
-       "def": "Élément (lieu, objet, scène, réaction) tellement utilisé qu'il est attendu par le lecteur."
+       "def": "Élément (lieu, objet, scène, réaction) tellement utilisé qu'il est attendu par le lecteur.",
+       "clair": "Quelque chose de tellement vu (un lieu, une scène, une réaction) que le lecteur s'y attend. Ex. le coupable est le majordome."
       },
       {
        "terme": "Scène bateau",
-       "def": "Scène éculée vue maintes fois, comme le héros sauvé en sautant dans une rivière."
+       "def": "Scène éculée vue maintes fois, comme le héros sauvé en sautant dans une rivière.",
+       "clair": "Une scène déjà vue mille fois. Ex. le héros poursuivi qui s'échappe en sautant dans une rivière."
       },
       {
        "terme": "Maniérisme",
-       "def": "Recherche de l'originalité pour elle-même, au détriment du sens."
+       "def": "Recherche de l'originalité pour elle-même, au détriment du sens.",
+       "clair": "Chercher à être original juste pour être original, au point que ça nuit au sens de l'histoire."
       },
       {
        "terme": "Idée maîtresse",
-       "def": "Idée factuelle ou de mise en scène qui rend une scène récurrente nouvelle (bataille vue de loin)."
+       "def": "Idée factuelle ou de mise en scène qui rend une scène récurrente nouvelle (bataille vue de loin).",
+       "clair": "Une trouvaille qui rend nouvelle une scène vue mille fois. Ex. montrer une bataille de très loin au lieu de la montrer de près."
       }
      ],
      "fiches": [
@@ -1061,27 +1099,33 @@
      "definitions": [
       {
        "terme": "Fiche de personnage",
-       "def": "Document où l'auteur note biographie, physique, caractère et détails récurrents d'un personnage."
+       "def": "Document où l'auteur note biographie, physique, caractère et détails récurrents d'un personnage.",
+       "clair": "Une fiche où l'auteur note tout sur un personnage : son passé, son physique, son caractère, ses petites habitudes."
       },
       {
        "terme": "Personnage contrasté",
-       "def": "Personnage capable de sentiments et d'actions opposés, avec des défauts qui le rendent humain et crédible."
+       "def": "Personnage capable de sentiments et d'actions opposés, avec des défauts qui le rendent humain et crédible.",
+       "clair": "Un personnage avec des qualités et des défauts, capable de sentiments opposés : il paraît humain et vrai."
       },
       {
        "terme": "Oblomovisme",
-       "def": "Mot russe issu d'Oblomov (Gontcharov) désignant le refus du monde, l'apathie et l'horreur des décisions."
+       "def": "Mot russe issu d'Oblomov (Gontcharov) désignant le refus du monde, l'apathie et l'horreur des décisions.",
+       "clair": "Du héros russe Oblomov : ne rien vouloir faire, rester passif et avoir horreur de prendre des décisions."
       },
       {
        "terme": "Émancipation des personnages",
-       "def": "Le fait que des personnages prennent une direction imprévue en cours d'écriture ; à surveiller."
+       "def": "Le fait que des personnages prennent une direction imprévue en cours d'écriture ; à surveiller.",
+       "clair": "Quand un personnage « prend son indépendance » et part dans une direction que l'auteur n'avait pas prévue. Il faut le surveiller."
       },
       {
        "terme": "Méchant absolu",
-       "def": "Antagoniste purement maléfique, source de conflit mais souvent sans profondeur (Voldemort)."
+       "def": "Antagoniste purement maléfique, source de conflit mais souvent sans profondeur (Voldemort).",
+       "clair": "Un méchant entièrement mauvais. Il crée du conflit, mais il manque souvent de profondeur. Ex. Voldemort."
       },
       {
        "terme": "Méchant à facettes",
-       "def": "Antagoniste qui fait le mal tout en ayant des qualités ou des gestes positifs (Richelieu, Long John Silver)."
+       "def": "Antagoniste qui fait le mal tout en ayant des qualités ou des gestes positifs (Richelieu, Long John Silver).",
+       "clair": "Un méchant qui a aussi des qualités ou de bons gestes, ce qui le rend plus intéressant. Ex. Richelieu, Long John Silver."
       }
      ],
      "fiches": [
@@ -1226,27 +1270,33 @@
      "definitions": [
       {
        "terme": "Regard prédateur",
-       "def": "Lecture d'un romancier qui cherche, en lisant, les secrets de fabrication des autres auteurs."
+       "def": "Lecture d'un romancier qui cherche, en lisant, les secrets de fabrication des autres auteurs.",
+       "clair": "Lire comme un écrivain : en cherchant comment les autres auteurs ont fait, pour leur « voler » leurs techniques."
       },
       {
        "terme": "Art du contraste",
-       "def": "Introduire un élément discordant dans un portrait ou entre un personnage et son décor pour fixer l'attention."
+       "def": "Introduire un élément discordant dans un portrait ou entre un personnage et son décor pour fixer l'attention.",
+       "clair": "Mettre un détail qui ne colle pas dans un portrait ou un décor, pour attirer l'attention. Ex. un tueur très doux avec son chat."
       },
       {
        "terme": "Description dans le mouvement",
-       "def": "Portrait ou décor donné pendant l'action, sans arrêter le récit (Stendhal)."
+       "def": "Portrait ou décor donné pendant l'action, sans arrêter le récit (Stendhal).",
+       "clair": "Décrire un personnage ou un lieu pendant l'action, sans arrêter l'histoire (Stendhal)."
       },
       {
        "terme": "Décor suggestif",
-       "def": "Décor décrit pour produire une impression ou un symbole (le malaise chez les Sternwood de Chandler)."
+       "def": "Décor décrit pour produire une impression ou un symbole (le malaise chez les Sternwood de Chandler).",
+       "clair": "Un décor décrit pour créer une ambiance ou une impression. Ex. chez Chandler, la maison des Sternwood donne une impression de malaise."
       },
       {
        "terme": "Crible esthétique",
-       "def": "Rôle de la mémoire selon Jean Prévost : elle ne garde que les éléments marquants d'un lieu."
+       "def": "Rôle de la mémoire selon Jean Prévost : elle ne garde que les éléments marquants d'un lieu.",
+       "clair": "Pour Jean Prévost, la mémoire fait le tri : elle ne garde d'un lieu que ce qui frappe. Décrire comme la mémoire : seulement l'essentiel."
       },
       {
        "terme": "Art d'omettre",
-       "def": "Selon Stevenson, l'art essentiel : savoir laisser des choses sous-entendues."
+       "def": "Selon Stevenson, l'art essentiel : savoir laisser des choses sous-entendues.",
+       "clair": "Pour Stevenson, savoir ne pas tout dire : laisser des choses sous-entendues que le lecteur devine."
       }
      ],
      "fiches": [
@@ -1397,27 +1447,33 @@
      "definitions": [
       {
        "terme": "Dialogue direct",
-       "def": "Paroles des personnages rapportées telles quelles, en temps quasi réel."
+       "def": "Paroles des personnages rapportées telles quelles, en temps quasi réel.",
+       "clair": "Les paroles des personnages écrites telles quelles, entre guillemets ou après un tiret, presque en temps réel."
       },
       {
        "terme": "Fonction d'un dialogue",
-       "def": "Ce qu'il apporte : information sur l'histoire, état d'esprit ou caractère d'un personnage."
+       "def": "Ce qu'il apporte : information sur l'histoire, état d'esprit ou caractère d'un personnage.",
+       "clair": "À quoi sert le dialogue : donner une information sur l'histoire, ou montrer l'état d'esprit ou le caractère d'un personnage."
       },
       {
        "terme": "Attrait d'un dialogue",
-       "def": "Son intérêt propre : amuser, choquer, valeur pittoresque ou documentaire."
+       "def": "Son intérêt propre : amuser, choquer, valeur pittoresque ou documentaire.",
+       "clair": "Ce qui le rend agréable à lire : il fait rire, il choque, il est pittoresque ou instructif."
       },
       {
        "terme": "Faux dialogue",
-       "def": "Réplique qui transmet au lecteur une information que l'interlocuteur connaît déjà."
+       "def": "Réplique qui transmet au lecteur une information que l'interlocuteur connaît déjà.",
+       "clair": "Une réplique maladroite où un personnage dit à l'autre ce qu'il sait déjà, juste pour informer le lecteur. Ex. « Comme tu le sais, Paul, nous sommes frères »."
       },
       {
        "terme": "Personnalisation des dialogues",
-       "def": "Faire parler chaque personnage selon son âge, son milieu et ses tics."
+       "def": "Faire parler chaque personnage selon son âge, son milieu et ses tics.",
+       "clair": "Faire parler chaque personnage à sa façon, selon son âge, son milieu, ses tics de langage."
       },
       {
        "terme": "Style indirect",
-       "def": "Rapporter les paroles par la narration plutôt qu'en dialogue direct."
+       "def": "Rapporter les paroles par la narration plutôt qu'en dialogue direct.",
+       "clair": "Raconter ce que disent les personnages au lieu de les faire parler. Ex. « Il lui dit qu'il partait » au lieu de « — Je pars »."
       }
      ],
      "astuces": [
@@ -1578,23 +1634,28 @@
      "definitions": [
       {
        "terme": "Tableau chronologique",
-       "def": "Document en colonnes (dates, intrigue principale, intrigue secondaire) pour suivre l'écoulement du temps du récit."
+       "def": "Document en colonnes (dates, intrigue principale, intrigue secondaire) pour suivre l'écoulement du temps du récit.",
+       "clair": "Un tableau en colonnes (dates, histoire principale, histoire secondaire) pour ne pas se perdre dans le temps de son récit."
       },
       {
        "terme": "Ellipse",
-       "def": "Omission d'une période ou d'un épisode dans le récit pour compresser le temps."
+       "def": "Omission d'une période ou d'un épisode dans le récit pour compresser le temps.",
+       "clair": "Sauter une période dans le récit. Ex. « Trois ans plus tard… »."
       },
       {
        "terme": "Survol",
-       "def": "Récit d'une longue période (mois, années) en quelques paragraphes."
+       "def": "Récit d'une longue période (mois, années) en quelques paragraphes.",
+       "clair": "Raconter une longue période (des mois, des années) en quelques paragraphes."
       },
       {
        "terme": "Intervalle serein",
-       "def": "Moment de calme entre deux scènes de tension (description, conversation, activité tranquille)."
+       "def": "Moment de calme entre deux scènes de tension (description, conversation, activité tranquille).",
+       "clair": "Un moment calme entre deux scènes tendues, pour que le lecteur respire."
       },
       {
        "terme": "Rythme",
-       "def": "Alternance de moments rapides et lents, de tension et de repos, dans un récit."
+       "def": "Alternance de moments rapides et lents, de tension et de repos, dans un récit.",
+       "clair": "L'alternance entre passages rapides et lents, tendus et calmes, dans un récit."
       }
      ],
      "fiches": [
@@ -1713,27 +1774,33 @@
      "definitions": [
       {
        "terme": "Roman historique",
-       "def": "Roman où l'Histoire est le sujet même du livre (Walter Scott) ; ici, toute histoire située dans un passé éloigné."
+       "def": "Roman où l'Histoire est le sujet même du livre (Walter Scott) ; ici, toute histoire située dans un passé éloigné.",
+       "clair": "Un roman où l'Histoire est au cœur du livre (Walter Scott). Dans le cours : toute histoire qui se passe dans un passé lointain."
       },
       {
        "terme": "Anachronisme de fait",
-       "def": "Élément matériel ou événement placé à une époque où il n'existait pas (le tabac au Moyen Âge)."
+       "def": "Élément matériel ou événement placé à une époque où il n'existait pas (le tabac au Moyen Âge).",
+       "clair": "Un objet ou un événement placé à une époque où il n'existait pas encore. Ex. du tabac au Moyen Âge."
       },
       {
        "terme": "Anachronisme d'esprit",
-       "def": "Personnage qui pense, parle ou agit comme quelqu'un d'aujourd'hui dans un récit situé dans le passé."
+       "def": "Personnage qui pense, parle ou agit comme quelqu'un d'aujourd'hui dans un récit situé dans le passé.",
+       "clair": "Un personnage du passé qui pense ou parle comme quelqu'un d'aujourd'hui."
       },
       {
        "terme": "Narrateur omniscient",
-       "def": "Narrateur qui sait tout et peut fournir librement les explications nécessaires."
+       "def": "Narrateur qui sait tout et peut fournir librement les explications nécessaires.",
+       "clair": "Un narrateur qui sait tout (ce que pensent tous les personnages, le passé, l'avenir) et peut tout expliquer."
       },
       {
        "terme": "Personnage narrateur",
-       "def": "Personnage qui raconte l'histoire ; il ne devrait expliquer que ce qui est logique pour lui."
+       "def": "Personnage qui raconte l'histoire ; il ne devrait expliquer que ce qui est logique pour lui.",
+       "clair": "Un personnage qui raconte l'histoire (« je »). Il ne doit expliquer que ce qu'il est logique qu'il sache."
       },
       {
        "terme": "Personnage ignorant",
-       "def": "Personnage néophyte à qui l'on explique des choses, ce qui informe le lecteur en même temps."
+       "def": "Personnage néophyte à qui l'on explique des choses, ce qui informe le lecteur en même temps.",
+       "clair": "Un personnage débutant à qui on explique les choses : le lecteur apprend en même temps que lui."
       }
      ],
      "fiches": [
@@ -1867,27 +1934,33 @@
      "definitions": [
       {
        "terme": "Maniérisme",
-       "def": "Style qui cherche à se faire remarquer (mots rares, tournures recherchées, métaphores) au détriment de l'histoire."
+       "def": "Style qui cherche à se faire remarquer (mots rares, tournures recherchées, métaphores) au détriment de l'histoire.",
+       "clair": "Un style qui veut se faire remarquer (mots rares, phrases compliquées, métaphores partout), au détriment de l'histoire."
       },
       {
        "terme": "Immersion",
-       "def": "État du lecteur (et de l'auteur) qui oublie où il est et se projette dans l'ailleurs du récit."
+       "def": "État du lecteur (et de l'auteur) qui oublie où il est et se projette dans l'ailleurs du récit.",
+       "clair": "Quand le lecteur (ou l'auteur) oublie où il est et se plonge complètement dans l'histoire."
       },
       {
        "terme": "Métaphore",
-       "def": "Modification de sens par substitution analogique (terme concret dans un contexte abstrait)."
+       "def": "Modification de sens par substitution analogique (terme concret dans un contexte abstrait).",
+       "clair": "Utiliser une image concrète pour parler d'une chose abstraite. Ex. « un cœur de pierre »."
       },
       {
        "terme": "Voix passive",
-       "def": "Construction où le sujet subit l'action au lieu de la faire."
+       "def": "Construction où le sujet subit l'action au lieu de la faire.",
+       "clair": "Une phrase où le sujet subit l'action au lieu de la faire. Ex. « La souris est mangée par le chat » (passif) au lieu de « Le chat mange la souris »."
       },
       {
        "terme": "Style haché",
-       "def": "Mode d'écriture en phrases très courtes, souvent sans verbe, qui rend la lecture heurtée."
+       "def": "Mode d'écriture en phrases très courtes, souvent sans verbe, qui rend la lecture heurtée.",
+       "clair": "Écrire en phrases très courtes, souvent sans verbe. Ex. « La nuit. Le froid. Un bruit. » La lecture devient saccadée."
       },
       {
        "terme": "Nulla dies sine linea",
-       "def": "« Pas un jour sans une ligne » : devise de Zola sur la régularité de l'écriture."
+       "def": "« Pas un jour sans une ligne » : devise de Zola sur la régularité de l'écriture.",
+       "clair": "« Pas un jour sans une ligne » : la devise de Zola, écrire un peu chaque jour."
       }
      ],
      "astuces": [
@@ -2043,23 +2116,28 @@
      "definitions": [
       {
        "terme": "Alinéa",
-       "def": "Retrait au début d'un paragraphe ou d'une réplique."
+       "def": "Retrait au début d'un paragraphe ou d'une réplique.",
+       "clair": "Le petit retrait au début d'un paragraphe ou d'une réplique."
       },
       {
        "terme": "Texte justifié",
-       "def": "Texte aligné à la fois sur la marge de gauche et sur celle de droite."
+       "def": "Texte aligné à la fois sur la marge de gauche et sur celle de droite.",
+       "clair": "Un texte aligné bien droit à gauche et à droite, comme dans les livres."
       },
       {
        "terme": "Tiret cadratin",
-       "def": "Tiret long (—) utilisé pour introduire les répliques de dialogue."
+       "def": "Tiret long (—) utilisé pour introduire les répliques de dialogue.",
+       "clair": "Le tiret long (—) qu'on met au début d'une réplique de dialogue."
       },
       {
        "terme": "Incise",
-       "def": "Courte proposition qui indique qui parle (« dit-il », « s'exclama-t-elle »)."
+       "def": "Courte proposition qui indique qui parle (« dit-il », « s'exclama-t-elle »).",
+       "clair": "Le petit bout de phrase qui dit qui parle. Ex. « — J'arrive, dit-il. »"
       },
       {
        "terme": "Tapuscrit",
-       "def": "Manuscrit dactylographié envoyé à un éditeur."
+       "def": "Manuscrit dactylographié envoyé à un éditeur.",
+       "clair": "Un manuscrit tapé à l'ordinateur ou à la machine, qu'on envoie à un éditeur."
       }
      ],
      "astuces": [
@@ -2198,51 +2276,63 @@
      "definitions": [
       {
        "terme": "Anecdote",
-       "def": "Petit récit qui vaut par l'intérêt piquant qu'il procure et miniaturise un problème social ou moral."
+       "def": "Petit récit qui vaut par l'intérêt piquant qu'il procure et miniaturise un problème social ou moral.",
+       "clair": "Une petite histoire amusante ou surprenante qui, en miniature, montre un problème de société ou de morale."
       },
       {
        "terme": "Apologue",
-       "def": "Récit bref et symbolique qui illustre une leçon morale implicite (fable, conte, parabole, utopie)."
+       "def": "Récit bref et symbolique qui illustre une leçon morale implicite (fable, conte, parabole, utopie).",
+       "clair": "Une courte histoire qui fait passer une leçon de morale sans la dire directement. Ex. une fable, une parabole."
       },
       {
        "terme": "Autobiographie",
-       "def": "Récit de la vie d'un auteur écrit par lui-même (autos, bios, graphein)."
+       "def": "Récit de la vie d'un auteur écrit par lui-même (autos, bios, graphein).",
+       "clair": "Le récit de sa propre vie par l'auteur lui-même (autos = soi, bios = vie, graphein = écrire)."
       },
       {
        "terme": "Hagiographie",
-       "def": "À l'origine biographie de saints ; aujourd'hui biographie de commande, complaisante."
+       "def": "À l'origine biographie de saints ; aujourd'hui biographie de commande, complaisante.",
+       "clair": "À l'origine, la vie d'un saint. Aujourd'hui, une biographie trop flatteuse, souvent commandée."
       },
       {
        "terme": "Chronique",
-       "def": "Récit historique des faits classés par ordre chronologique."
+       "def": "Récit historique des faits classés par ordre chronologique.",
+       "clair": "Le récit d'événements historiques racontés dans l'ordre où ils se sont passés."
       },
       {
        "terme": "Conte",
-       "def": "Récit assez court d'événements imaginaires présentés comme tels, souvent avec une morale et une fin heureuse."
+       "def": "Récit assez court d'événements imaginaires présentés comme tels, souvent avec une morale et une fin heureuse.",
+       "clair": "Une histoire assez courte, clairement imaginaire, souvent avec une morale et une fin heureuse. Ex. les contes de fées."
       },
       {
        "terme": "Épopée",
-       "def": "Long poème narratif d'envergure nationale chantant les exploits de héros-types sans psychologie."
+       "def": "Long poème narratif d'envergure nationale chantant les exploits de héros-types sans psychologie.",
+       "clair": "Un long poème qui raconte les exploits de héros d'un peuple, sans s'intéresser à leur psychologie. Ex. l'Iliade."
       },
       {
        "terme": "Légende",
-       "def": "Récit vraisemblable mêlant le vrai et le faux, fondé sur une tradition transformée."
+       "def": "Récit vraisemblable mêlant le vrai et le faux, fondé sur une tradition transformée.",
+       "clair": "Une histoire qui mélange le vrai et le faux, transmise et transformée par la tradition. Ex. Robin des Bois."
       },
       {
        "terme": "Mythe",
-       "def": "Récit sacré des origines, avec des êtres surhumains, qui donne une explication du monde."
+       "def": "Récit sacré des origines, avec des êtres surhumains, qui donne une explication du monde.",
+       "clair": "Un récit sacré sur les origines du monde, avec des dieux ou des êtres surhumains, qui explique le monde."
       },
       {
        "terme": "Aphorisme",
-       "def": "Sentence très courte qui résume une idée ou une vérité."
+       "def": "Sentence très courte qui résume une idée ou une vérité.",
+       "clair": "Une phrase très courte qui résume une idée ou une vérité. Ex. « Le cœur a ses raisons que la raison ne connaît point »."
       },
       {
        "terme": "Enjeu",
-       "def": "Ce qui est en jeu dans l'histoire ; sans enjeu, il n'y a pas d'histoire."
+       "def": "Ce qui est en jeu dans l'histoire ; sans enjeu, il n'y a pas d'histoire.",
+       "clair": "Ce qu'on peut gagner ou perdre dans l'histoire. Sans enjeu, pas d'histoire."
       },
       {
        "terme": "École des Annales",
-       "def": "École historique des années 1930 (Marc Bloch) tournée vers l'histoire des sociétés et des mentalités, méprisant la biographie."
+       "def": "École historique des années 1930 (Marc Bloch) tournée vers l'histoire des sociétés et des mentalités, méprisant la biographie.",
+       "clair": "Un groupe d'historiens des années 1930 (Marc Bloch) qui s'intéressent à l'histoire des sociétés et des mentalités plutôt qu'aux grands personnages."
       }
      ],
      "fiches": [
