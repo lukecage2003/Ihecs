@@ -1,6 +1,18 @@
 // Généré à partir du dossier exports/ (fiches PDF publiées avec le site). Ne pas modifier à la main.
 export const EXPORTS = [
  {
+  "file": "Planning-code-histoire.pdf",
+  "m": "code",
+  "nom": "Code, image et son",
+  "couleur": "#ffd60a",
+  "icone": "camera",
+  "kind": "planning",
+  "titre": "Planning Code + Histoire",
+  "desc": "Du 24 décembre au 5 janvier, jour par jour, avec les pages « Comprendre » : la logique de chaque partie du cours pour retrouver une réponse en raisonnant.",
+  "pages": 8,
+  "ko": 227
+ },
+ {
   "file": "Entrainement-examen-code-image-son.pdf",
   "m": "code",
   "nom": "Code, image et son",

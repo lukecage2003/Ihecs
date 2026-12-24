@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 0.36.0
+
+- **Planning Code + Histoire** (PDF, 8 pages, dans « Fiches PDF ») : du 24 décembre au 5 janvier jour par jour, avec liens vers les séances guidées, et des pages « Comprendre » qui donnent la logique de chaque partie (code, son, image, fil rouge de l'histoire) pour retrouver une réponse en raisonnant.
+
 ## 0.35.0
 
 - **« En clair » pour tous les cours** : chacune des 817 définitions a maintenant une explication simple avec un exemple, à côté de la définition du cours (inchangée, celle à savoir pour l'examen). Elle apparaît en touchant un mot, dans le Lexique et sous les définitions de chaque chapitre.

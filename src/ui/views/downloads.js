@@ -16,7 +16,7 @@ export function pdfHref(file, loc) {
   return (online ? "" : SITE_URL) + "exports/" + encodeURIComponent(file);
 }
 
-const KIND_ICON = { examen: "exam", synthese: "doc", complet: "book", revision: "target" };
+const KIND_ICON = { planning: "calendar", examen: "exam", synthese: "doc", complet: "book", revision: "target" };
 
 export function downloadsView() {
   const groups = [];
