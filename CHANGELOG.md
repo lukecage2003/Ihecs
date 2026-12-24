@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## 0.39.0
+
+- Fiches : après avoir retourné une fiche, un encadré « Pourquoi · exemple » explique la réponse en mots simples, avec un petit exemple (89 fiches de Code, 49 d'Économie). Les faits techniques de p5.js ont été vérifiés dans la documentation officielle (p5js.org).
+- Fiches de toutes les matières : l'encadré « Les mots, en clair » donne le sens simple des mots du lexique présents dans la question ou la réponse (3 au plus).
+
 ## 0.38.0
 
 - **Planning des autres cours** (PDF, 7 pages) : Critique des sources (11-13 janvier), Expression écrite (séances courtes avant la dispense), Économie et Narration à rebours (date non indiquée dans les documents), avec leurs pages « Comprendre » (méthode de la critique, logique de l'économie, question centrale de la narration, tests d'orthographe).

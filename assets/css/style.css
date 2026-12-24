@@ -1047,3 +1047,8 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 .term-def { margin: 0 0 8px; padding-top: 6px; border-top: 1px dashed var(--line); font-size: 14px; color: var(--fg-2); }
 .def-clair { display: block; margin-top: 6px; padding: 6px 10px; border-radius: 8px; background: var(--accent-soft); font-size: 14px; }
 .term-pop { max-height: 60vh; overflow: auto; }
+/* Sous une fiche retournée : explication et mots en clair */
+.fc-more { margin: 12px 0 4px; padding: 12px 14px; border-radius: 14px; background: var(--accent-soft); display: grid; gap: 10px; font-size: 14.5px; line-height: 1.5; text-align: left; }
+.fc-more p { margin: 2px 0 0; }
+.fc-more ul { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 4px; }
+.fc-more code { font-size: 13px; }

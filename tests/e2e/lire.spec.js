@@ -46,3 +46,12 @@ test("lexique et accroches de dates", async ({ page }) => {
   await page.locator(".blk [data-blk]").first().click();
   await expect(page.locator(".blk.hide")).toHaveCount(1);
 });
+
+test("fiches : l'explication et les mots en clair apparaissent après avoir retourné", async ({ page }) => {
+  await open(page, "#c-code-c4-fiches");
+  await expect(page.locator("#fc")).toBeVisible();
+  await expect(page.locator("#fc-more")).toBeHidden();
+  await page.click("#fc");
+  await expect(page.locator("#fc-more")).toBeVisible();
+  await expect(page.locator("#fc-more .fc-ex")).toContainText("Pourquoi");
+});

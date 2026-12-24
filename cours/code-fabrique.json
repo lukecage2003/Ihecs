@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "CODE1101 — Code & langages médiatiques (dont La Fabrique d'images)",
- "createdAt": "2026-12-24T13:24:54.000Z",
+ "createdAt": "2026-12-24T14:54:50.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du descriptif de l'UE, de la présentation du 15/09, des pages Learn, des slides Code #0 à #8 (D. Leynen), du syllabus « Essence et sens de l'image » (M. Bries, 2026-27), du syllabus « Essence et Sens du Son » (S. Schmitz, 2026-27), de la croix d'analyse, des exemples de rhétorique de Noël, de l'exercice 04 d'image et de la simulation d'examen d'image avec leurs correctifs. Les slides d'image très illustrées (02 à 12) n'ont pas été transcrites : leur texte suit le syllabus."
@@ -133,7 +133,8 @@
       {
        "id": "card:code:c4:001",
        "q": "Qu'est-ce qu'un algorithme ?",
-       "r": "Une suite finie d'étapes, dans un ordre déterminé, qui produit un résultat à partir de données fournies en entrée."
+       "r": "Une suite finie d'étapes, dans un ordre déterminé, qui produit un résultat à partir de données fournies en entrée.",
+       "explication": "Pense à une recette ou à un mode d'emploi de meuble : des étapes précises, dans l'ordre, qui finissent toujours par un résultat. Un programme, c'est un algorithme écrit dans une langue que l'ordinateur comprend."
       },
       {
        "id": "card:code:c4:002",
@@ -143,17 +144,20 @@
       {
        "id": "card:code:c4:003",
        "q": "Algorithmes explicites vs implicites (Aurélie Jean) ?",
-       "r": "Explicites : logique entièrement programmée par l'humain (ceux du cours). Implicites : règles déduites des données par apprentissage automatique."
+       "r": "Explicites : logique entièrement programmée par l'humain (ceux du cours). Implicites : règles déduites des données par apprentissage automatique.",
+       "explication": "Explicite : c'est toi qui écris chaque règle (« si la souris est à droite, colorie en rouge »). Implicite : la machine trouve les règles seule en regardant des milliers d'exemples (comme une IA qui apprend à reconnaître des chats)."
       },
       {
        "id": "card:code:c4:004",
        "q": "Les 4 principes de la recette du quatre-quarts ?",
-       "r": "Des données (ingrédients), une condition (manque-t-il des ingrédients ?), une boucle (casser un œuf plusieurs fois), un résultat (le gâteau)."
+       "r": "Des données (ingrédients), une condition (manque-t-il des ingrédients ?), une boucle (casser un œuf plusieurs fois), un résultat (le gâteau).",
+       "explication": "Ces 4 mots sont les briques de tout le cours : les **données** (variables), la **condition** (`if`), la **boucle** (`for`), le **résultat** (ce qui s'affiche)."
       },
       {
        "id": "card:code:c4:005",
        "q": "Qu'est-ce que la recherche dichotomique ?",
-       "r": "Proposer chaque fois le milieu des possibilités restantes : chaque essai élimine la moitié. De 1 à 100 : 7 essais max (1 000 : 10 ; 1 000 000 : 20)."
+       "r": "Proposer chaque fois le milieu des possibilités restantes : chaque essai élimine la moitié. De 1 à 100 : 7 essais max (1 000 : 10 ; 1 000 000 : 20).",
+       "explication": "Exemple pour 1 à 100 : « plus grand que 50 ? » oui → « plus grand que 75 ? » non → « plus grand que 62 ? »… Chaque réponse coupe les possibilités en deux : 100 → 50 → 25 → 13 → 7 → 4 → 2 → 1, donc 7 questions suffisent."
       },
       {
        "id": "card:code:c4:006",
@@ -168,87 +172,104 @@
       {
        "id": "card:code:c4:008",
        "q": "Qu'est-ce que p5.js ?",
-       "r": "Une bibliothèque JavaScript, libre et gratuite, pour créer des dessins, animations et contenus interactifs ; créée par Lauren Lee McCarthy."
+       "r": "Une bibliothèque JavaScript, libre et gratuite, pour créer des dessins, animations et contenus interactifs ; créée par Lauren Lee McCarthy.",
+       "explication": "Une **bibliothèque**, c'est une boîte d'outils déjà programmés : au lieu de tout coder toi-même, tu utilises des fonctions toutes prêtes comme `circle()` ou `background()`. **JavaScript** est le langage des pages web : un sketch p5 tourne donc dans un navigateur."
       },
       {
        "id": "card:code:c4:009",
        "q": "Où est l'origine du système de coordonnées de p5 ?",
-       "r": "En haut à gauche (x = 0, y = 0) ; x augmente vers la droite, y vers le bas."
+       "r": "En haut à gauche (x = 0, y = 0) ; x augmente vers la droite, y vers le bas.",
+       "explication": "C'est l'inverse des maths du secondaire, où y monte. Exemple dans une zone de 400 × 400 : `circle(0, 0, 50)` est coupé dans le coin en haut à gauche ; `circle(200, 390, 50)` est tout en bas, au milieu."
       },
       {
        "id": "card:code:c4:010",
        "q": "Que font createCanvas(400, 400) et background(220) ?",
-       "r": "Créer une zone de dessin de 400 × 400 px ; la peindre en gris clair (0 = noir, 255 = blanc)."
+       "r": "Créer une zone de dessin de 400 × 400 px ; la peindre en gris clair (0 = noir, 255 = blanc).",
+       "explication": "`createCanvas(largeur, hauteur)` crée la « feuille » sur laquelle on dessine, en pixels. `background(valeur)` la peint : un seul nombre = un gris, de 0 (noir) à 255 (blanc). `background(220)` est donc un gris très clair."
       },
       {
        "id": "card:code:c4:011",
        "q": "Comment s'écrit une fonction ?",
-       "r": "nomFonction(param1, param2); : nom exact (casse respectée), paramètres entre parenthèses séparés par des virgules, point-virgule final."
+       "r": "nomFonction(param1, param2); : nom exact (casse respectée), paramètres entre parenthèses séparés par des virgules, point-virgule final.",
+       "explication": "Une fonction, c'est un ordre : son **nom** dit quoi faire, les **paramètres** entre parenthèses disent comment. Ex. `circle(200, 150, 80);` = « dessine un cercle, centre en (200, 150), 80 pixels de diamètre ». Une majuscule oubliée (`Circle`) et ça ne marche plus."
       },
       {
        "id": "card:code:c4:012",
        "q": "circle(x, y, d) : que sont x, y et d ?",
-       "r": "La position du centre et le diamètre, en pixels."
+       "r": "La position du centre et le diamètre, en pixels.",
+       "explication": "Le diamètre, c'est la largeur totale du cercle (2 fois le rayon). Ex. `circle(100, 100, 50)` : un cercle centré en (100, 100), de 50 px de large, qui va donc de x = 75 à x = 125."
       },
       {
        "id": "card:code:c4:013",
        "q": "rect(x, y, w, h) : où est le point (x, y) ?",
-       "r": "Au coin supérieur gauche (comme square) ; pour circle et ellipse, c'est le centre. rectMode() et ellipseMode() changent ce comportement."
+       "r": "Au coin supérieur gauche (comme square) ; pour circle et ellipse, c'est le centre. rectMode() et ellipseMode() changent ce comportement.",
+       "explication": "w = largeur (width), h = hauteur (height). Ex. `rect(50, 50, 100, 40)` : le coin en haut à gauche est en (50, 50), le rectangle s'étend jusqu'à (150, 90). Pour un cercle, au contraire, (x, y) est le centre."
       },
       {
        "id": "card:code:c4:014",
        "q": "Comment fonctionne arc() ?",
-       "r": "arc(x, y, w, h, start, stop) : l'angle 0 pointe à 3 h, sens horaire ; en radians par défaut, angleMode(DEGREES) pour les degrés ; 7e paramètre PIE = part de tarte."
+       "r": "arc(x, y, w, h, start, stop) : l'angle 0 pointe à 3 h, sens horaire ; en radians par défaut, angleMode(DEGREES) pour les degrés ; 7e paramètre PIE = part de tarte.",
+       "explication": "Un arc est un morceau d'ellipse. Les deux derniers paramètres disent où il commence et où il s'arrête. Angle 0 = à droite (3 h sur une horloge), et ça tourne dans le sens des aiguilles d'une montre parce que y va vers le bas. Ex. avec `angleMode(DEGREES)`, `arc(200, 200, 100, 100, 0, 180)` dessine la moitié du bas."
       },
       {
        "id": "card:code:c4:015",
        "q": "Que se passe-t-il quand deux formes se recouvrent ?",
-       "r": "La dernière dessinée passe devant (logique de calques). Pour mettre une forme au premier plan, on la dessine en dernier."
+       "r": "La dernière dessinée passe devant (logique de calques). Pour mettre une forme au premier plan, on la dessine en dernier.",
+       "explication": "Comme des feuilles posées l'une sur l'autre : chaque nouvelle forme est peinte par-dessus les précédentes. Ex. si tu écris `rect(...)` puis `circle(...)`, le cercle cache une partie du rectangle."
       },
       {
        "id": "card:code:c4:016",
        "q": "setup() vs draw() ?",
-       "r": "setup() s'exécute une seule fois (createCanvas, angleMode…) ; draw() en boucle, 60 fois par seconde par défaut."
+       "r": "setup() s'exécute une seule fois (createCanvas, angleMode…) ; draw() en boucle, 60 fois par seconde par défaut.",
+       "explication": "setup() = la préparation, avant le spectacle (créer la feuille, régler les modes). draw() = le spectacle, rejoué comme les images d'un dessin animé : 60 images par seconde. C'est ce qui permet le mouvement."
       },
       {
        "id": "card:code:c4:017",
        "q": "Comment écrire un commentaire ?",
-       "r": "// au début d'une ligne, ou /* ... */ pour plusieurs lignes ; p5 l'ignore. Sert à expliquer ou à désactiver une instruction."
+       "r": "// au début d'une ligne, ou /* ... */ pour plusieurs lignes ; p5 l'ignore. Sert à expliquer ou à désactiver une instruction.",
+       "explication": "Un commentaire est une note pour toi, que l'ordinateur saute. Ex. `// la balle` au-dessus du code de la balle. On peut aussi mettre `//` devant une ligne pour la « désactiver » sans l'effacer."
       },
       {
        "id": "card:code:c4:018",
        "q": "Contour et remplissage par défaut ?",
-       "r": "Contour noir de 1 px, remplissage blanc. point() et line() n'ont qu'un contour."
+       "r": "Contour noir de 1 px, remplissage blanc. point() et line() n'ont qu'un contour.",
+       "explication": "Si tu n'écris aucun réglage, chaque forme est blanche avec un trait noir fin. `point()` et `line()` n'ont pas d'intérieur à remplir : pour changer leur couleur, il faut `stroke()`, pas `fill()`."
       },
       {
        "id": "card:code:c4:019",
        "q": "fill() modifie-t-il une forme déjà dessinée ?",
-       "r": "Non : il change un réglage qui s'applique aux formes dessinées après lui, conservé d'un passage de draw() au suivant."
+       "r": "Non : il change un réglage qui s'applique aux formes dessinées après lui, conservé d'un passage de draw() au suivant.",
+       "explication": "`fill()` est comme changer de pinceau : ça n'agit que sur ce que tu peins **après**. Ex. `fill(255, 0, 0); circle(...); fill(0, 0, 255); rect(...);` → cercle rouge, rectangle bleu. Et le dernier pinceau choisi reste en main à l'image suivante."
       },
       {
        "id": "card:code:c4:020",
        "q": "Pourquoi les composantes vont-elles de 0 à 255 ?",
-       "r": "Chaque composante est stockée sur un octet (8 bits), soit 256 combinaisons ; 256 × 256 × 256 = 16 777 216 couleurs."
+       "r": "Chaque composante est stockée sur un octet (8 bits), soit 256 combinaisons ; 256 × 256 × 256 = 16 777 216 couleurs.",
+       "explication": "Un octet, c'est 8 cases qui valent 0 ou 1 : 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 256 combinaisons, donc les valeurs de 0 à 255. Trois couleurs (rouge, vert, bleu) × 256 niveaux chacune = plus de 16 millions de couleurs."
       },
       {
        "id": "card:code:c4:021",
        "q": "Synthèse additive vs soustractive ?",
-       "r": "Additive (écran) : les lumières RVB s'additionnent, tout à 255 = blanc. Soustractive (impression CMJN) : les encres absorbent la lumière, leur superposition tend vers le noir."
+       "r": "Additive (écran) : les lumières RVB s'additionnent, tout à 255 = blanc. Soustractive (impression CMJN) : les encres absorbent la lumière, leur superposition tend vers le noir.",
+       "explication": "Écran = de la lumière : plus tu en ajoutes, plus c'est clair (rouge + vert + bleu à fond = blanc). Papier = de l'encre : plus tu en ajoutes, plus c'est sombre (les encres « soustraient » la lumière)."
       },
       {
        "id": "card:code:c4:022",
        "q": "Que donne fill(255, 0) ?",
-       "r": "Pas du rouge : avec 2 paramètres, p5 lit un gris (255 = blanc) et une opacité (0 = invisible). Le remplissage disparaît."
+       "r": "Pas du rouge : avec 2 paramètres, p5 lit un gris (255 = blanc) et une opacité (0 = invisible). Le remplissage disparaît.",
+       "explication": "Le nombre de paramètres change le sens : 1 paramètre = un gris ; 2 = un gris + son opacité ; 3 = rouge, vert, bleu ; 4 = rouge, vert, bleu + opacité. Pour du rouge, il faut `fill(255, 0, 0)`."
       },
       {
        "id": "card:code:c4:023",
        "q": "Que donnent mouseX et mouseY ?",
-       "r": "La position de la souris depuis le bord gauche et depuis le bord supérieur ; elles valent 0 avant le premier mouvement."
+       "r": "La position de la souris depuis le bord gauche et depuis le bord supérieur ; elles valent 0 avant le premier mouvement.",
+       "explication": "Ce sont des **variables système** : p5 les met à jour tout seul à chaque image. Ex. `circle(mouseX, mouseY, 30)` dans draw() dessine un cercle qui suit la souris."
       },
       {
        "id": "card:code:c4:024",
        "q": "background() dans draw() vs dans setup() ?",
-       "r": "Dans draw() : repeint à chaque passage, le cercle suit la souris sans trace. Dans setup() : une seule fois, les formes s'accumulent (traînée)."
+       "r": "Dans draw() : repeint à chaque passage, le cercle suit la souris sans trace. Dans setup() : une seule fois, les formes s'accumulent (traînée).",
+       "explication": "`background()` repeint toute la feuille. Dans draw(), la feuille est effacée 60 fois par seconde : on ne voit que la position actuelle. Dans setup(), elle n'est peinte qu'une fois : chaque cercle dessiné reste, ça fait une traînée comme un pinceau."
       }
      ],
      "quiz": [
@@ -489,77 +510,92 @@
       {
        "id": "card:code:c5:001",
        "q": "Que signifient H, S et B ?",
-       "r": "Hue (teinte, 0-360), Saturation (0-100), Brightness (luminosité, 0-100)."
+       "r": "Hue (teinte, 0-360), Saturation (0-100), Brightness (luminosité, 0-100).",
+       "explication": "Une autre façon de choisir une couleur, plus proche de notre intuition : d'abord quelle couleur (la teinte, un tour de cercle de 0 à 360), puis à quel point elle est vive (saturation), puis à quel point elle est lumineuse (luminosité)."
       },
       {
        "id": "card:code:c5:002",
        "q": "Comment passer en mode HSB ?",
-       "r": "colorMode(HSB); dans setup()."
+       "r": "colorMode(HSB); dans setup().",
+       "explication": "`colorMode()` change la façon dont p5 lit les nombres de `fill()`, `stroke()` et `background()`. On l'écrit dans setup() pour que ce soit réglé une fois pour toutes. Ex. après `colorMode(HSB);`, `fill(120, 100, 100)` = vert vif."
       },
       {
        "id": "card:code:c5:003",
        "q": "Teintes HSB de rouge, jaune, vert, cyan, bleu, magenta ?",
-       "r": "0, 60, 120, 180, 240, 300."
+       "r": "0, 60, 120, 180, 240, 300.",
+       "explication": "Retiens le cercle des couleurs par pas de 60 : rouge 0, jaune 60, vert 120, cyan 180, bleu 240, magenta 300, et 360 revient au rouge. Ex. `fill(240, 100, 100)` = bleu."
       },
       {
        "id": "card:code:c5:004",
        "q": "Opacité en HSB ?",
-       "r": "Quatrième paramètre, de 0 (invisible) à 1 (opaque), avec un point décimal (0.5)."
+       "r": "Quatrième paramètre, de 0 (invisible) à 1 (opaque), avec un point décimal (0.5).",
+       "explication": "Ex. `fill(0, 100, 100, 0.5)` = rouge à moitié transparent. Attention, en RVB l'opacité va de 0 à 255, mais en HSB elle va de 0 à 1 : il faut écrire 0.5 (avec un point, pas une virgule)."
       },
       {
        "id": "card:code:c5:005",
        "q": "Saturation 0 ? Luminosité 0 ?",
-       "r": "Saturation 0 : la teinte disparaît (blanc, gris ou noir selon la luminosité). Luminosité 0 : noir."
+       "r": "Saturation 0 : la teinte disparaît (blanc, gris ou noir selon la luminosité). Luminosité 0 : noir.",
+       "explication": "Saturation 0 = la couleur est « vidée », il reste du gris. Luminosité 0 = plus aucune lumière, donc noir, quelle que soit la teinte."
       },
       {
        "id": "card:code:c5:006",
        "q": "Qu'est-ce qu'une variable ?",
-       "r": "Un nom associé à une valeur qui peut changer pendant l'exécution ; le nom, lui, ne change pas."
+       "r": "Un nom associé à une valeur qui peut changer pendant l'exécution ; le nom, lui, ne change pas.",
+       "explication": "Une boîte avec une étiquette. Ex. `let taille = 50;` crée la boîte « taille » qui contient 50. Plus loin, `circle(200, 200, taille)` utilise ce qu'il y a dans la boîte. Si tu changes `taille`, le cercle change."
       },
       {
        "id": "card:code:c5:007",
        "q": "Déclarer vs affecter ?",
-       "r": "Déclarer = créer la variable avec let. Affecter = y ranger une valeur avec =."
+       "r": "Déclarer = créer la variable avec let. Affecter = y ranger une valeur avec =.",
+       "explication": "`let x;` = créer la boîte (déclarer). `x = 10;` = mettre 10 dedans (affecter). Souvent on fait les deux d'un coup : `let x = 10;`. On ne déclare une variable qu'une seule fois."
       },
       {
        "id": "card:code:c5:008",
        "q": "Que veut dire = en code ?",
-       "r": "« Range cette valeur dans cette variable » : ce n'est pas « est égal à »."
+       "r": "« Range cette valeur dans cette variable » : ce n'est pas « est égal à ».",
+       "explication": "C'est le piège classique : en maths « x = 5 » est une égalité ; en code c'est un ordre, « mets 5 dans x ». C'est pour ça que `x = x + 1` a du sens : « prends x, ajoute 1, range le résultat dans x »."
       },
       {
        "id": "card:code:c5:009",
        "q": "Règles de nommage d'une variable ?",
-       "r": "Commence par une lettre, _ ou $ (jamais un chiffre) ; pas de mot réservé ni de tiret ; sans accent (convention) ; casse respectée ; camelCase."
+       "r": "Commence par une lettre, _ ou $ (jamais un chiffre) ; pas de mot réservé ni de tiret ; sans accent (convention) ; casse respectée ; camelCase.",
+       "explication": "Ex. valides : `vitesse`, `positionX`, `_compteur`. Invalides : `2balles` (commence par un chiffre), `ma-balle` (tiret = moins), `let` (mot réservé du langage)."
       },
       {
        "id": "card:code:c5:010",
        "q": "Combien valent 2 + 3 * 4 et (2 + 3) * 4 ?",
-       "r": "14 et 20."
+       "r": "14 et 20.",
+       "explication": "Comme en maths : la multiplication passe avant l'addition. 2 + 3 × 4 = 2 + 12 = 14. Les parenthèses forcent l'ordre : (2 + 3) × 4 = 5 × 4 = 20."
       },
       {
        "id": "card:code:c5:011",
        "q": "let x = 4; x = 6; x = x + 1; x = x * 2; → x ?",
-       "r": "14."
+       "r": "14.",
+       "explication": "Suis la boîte ligne par ligne : x = 4 → x = 6 (on remplace) → 6 + 1 = 7 → 7 × 2 = 14. C'est exactement ce qu'on te demandera de faire à l'examen : jouer l'ordinateur."
       },
       {
        "id": "card:code:c5:012",
        "q": "Que font x++ et x-- ?",
-       "r": "Ajouter 1 (incrémenter) et retirer 1 (décrémenter)."
+       "r": "Ajouter 1 (incrémenter) et retirer 1 (décrémenter).",
+       "explication": "`x++` est un raccourci de `x = x + 1`, et `x--` de `x = x - 1`. On les voit surtout dans les boucles : `i++`."
       },
       {
        "id": "card:code:c5:013",
        "q": "Pourquoi x = x + 2 dans draw() fait-il bouger un cercle ?",
-       "r": "draw() est exécuté environ 60 fois par seconde : x augmente de 2 à chaque image."
+       "r": "draw() est exécuté environ 60 fois par seconde : x augmente de 2 à chaque image.",
+       "explication": "À chaque image, x grandit de 2 et le cercle est redessiné un peu plus loin : 60 images par seconde × 2 pixels = 120 pixels par seconde. C'est le principe du dessin animé."
       },
       {
        "id": "card:code:c5:014",
        "q": "Variable globale vs locale ?",
-       "r": "Globale : hors de tout bloc, utilisable partout, créée une fois. Locale : dans un bloc, utilisable seulement là, recréée à chaque passage si elle est dans draw()."
+       "r": "Globale : hors de tout bloc, utilisable partout, créée une fois. Locale : dans un bloc, utilisable seulement là, recréée à chaque passage si elle est dans draw().",
+       "explication": "Globale : déclarée tout en haut, hors de setup() et draw() ; elle garde sa valeur d'une image à l'autre (indispensable pour faire bouger quelque chose). Locale : déclarée entre les accolades d'un bloc ; elle n'existe que là et repart de zéro à chaque passage."
       },
       {
        "id": "card:code:c5:015",
        "q": "Pourquoi un cercle avec let x = 0; dans draw() reste-t-il immobile ?",
-       "r": "x est recréée à 0 à chaque passage : ce qu'un passage a modifié est perdu."
+       "r": "x est recréée à 0 à chaque passage : ce qu'un passage a modifié est perdu.",
+       "explication": "Si `let x = 0;` est **dans** draw(), à chaque image la boîte est recréée à 0, puis `x = x + 2` donne 2… et l'image suivante recommence à 0. Le cercle est toujours dessiné au même endroit. Solution : déclarer x tout en haut (globale)."
       }
      ],
      "quiz": [
@@ -712,97 +748,116 @@
       {
        "id": "card:code:c6:001",
        "q": "Comment s'écrit une condition if ?",
-       "r": "if (test) { instructions } — sans point-virgule après le test ni après les accolades."
+       "r": "if (test) { instructions } — sans point-virgule après le test ni après les accolades.",
+       "explication": "Ex. `if (mouseX > 200) { fill(255, 0, 0); }` se lit « si la souris est à droite du milieu, alors colorie en rouge ». Le test va entre parenthèses, ce qu'on fait va entre accolades."
       },
       {
        "id": "card:code:c6:002",
        "q": "Quand le test d'un if est-il fait ?",
-       "r": "À chaque passage de draw(), avec la valeur que la variable contient à ce moment."
+       "r": "À chaque passage de draw(), avec la valeur que la variable contient à ce moment.",
+       "explication": "Comme draw() tourne 60 fois par seconde, la question du `if` est reposée 60 fois par seconde. Ex. quand tu bouges la souris de gauche à droite, le cercle devient rouge au moment où mouseX dépasse 200."
       },
       {
        "id": "card:code:c6:003",
        "q": "Les 6 opérateurs de comparaison ?",
-       "r": "`>` plus grand, `<` plus petit, `>=` plus grand ou égal, `<=` plus petit ou égal, `===` égal, `!==` différent."
+       "r": "`>` plus grand, `<` plus petit, `>=` plus grand ou égal, `<=` plus petit ou égal, `===` égal, `!==` différent.",
+       "explication": "Attention au sens : la « bouche » du signe s'ouvre vers le plus grand. `x > 5` : x est plus grand que 5. `===` (trois signes) veut dire « est égal à » ; `!==` « est différent de »."
       },
       {
        "id": "card:code:c6:004",
        "q": "5 < 5 est-il vrai ?",
-       "r": "Non : < et > sont stricts. 5 <= 5 est vrai."
+       "r": "Non : < et > sont stricts. 5 <= 5 est vrai.",
+       "explication": "« Strict » veut dire que la limite elle-même ne compte pas. 5 n'est pas plus petit que 5, il est égal. Avec `<=` (plus petit **ou égal**), 5 <= 5 est vrai."
       },
       {
        "id": "card:code:c6:005",
        "q": "= vs === ?",
-       "r": "= range une valeur dans une variable ; === demande si deux valeurs sont égales et ne modifie rien."
+       "r": "= range une valeur dans une variable ; === demande si deux valeurs sont égales et ne modifie rien.",
+       "explication": "Un seul `=` donne un ordre (« range »), trois `===` posent une question (« est-ce égal ? »). Ex. `x = 3` met 3 dans x ; `x === 3` répond true ou false sans rien changer."
       },
       {
        "id": "card:code:c6:006",
        "q": "Que se passe-t-il avec if (x = 3) ?",
-       "r": "x reçoit 3 (affectation), le test ne compare rien et le bloc est exécuté (3 est considéré comme true)."
+       "r": "x reçoit 3 (affectation), le test ne compare rien et le bloc est exécuté (3 est considéré comme true).",
+       "explication": "C'est une erreur fréquente : avec un seul `=`, on ne pose pas la question, on donne un ordre. x vaut maintenant 3, et le bloc s'exécute toujours. Il fallait écrire `if (x === 3)`."
       },
       {
        "id": "card:code:c6:007",
        "q": "Qu'est-ce qu'un booléen ?",
-       "r": "Une valeur true ou false (minuscules, sans guillemets) ; nom de George Boole (1815-1864)."
+       "r": "Une valeur true ou false (minuscules, sans guillemets) ; nom de George Boole (1815-1864).",
+       "explication": "Un booléen, c'est un interrupteur : allumé (true) ou éteint (false). Tous les tests d'un `if` donnent un booléen : `mouseX > 200` vaut true ou false."
       },
       {
        "id": "card:code:c6:008",
        "q": "Qu'a montré Claude Shannon en 1937 ?",
-       "r": "Que le calcul logique de Boole peut être effectué par des circuits électriques (interrupteur ouvert ou fermé) : base du bit 0/1."
+       "r": "Que le calcul logique de Boole peut être effectué par des circuits électriques (interrupteur ouvert ou fermé) : base du bit 0/1.",
+       "explication": "Un interrupteur ouvert = 0, fermé = 1 : avec des circuits électriques, on peut donc calculer vrai/faux. C'est pour ça que les ordinateurs fonctionnent en bits (0 et 1)."
       },
       {
        "id": "card:code:c6:009",
        "q": "Qu'est-ce que mouseIsPressed ?",
-       "r": "Une variable système booléenne : true pendant qu'un bouton de la souris est enfoncé."
+       "r": "Une variable système booléenne : true pendant qu'un bouton de la souris est enfoncé.",
+       "explication": "Une variable système (p5 la remplit seul) qui vaut true tant que tu gardes le bouton enfoncé. Ex. `if (mouseIsPressed) { fill(0); }` : la forme est noire seulement pendant que tu appuies."
       },
       {
        "id": "card:code:c6:010",
        "q": "Comment faire rebondir un cercle ?",
-       "r": "x = x + vitesse; puis vitesse = -vitesse; quand x > width ou x < 0."
+       "r": "x = x + vitesse; puis vitesse = -vitesse; quand x > width ou x < 0.",
+       "explication": "Deux étapes à chaque image : 1) on avance (`x = x + vitesse`) ; 2) si on dépasse un bord, on fait demi-tour en changeant le signe de la vitesse. Ex. `if (x > width || x < 0) { vitesse = -vitesse; }`."
       },
       {
        "id": "card:code:c6:011",
        "q": "Que fait vitesse = -vitesse ?",
-       "r": "Change le signe : 2 devient -2 et -2 devient 2 ; le cercle change de sens."
+       "r": "Change le signe : 2 devient -2 et -2 devient 2 ; le cercle change de sens.",
+       "explication": "Une vitesse positive fait avancer vers la droite (x augmente), une vitesse négative vers la gauche (x diminue). Changer le signe = faire demi-tour."
       },
       {
        "id": "card:code:c6:012",
        "q": "Pourquoi tester width - rayon au lieu de width ?",
-       "r": "Pour que ce soit le bord du cercle (et non son centre) qui touche le bord du sketch."
+       "r": "Pour que ce soit le bord du cercle (et non son centre) qui touche le bord du sketch.",
+       "explication": "x est la position du **centre**. Si on teste seulement `x > width`, la moitié du cercle sort déjà de l'écran avant le rebond. En retirant le rayon, c'est le bord du cercle qui touche le bord."
       },
       {
        "id": "card:code:c6:013",
        "q": "Règle de if / else ?",
-       "r": "Un des deux blocs est exécuté à chaque fois, jamais les deux ; else n'a ni parenthèses ni test."
+       "r": "Un des deux blocs est exécuté à chaque fois, jamais les deux ; else n'a ni parenthèses ni test.",
+       "explication": "C'est un « si… sinon » : soit l'un, soit l'autre. Ex. `if (mouseX < 200) { fill(255, 0, 0); } else { fill(0, 0, 255); }` : à gauche rouge, sinon bleu. Jamais les deux, jamais aucun."
       },
       {
        "id": "card:code:c6:014",
        "q": "Comment fonctionne else if ?",
-       "r": "Les tests sont faits dans l'ordre ; au premier vrai, son bloc est exécuté et le reste ignoré ; sinon le else final."
+       "r": "Les tests sont faits dans l'ordre ; au premier vrai, son bloc est exécuté et le reste ignoré ; sinon le else final.",
+       "explication": "Comme un videur qui vérifie les conditions une par une : dès qu'une est vraie, il ouvre cette porte-là et ne regarde plus les suivantes. Si aucune ne marche, c'est le `else` final."
       },
       {
        "id": "card:code:c6:015",
        "q": "Pourquoi l'ordre des else if compte-t-il ?",
-       "r": "Si resultats >= 60 était testé en premier, il serait vrai pour 85 et la console afficherait « satisfaction » au lieu de « grande distinction »."
+       "r": "Si resultats >= 60 était testé en premier, il serait vrai pour 85 et la console afficherait « satisfaction » au lieu de « grande distinction ».",
+       "explication": "Un score de 85 est aussi ≥ 60. Si on teste « ≥ 60 » en premier, il est vrai pour 85 et on n'arrive jamais à « ≥ 80 ». Il faut tester du plus exigeant au moins exigeant."
       },
       {
        "id": "card:code:c6:016",
        "q": "Condition imbriquée : quand le test intérieur est-il fait ?",
-       "r": "Seulement si le test extérieur est vrai."
+       "r": "Seulement si le test extérieur est vrai.",
+       "explication": "Un `if` dans un autre `if` : la deuxième question n'est posée que si la réponse à la première est oui. Ex. « si on clique, alors : si la souris est à gauche… »."
       },
       {
        "id": "card:code:c6:017",
        "q": "Table de vérité de || (ou) ?",
-       "r": "Vrai dès qu'au moins un test est vrai ; faux seulement si les deux sont faux."
+       "r": "Vrai dès qu'au moins un test est vrai ; faux seulement si les deux sont faux.",
+       "explication": "`||` = « ou » : il suffit qu'un seul test soit vrai. Ex. `if (x > width || x < 0)` : vrai si la balle sort à droite **ou** à gauche."
       },
       {
        "id": "card:code:c6:018",
        "q": "Table de vérité de && (et) ?",
-       "r": "Vrai seulement si les deux tests sont vrais."
+       "r": "Vrai seulement si les deux tests sont vrais.",
+       "explication": "`&&` = « et » : les deux tests doivent être vrais. Ex. `if (mouseX > 100 && mouseX < 300)` : vrai seulement si la souris est à la fois après 100 et avant 300."
       },
       {
        "id": "card:code:c6:019",
        "q": "Tester si mouseX est entre 100 et 300 ?",
-       "r": "if (mouseX > 100 && mouseX < 300) { ... }"
+       "r": "if (mouseX > 100 && mouseX < 300) { ... }",
+       "explication": "On ne peut pas écrire `100 < mouseX < 300` comme en maths : il faut deux tests reliés par `&&` (« et »). Le bloc s'exécute seulement quand la souris est dans la bande du milieu."
       }
      ],
      "quiz": [
@@ -971,92 +1026,110 @@
       {
        "id": "card:code:c7:001",
        "q": "Pong : en combien de sous-tâches le cours découpe-t-il le jeu ?",
-       "r": "Cinq : déplacer la balle, rebondir sur 3 bords, dessiner la raquette, détecter la raquette, remettre la balle au centre."
+       "r": "Cinq : déplacer la balle, rebondir sur 3 bords, dessiner la raquette, détecter la raquette, remettre la balle au centre.",
+       "explication": "C'est la **décomposition** : un gros problème (un jeu) devient plusieurs petits problèmes simples, chacun fait avec ce qu'on connaît déjà (variables, conditions)."
       },
       {
        "id": "card:code:c7:002",
        "q": "Pong : quand la balle touche-t-elle la raquette ?",
-       "r": "Quand elle est au bord gauche (x < 30 + rayon), qu'elle va vers la gauche (vitesseX < 0) et que sa hauteur est entre hautRaq et basRaq."
+       "r": "Quand elle est au bord gauche (x < 30 + rayon), qu'elle va vers la gauche (vitesseX < 0) et que sa hauteur est entre hautRaq et basRaq.",
+       "explication": "Trois conditions doivent être vraies en même temps, donc reliées par `&&` : la balle est au niveau de la raquette, elle va vers elle, et elle est à la bonne hauteur. Si une seule manque, pas de rebond."
       },
       {
        "id": "card:code:c7:003",
        "q": "Pourquoi affecter x = width / 2 dans setup() et pas en haut du code ?",
-       "r": "width et height n'existent qu'après createCanvas()."
+       "r": "width et height n'existent qu'après createCanvas().",
+       "explication": "width et height ne sont remplies qu'au moment où `createCanvas()` crée la feuille. Tout en haut du code, avant setup(), la feuille n'existe pas encore : on ne peut pas encore se servir de width."
       },
       {
        "id": "card:code:c7:004",
        "q": "Les 3 éléments entre les parenthèses d'un for ?",
-       "r": "Initialisation (une fois), test (avant chaque tour), mise à jour (après chaque tour), séparés par des points-virgules."
+       "r": "Initialisation (une fois), test (avant chaque tour), mise à jour (après chaque tour), séparés par des points-virgules.",
+       "explication": "Ex. `for (let i = 0; i < 10; i++)` : 1) `let i = 0` on part de 0 ; 2) `i < 10` on continue tant que c'est vrai ; 3) `i++` on ajoute 1 après chaque tour. C'est un compteur automatique."
       },
       {
        "id": "card:code:c7:005",
        "q": "Ordre d'exécution d'une boucle for ?",
-       "r": "Initialisation, puis test ; s'il est vrai : instructions, mise à jour, de nouveau le test ; la boucle s'arrête quand le test est faux."
+       "r": "Initialisation, puis test ; s'il est vrai : instructions, mise à jour, de nouveau le test ; la boucle s'arrête quand le test est faux.",
+       "explication": "Comme compter des pompes : je commence à 0 ; est-ce que j'en ai fait moins de 10 ? oui → j'en fais une, je compte +1 ; je redemande… Quand la réponse est non, j'arrête."
       },
       {
        "id": "card:code:c7:006",
        "q": "for (let i = 0; i < 10; i++) : combien de tours, quelles valeurs ?",
-       "r": "10 tours, i de 0 à 9."
+       "r": "10 tours, i de 0 à 9.",
+       "explication": "i prend les valeurs 0, 1, 2, … 9 : ça fait 10 valeurs. Quand i arrive à 10, le test `10 < 10` est faux, donc on s'arrête. Ex. `for (let i = 0; i < 10; i++) { circle(i * 40, 200, 30); }` dessine 10 cercles alignés."
       },
       {
        "id": "card:code:c7:007",
        "q": "Et avec i <= 10 ?",
-       "r": "11 tours : la limite fait partie des tours."
+       "r": "11 tours : la limite fait partie des tours.",
+       "explication": "Avec `<=`, 10 <= 10 est vrai, donc il y a un tour de plus : 0, 1, … 10, soit 11 valeurs."
       },
       {
        "id": "card:code:c7:008",
        "q": "Voit-on les cercles d'une boucle apparaître un par un ?",
-       "r": "Non : tous les tours ont lieu dans un seul passage de draw(), l'image montre le résultat d'un coup."
+       "r": "Non : tous les tours ont lieu dans un seul passage de draw(), l'image montre le résultat d'un coup.",
+       "explication": "Toute la boucle se fait pendant une seule image de draw(), en une fraction de seconde. L'écran n'est mis à jour qu'à la fin de draw() : on voit tous les cercles d'un coup."
       },
       {
        "id": "card:code:c7:009",
        "q": "draw() vs for : deux types de répétition ?",
-       "r": "draw() répète dans le temps (une fois par image) ; for répète à l'intérieur d'un passage, sans rien afficher entre les tours."
+       "r": "draw() répète dans le temps (une fois par image) ; for répète à l'intérieur d'un passage, sans rien afficher entre les tours.",
+       "explication": "draw() = répéter dans le temps (une image après l'autre, on voit le changement). for = répéter instantanément à l'intérieur d'une image (pour dessiner plusieurs choses d'un coup)."
       },
       {
        "id": "card:code:c7:010",
        "q": "Qu'est-ce qu'une boucle infinie ?",
-       "r": "Une boucle dont la mise à jour éloigne la variable de la limite (ex. i-- avec i < 10) : le test reste vrai, draw() ne se termine jamais."
+       "r": "Une boucle dont la mise à jour éloigne la variable de la limite (ex. i-- avec i < 10) : le test reste vrai, draw() ne se termine jamais.",
+       "explication": "Ex. `for (let i = 0; i < 10; i--)` : i vaut 0, -1, -2… il reste toujours plus petit que 10, donc la boucle ne s'arrête jamais. draw() ne finit pas et le sketch se fige."
       },
       {
        "id": "card:code:c7:011",
        "q": "Qu'est-ce qu'une boucle avec zéro tour ?",
-       "r": "Le test est faux dès le départ (ex. i = 10; i < 5) : rien n'est dessiné, sans message d'erreur."
+       "r": "Le test est faux dès le départ (ex. i = 10; i < 5) : rien n'est dessiné, sans message d'erreur.",
+       "explication": "Ex. `for (let i = 10; i < 5; i++)` : dès le départ, 10 < 5 est faux, donc on ne rentre même pas dans la boucle. Pas d'erreur, juste rien à l'écran."
       },
       {
        "id": "card:code:c7:012",
        "q": "let total = 0; for (let i = 1; i <= 4; i++) { total = total + i; } → total ?",
-       "r": "10 (1 + 2 + 3 + 4)."
+       "r": "10 (1 + 2 + 3 + 4).",
+       "explication": "Joue l'ordinateur avec un tableau : i = 1 → total 1 ; i = 2 → 3 ; i = 3 → 6 ; i = 4 → 10 ; i = 5 : 5 <= 4 est faux, fin. Total : 10."
       },
       {
        "id": "card:code:c7:013",
        "q": "Boucles imbriquées : combien de fois les instructions sont-elles exécutées ?",
-       "r": "Nombre de tours de la boucle extérieure × nombre de tours de l'intérieure (10 × 10 = 100)."
+       "r": "Nombre de tours de la boucle extérieure × nombre de tours de l'intérieure (10 × 10 = 100).",
+       "explication": "Une boucle dans une boucle, comme une grille : pour chaque ligne (10), on fait chaque colonne (10), soit 100 cases. Pratique pour dessiner un damier ou un pavage."
       },
       {
        "id": "card:code:c7:014",
        "q": "Qu'est-ce qu'un tableau ?",
-       "r": "Une liste de valeurs dans un ordre fixe, numérotées à partir de 0 : let diametres = [60, 20, 90, 40, 70];"
+       "r": "Une liste de valeurs dans un ordre fixe, numérotées à partir de 0 : let diametres = [60, 20, 90, 40, 70];",
+       "explication": "Au lieu de créer 5 variables (d1, d2, d3…), on range tout dans une seule liste. Ex. `let notes = [12, 15, 9];` : la case 0 contient 12, la case 1 contient 15, la case 2 contient 9."
       },
       {
        "id": "card:code:c7:015",
        "q": "diametres = [60, 20, 90, 40, 70] : que vaut diametres[2] ?",
-       "r": "90 (le troisième élément, indice 2)."
+       "r": "90 (le troisième élément, indice 2).",
+       "explication": "On compte les cases à partir de 0 : diametres[0] = 60, [1] = 20, [2] = 90. Le numéro entre crochets est l'**indice**, la valeur est ce qu'il y a dans la case."
       },
       {
        "id": "card:code:c7:016",
        "q": "Quels indices pour un tableau de 5 éléments ?",
-       "r": "0, 1, 2, 3 et 4 (pas d'indice 5)."
+       "r": "0, 1, 2, 3 et 4 (pas d'indice 5).",
+       "explication": "5 éléments, numérotés à partir de 0 : 0, 1, 2, 3, 4. Le dernier indice est toujours « nombre d'éléments − 1 ». Demander tab[5] donne `undefined` (rien)."
       },
       {
        "id": "card:code:c7:017",
        "q": "Comment parcourir un tableau ?",
-       "r": "for (let i = 0; i < tab.length; i++) { ... tab[i] ... } — avec <, pas <=."
+       "r": "for (let i = 0; i < tab.length; i++) { ... tab[i] ... } — avec <, pas <=.",
+       "explication": "`tab.length` = le nombre d'éléments (5). Le compteur i va de 0 à 4 et `tab[i]` lit chaque case l'une après l'autre. Avec `<=`, on irait jusqu'à tab[5], qui n'existe pas."
       },
       {
        "id": "card:code:c7:018",
        "q": "À quoi sert push() ?",
-       "r": "À ajouter un élément à la fin d'un tableau (pointsX.push(100)) ; la longueur augmente de 1."
+       "r": "À ajouter un élément à la fin d'un tableau (pointsX.push(100)) ; la longueur augmente de 1.",
+       "explication": "Ex. `let points = [10, 20]; points.push(30);` → points vaut maintenant [10, 20, 30] et `points.length` passe de 2 à 3. Pratique pour ajouter un point à chaque clic."
       }
      ],
      "quiz": [
@@ -1206,82 +1279,98 @@
       {
        "id": "card:code:c8:001",
        "q": "mousePressed() vs mouseIsPressed ?",
-       "r": "mousePressed() est un bloc exécuté une seule fois au moment du clic ; mouseIsPressed est une variable qui vaut true pendant tout le temps où le bouton reste enfoncé."
+       "r": "mousePressed() est un bloc exécuté une seule fois au moment du clic ; mouseIsPressed est une variable qui vaut true pendant tout le temps où le bouton reste enfoncé.",
+       "explication": "mousePressed() est un **bloc** que p5 lance tout seul une fois, au moment du clic (idéal pour « à chaque clic, change la couleur »). mouseIsPressed est une **variable** qu'on lit dans draw() pour savoir si le bouton est enfoncé en ce moment (idéal pour « tant qu'on appuie, dessine »)."
       },
       {
        "id": "card:code:c8:002",
        "q": "Les 4 blocs d'événements souris et clavier ?",
-       "r": "mousePressed(), mouseReleased(), keyPressed(), keyReleased()."
+       "r": "mousePressed(), mouseReleased(), keyPressed(), keyReleased().",
+       "explication": "Ce sont des « événements » : des blocs que p5 exécute quand quelque chose se passe. Pressed = appuyé, Released = relâché. Ex. `function keyPressed() { background(0); }` noircit l'écran à chaque touche."
       },
       {
        "id": "card:code:c8:003",
        "q": "Comment tester l'appui sur la touche f ?",
-       "r": "Dans keyPressed() : if (key === \"f\") { ... } — key contient la touche sous forme de texte."
+       "r": "Dans keyPressed() : if (key === \"f\") { ... } — key contient la touche sous forme de texte.",
+       "explication": "`key` est une variable système qui contient la dernière touche appuyée, comme du texte (d'où les guillemets). Ex. `function keyPressed() { if (key === \"f\") { fullscreen(true); } }`."
       },
       {
        "id": "card:code:c8:004",
        "q": "Pourquoi écrire fullscreen(true) dans mousePressed() ou keyPressed() ?",
-       "r": "Le navigateur n'accepte cet appel que depuis une action de l'utilisateur."
+       "r": "Le navigateur n'accepte cet appel que depuis une action de l'utilisateur.",
+       "explication": "Pour éviter qu'un site passe en plein écran sans ton accord, le navigateur exige que ce soit toi qui le déclenches (un clic ou une touche). Dans draw(), ce serait automatique, donc refusé."
       },
       {
        "id": "card:code:c8:005",
        "q": "Le plein écran agrandit-il le sketch ?",
-       "r": "Non, seulement la page : il faut resizeCanvas(windowWidth, windowHeight) dans windowResized()."
+       "r": "Non, seulement la page : il faut resizeCanvas(windowWidth, windowHeight) dans windowResized().",
+       "explication": "Le plein écran agrandit la fenêtre, pas la feuille de dessin : elle garde sa taille de départ. Il faut la redimensionner avec `resizeCanvas(windowWidth, windowHeight)` dans `windowResized()`, que p5 appelle quand la fenêtre change de taille."
       },
       {
        "id": "card:code:c8:006",
        "q": "Pourquoi circle(200, 200, 200) reste-t-il dans le coin en plein écran ?",
-       "r": "Ses paramètres sont écrits en dur ; il faut les écrire avec width et height."
+       "r": "Ses paramètres sont écrits en dur ; il faut les écrire avec width et height.",
+       "explication": "« En dur » = avec des nombres fixes. 200 reste 200 pixels même si l'écran en fait 1920. En écrivant `circle(width / 2, height / 2, width / 4)`, le cercle reste au centre et à la bonne taille quelle que soit la taille de l'écran."
       },
       {
        "id": "card:code:c8:007",
        "q": "Les 3 façons d'appeler random() ?",
-       "r": "random() : 0 à 1 ; random(max) : 0 à max ; random(min, max) : min à max."
+       "r": "random() : 0 à 1 ; random(max) : 0 à max ; random(min, max) : min à max.",
+       "explication": "Comme un dé qu'on règle : `random()` tire entre 0 et 1 ; `random(6)` entre 0 et 6 ; `random(10, 20)` entre 10 et 20. Chaque appel donne un nouveau tirage."
       },
       {
        "id": "card:code:c8:008",
        "q": "random(100) peut-il donner 100 ?",
-       "r": "Non : la limite haute n'est jamais atteinte (0 inclus, 100 exclu), et le nombre a des décimales."
+       "r": "Non : la limite haute n'est jamais atteinte (0 inclus, 100 exclu), et le nombre a des décimales.",
+       "explication": "La limite du haut est exclue : random(100) peut donner 99,99… mais jamais 100. Et le résultat a des décimales (par ex. 42,718). C'est aussi ce que dit la documentation officielle de p5."
       },
       {
        "id": "card:code:c8:009",
        "q": "À quoi sert int() ?",
-       "r": "À supprimer les décimales : int(random(10)) donne 0, 1, … 9 mais jamais 10."
+       "r": "À supprimer les décimales : int(random(10)) donne 0, 1, … 9 mais jamais 10.",
+       "explication": "`int()` coupe les décimales (sans arrondir) : int(7.9) donne 7. Avec `int(random(10))`, on obtient un nombre entier de 0 à 9."
       },
       {
        "id": "card:code:c8:010",
        "q": "Comment simuler un dé à six faces ?",
-       "r": "int(random(1, 7)) : un nombre entre 1 et 6,999… dont on supprime les décimales."
+       "r": "int(random(1, 7)) : un nombre entre 1 et 6,999… dont on supprime les décimales.",
+       "explication": "random(1, 7) donne un nombre de 1 à 6,999…, int() coupe les décimales → 1, 2, 3, 4, 5 ou 6. On met 7 et pas 6 parce que la limite haute n'est jamais atteinte."
       },
       {
        "id": "card:code:c8:011",
        "q": "3 façons de garder des valeurs aléatoires fixes ?",
-       "r": "Tirer dans setup() ; utiliser noLoop() (et redraw() pour relancer draw() une fois) ; tirer dans setup() et ranger dans une variable ou un tableau global."
+       "r": "Tirer dans setup() ; utiliser noLoop() (et redraw() pour relancer draw() une fois) ; tirer dans setup() et ranger dans une variable ou un tableau global.",
+       "explication": "Le problème : dans draw(), random() retire un nombre à chaque image, donc la forme « tremble ». Solutions : tirer une seule fois dans setup() et garder le nombre dans une variable globale, ou arrêter draw() avec noLoop()."
       },
       {
        "id": "card:code:c8:012",
        "q": "Que font noLoop() et redraw() ?",
-       "r": "noLoop() arrête la répétition de draw() ; redraw() relance draw() une seule fois (souvent dans mousePressed())."
+       "r": "noLoop() arrête la répétition de draw() ; redraw() relance draw() une seule fois (souvent dans mousePressed()).",
+       "explication": "noLoop() met le dessin animé sur pause : draw() ne tourne plus. redraw() fait avancer d'une seule image. Ex. `function mousePressed() { redraw(); }` : un nouveau tirage à chaque clic."
       },
       {
        "id": "card:code:c8:013",
        "q": "Comment faire un pile ou face ?",
-       "r": "if (random() < 0.5) { ... } else { ... } ; random() < 0.1 est vrai environ une fois sur dix."
+       "r": "if (random() < 0.5) { ... } else { ... } ; random() < 0.1 est vrai environ une fois sur dix.",
+       "explication": "random() donne un nombre entre 0 et 1 : il a une chance sur deux d'être sous 0,5. C'est un pile ou face. Avec `< 0.1`, une chance sur dix (10 %)."
       },
       {
        "id": "card:code:c8:014",
        "q": "random() vs noise() ?",
-       "r": "random() : valeurs sans lien entre elles. noise() : chaque valeur reste proche de la précédente, transitions fluides."
+       "r": "random() : valeurs sans lien entre elles. noise() : chaque valeur reste proche de la précédente, transitions fluides.",
+       "explication": "random() saute n'importe où, comme un dé. noise() fait des petits pas, comme la ligne d'une montagne dessinée d'un trait : chaque valeur est proche de la précédente. Pour un mouvement naturel (nuage, vague), on prend noise()."
       },
       {
        "id": "card:code:c8:015",
        "q": "Pourquoi noise(3) donne-t-il toujours la même valeur ?",
-       "r": "noise(t) donne la hauteur d'une courbe fixe à la position t : il faut faire évoluer t (t = t + 0.01)."
+       "r": "noise(t) donne la hauteur d'une courbe fixe à la position t : il faut faire évoluer t (t = t + 0.01).",
+       "explication": "Imagine une ligne de montagnes déjà dessinée : noise(3) donne la hauteur au point 3, toujours la même. Pour avancer sur la montagne, il faut augmenter t à chaque image (`t = t + 0.01`) et utiliser noise(t)."
       },
       {
        "id": "card:code:c8:016",
        "q": "Entre quelles valeurs noise() varie-t-il ?",
-       "r": "Entre 0 et 1, le plus souvent entre 0,2 et 0,8 : on multiplie par width pour occuper la largeur."
+       "r": "Entre 0 et 1, le plus souvent entre 0,2 et 0,8 : on multiplie par width pour occuper la largeur.",
+       "explication": "Comme noise() reste entre 0 et 1, on le multiplie pour l'adapter à l'écran. Ex. `circle(noise(t) * width, 200, 30)` : le cercle se balade doucement sur toute la largeur."
       }
      ],
      "quiz": [

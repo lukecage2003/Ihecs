@@ -55,3 +55,14 @@ test("explications « En clair » : chaque définition des cours intégrés en a
   assert.equal(mt.find("pixels").terme, "Pixel");
   assert.equal(searchGlossary(g, "carré").length, 1);
 });
+
+test("fiches : explications présentes pour le code et l'économie, texte non vide", async () => {
+  const fs = await import("node:fs");
+  for (const [fn, min] of [["code-fabrique", 80], ["economie", 40]]) {
+    const d = JSON.parse(fs.readFileSync(new URL("../../cours/" + fn + ".json", import.meta.url), "utf8"));
+    const fiches = d.subjects.flatMap((s) => s.chapitres.flatMap((c) => c.fiches || []));
+    const ex = fiches.filter((f) => f.explication !== undefined);
+    assert.ok(ex.length >= min, fn + " : " + ex.length);
+    for (const f of ex) assert.ok(typeof f.explication === "string" && f.explication.length > 30, f.id);
+  }
+});

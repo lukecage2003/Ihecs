@@ -79,6 +79,7 @@ export function validatePack(pack, opts = {}) {
       if (!Array.isArray(fiches) || fiches.length > LIMITS.cards) push(C, "fiches invalides");
       else fiches.forEach((f, fi) => {
         if (!isObj(f) || !isStr(f.q) || !f.q.trim() || !isStr(f.r) || !f.r.trim()) push(C, "fiche " + (fi + 1) + " : question ou réponse manquante");
+        else if (f.explication !== undefined && !isStr(f.explication)) push(C, "fiche " + (fi + 1) + " : explication invalide");
         else if (!isStr(f.id) || !ITEM_ID.test(f.id)) push(C, "fiche " + (fi + 1) + " : identifiant stable manquant ou invalide");
         else if (itemIds.has(f.id)) push(C, "fiche " + (fi + 1) + " : identifiant « " + f.id + " » en double");
         else itemIds.add(f.id);

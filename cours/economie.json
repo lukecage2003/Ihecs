@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "ECOP1126 — Économie politique",
- "createdAt": "2026-12-24T13:24:54.000Z",
+ "createdAt": "2026-12-24T14:56:01.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir des slides d'économie politique (Coralie Muylaert, chapitres 0 à 9) et des lectures obligatoires déposés dans le dossier Drive IHECS STUDY OS. Les slides indiquent l'année 2025-2026, Q2."
@@ -1335,12 +1335,14 @@
       {
        "id": "card:ecop:c5:001",
        "q": "Pourquoi les individus dépendent-ils les uns des autres ?",
-       "r": "Parce que la spécialisation et l'échange améliorent leur situation par rapport à l'autarcie."
+       "r": "Parce que la spécialisation et l'échange améliorent leur situation par rapport à l'autarcie.",
+       "explication": "Personne ne fabrique son téléphone, ses vêtements et sa nourriture seul. En se spécialisant (chacun fait ce qu'il fait le mieux) puis en échangeant, tout le monde finit avec plus que s'il faisait tout lui-même (l'autarcie)."
       },
       {
        "id": "card:ecop:c5:002",
        "q": "Qu'est-ce que la frontière des possibilités de production ?",
-       "r": "La courbe des combinaisons de deux biens qu'on peut produire avec une même ressource finie (ici le temps)."
+       "r": "La courbe des combinaisons de deux biens qu'on peut produire avec une même ressource finie (ici le temps).",
+       "explication": "Avec 8 heures par jour, si tu passes plus de temps sur un bien, il t'en reste moins pour l'autre. La courbe montre toutes les combinaisons possibles : produire plus de l'un oblige à produire moins de l'autre."
       },
       {
        "id": "card:ecop:c5:003",
@@ -1350,37 +1352,44 @@
       {
        "id": "card:ecop:c5:004",
        "q": "Qui a l'avantage absolu dans l'exemple viande/pommes de terre ?",
-       "r": "L'éleveur, dans les deux biens (2 h/kg de viande et 1 h/kg de PDT, contre 6 h et 1,5 h)."
+       "r": "L'éleveur, dans les deux biens (2 h/kg de viande et 1 h/kg de PDT, contre 6 h et 1,5 h).",
+       "explication": "Avantage absolu = être meilleur, tout simplement : l'éleveur met moins d'heures que le cultivateur pour les deux produits. Ça ne veut pas dire qu'il a intérêt à tout produire lui-même."
       },
       {
        "id": "card:ecop:c5:005",
        "q": "Quel est le coût d'opportunité de 1 kg de viande pour le cultivateur ?",
-       "r": "4 kg de pommes de terre (6 h / 1,5 h)."
+       "r": "4 kg de pommes de terre (6 h / 1,5 h).",
+       "explication": "Méthode : en 6 h (le temps d'1 kg de viande), le cultivateur pourrait faire 6 / 1,5 = 4 kg de pommes de terre. Produire 1 kg de viande lui « coûte » donc 4 kg de pommes de terre qu'il ne fait pas."
       },
       {
        "id": "card:ecop:c5:006",
        "q": "Quel est le coût d'opportunité de 1 kg de PDT pour l'éleveur ?",
-       "r": "0,5 kg de viande (1 h / 2 h)."
+       "r": "0,5 kg de viande (1 h / 2 h).",
+       "explication": "Même méthode : en 1 h (le temps d'1 kg de pommes de terre), l'éleveur pourrait faire 1 / 2 = 0,5 kg de viande. Le coût d'opportunité, c'est toujours « ce que je renonce à produire à la place »."
       },
       {
        "id": "card:ecop:c5:007",
        "q": "Qui a l'avantage comparatif dans les pommes de terre ?",
-       "r": "Le cultivateur (0,25 kg de viande par kg, contre 0,5 pour l'éleveur)."
+       "r": "Le cultivateur (0,25 kg de viande par kg, contre 0,5 pour l'éleveur).",
+       "explication": "On compare ce que chacun « sacrifie » pour 1 kg de pommes de terre : le cultivateur renonce à 0,25 kg de viande, l'éleveur à 0,5 kg. Le cultivateur sacrifie le moins : c'est lui qui a l'avantage comparatif."
       },
       {
        "id": "card:ecop:c5:008",
        "q": "Peut-on avoir l'avantage comparatif dans les deux biens ?",
-       "r": "Non : le coût d'opportunité d'un bien est l'inverse de celui de l'autre."
+       "r": "Non : le coût d'opportunité d'un bien est l'inverse de celui de l'autre.",
+       "explication": "Si produire de la viande te coûte beaucoup de pommes de terre, alors produire des pommes de terre te coûte peu de viande (c'est l'inverse). Donc chacun a forcément l'avantage comparatif dans un des deux biens."
       },
       {
        "id": "card:ecop:c5:009",
        "q": "D'où viennent les gains à l'échange ?",
-       "r": "Des différences de coûts d'opportunité : chacun se spécialise selon son avantage comparatif et la production totale augmente."
+       "r": "Des différences de coûts d'opportunité : chacun se spécialise selon son avantage comparatif et la production totale augmente.",
+       "explication": "Même celui qui est meilleur en tout gagne à échanger : en se concentrant sur ce qui lui « coûte » le moins en renoncements, chacun produit plus au total, et l'échange répartit ce surplus."
       },
       {
        "id": "card:ecop:c5:010",
        "q": "Quels sont les effets d'un tarif douanier ?",
-       "r": "Il réduit l'échange, éloigne de l'avantage comparatif, fait perdre du surplus et introduit de l'instabilité."
+       "r": "Il réduit l'échange, éloigne de l'avantage comparatif, fait perdre du surplus et introduit de l'instabilité.",
+       "explication": "Un tarif douanier est une taxe sur les importations : les produits étrangers deviennent plus chers, on en achète moins, et on renonce en partie aux gains de la spécialisation."
       }
      ],
      "quiz": [
@@ -1528,7 +1537,8 @@
       {
        "id": "card:ecop:c6:001",
        "q": "Énonce la loi de la demande.",
-       "r": "Toutes choses égales par ailleurs, quand le prix d'un bien augmente, la quantité demandée diminue."
+       "r": "Toutes choses égales par ailleurs, quand le prix d'un bien augmente, la quantité demandée diminue.",
+       "explication": "« Toutes choses égales par ailleurs » = on ne change que le prix, rien d'autre. Ex. si le ticket de cinéma passe de 10 à 15 €, moins de gens y vont. La courbe de demande descend vers la droite."
       },
       {
        "id": "card:ecop:c6:002",
@@ -1543,17 +1553,20 @@
       {
        "id": "card:ecop:c6:004",
        "q": "Quelle différence entre glissement et déplacement de la courbe de demande ?",
-       "r": "Une variation du prix fait glisser le long de la courbe ; une variation d'un autre déterminant déplace la courbe."
+       "r": "Une variation du prix fait glisser le long de la courbe ; une variation d'un autre déterminant déplace la courbe.",
+       "explication": "Le piège classique. Si **le prix** du bien change, on reste sur la même courbe et on bouge le long (glissement). Si **autre chose** change (revenu, goûts, prix d'un autre bien), toute la courbe se déplace. Ex. une pub efficace pour un soda déplace sa courbe de demande vers la droite."
       },
       {
        "id": "card:ecop:c6:005",
        "q": "Quelles sont les deux façons de réduire la demande de tabac ?",
-       "r": "Campagnes et messages sanitaires (déplacement de la courbe) ; hausse des accises (glissement le long de la courbe)."
+       "r": "Campagnes et messages sanitaires (déplacement de la courbe) ; hausse des accises (glissement le long de la courbe).",
+       "explication": "Les campagnes changent l'envie de fumer (un autre déterminant que le prix) : la courbe se déplace. Les accises font monter le prix : on glisse le long de la même courbe vers moins de quantité."
       },
       {
        "id": "card:ecop:c6:006",
        "q": "Énonce la loi de l'offre.",
-       "r": "Toutes choses égales par ailleurs, quand le prix d'un bien augmente, la quantité offerte augmente."
+       "r": "Toutes choses égales par ailleurs, quand le prix d'un bien augmente, la quantité offerte augmente.",
+       "explication": "Si le prix monte, vendre rapporte plus, donc les vendeurs veulent vendre plus. La courbe d'offre monte vers la droite (le contraire de la demande)."
       },
       {
        "id": "card:ecop:c6:007",
@@ -1563,47 +1576,56 @@
       {
        "id": "card:ecop:c6:008",
        "q": "Que se passe-t-il si le prix est au-dessus de l'équilibre ?",
-       "r": "Offre excédentaire (surplus) : les vendeurs baissent le prix jusqu'à l'équilibre."
+       "r": "Offre excédentaire (surplus) : les vendeurs baissent le prix jusqu'à l'équilibre.",
+       "explication": "Prix trop haut : il y a des invendus. Pour écouler leur stock, les vendeurs baissent les prix, jusqu'à ce que ce qu'ils proposent égale ce que les gens veulent acheter."
       },
       {
        "id": "card:ecop:c6:009",
        "q": "Que se passe-t-il si le prix est en dessous de l'équilibre ?",
-       "r": "Pénurie (demande excédentaire) : les vendeurs augmentent le prix."
+       "r": "Pénurie (demande excédentaire) : les vendeurs augmentent le prix.",
+       "explication": "Prix trop bas : tout le monde veut acheter, il n'y en a pas assez (files, ruptures de stock). Les vendeurs voient qu'ils peuvent vendre plus cher et montent le prix jusqu'à l'équilibre."
       },
       {
        "id": "card:ecop:c6:010",
        "q": "Quelles sont les trois étapes pour analyser un changement d'équilibre ?",
-       "r": "Quelle courbe est affectée ; dans quel sens elle se déplace ; comparer le nouvel équilibre à l'ancien."
+       "r": "Quelle courbe est affectée ; dans quel sens elle se déplace ; comparer le nouvel équilibre à l'ancien.",
+       "explication": "C'est la méthode à appliquer à toutes les questions de marché. Ex. un été très chaud : 1) ça touche la **demande** de glace (pas le coût de la produire) ; 2) elle se déplace vers la **droite** (on en veut plus) ; 3) nouvel équilibre : prix et quantité plus élevés."
       },
       {
        "id": "card:ecop:c6:011",
        "q": "Effet d'une hausse du prix d'un facteur de production ?",
-       "r": "L'offre se déplace vers la gauche : prix d'équilibre ↑, quantité ↓."
+       "r": "L'offre se déplace vers la gauche : prix d'équilibre ↑, quantité ↓.",
+       "explication": "Un facteur de production plus cher (salaires, matières) rend la production plus coûteuse : à chaque prix, les vendeurs veulent vendre moins. L'offre recule (vers la gauche), le prix monte et on échange moins."
       },
       {
        "id": "card:ecop:c6:012",
        "q": "Effet d'un été très chaud sur le marché de la glace ?",
-       "r": "La demande se déplace vers la droite : prix et quantité d'équilibre ↑."
+       "r": "La demande se déplace vers la droite : prix et quantité d'équilibre ↑.",
+       "explication": "Applique les 3 étapes : c'est la demande (les gens ont plus envie de glace), elle va vers la droite, donc on vend plus et plus cher."
       },
       {
        "id": "card:ecop:c6:013",
        "q": "Demande ↑ et offre ↓ en même temps : quel effet ?",
-       "r": "Le prix augmente ; l'effet sur la quantité est ambigu (dépend de l'ampleur des déplacements)."
+       "r": "Le prix augmente ; l'effet sur la quantité est ambigu (dépend de l'ampleur des déplacements).",
+       "explication": "La demande qui monte pousse le prix vers le haut, l'offre qui baisse aussi : le prix monte sûrement. Mais l'une pousse la quantité vers le haut et l'autre vers le bas : on ne sait pas qui gagne sans connaître l'ampleur."
       },
       {
        "id": "card:ecop:c6:014",
        "q": "Quand un prix plafond est-il contraignant et que produit-il ?",
-       "r": "Quand il est sous le prix d'équilibre : il crée une pénurie et un rationnement."
+       "r": "Quand il est sous le prix d'équilibre : il crée une pénurie et un rationnement.",
+       "explication": "Un prix maximum fixé par la loi ne change rien s'il est au-dessus du prix du marché. S'il est en dessous, le prix est « trop bas » : beaucoup veulent acheter, peu veulent vendre → pénurie. Ex. des loyers bloqués trop bas."
       },
       {
        "id": "card:ecop:c6:015",
        "q": "Quand un prix plancher est-il contraignant et que produit-il ?",
-       "r": "Quand il est au-dessus du prix d'équilibre : il crée un excédent (offre > demande)."
+       "r": "Quand il est au-dessus du prix d'équilibre : il crée un excédent (offre > demande).",
+       "explication": "Un prix minimum ne change rien s'il est en dessous du prix du marché. S'il est au-dessus, le prix est « trop haut » : beaucoup veulent vendre, peu veulent acheter → excédent. Ex. le salaire minimum, pour le marché du travail."
       },
       {
        "id": "card:ecop:c6:016",
        "q": "Prix du cacao en baisse : effet sur le marché du chocolat ?",
-       "r": "L'offre se déplace vers la droite : prix ↓, quantité ↑."
+       "r": "L'offre se déplace vers la droite : prix ↓, quantité ↑.",
+       "explication": "Le cacao sert à fabriquer le chocolat : il coûte moins cher, donc produire du chocolat coûte moins cher. À chaque prix, les vendeurs en proposent plus : l'offre va vers la droite, le prix baisse et la quantité augmente."
       },
       {
        "id": "card:ecop:c6:017",
@@ -1816,22 +1838,26 @@
       {
        "id": "card:ecop:c7:001",
        "q": "Différence entre analyse positive et normative ?",
-       "r": "Positive : décrit ce qui est (faits) ; normative : dit ce qui devrait être (jugement)."
+       "r": "Positive : décrit ce qui est (faits) ; normative : dit ce qui devrait être (jugement).",
+       "explication": "Positive : « le chômage est de 8 % » (on peut le vérifier). Normative : « le chômage est trop élevé » (c'est un avis). Le cours demande de toujours séparer les deux."
       },
       {
        "id": "card:ecop:c7:002",
        "q": "Comment calcule-t-on le surplus du consommateur ?",
-       "r": "Volonté de payer − prix effectivement payé ; graphiquement, l'aire entre la courbe de demande et le prix."
+       "r": "Volonté de payer − prix effectivement payé ; graphiquement, l'aire entre la courbe de demande et le prix.",
+       "explication": "Ce que tu gagnes à acheter. Ex. tu étais prêt à payer 15 € un livre, tu l'as payé 10 € : ton surplus est de 5 €. Sur le graphique, c'est la surface entre la courbe de demande et la ligne du prix."
       },
       {
        "id": "card:ecop:c7:003",
        "q": "Album de Queen : John 100, Paul 80, Georges 70, Ringo 50. Surplus à 70 $ ?",
-       "r": "3 acheteurs : (100−70) + (80−70) + (70−70) = 40 $."
+       "r": "3 acheteurs : (100−70) + (80−70) + (70−70) = 40 $.",
+       "explication": "Seuls ceux prêts à payer au moins 70 $ achètent (John, Paul, Georges ; pas Ringo). Pour chacun : ce qu'il était prêt à payer − 70. Puis on additionne : 30 + 10 + 0 = 40 $."
       },
       {
        "id": "card:ecop:c7:004",
        "q": "Qu'est-ce que l'acheteur marginal ?",
-       "r": "Celui qui quitterait le premier le marché si le prix augmentait."
+       "r": "Celui qui quitterait le premier le marché si le prix augmentait.",
+       "explication": "C'est celui qui hésite le plus : il est prêt à payer à peine le prix actuel. Si le prix monte un peu, il est le premier à renoncer."
       },
       {
        "id": "card:ecop:c7:005",
@@ -1841,22 +1867,26 @@
       {
        "id": "card:ecop:c7:006",
        "q": "Comment calcule-t-on le surplus du producteur ?",
-       "r": "Prix reçu − coût de production ; graphiquement, l'aire entre le prix et la courbe d'offre."
+       "r": "Prix reçu − coût de production ; graphiquement, l'aire entre le prix et la courbe d'offre.",
+       "explication": "Ce que le vendeur gagne. Ex. un objet qui lui coûte 6 € à fabriquer, vendu 10 € : surplus de 4 €. Sur le graphique, c'est la surface entre la ligne du prix et la courbe d'offre."
       },
       {
        "id": "card:ecop:c7:007",
        "q": "Peintres : Olga 900, Nancy 800, Any 600, Mémé 500. Surplus à 800 $ ?",
-       "r": "3 peintres : (800−800) + (800−600) + (800−500) = 500 $."
+       "r": "3 peintres : (800−800) + (800−600) + (800−500) = 500 $.",
+       "explication": "Au prix de 800 $, seuls les peintres dont le coût est ≤ 800 travaillent (Nancy, Any, Mémé ; pas Olga). Pour chacun : 800 − son coût. Puis on additionne : 0 + 200 + 300 = 500 $."
       },
       {
        "id": "card:ecop:c7:008",
        "q": "Que vaut le surplus total ?",
-       "r": "SC + SP = valeur pour les acheteurs − coûts des vendeurs (le prix s'annule)."
+       "r": "SC + SP = valeur pour les acheteurs − coûts des vendeurs (le prix s'annule).",
+       "explication": "Le prix est payé par l'acheteur et reçu par le vendeur : ce que l'un perd, l'autre le gagne. Quand on additionne les deux surplus, le prix disparaît : il reste « valeur pour les acheteurs − coûts des vendeurs »."
       },
       {
        "id": "card:ecop:c7:009",
        "q": "Différence entre efficience, efficacité et pertinence ?",
-       "r": "Efficience : résultats / ressources ; efficacité : résultats conformes aux objectifs ; pertinence : moyens suffisants et adéquats pour les objectifs."
+       "r": "Efficience : résultats / ressources ; efficacité : résultats conformes aux objectifs ; pertinence : moyens suffisants et adéquats pour les objectifs.",
+       "explication": "Efficace : tu atteins ton but. Efficient : tu l'atteins sans gaspiller. Ex. réussir l'examen en révisant 10 h au lieu de 30 h, c'est être efficace **et** efficient."
       },
       {
        "id": "card:ecop:c7:010",
@@ -1871,7 +1901,8 @@
       {
        "id": "card:ecop:c7:012",
        "q": "Qu'est-ce que la perte sèche d'une taxe ?",
-       "r": "La baisse du surplus total au-delà des recettes fiscales : la taxe réduit les quantités échangées et supprime des gains à l'échange."
+       "r": "La baisse du surplus total au-delà des recettes fiscales : la taxe réduit les quantités échangées et supprime des gains à l'échange.",
+       "explication": "Avec la taxe, le prix monte et certains échanges qui auraient profité à tous n'ont plus lieu. L'État encaisse la taxe sur les échanges qui restent, mais personne ne récupère le gain des échanges disparus : c'est la perte sèche."
       },
       {
        "id": "card:ecop:c7:013",
@@ -1881,12 +1912,14 @@
       {
        "id": "card:ecop:c7:014",
        "q": "Externalité négative : quantité de marché vs optimum social ?",
-       "r": "La quantité d'équilibre du marché est supérieure à l'optimum social (ex. pollution)."
+       "r": "La quantité d'équilibre du marché est supérieure à l'optimum social (ex. pollution).",
+       "explication": "Le pollueur ne paie pas le dégât qu'il fait aux autres : produire lui semble moins cher que ça ne coûte vraiment à la société. Il produit donc trop par rapport à ce qui serait bon pour tous."
       },
       {
        "id": "card:ecop:c7:015",
        "q": "Externalité positive : quantité de marché vs optimum social ?",
-       "r": "La quantité d'équilibre est inférieure à l'optimum social (ex. retombées technologiques)."
+       "r": "La quantité d'équilibre est inférieure à l'optimum social (ex. retombées technologiques).",
+       "explication": "Celui qui crée un bénéfice pour les autres (ex. une découverte que d'autres réutilisent) n'est pas payé pour ce bénéfice : il en produit moins que ce qui serait bon pour la société."
       },
       {
        "id": "card:ecop:c7:016",
@@ -1896,12 +1929,14 @@
       {
        "id": "card:ecop:c7:017",
        "q": "Qu'est-ce qu'une taxe pigouvienne ?",
-       "r": "Une taxe égale au coût de la pollution (pollueur-payeur), qui réduit l'activité polluante et finance la prise en charge de l'externalité."
+       "r": "Une taxe égale au coût de la pollution (pollueur-payeur), qui réduit l'activité polluante et finance la prise en charge de l'externalité.",
+       "explication": "Le pollueur paie le dégât qu'il cause : polluer lui coûte plus cher, il pollue moins, et l'argent récolté peut réparer les dégâts. On « corrige » le prix pour qu'il dise la vérité sur le coût réel."
       },
       {
        "id": "card:ecop:c7:018",
        "q": "Comment une entreprise réagit-elle sur un marché des droits à polluer ?",
-       "r": "Elle compare le prix du quota à son coût marginal de dépollution."
+       "r": "Elle compare le prix du quota à son coût marginal de dépollution.",
+       "explication": "Si un quota coûte 50 € et que réduire sa pollution d'une tonne lui coûte 30 €, l'entreprise réduit sa pollution (c'est moins cher). Si dépolluer coûte 80 €, elle achète un quota."
       }
      ],
      "quiz": [
@@ -2104,7 +2139,8 @@
       {
        "id": "card:ecop:c8:003",
        "q": "Différence entre coût moyen et coût marginal ?",
-       "r": "Coût moyen = coût total / quantité ; coût marginal = coût supplémentaire d'une unité de plus."
+       "r": "Coût moyen = coût total / quantité ; coût marginal = coût supplémentaire d'une unité de plus.",
+       "explication": "Coût moyen : ce que coûte chaque pizza en moyenne (coût total ÷ nombre de pizzas). Coût marginal : ce que coûte la pizza de plus (ex. la 101e coûte 3 € de pâte et de fromage, le four étant déjà payé)."
       },
       {
        "id": "card:ecop:c8:004",
@@ -2114,12 +2150,14 @@
       {
        "id": "card:ecop:c8:005",
        "q": "Quelle quantité offre une entreprise en concurrence parfaite ?",
-       "r": "Celle pour laquelle son coût marginal égale le prix du marché."
+       "r": "Celle pour laquelle son coût marginal égale le prix du marché.",
+       "explication": "Elle continue à produire tant qu'une unité de plus lui rapporte (le prix) au moins ce qu'elle lui coûte (le coût marginal). Elle s'arrête quand les deux sont égaux."
       },
       {
        "id": "card:ecop:c8:006",
        "q": "Pourquoi le profit tend-il vers zéro à long terme en concurrence parfaite ?",
-       "r": "Les profits attirent de nouvelles entreprises (offre ↑, prix ↓) et les pertes en font sortir, jusqu'à un profit nul."
+       "r": "Les profits attirent de nouvelles entreprises (offre ↑, prix ↓) et les pertes en font sortir, jusqu'à un profit nul.",
+       "explication": "Si un secteur rapporte beaucoup, de nouvelles entreprises arrivent ; il y a plus d'offre, donc le prix baisse, jusqu'à ce qu'il n'y ait plus de profit extra à faire. À l'inverse, s'il y a des pertes, des entreprises partent."
       },
       {
        "id": "card:ecop:c8:007",
@@ -2129,12 +2167,14 @@
       {
        "id": "card:ecop:c8:008",
        "q": "Quelle différence essentielle entre un monopole et une entreprise concurrentielle ?",
-       "r": "Le monopole est faiseur de prix ; l'entreprise concurrentielle est preneuse de prix."
+       "r": "Le monopole est faiseur de prix ; l'entreprise concurrentielle est preneuse de prix.",
+       "explication": "Le petit agriculteur de blé doit accepter le prix du marché (preneur de prix). Le monopole est seul à vendre : il choisit son prix (faiseur de prix), en sachant qu'un prix trop haut fait fuir des acheteurs."
       },
       {
        "id": "card:ecop:c8:009",
        "q": "Où se situe l'inefficience du monopole ?",
-       "r": "Il produit moins que la quantité qui maximise le surplus total ; le prix plus élevé n'est en soi qu'un transfert."
+       "r": "Il produit moins que la quantité qui maximise le surplus total ; le prix plus élevé n'est en soi qu'un transfert.",
+       "explication": "Pour vendre plus cher, le monopole vend moins. Des échanges qui auraient profité à des acheteurs et à lui n'ont pas lieu : c'est ça la perte pour la société. Le prix plus élevé, lui, fait seulement passer de l'argent de l'acheteur au vendeur."
       },
       {
        "id": "card:ecop:c8:010",
@@ -2159,7 +2199,8 @@
       {
        "id": "card:ecop:c8:014",
        "q": "Pourquoi un oligopole sans accord n'atteint-il pas le profit du monopole ?",
-       "r": "Chacun est tenté d'accroître sa production pour gagner des parts de marché ; la production augmente et le prix chute."
+       "r": "Chacun est tenté d'accroître sa production pour gagner des parts de marché ; la production augmente et le prix chute.",
+       "explication": "Si tous les vendeurs se mettaient d'accord pour produire peu, le prix resterait haut. Mais chacun est tenté de vendre un peu plus pour gagner des clients ; tous le font, la production augmente et le prix baisse."
       },
       {
        "id": "card:ecop:c8:015",
@@ -2373,7 +2414,8 @@
       {
        "id": "card:ecop:c9:004",
        "q": "Comment se calcule le taux de chômage ?",
-       "r": "Chômeurs / population active."
+       "r": "Chômeurs / population active.",
+       "explication": "Attention au dénominateur : on divise par la **population active** (ceux qui travaillent + ceux qui cherchent), pas par toute la population. Ex. 10 chômeurs sur 100 actifs = 10 %."
       },
       {
        "id": "card:ecop:c9:005",
@@ -2388,7 +2430,8 @@
       {
        "id": "card:ecop:c9:007",
        "q": "Pourquoi deux pays au même taux de chômage peuvent-ils avoir des taux d'emploi différents ?",
-       "r": "Parce que leurs taux d'activité diffèrent."
+       "r": "Parce que leurs taux d'activité diffèrent.",
+       "explication": "Ex. si beaucoup de gens arrêtent de chercher (ils deviennent inactifs), le taux de chômage peut baisser alors que personne n'a trouvé de travail : le taux d'emploi, lui, ne monte pas."
       },
       {
        "id": "card:ecop:c9:008",
@@ -2413,7 +2456,8 @@
       {
        "id": "card:ecop:c9:012",
        "q": "Quelle relation entre croissance et chômage ?",
-       "r": "Une relation inverse : le chômage monte en récession et baisse en reprise."
+       "r": "Une relation inverse : le chômage monte en récession et baisse en reprise.",
+       "explication": "En récession, on achète moins, les entreprises produisent moins et engagent moins : le chômage monte. Quand l'économie repart, c'est l'inverse."
       },
       {
        "id": "card:ecop:c9:013",
@@ -2438,7 +2482,8 @@
       {
        "id": "card:ecop:c9:017",
        "q": "Explique le modèle insider-outsider.",
-       "r": "Les insiders forment les outsiders ; baisser leurs salaires les démotive et rend la rotation très coûteuse, donc les employeurs évitent de baisser les salaires."
+       "r": "Les insiders forment les outsiders ; baisser leurs salaires les démotive et rend la rotation très coûteuse, donc les employeurs évitent de baisser les salaires.",
+       "explication": "Les anciens (insiders) apprennent le métier aux nouveaux (outsiders). Si on baisse leur salaire, ils se démotivent ou partent, et former quelqu'un coûte cher. Donc les salaires baissent peu, même quand il y a des chômeurs prêts à travailler pour moins."
       }
      ],
      "quiz": [
@@ -2643,12 +2688,14 @@
       {
        "id": "card:ecop:c10:001",
        "q": "Quels problèmes pose le troc ?",
-       "r": "La double coïncidence des désirs et l'indivisibilité de certains biens."
+       "r": "La double coïncidence des désirs et l'indivisibilité de certains biens.",
+       "explication": "Le troc, c'est échanger un objet contre un autre. Ex. tu as des pommes et tu veux un vélo : il faut trouver quelqu'un qui a un vélo **et** qui veut des pommes. Et on ne peut pas couper un vélo en morceaux. La monnaie règle ces deux problèmes."
       },
       {
        "id": "card:ecop:c10:002",
        "q": "Quelles sont les trois fonctions de la monnaie ?",
-       "r": "Moyen d'échange, réserve de valeur, unité de compte."
+       "r": "Moyen d'échange, réserve de valeur, unité de compte.",
+       "explication": "Moyen d'échange : on paie avec. Réserve de valeur : on peut la garder pour plus tard (contrairement à des pommes qui pourrissent). Unité de compte : elle sert à comparer les prix (un vélo vaut 300 €)."
       },
       {
        "id": "card:ecop:c10:003",
@@ -2678,7 +2725,8 @@
       {
        "id": "card:ecop:c10:008",
        "q": "Comment une banque commerciale crée-t-elle de la monnaie ?",
-       "r": "En accordant un prêt, elle crédite le compte de l'emprunteur : M1 augmente."
+       "r": "En accordant un prêt, elle crédite le compte de l'emprunteur : M1 augmente.",
+       "explication": "Quand la banque te prête 1 000 €, elle ne prend pas l'argent d'un autre client : elle écrit 1 000 € sur ton compte. Cet argent n'existait pas avant : c'est de la monnaie créée par le crédit."
       },
       {
        "id": "card:ecop:c10:009",
@@ -2693,7 +2741,8 @@
       {
        "id": "card:ecop:c10:011",
        "q": "Qu'est-ce qu'une bulle spéculative ?",
-       "r": "Une hausse rapide du prix d'un actif, alimentée par l'anticipation de nouvelles hausses et non par sa valeur fondamentale."
+       "r": "Une hausse rapide du prix d'un actif, alimentée par l'anticipation de nouvelles hausses et non par sa valeur fondamentale.",
+       "explication": "Ex. la tulipomanie : tout le monde achète des tulipes en pensant les revendre plus cher demain, le prix s'envole bien au-delà de ce que vaut une fleur… puis la confiance tombe, tout le monde vend, et le prix s'effondre."
       },
       {
        "id": "card:ecop:c10:012",
