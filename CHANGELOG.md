@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## 0.43.0
+
+- **Ton rythme pour finir à temps** (Révision du jour, sous les fiches) : pour les 4 examens les plus proches, le nombre de nouvelles fiches à découvrir chaque jour pour les avoir toutes vues avant la veille de l'examen (par exemple Code : 265 fiches, 10 jours → 27 par jour). Se met à jour au fil des fiches vues ; suit le filtre de matière.
+- **Lecteur audio plus compact** : dans les chapitres, la voix, la vitesse et l'arrêt automatique sont regroupés sous « Voix, vitesse, arrêt auto » (ouvert d'office si tu utilises la voix du téléphone). Le cours commence plus haut sur l'écran.
+
 ## 0.42.0
 
 - **Examens** : durée et salle affichées pour chaque examen daté (tirées des consignes : salle B155, horaires d'examens) ; plus d'icônes vides quand une information manque. Sur téléphone, la date passe au-dessus du texte, qui a toute la largeur.

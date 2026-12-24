@@ -9,7 +9,7 @@
 <meta name="description" content="Tableau de bord de révision : résumés, fiches, quiz, examens et planning.">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-J3JmRjswmPuXIB+HRlCH7Wmq8kkp07IZVXH9AZIbPnc='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-C9iHcDXy0j9M/VXiSY1ZeIiz78yKPW5gLco5iT0yB9U='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
 /* Révisions — interface inspirée d'Apple
@@ -1102,6 +1102,20 @@ body { text-rendering: optimizeLegibility; }
   .datebox { display: flex; align-items: baseline; gap: 8px; justify-self: start; padding: 6px 12px; }
   .datebox .d { font-size: 22px; }
 }
+.pace { margin-top: 28px; padding: 18px 20px; max-width: 720px; margin-left: auto; margin-right: auto; }
+.pace ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.pace li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.pace li:first-child { border-top: 0; }
+.pace-m { flex: 1; min-width: 0; display: flex; flex-direction: column; font-weight: 600; }
+.pace-m .small { font-weight: 400; }
+.pace-n { white-space: nowrap; font-size: 15px; color: var(--fg-2); }
+.pace-n b { font-size: 20px; color: var(--fg); font-variant-numeric: tabular-nums; }
+.pace-n.ok { color: var(--good); font-weight: 600; }
+.aud-opts > summary { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; font-size: 13px; font-weight: 600; color: var(--fg-2); list-style: none; padding: 4px 0; }
+.aud-opts > summary::-webkit-details-marker { display: none; }
+.aud-opts[open] > summary { color: var(--accent); margin-bottom: 8px; }
+.aud-opts { display: grid; gap: 10px; }
+.aud-opts[open] { gap: 10px; }
 
 </style>
 </head>
@@ -4929,7 +4943,9 @@ const heard = (src) => !!(prefs().done || {})[fileOf(src)];
 function audioPlayer(a, label, hint, href) {
   if (!a) return "";
   return '<div class="aud card-flat" data-aud="' + esc(a.src) + '"><div class="aud-head">' + ic("headphones", 18) + '<div class="aud-txt"><b>' + esc(label) + '</b><span class="small muted">' + fmtMin(a.min) + (hint ? " · " + (href ? '<a href="' + esc(href) + '">' + esc(hint) + "</a>" : esc(hint)) : "") + "</span></div></div>" +
-    voiceSeg() + '<audio preload="none" controls src="' + esc(a.src) + '"></audio>' + ttsPanel() + speedSeg() + sleepSeg() +
+    '<audio preload="none" controls src="' + esc(a.src) + '"></audio>' + ttsPanel() +
+    // Réglages repliés : le lecteur reste compact au-dessus du cours.
+    '<details class="aud-opts"' + (usePhone() ? " open" : "") + "><summary>" + ic("gear", 14) + "Voix, vitesse, arrêt auto</summary>" + voiceSeg() + speedSeg() + sleepSeg() + "</details>" +
     '<p class="small aud-err" hidden>Audio indisponible pour l\'instant : il faut être connecté à Internet (les audios sont sur le site en ligne).</p></div>';
 }
 
@@ -7565,7 +7581,7 @@ const { ic } = __m7;
 const { buildIcs, icsFileName } = __m56;
 const { buildPlan, HOURS_CHOICES, hoursOf } = __m55;
 const { subjectProgress } = __m16;
-const { allCards, dueCards, orderDue, weakCards } = __m15;
+const { allCards, cardState, dueCards, orderDue, weakCards } = __m15;
 const { app } = __m6;
 const { mountFlashcards } = __m30;
 const { mountQuiz } = __m33;
@@ -7594,6 +7610,22 @@ let revFilter = "";
 let revMode = "jour"; // "jour" : fiches dues · "faibles" : fiches vues mais encore fragiles · "erreurs" : carnet d'erreurs
 const setRevMode = (m) => { revMode = m; };
 
+/**
+ * Rythme : combien de fiches jamais vues il faut découvrir par jour pour les avoir toutes vues
+ * avant la veille de chaque examen (la veille sert à la relecture). Les 4 examens les plus proches.
+ */
+function paceCard(t0, cartes) {
+  const rows = app.M.map((m) => ({ m, ex: examDate(m) })).filter((x) => x.ex && (!revFilter || x.m.id === revFilter))
+    .map((x) => ({ ...x, n: daysBetween(t0, x.ex) })).filter((x) => x.n >= 1).sort((a, b) => a.n - b.n).slice(0, 4)
+    .map((x) => {
+      const all = allCards(app.content, x.m.id), neuves = all.filter((c) => !cardState(cartes, c.k).due).length;
+      const jours = Math.max(1, x.n - 1), parJour = Math.ceil(neuves / jours);
+      const etat = !all.length ? "" : !neuves ? '<span class="pace-n ok">toutes vues</span>' : '<span class="pace-n"><b>' + parJour + "</b> / jour</span>";
+      return all.length ? '<li>' + dot(x.m) + '<span class="pace-m">' + esc(x.m.nom.split(" (")[0]) + '<span class="small muted">' + (neuves ? neuves + " nouvelle" + (neuves > 1 ? "s" : "") + " · " + jours + " jour" + (jours > 1 ? "s" : "") + " avant la veille" : "examen dans " + x.n + " jour" + (x.n > 1 ? "s" : "")) + "</span></span>" + etat + "</li>" : "";
+    }).join("");
+  return rows ? '<section class="card pace" id="pace"><div class="eyebrow">Ton rythme pour finir à temps</div><p class="small muted" style="margin:4px 0 10px">Nouvelles fiches à découvrir chaque jour pour les avoir toutes vues avant la veille de l\'examen, en plus des fiches à revoir.</p><ul>' + rows + "</ul></section>" : "";
+}
+
 function revisionView() {
   const t0 = app.today(), cartes = app.state.cartes;
   const count = (f) => revMode === "erreurs" ? errorItems(app.content, app.state.plan, f).length : (revMode === "faibles" ? weakCards(app.content, cartes, f) : dueCards(app.content, cartes, t0, f)).length;
@@ -7608,7 +7640,7 @@ function revisionView() {
     ? "Les fiches que tu as notées « À revoir » ou « Difficile » et pas encore consolidées, les plus fragiles d'abord. Tu peux les revoir maintenant, même si elles ne sont pas encore dues."
     : (() => { const o = orderDue(dueCards(app.content, cartes, t0, revFilter), cartes, app.state.lu, t0); return "Les fiches reviennent au bon moment : plus tu les connais, plus elles s'espacent (1, 2, 4, 8, 16 puis 32 jours), mais jamais au-delà de ton examen : à l'approche de l'épreuve, l'écart se réduit et chaque fiche repasse au plus tard la veille. Ordre de travail : <b>" + o.revoir + " à revoir</b> d'abord, puis <b>" + o.nouvelles + " nouvelles</b> (celles des chapitres déjà lus, puis celles de l'examen le plus proche). Pas besoin de tout faire en un jour : arrête-toi quand tu sens que tu ne retiens plus."; })();
   const html = '<header class="page-head"><div><div class="eyebrow">Répétition espacée</div><h1 class="h-large">Révision du jour</h1><p class="lead">' + lead + "</p></div></header>" +
-    modes + chips + '<div id="fc-slot"></div>';
+    modes + chips + '<div id="fc-slot"></div>' + (revMode === "jour" ? paceCard(t0, cartes) : "");
   const bind = () => {
     $$("[data-filter]").forEach((b) => (b.onclick = () => { revFilter = b.dataset.filter; app.render(); }));
     $$("[data-mode]").forEach((b) => (b.onclick = () => { revMode = b.dataset.mode; app.render(); }));

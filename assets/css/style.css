@@ -1088,3 +1088,17 @@ body { text-rendering: optimizeLegibility; }
   .datebox { display: flex; align-items: baseline; gap: 8px; justify-self: start; padding: 6px 12px; }
   .datebox .d { font-size: 22px; }
 }
+.pace { margin-top: 28px; padding: 18px 20px; max-width: 720px; margin-left: auto; margin-right: auto; }
+.pace ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.pace li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.pace li:first-child { border-top: 0; }
+.pace-m { flex: 1; min-width: 0; display: flex; flex-direction: column; font-weight: 600; }
+.pace-m .small { font-weight: 400; }
+.pace-n { white-space: nowrap; font-size: 15px; color: var(--fg-2); }
+.pace-n b { font-size: 20px; color: var(--fg); font-variant-numeric: tabular-nums; }
+.pace-n.ok { color: var(--good); font-weight: 600; }
+.aud-opts > summary { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; font-size: 13px; font-weight: 600; color: var(--fg-2); list-style: none; padding: 4px 0; }
+.aud-opts > summary::-webkit-details-marker { display: none; }
+.aud-opts[open] > summary { color: var(--accent); margin-bottom: 8px; }
+.aud-opts { display: grid; gap: 10px; }
+.aud-opts[open] { gap: 10px; }

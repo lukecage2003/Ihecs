@@ -27,7 +27,9 @@ export const heard = (src) => !!(prefs().done || {})[fileOf(src)];
 export function audioPlayer(a, label, hint, href) {
   if (!a) return "";
   return '<div class="aud card-flat" data-aud="' + esc(a.src) + '"><div class="aud-head">' + ic("headphones", 18) + '<div class="aud-txt"><b>' + esc(label) + '</b><span class="small muted">' + fmtMin(a.min) + (hint ? " · " + (href ? '<a href="' + esc(href) + '">' + esc(hint) + "</a>" : esc(hint)) : "") + "</span></div></div>" +
-    voiceSeg() + '<audio preload="none" controls src="' + esc(a.src) + '"></audio>' + ttsPanel() + speedSeg() + sleepSeg() +
+    '<audio preload="none" controls src="' + esc(a.src) + '"></audio>' + ttsPanel() +
+    // Réglages repliés : le lecteur reste compact au-dessus du cours.
+    '<details class="aud-opts"' + (usePhone() ? " open" : "") + "><summary>" + ic("gear", 14) + "Voix, vitesse, arrêt auto</summary>" + voiceSeg() + speedSeg() + sleepSeg() + "</details>" +
     '<p class="small aud-err" hidden>Audio indisponible pour l\'instant : il faut être connecté à Internet (les audios sont sur le site en ligne).</p></div>';
 }
 

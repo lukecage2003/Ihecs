@@ -6,7 +6,7 @@ import { ic } from "../../core/icons.js";
 import { buildIcs, icsFileName } from "../../domain/ics.js";
 import { buildPlan, HOURS_CHOICES, hoursOf } from "../../domain/planner.js";
 import { subjectProgress } from "../../domain/progress.js";
-import { allCards, dueCards, orderDue, weakCards } from "../../domain/srs.js";
+import { allCards, cardState, dueCards, orderDue, weakCards } from "../../domain/srs.js";
 import { app } from "../app.js";
 import { mountFlashcards } from "../components/flashcards.js";
 import { mountQuiz } from "../components/quiz.js";
@@ -18,6 +18,22 @@ import { banner, bar, dot, ring, taskRow } from "../widgets.js";
 let revFilter = "";
 let revMode = "jour"; // "jour" : fiches dues · "faibles" : fiches vues mais encore fragiles · "erreurs" : carnet d'erreurs
 export const setRevMode = (m) => { revMode = m; };
+
+/**
+ * Rythme : combien de fiches jamais vues il faut découvrir par jour pour les avoir toutes vues
+ * avant la veille de chaque examen (la veille sert à la relecture). Les 4 examens les plus proches.
+ */
+function paceCard(t0, cartes) {
+  const rows = app.M.map((m) => ({ m, ex: examDate(m) })).filter((x) => x.ex && (!revFilter || x.m.id === revFilter))
+    .map((x) => ({ ...x, n: daysBetween(t0, x.ex) })).filter((x) => x.n >= 1).sort((a, b) => a.n - b.n).slice(0, 4)
+    .map((x) => {
+      const all = allCards(app.content, x.m.id), neuves = all.filter((c) => !cardState(cartes, c.k).due).length;
+      const jours = Math.max(1, x.n - 1), parJour = Math.ceil(neuves / jours);
+      const etat = !all.length ? "" : !neuves ? '<span class="pace-n ok">toutes vues</span>' : '<span class="pace-n"><b>' + parJour + "</b> / jour</span>";
+      return all.length ? '<li>' + dot(x.m) + '<span class="pace-m">' + esc(x.m.nom.split(" (")[0]) + '<span class="small muted">' + (neuves ? neuves + " nouvelle" + (neuves > 1 ? "s" : "") + " · " + jours + " jour" + (jours > 1 ? "s" : "") + " avant la veille" : "examen dans " + x.n + " jour" + (x.n > 1 ? "s" : "")) + "</span></span>" + etat + "</li>" : "";
+    }).join("");
+  return rows ? '<section class="card pace" id="pace"><div class="eyebrow">Ton rythme pour finir à temps</div><p class="small muted" style="margin:4px 0 10px">Nouvelles fiches à découvrir chaque jour pour les avoir toutes vues avant la veille de l\'examen, en plus des fiches à revoir.</p><ul>' + rows + "</ul></section>" : "";
+}
 
 export function revisionView() {
   const t0 = app.today(), cartes = app.state.cartes;
@@ -33,7 +49,7 @@ export function revisionView() {
     ? "Les fiches que tu as notées « À revoir » ou « Difficile » et pas encore consolidées, les plus fragiles d'abord. Tu peux les revoir maintenant, même si elles ne sont pas encore dues."
     : (() => { const o = orderDue(dueCards(app.content, cartes, t0, revFilter), cartes, app.state.lu, t0); return "Les fiches reviennent au bon moment : plus tu les connais, plus elles s'espacent (1, 2, 4, 8, 16 puis 32 jours), mais jamais au-delà de ton examen : à l'approche de l'épreuve, l'écart se réduit et chaque fiche repasse au plus tard la veille. Ordre de travail : <b>" + o.revoir + " à revoir</b> d'abord, puis <b>" + o.nouvelles + " nouvelles</b> (celles des chapitres déjà lus, puis celles de l'examen le plus proche). Pas besoin de tout faire en un jour : arrête-toi quand tu sens que tu ne retiens plus."; })();
   const html = '<header class="page-head"><div><div class="eyebrow">Répétition espacée</div><h1 class="h-large">Révision du jour</h1><p class="lead">' + lead + "</p></div></header>" +
-    modes + chips + '<div id="fc-slot"></div>';
+    modes + chips + '<div id="fc-slot"></div>' + (revMode === "jour" ? paceCard(t0, cartes) : "");
   const bind = () => {
     $$("[data-filter]").forEach((b) => (b.onclick = () => { revFilter = b.dataset.filter; app.render(); }));
     $$("[data-mode]").forEach((b) => (b.onclick = () => { revMode = b.dataset.mode; app.render(); }));

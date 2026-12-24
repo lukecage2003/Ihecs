@@ -55,3 +55,12 @@ test("fiches : l'explication et les mots en clair apparaissent après avoir reto
   await expect(page.locator("#fc-more")).toBeVisible();
   await expect(page.locator("#fc-more .fc-ex")).toContainText("Pourquoi");
 });
+
+test("révision du jour : rythme de nouvelles fiches par jour avant chaque examen", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2026-12-24T10:00:00")); // avant les examens de janvier
+  await open(page, "#revision");
+  const pace = page.locator("#pace");
+  await expect(pace).toBeVisible();
+  await expect(pace.locator("li").first()).toContainText("/ jour");
+  await expect(pace.locator("li")).toHaveCount(4);
+});

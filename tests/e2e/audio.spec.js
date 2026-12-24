@@ -28,6 +28,7 @@ test("résumé : lecteur audio à la place de la synthèse du navigateur, vitess
   await expect(au).toHaveAttribute("src", SITE_AUDIO + "filo-c1-resume.mp3");
   await expect(page.locator("#tts")).toHaveCount(0);
   expect(info.external).toEqual([]); // rien n'est chargé avant lecture
+  await page.locator(".aud-opts summary").click(); // réglages repliés par défaut
   await page.locator('.aud [data-rate="1.5"]').click();
   await expect(page.locator('.aud [data-rate="1.5"]')).toHaveAttribute("aria-pressed", "true");
   await page.evaluate(() => document.querySelector(".aud audio").play());
@@ -111,6 +112,7 @@ const FAKE_TTS = () => {
 test("voix du téléphone : choix mémorisé, lecture du résumé, voix choisie", async ({ page }) => {
   await page.addInitScript(FAKE_TTS);
   await page.goto(APP + "#c-filo-c1-resume");
+  await page.locator(".aud-opts summary").click();
   await page.locator('.aud [data-voice="telephone"]').click();
   await expect(page.locator(".aud audio")).toBeHidden();
   await expect(page.locator(".tts-panel")).toBeVisible();
