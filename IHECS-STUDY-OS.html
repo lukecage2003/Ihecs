@@ -9,7 +9,7 @@
 <meta name="description" content="Tableau de bord de révision : résumés, fiches, quiz, examens et planning.">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-WR+iRn0HRU2Z3wICd/1Tesbj59LSjCxWT2cwArMrULI='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-jkdgWUkzzNMY7dWk4vxefQaRhfS9soOGHLK+yzuu7sA='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
 /* Révisions — interface inspirée d'Apple
@@ -1031,6 +1031,32 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 .tts-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .tts-panel select { width: 100%; margin-top: 4px; }
 
+/* Mots expliqués */
+.gloss-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin: 0 0 14px; }
+.term { font: inherit; color: inherit; background: none; border: 0; padding: 0; border-bottom: 2px dotted var(--accent); cursor: help; text-align: inherit; }
+.term:hover, .term:focus-visible { background: var(--accent-soft); outline: none; }
+.term-pop { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(86px + env(safe-area-inset-bottom, 0px)); width: min(520px, calc(100vw - 24px)); z-index: 60; background: var(--surface); color: var(--fg); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 12px 40px rgba(0,0,0,.22); padding: 14px 16px; }
+.term-pop p { margin: 6px 0 8px; line-height: 1.5; }
+.term-pop-head { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+.term-x { border: 0; background: var(--surface-2); color: var(--fg); width: 30px; height: 30px; border-radius: 50%; font-size: 18px; line-height: 1; flex-shrink: 0; }
+@media (min-width: 900px) { .term-pop { bottom: 24px; } }
+/* Lire tout le cours, lexique */
+.lire { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1000px) { .lire { grid-template-columns: 260px minmax(0, 1fr); align-items: start; } .lire-toc { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow: auto; } }
+.lire-toc ol { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 13.5px; }
+.lire-toc a { color: var(--fg); }
+.lire-main { display: grid; gap: 16px; min-width: 0; }
+.lire-ch { padding: clamp(20px, 4vw, 40px); min-width: 0; scroll-margin-top: 80px; }
+.lire-foot { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.lex-q { width: 100%; margin-bottom: 14px; font-size: 16px; }
+.hooks { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); margin-top: 10px; }
+.hook { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.hook ul, .blk-list { margin: 6px 0 0; padding-left: 18px; font-size: 14px; display: grid; gap: 4px; }
+.blk { border-top: 1px solid var(--line); padding: 10px 0; }
+.blk summary { cursor: pointer; }
+.blk-list { margin: 8px 0 10px; }
+.blk.hide .blk-list b { color: transparent; background: var(--surface-2); border-radius: 4px; }
+
 </style>
 </head>
 <body>
@@ -1075,7 +1101,7 @@ const __m1 = (() => {
 
 // Analyse du hash en route. Pur.
 // Routes : #accueil #matieres #revision #examens #planning #methode #jeux #associer #vrai-faux #defi #frise #telecharger #parametres #importer #dictee
-//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #guide-<matiere>-<chapitre>  #audio-<matiere>[-qr]  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>  #analyse-<matiere>  #recit-<matiere>  #oral-<matiere>
+//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #guide-<matiere>-<chapitre>  #audio-<matiere>[-qr]  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>  #analyse-<matiere>  #recit-<matiere>  #oral-<matiere>  #lire-<matiere>  #lexique-<matiere>
 
 const CHAPTER_TABS = ["resume", "essentiel", "fiches", "quiz", "examen"];
 const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", jeux: "jeux", associer: "jeux", "vrai-faux": "jeux", defi: "defi", frise: "frise", telecharger: "downloads", dictee: "dictee", parametres: "settings", matieres: "subjects", importer: "import" };
@@ -1095,7 +1121,7 @@ function parseRoute(hash, content) {
   }
   if ((mm = h.match(/^blanc-([a-z0-9]+)$/i))) return { name: "blanc", m: M.find((x) => x.id === mm[1]), nav: "#m-" + mm[1], tab: "#matieres" };
   if ((mm = h.match(/^audio-([a-z0-9]+)(-qr)?$/i))) return { name: "audio", m: M.find((x) => x.id === mm[1]), kind: mm[2] ? "qr" : "resume", nav: "#m-" + mm[1], tab: "#matieres" };
-  if ((mm = h.match(/^(epreuve|flash|analyse|recit|oral)-([a-z0-9]+)$/i))) return { name: mm[1].toLowerCase(), m: M.find((x) => x.id === mm[2]), nav: "#m-" + mm[2], tab: "#matieres" };
+  if ((mm = h.match(/^(epreuve|flash|analyse|recit|oral|lire|lexique)-([a-z0-9]+)$/i))) return { name: mm[1].toLowerCase(), m: M.find((x) => x.id === mm[2]), nav: "#m-" + mm[2], tab: "#matieres" };
   const GROUP = { dictee: "#jeux", defi: "#jeux", frise: "#jeux", associer: "#jeux", "vrai-faux": "#jeux" };
   if (SIMPLE[h]) return { name: SIMPLE[h], nav: GROUP[h] || "#" + h, tab: GROUP[h] || "#" + h };
   return { name: "unknown", id: h };
@@ -4969,8 +4995,142 @@ const oralCount = (m) => (m.chapitres || []).reduce((s, c) => s + (c.questionsEx
 return { qeKey, oralAudio, oralDeck, oralCount };
 })();
 
-// ---- src/domain/speech.js
+// ---- src/domain/glossary.js
 const __m41 = (() => {
+
+// Lexique d'une matière : toutes les définitions du cours, et les formes sous lesquelles
+// un terme apparaît dans le texte (pour l'expliquer au toucher). Pur.
+
+const norm = (s) => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+/** Formes cherchées pour un terme : « Déclarer / affecter » -> déclarer, affecter ; sans parenthèses. */
+function termForms(terme) {
+  const base = String(terme || "").replace(/\*+/g, "").replace(/\([^)]*\)/g, " ");
+  return [...new Set(base.split(/\s+\/\s+|\s*;\s*|,\s+(?=[A-ZÀ-Ý])/).map((x) => x.replace(/\s+/g, " ").trim()).filter((x) => x.length >= 3))];
+}
+
+/** Entrées du lexique d'une matière, triées alphabétiquement : { terme, def, c, forms }. */
+function glossary(m) {
+  const out = [], seen = new Set();
+  for (const c of (m && m.chapitres) || []) for (const d of c.definitions || []) {
+    if (!d || !d.terme || !d.def) continue;
+    const k = norm(d.terme).trim();
+    if (seen.has(k)) continue;
+    seen.add(k);
+    out.push({ terme: d.terme, def: d.def, c, forms: termForms(d.terme) });
+  }
+  return out.sort((a, b) => norm(a.terme).localeCompare(norm(b.terme)));
+}
+
+/**
+ * Expression régulière qui trouve les termes dans un texte (mots entiers, insensible à la casse ;
+ * les plus longs d'abord). Renvoie { re, index } : index[forme normalisée] = entrée.
+ */
+function termMatcher(entries) {
+  const index = {}, forms = [];
+  for (const e of entries) for (const f of e.forms) { const k = norm(f); if (!index[k]) { index[k] = e; forms.push(f); } }
+  if (!forms.length) return null;
+  forms.sort((a, b) => b.length - a.length);
+  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return { re: new RegExp("(^|[^\\p{L}\\p{N}])(" + forms.map(esc).join("|") + ")(?=$|[^\\p{L}\\p{N}])", "giu"), index, norm };
+}
+
+/** Recherche dans le lexique (terme ou définition). */
+function searchGlossary(entries, q) {
+  const t = norm(q).trim();
+  if (!t) return entries;
+  return entries.filter((e) => norm(e.terme).includes(t) || norm(e.def).includes(t));
+}
+
+return { termForms, glossary, termMatcher, searchGlossary };
+})();
+
+// ---- src/ui/components/glossary.js
+const __m42 = (() => {
+const { esc } = __m0;
+const { ic } = __m7;
+const { inline } = __m8;
+const { glossary, termMatcher } = __m41;
+// Mots expliqués : dans le texte du cours, les termes définis dans la matière deviennent
+// touchables ; leur définition (celle du cours) s'affiche dans une bulle.
+
+
+
+
+
+
+const KEY = "ihecs-mots";
+const glossOn = () => { try { return localStorage.getItem(KEY) !== "0"; } catch (e) { return true; } };
+const setOn = (v) => { try { localStorage.setItem(KEY, v ? "1" : "0"); } catch (e) { /* rien */ } };
+const SKIP = /^(CODE|PRE|A|BUTTON|SCRIPT|STYLE|H1|H2|TEXTAREA|INPUT)$/;
+
+/** Interrupteur « Mots expliqués ». */
+function glossToggle(m) {
+  const n = glossary(m).length;
+  if (!n) return "";
+  const on = glossOn();
+  return '<div class="gloss-bar"><button type="button" class="btn btn-plain btn-sm" id="gloss-toggle" aria-pressed="' + on + '">' + ic("book", 14) + "<span>Mots expliqués : " + (on ? "activés" : "désactivés") + '</span></button><a class="small" href="#lexique-' + esc(m.id) + '">Lexique · ' + n + " mots</a></div>";
+}
+
+/** Rend les termes du cours touchables dans `root`, une fois par terme. */
+function bindGlossary(root, m, onToggle) {
+  const t = document.getElementById("gloss-toggle");
+  if (t && onToggle) t.onclick = () => { setOn(!glossOn()); onToggle(); };
+  if (!root || !glossOn()) return;
+  const entries = glossary(m), mt = termMatcher(entries);
+  if (!mt) return;
+  const done = new Set(), list = [];
+  const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode: (n) => { for (let p = n.parentNode; p && p !== root; p = p.parentNode) if (SKIP.test(p.nodeName) || (p.classList && p.classList.contains("term"))) return NodeFilter.FILTER_REJECT; return n.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT; }
+  });
+  const nodes = [];
+  while (walk.nextNode()) nodes.push(walk.currentNode);
+  for (const node of nodes) {
+    const text = node.nodeValue;
+    mt.re.lastIndex = 0;
+    let m2, last = 0, frag = null;
+    while ((m2 = mt.re.exec(text))) {
+      const word = m2[2], k = mt.norm(word), e = mt.index[k];
+      if (!e || done.has(e)) continue;
+      done.add(e);
+      frag = frag || document.createDocumentFragment();
+      const start = m2.index + m2[1].length;
+      frag.appendChild(document.createTextNode(text.slice(last, start)));
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "term"; b.textContent = word; b.dataset.term = String(list.length);
+      list.push(e);
+      frag.appendChild(b);
+      last = start + word.length;
+    }
+    if (frag) { frag.appendChild(document.createTextNode(text.slice(last))); node.parentNode.replaceChild(frag, node); }
+  }
+  root.addEventListener("click", (ev) => {
+    const b = ev.target.closest && ev.target.closest(".term");
+    if (!b || !root.contains(b)) return;
+    show(list[Number(b.dataset.term)], m, b);
+  });
+}
+
+function show(e, m, from) {
+  let pop = document.getElementById("term-pop");
+  if (!pop) {
+    pop = document.createElement("div");
+    pop.id = "term-pop"; pop.className = "term-pop"; pop.setAttribute("role", "dialog"); pop.setAttribute("aria-live", "polite");
+    document.body.appendChild(pop);
+    document.addEventListener("click", (ev) => { if (pop.hidden || pop.contains(ev.target) || (ev.target.closest && ev.target.closest(".term"))) return; pop.hidden = true; });
+    document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") pop.hidden = true; });
+    window.addEventListener("hashchange", () => { pop.hidden = true; });
+  }
+  pop.innerHTML = '<div class="term-pop-head"><b>' + inline(e.terme) + '</b><button type="button" class="term-x" aria-label="Fermer">×</button></div><p>' + inline(e.def) + '</p><a class="small" href="#c-' + esc(m.id) + "-" + esc(e.c.id) + '-essentiel">' + esc(e.c.titre) + "</a>";
+  pop.hidden = false;
+  pop.querySelector(".term-x").onclick = () => { pop.hidden = true; if (from) from.focus(); };
+}
+
+return { glossOn, glossToggle, bindGlossary };
+})();
+
+// ---- src/domain/speech.js
+const __m43 = (() => {
 
 // Texte à lire par la voix du téléphone (synthèse du navigateur) : même préparation que
 // scripts/audio.py pour les fichiers audio, en plus simple. Pur.
@@ -5041,7 +5201,7 @@ return { speakable, resumeSegments, qrSegments };
 })();
 
 // ---- src/ui/views/chapter.js
-const __m42 = (() => {
+const __m44 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline, md } = __m8;
@@ -5058,8 +5218,10 @@ const { statusPill } = __m13;
 const { bindGuide, guideBanner, guideButton } = __m11;
 const { audioPlayer, bindAudio, chapterAudio } = __m39;
 const { qeKey } = __m40;
-const { qrSegments, resumeSegments } = __m41;
+const { bindGlossary, glossToggle } = __m42;
+const { qrSegments, resumeSegments } = __m43;
 // Chapitre : onglets Résumé, L'essentiel, Fiches, Quiz, Questions d'examen (motif ARIA « tabs »).
+
 
 
 
@@ -5100,7 +5262,7 @@ function chapterView(m, c, tab) {
     body = '<div class="reader"><article class="card" style="padding:clamp(22px,4vw,44px);min-width:0">' +
       audioPlayer(aud, "Écouter le résumé", "tous les chapitres à la suite", "#audio-" + m.id) +
       (tts ? '<div class="tts" id="tts"><button class="btn btn-plain btn-sm" id="tts-play" type="button" aria-pressed="false">' + ic("play", 14) + '<span>Écouter le résumé</span></button><button class="btn btn-plain btn-sm" id="tts-stop" type="button" hidden>' + ic("reset", 14) + "Arrêter</button></div>" : "") +
-      '<div class="prose" id="prose">' + r.html + "</div>" +
+      glossToggle(m) + '<div class="prose" id="prose">' + r.html + "</div>" +
       '<div class="card-flat read-done"><div><b>' + (s.lu ? "Chapitre lu" : "Tu as fini de lire ?") + '</b><div class="small muted">' + (s.lu ? "Passe aux fiches pour mémoriser." : "Marque-le comme lu pour suivre ta progression.") + "</div></div>" +
       (s.lu ? '<a class="btn" href="' + base + 'fiches">Passer aux fiches</a>' : '<button class="btn" id="mark-read" type="button">' + ic("check", 16) + "Marquer comme lu</button>") + "</div></article>" +
       (r.toc.length ? '<nav class="toc" aria-label="Sommaire"><div class="eyebrow">Sommaire</div>' + r.toc.map((t) => '<a href="#' + t.id + '" data-anchor="' + t.id + '">' + inline(t.t) + "</a>").join("") + "</nav>" : "") + "</div>";
@@ -5194,6 +5356,7 @@ function bindChapter(m, c, tab) {
   if (tab === "essentiel" && $("#recall")) bindRecall(m, c);
   if (tab === "essentiel" && $("#cloze-toggle")) bindCloze(c);
   if (tab === "resume" && $("#tts")) bindSpeech();
+  if (tab === "resume" && $("#prose")) bindGlossary($("#prose"), m, () => app.render());
   if ($(".aud")) bindAudio($(".aud"), { title: c.titre, artist: m.nom }, null, () => (tab === "fiches" ? qrSegments(m, c) : resumeSegments(m, c)));
   if (tab === "examen") bindExamQuestions(m, c);
   if (tab === "fiches") {
@@ -5358,7 +5521,7 @@ return { chapterView, speechChunks, mockExamView };
 })();
 
 // ---- src/content/dictees.js
-const __m43 = (() => {
+const __m45 = (() => {
 
 // Généré par scripts/dictee_build.py (hors dépôt) : phrases correctes tirées des corrigés
 // des exercices CCDMD fournis au cours d'Expression écrite, et le modèle de récit de BD du cours.
@@ -5725,7 +5888,7 @@ return { DICTEES };
 })();
 
 // ---- src/domain/dictee.js
-const __m44 = (() => {
+const __m46 = (() => {
 
 // Dictée : découpage en groupes de mots à lire, texte à prononcer (ponctuation dite à voix
 // haute), comparaison mot à mot de la copie avec le texte et barème du cours
@@ -5843,7 +6006,7 @@ return { clean, tokens, isPunct, same, compare, groups, spoken, plain, buildDict
 })();
 
 // ---- src/domain/mock.js
-const __m45 = (() => {
+const __m47 = (() => {
 
 // Examen blanc au format réel : les parties (QCM, réponses courtes, questions ouvertes)
 // sont déduites de la carte « Examen » de la matière ; les questions sont tirées dans
@@ -5936,7 +6099,7 @@ return { examMinutes, examFormat, POINTS, spread, buildMock, noteSur20 };
 })();
 
 // ---- src/domain/timeline.js
-const __m46 = (() => {
+const __m48 = (() => {
 
 // Frise chronologique : extrait les tableaux « Date | Événement » des résumés de cours
 // et calcule une clé de tri (année, mois, jour). Pur : aucun accès au DOM.
@@ -6011,16 +6174,16 @@ return { dateKey, yearOf, extractDates, pickDistinct, nearbyDates };
 })();
 
 // ---- src/ui/views/epreuve.js
-const __m47 = (() => {
+const __m49 = (() => {
 const { cap, examDate, fmtLong, fmtTime } = __m3;
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
-const { DICTEES } = __m43;
-const { buildDictation, compare, groups, isPunct, plain, spoken } = __m44;
+const { DICTEES } = __m45;
+const { buildDictation, compare, groups, isPunct, plain, spoken } = __m46;
 const { recordAnswer } = __m31;
-const { buildMock, noteSur20, POINTS } = __m45;
-const { extractDates } = __m46;
+const { buildMock, noteSur20, POINTS } = __m47;
+const { extractDates } = __m48;
 const { app } = __m6;
 const { bindGrade, gradeHtml } = __m34;
 const { $, $$, toast } = __m10;
@@ -6315,12 +6478,12 @@ return { epreuveView, dicteeView, flashView };
 })();
 
 // ---- src/ui/views/audio.js
-const __m48 = (() => {
+const __m50 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { fmtMin, playlist } = __m36;
 const { audioBase, bindAudio, heard, phoneVoice, sleepSeg, speedSeg, ttsPanel, voiceSeg } = __m39;
-const { qrSegments, resumeSegments } = __m41;
+const { qrSegments, resumeSegments } = __m43;
 const { $, $$ } = __m10;
 // Page « Écouter » d'une matière (#audio-<matière>, #audio-<matière>-qr) : tous les chapitres
 // en audio, à la suite, comme un podcast. Les questions-réponses laissent un silence pour répondre.
@@ -6391,7 +6554,7 @@ return { audioView };
 })();
 
 // ---- src/ui/views/oral.js
-const __m49 = (() => {
+const __m51 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
@@ -6565,8 +6728,92 @@ function done(m, slot) {
 return { oralView };
 })();
 
+// ---- src/ui/views/lire.js
+const __m52 = (() => {
+const { dayKey } = __m3;
+const { esc, safeColor } = __m0;
+const { ic } = __m7;
+const { inline, md } = __m8;
+const { fmtMin } = __m36;
+const { glossary, searchGlossary } = __m41;
+const { app } = __m6;
+const { bindGlossary, glossToggle } = __m42;
+const { $, $$, toast } = __m10;
+// « Lire tout le cours » (#lire-<matière>) : tous les résumés d'une matière à la suite,
+// avec les mots expliqués, et « Marquer comme lu » chapitre par chapitre.
+// Lexique (#lexique-<matière>) : toutes les définitions du cours, avec recherche.
+
+
+
+
+
+
+
+
+
+
+
+const crumbs = (m, label) => '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + '<a href="#m-' + m.id + '">' + esc(m.nom) + "</a>" + ic("chev", 12) + "<span>" + label + "</span></nav>";
+const words = (t) => (String(t || "").match(/[\wÀ-ÿ'’]+/g) || []).length;
+
+function lireView(m) {
+  const ch = (m.chapitres || []).filter((c) => c.resume);
+  const lu = (c) => !!(app.state.lu && app.state.lu[m.id + "|" + c.id]);
+  const total = Math.max(1, Math.round(ch.reduce((s, c) => s + words(c.resume), 0) / 200));
+  const nLu = ch.filter(lu).length;
+  const toc = '<nav class="card lire-toc" aria-label="Chapitres"><div class="eyebrow">' + nLu + " / " + ch.length + ' chapitres lus</div><div class="bar" style="margin:8px 0 10px"><i style="width:' + Math.round(nLu / Math.max(1, ch.length) * 100) + '%"></i></div><ol>' +
+    ch.map((c) => '<li><a href="#lire-' + m.id + '" data-to="lc-' + esc(c.id) + '">' + (lu(c) ? ic("check", 13) : "") + esc(c.titre) + "</a></li>").join("") + "</ol></nav>";
+  const body = ch.map((c, i) => {
+    const r = md(c.resume);
+    return '<article class="card lire-ch" id="lc-' + esc(c.id) + '"><div class="eyebrow">Chapitre ' + (i + 1) + " / " + ch.length + " · " + fmtMin(Math.max(1, Math.round(words(c.resume) / 200))) + ' de lecture</div><h2 class="h-sec">' + inline(c.titre) + "</h2>" +
+      '<div class="prose lire-prose">' + r.html + "</div>" +
+      '<div class="lire-foot">' + (lu(c) ? '<span class="pill pill-good">' + ic("check", 13) + "Lu</span>" : '<button class="btn btn-sm" type="button" data-lu="' + esc(c.id) + '">' + ic("check", 14) + "Marquer comme lu</button>") +
+      '<a class="btn btn-plain btn-sm" href="#c-' + m.id + "-" + c.id + '-fiches">Fiches</a><a class="btn btn-plain btn-sm" href="#c-' + m.id + "-" + c.id + '-quiz">Quiz</a></div></article>';
+  }).join("");
+  const html = crumbs(m, "Lire tout le cours") + '<header class="page-head"><div><div class="eyebrow" style="color:' + safeColor(m.couleur) + '">' + esc(m.nom) + '</div><h1 class="h-large">Lire tout le cours</h1><p class="lead">Les ' + ch.length + " chapitres à la suite, environ " + fmtMin(total) + " de lecture. Touche un mot souligné pour voir sa définition du cours. Lire ne suffit pas pour retenir : après chaque chapitre, fais ses fiches ou son quiz, le jour même ou le lendemain.</p></div></header>" +
+    glossToggle(m) + '<div class="lire">' + toc + '<div class="lire-main">' + body + "</div></div>";
+  return { html, bind: () => bindLire(m) };
+}
+
+function bindLire(m) {
+  let first = true;
+  $$(".lire-prose").forEach((p) => { bindGlossary(p, m, first ? () => app.render() : null); first = false; });
+  $$("[data-to]").forEach((a) => (a.onclick = (e) => { e.preventDefault(); const t = document.getElementById(a.dataset.to); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); }));
+  $$("[data-lu]").forEach((b) => (b.onclick = () => {
+    const cid = b.dataset.lu;
+    app.state.lu[m.id + "|" + cid] = true;
+    const pk = m.id + "|etude|" + cid;
+    if (!app.state.plan[pk]) app.state.plan[pk] = dayKey(app.today());
+    app.log(2); app.save();
+    toast("Chapitre marqué comme lu : son rappel de mémoire est prévu demain");
+    const y = window.scrollY;
+    app.render();
+    window.scrollTo(0, y);
+  }));
+}
+
+let lexQ = "";
+function lexiqueView(m) {
+  const all = glossary(m);
+  const html = crumbs(m, "Lexique") + '<header class="page-head"><div><div class="eyebrow" style="color:' + safeColor(m.couleur) + '">' + esc(m.nom) + '</div><h1 class="h-large">Lexique</h1><p class="lead">Les ' + all.length + " mots définis dans le cours, de A à Z. Pour retenir un mot : redis sa définition de mémoire, puis donne un exemple.</p></div></header>" +
+    '<label class="sr-only" for="lex-q">Chercher un mot</label><input id="lex-q" class="input lex-q" type="search" placeholder="Chercher un mot ou une idée…" value="' + esc(lexQ) + '">' +
+    '<div class="card"><dl class="defs" id="lex-list"></dl><p class="small muted" id="lex-n"></p></div>';
+  return { html, bind: () => {
+    const draw = () => {
+      const r = searchGlossary(all, lexQ);
+      $("#lex-list").innerHTML = r.map((e) => '<div class="def"><dt>' + esc(e.terme) + "</dt><dd>" + inline(e.def) + ' <a class="small" href="#c-' + m.id + "-" + e.c.id + '-essentiel">' + esc(e.c.titre) + "</a></dd></div>").join("");
+      $("#lex-n").textContent = r.length + " mot" + (r.length > 1 ? "s" : "");
+    };
+    $("#lex-q").oninput = (e) => { lexQ = e.target.value; draw(); };
+    draw();
+  } };
+}
+
+return { lireView, lexiqueView };
+})();
+
 // ---- src/domain/ateliers.js
-const __m50 = (() => {
+const __m53 = (() => {
 
 // Ateliers d'écriture : analyse d'image (Code) et récit de BD (Expression écrite).
 // La grille, les étapes et les critères sont lus dans le texte du cours. Pur.
@@ -6655,11 +6902,11 @@ return { findChapter, tableAfter, section, analysisGrid, storySteps, criteria, s
 })();
 
 // ---- src/ui/views/ateliers.js
-const __m51 = (() => {
+const __m54 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline, md } = __m8;
-const { analysisGrid, connectors, criteria, findChapter, hasDialogue, section, sentences, storySteps } = __m50;
+const { analysisGrid, connectors, criteria, findChapter, hasDialogue, section, sentences, storySteps } = __m53;
 const { keywords, normalize } = __m33;
 const { app } = __m6;
 const { $, $$, toast } = __m10;
@@ -6822,11 +7069,11 @@ return { analyseChapter, recitChapter, analyseView, recitView };
 })();
 
 // ---- src/domain/planner.js
-const __m52 = (() => {
+const __m55 = (() => {
 const { addDays, dayKey, daysBetween, examDate, fmtTime, parseDay, startOfDay } = __m3;
-const { findChapter } = __m50;
+const { findChapter } = __m53;
 const { oralCount } = __m40;
-const { examFormat, examMinutes } = __m45;
+const { examFormat, examMinutes } = __m47;
 const { chapStats, MASTERED_THRESHOLD } = __m16;
 // Planning automatique, « plan d'attaque ».
 // Méthodes appliquées (voir la page Méthode) :
@@ -7098,7 +7345,7 @@ return { DEFAULT_HOURS, HOURS_CHOICES, ROUTINE_MIN, hoursOf, dailyBudget, DAILY_
 })();
 
 // ---- src/domain/ics.js
-const __m53 = (() => {
+const __m56 = (() => {
 const { dayKey } = __m3;
 // Export du planning vers un agenda (fichier .ics, RFC 5545). Fonctions pures.
 // Une séance de révision par jour (heure choisie, durée = somme des tâches) et un
@@ -7180,19 +7427,19 @@ return { icsEscape, icsFold, buildIcs, icsFileName };
 })();
 
 // ---- src/ui/views/study.js
-const __m54 = (() => {
+const __m57 = (() => {
 const { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
-const { buildIcs, icsFileName } = __m53;
-const { buildPlan, HOURS_CHOICES, hoursOf } = __m52;
+const { buildIcs, icsFileName } = __m56;
+const { buildPlan, HOURS_CHOICES, hoursOf } = __m55;
 const { subjectProgress } = __m16;
 const { allCards, dueCards, orderDue, weakCards } = __m15;
 const { app } = __m6;
 const { mountFlashcards } = __m29;
 const { mountQuiz } = __m32;
 const { errorItems } = __m31;
-const { analyseChapter, recitChapter } = __m51;
+const { analyseChapter, recitChapter } = __m54;
 const { $, $$, shuffle, toast } = __m10;
 const { banner, bar, dot, ring, taskRow } = __m13;
 // Révision du jour, examens, planning.
@@ -7362,7 +7609,7 @@ return { setRevMode, revisionView, examsView, planningView };
 })();
 
 // ---- src/ui/components/timer.js
-const __m55 = (() => {
+const __m58 = (() => {
 const { pad } = __m3;
 const { ic } = __m7;
 const { app } = __m6;
@@ -7428,18 +7675,18 @@ return { renderTimer };
 })();
 
 // ---- src/ui/views/home.js
-const __m56 = (() => {
+const __m59 = (() => {
 const { cap, daysBetween, dayKey, examDate, fmt, fmtLong, fmtTime, startOfDay } = __m3;
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { lastWeek, streak } = __m4;
 const { gameProfile } = __m27;
-const { buildPlan } = __m52;
+const { buildPlan } = __m55;
 const { overall, subjectProgress } = __m16;
 const { dueCards, orderDue, weakCards } = __m15;
-const { setRevMode } = __m54;
+const { setRevMode } = __m57;
 const { app } = __m6;
-const { renderTimer } = __m55;
+const { renderTimer } = __m58;
 const { banner, bar, heroColors, ring, sortByExam, statTile, taskRow, tile } = __m13;
 // Tableau de bord.
 
@@ -7556,13 +7803,13 @@ return { homeView };
 })();
 
 // ---- src/ui/views/methode.js
-const __m57 = (() => {
+const __m60 = (() => {
 const { cap, daysBetween, examDate, fmt, fmtTime, startOfDay, addDays } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
 const { subjectProgress } = __m16;
-const { examFormat } = __m45;
-const { findChapter } = __m50;
+const { examFormat } = __m47;
+const { findChapter } = __m53;
 const { app } = __m6;
 const { dot } = __m13;
 // Page Méthode : comment tout apprendre en deux semaines, avec des techniques
@@ -7615,6 +7862,7 @@ const SOURCES = [
 ];
 
 const MEMO = [
+  ["search", "Un mot que tu ne comprends pas ? D'abord le comprendre", "On retient mal ce qu'on ne comprend pas. Touche le mot souligné dans le cours (ou cherche-le dans le Lexique), redis la définition avec tes mots, puis trouve un exemple à toi.", "« Booléen » : une valeur qui ne peut être que vrai ou faux, comme un interrupteur allumé ou éteint."],
   ["pen", "Acronymes et phrases-clés", "Prends la première lettre de chaque élément d'une liste et fabrique un mot ou une phrase absurde. Plus c'est drôle, mieux ça colle.", "les causes de 14-18 : « Nos Rivaux Arment Tous leurs Alliés » (nationalismes, rivalités, armements, territoires, alliances)."],
   ["home", "Palais de mémoire", "Imagine un trajet que tu connais par cœur (ta maison). Pose chaque élément à retenir dans une pièce, avec une image frappante. Pour réciter, refais le trajet.", "les dates d'histoire : 1789 dans l'entrée, 1815 dans la cuisine…"],
   ["eye", "Images mentales et double codage", "Associe chaque notion à une image ou un petit schéma. Mot + image = deux chemins vers le souvenir.", "le roseau pensant de Pascal : un roseau qui plie mais réfléchit."],
@@ -7725,7 +7973,7 @@ return { methodeView };
 })();
 
 // ---- src/ui/views/defi.js
-const __m58 = (() => {
+const __m61 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
@@ -7883,16 +8131,75 @@ function confetti() {
 return { setDefiPick, defiView, confetti };
 })();
 
+// ---- src/domain/datehooks.js
+const __m62 = (() => {
+const { yearOf } = __m48;
+// Accroches pour retenir les dates : calculées à partir des dates du cours uniquement
+// (même jour de l'année, écarts ronds, années chargées), et découpage en blocs. Pur.
+
+
+
+const MOIS = ["", "janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+const ROUND = [10, 20, 25, 50, 75, 100, 150, 200];
+
+/** Blocs d'environ `size` dates consécutives (la mémoire immédiate tient 4 à 7 éléments). */
+function dateBlocks(items, size = 6) {
+  const n = Math.max(1, Math.round(items.length / size));
+  const per = Math.ceil(items.length / n), out = [];
+  for (let i = 0; i < items.length; i += per) out.push(items.slice(i, i + per));
+  return out;
+}
+
+/**
+ * Accroches entre dates : { kind, titre, items }.
+ * - « jour » : même jour et même mois, années différentes ;
+ * - « annee » : au moins deux événements la même année ;
+ * - « ecart » : écart rond (10, 25, 50, 100… ans) entre deux dates précises.
+ */
+function dateHooks(items, max = 30) {
+  const out = [];
+  const byDay = new Map(), byYear = new Map();
+  for (const x of items) {
+    const md = x.key % 10000, y = yearOf(x.key);
+    if (md % 100 && Math.floor(md / 100)) { const k = md; if (!byDay.has(k)) byDay.set(k, []); byDay.get(k).push(x); }
+    if (!byYear.has(y)) byYear.set(y, []); byYear.get(y).push(x);
+  }
+  for (const [k, arr] of byDay) {
+    const ys = new Set(arr.map((x) => yearOf(x.key)));
+    if (arr.length > 1 && ys.size > 1) out.push({ kind: "jour", titre: "Le " + (k % 100 === 1 ? "1er" : k % 100) + " " + MOIS[Math.floor(k / 100)] + ", " + arr.length + " fois", items: arr });
+  }
+  for (const [y, arr] of byYear) if (arr.length > 1) out.push({ kind: "annee", titre: y + " : " + arr.length + " événements la même année", items: arr });
+  const precise = items.filter((x) => x.key % 10000);
+  const seen = new Set();
+  for (let i = 0; i < precise.length; i++) for (let j = i + 1; j < precise.length; j++) {
+    const a = precise[i], b = precise[j], gap = yearOf(b.key) - yearOf(a.key);
+    if (!ROUND.includes(gap)) continue;
+    // Une seule accroche par couple d'années ; les petits écarts seulement entre dates au jour près.
+    if (gap < 50 && (!(a.key % 100) || !(b.key % 100))) continue;
+    const id = yearOf(a.key) + "|" + yearOf(b.key);
+    if (seen.has(id)) continue;
+    seen.add(id);
+    out.push({ kind: "ecart", titre: gap + " ans d'écart", items: [a, b], gap });
+  }
+  // Les plus parlantes d'abord : même jour, puis grands écarts ronds, puis années chargées.
+  const rank = (h) => (h.kind === "jour" ? 0 : h.kind === "ecart" ? (h.gap >= 100 ? 1 : 2) : 3);
+  return out.sort((a, b) => rank(a) - rank(b) || (b.gap || 0) - (a.gap || 0)).slice(0, max);
+}
+
+return { dateBlocks, dateHooks };
+})();
+
 // ---- src/ui/views/frise.js
-const __m59 = (() => {
+const __m63 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
-const { extractDates, nearbyDates, pickDistinct, yearOf } = __m46;
+const { dateBlocks, dateHooks } = __m62;
+const { extractDates, nearbyDates, pickDistinct, yearOf } = __m48;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m10;
-const { confetti } = __m58;
+const { confetti } = __m61;
 // Frise des dates : apprendre les dates des tableaux « Date | Événement » du cours.
-// Trois modes : remettre dans l'ordre, retrouver la date, réviser la frise (dates cachées).
+// Quatre modes : retenir (accroches et blocs), remettre dans l'ordre, retrouver la date, réviser la frise.
 // Seuls les records sont enregistrés (plan["frise|ordre"], plan["frise|date"]).
 
 
@@ -7902,7 +8209,8 @@ const { confetti } = __m58;
 
 
 
-let mode = "ordre";
+
+let mode = "retenir";
 const ROUNDS = 10;
 const best = (k) => Number(app.state.plan["frise|" + k]) || 0;
 function saveBest(k, v) {
@@ -7918,7 +8226,7 @@ function friseView() {
   const html = '<header class="page-head"><div><div class="eyebrow">Jeu · Dates par cœur</div><h1 class="h-large">Frise des dates</h1><p class="lead">' +
     (items.length ? "<b>" + items.length + " dates</b> tirées des tableaux de ton cours (" + subj.map((m) => esc(m.nom)).join(", ") + "). Place-les dans le temps, retrouve-les, puis révise la frise complète." : "") + "</p></div></header>" +
     (items.length
-      ? '<div class="seg" role="group" aria-label="Mode" style="margin-bottom:18px">' + seg("ordre", "Remettre en ordre") + seg("date", "Quelle date ?") + seg("frise", "La frise") + "</div><div id=\"frise-slot\"></div>"
+      ? '<div class="seg" role="group" aria-label="Mode" style="margin-bottom:18px">' + seg("retenir", "Retenir") + seg("ordre", "Remettre en ordre") + seg("date", "Quelle date ?") + seg("frise", "La frise") + "</div><div id=\"frise-slot\"></div>"
       : '<div class="card empty"><p>Aucun tableau « Date | Événement » dans tes cours pour l\'instant.</p></div>');
   return { html, bind: () => bind(items) };
 }
@@ -7927,7 +8235,8 @@ function bind(items) {
   $$("[data-fmode]").forEach((b) => (b.onclick = () => { mode = b.dataset.fmode; app.render(); }));
   const slot = $("#frise-slot");
   if (!slot) return;
-  if (mode === "ordre") playOrder(slot, items);
+  if (mode === "retenir") showHooks(slot, items);
+  else if (mode === "ordre") playOrder(slot, items);
   else if (mode === "date") playDate(slot, items);
   else showFrise(slot, items);
 }
@@ -8027,11 +8336,29 @@ function showFrise(slot, items) {
   render();
 }
 
+// --- Mode « Retenir » : des accroches entre dates du cours, puis la liste découpée en blocs.
+const TIPS = [
+  ["Raconte une histoire", "Relie les dates d'un bloc par « donc », « alors », « en réaction » : on retient une suite d'événements bien mieux qu'une liste."],
+  ["Accroche les dates entre elles", "Une date que tu sais déjà sert de point d'appui : « 200 ans après la Révolution, le Mur tombe »."],
+  ["Un bloc à la fois", "Apprends un bloc, cache les dates, récite, puis passe au suivant. Le lendemain, revois les blocs d'hier avant d'en ajouter un."],
+  ["Palais de mémoire", "Pour les dates qui résistent : place chaque événement dans une pièce de ta maison, avec une image qui frappe (Napoléon trempé de pluie à Waterloo, dans la cuisine)."]
+];
+function showHooks(slot, items) {
+  const hooks = dateHooks(items, 14), blocks = dateBlocks(items);
+  const li = (x) => '<li><b class="tnum">' + esc(x.date) + "</b> " + esc(x.evt) + "</li>";
+  slot.innerHTML = '<details class="card tips" style="margin-bottom:16px"><summary><b>Comment retenir les dates</b> · 4 méthodes</summary><ul class="blk-list">' + TIPS.map((t) => "<li><b>" + esc(t[0]) + "</b> : " + esc(t[1]) + "</li>").join("") + "</ul></details>" +
+    (hooks.length ? '<div class="card" style="margin-bottom:16px"><h2 class="h-card">Accroches entre les dates de ton cours</h2><p class="small muted">Calculées à partir de tes tableaux : même jour, écarts ronds, années chargées.</p><div class="hooks">' +
+      hooks.map((h) => '<div class="hook"><div class="eyebrow">' + esc(h.titre) + '</div><ul>' + h.items.map(li).join("") + "</ul></div>").join("") + "</div></div>" : "") +
+    '<div class="card"><h2 class="h-card">' + blocks.length + " blocs de " + Math.round(items.length / blocks.length) + ' dates</h2><p class="small muted">La mémoire immédiate tient 4 à 7 éléments : apprends un bloc, touche « Cacher », récite.</p>' +
+    blocks.map((b, i) => '<details class="blk"' + (i === 0 ? " open" : "") + '><summary><b>Bloc ' + (i + 1) + "</b> · " + esc(String(yearOf(b[0].key))) + " → " + esc(String(yearOf(b[b.length - 1].key))) + '</summary><ul class="blk-list">' + b.map(li).join("") + '</ul><button type="button" class="btn btn-plain btn-sm" data-blk>' + ic("eye", 14) + "<span>Cacher les dates</span></button></details>").join("") + "</div>";
+  $$("[data-blk]", slot).forEach((b) => (b.onclick = () => { const d = b.closest(".blk"); const on = d.classList.toggle("hide"); b.querySelector("span").textContent = on ? "Afficher les dates" : "Cacher les dates"; }));
+}
+
 return { friseView };
 })();
 
 // ---- src/domain/games.js
-const __m60 = (() => {
+const __m64 = (() => {
 
 // Jeux construits uniquement avec les définitions du cours : « Associer » et « Vrai ou faux ».
 // Une affirmation fausse associe un terme à la définition d'un AUTRE terme de la même matière :
@@ -8123,20 +8450,20 @@ return { definitionsOf, pickPairs, makeTrueFalse, suggest };
 })();
 
 // ---- src/ui/views/jeux.js
-const __m61 = (() => {
+const __m65 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
 const { examDate, startOfDay } = __m3;
 const { errorItems } = __m31;
-const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m60;
+const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m64;
 const { dueCards } = __m15;
-const { extractDates } = __m46;
+const { extractDates } = __m48;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m10;
 const { sortByExam } = __m13;
-const { confetti, setDefiPick } = __m58;
-const { setRevMode } = __m54;
+const { confetti, setDefiPick } = __m61;
+const { setRevMode } = __m57;
 // Salle de jeux : tous les jeux de révision au même endroit, plus « Associer » et « Vrai ou faux »
 // (construits avec les définitions du cours) et « Surprends-moi ».
 // Records : plan["assoc|<matière>"] (secondes, plus bas = mieux), plan["vf|<matière>"] (bonnes réponses).
@@ -8327,7 +8654,7 @@ return { jeuxView };
 })();
 
 // ---- src/ui/views/settings.js
-const __m62 = (() => {
+const __m66 = (() => {
 const { dayKey, fmtTime } = __m3;
 const { esc } = __m0;
 const { blankState, decodeBackup, encodeBackup, validateBackup } = __m5;
@@ -8568,7 +8895,7 @@ return { settingsView };
 })();
 
 // ---- src/ui/views/import.js
-const __m63 = (() => {
+const __m67 = (() => {
 const { esc } = __m0;
 const { ic, ICON_NAMES } = __m7;
 const { LIMITS, mergePacks, planImport, validatePack } = __m22;
@@ -8685,7 +9012,7 @@ return { importView };
 })();
 
 // ---- src/domain/readiness.js
-const __m64 = (() => {
+const __m68 = (() => {
 const { chapStats } = __m16;
 const { qeKey } = __m40;
 // « Prêt pour l'examen ? » : critères mesurés sur la progression réelle, et la prochaine action.
@@ -8737,11 +9064,12 @@ return { SEUILS, readiness };
 })();
 
 // ---- src/ui/views/subjects.js
-const __m65 = (() => {
+const __m69 = (() => {
 const { cap, daysBetween, examDate, fmtLong, fmtTime } = __m3;
 const { playlist } = __m36;
 const { oralCount } = __m40;
-const { readiness } = __m64;
+const { glossary } = __m41;
+const { readiness } = __m68;
 const { audioBase } = __m39;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -8756,9 +9084,10 @@ const { fileAt } = __m2;
 const { banner, bar, ring, statusPill, tile } = __m13;
 const { EXPORTS } = __m37;
 const { pdfHref } = __m38;
-const { analyseChapter, recitChapter } = __m51;
-const { extractDates } = __m46;
+const { analyseChapter, recitChapter } = __m54;
+const { extractDates } = __m48;
 // Liste des matières et page d'une matière.
+
 
 
 
@@ -8841,7 +9170,7 @@ function subjectView(m) {
     '<header class="subject-hero">' + tile(m, true) + '<div class="info"><h1 class="h-large">' + esc(m.nom) + '</h1><div class="meta-row">' + (m.prof ? "<span>" + ic("people") + esc(m.prof) + "</span>" : "") + (m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : "") + (m.quadrimestre ? "<span>" + ic("calendar") + esc(m.quadrimestre) + "</span>" : "") + "</div></div>" +
     ring(p, 96, 10, m.couleur, '<div style="font-size:22px;font-weight:700">' + Math.round(p * 100) + "%</div>") + "</header>" +
     readyCard(m, n) +
-    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + (recitChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#recit-' + m.id + '">' + ic("pen", 16) + "Récit de BD</a>" : "") + (analyseChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 16) + "Analyse d'image</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + (oralCount(m) ? '<a class="btn btn-ghost btn-sm" href="#oral-' + m.id + '">' + ic("mic", 16) + "Oral</a>" : "") + (playlist(m, audioBase(), "resume").length ? '<a class="btn btn-plain btn-sm" href="#audio-' + m.id + '">' + ic("headphones", 16) + "Écouter</a>" : "") + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
+    '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + (recitChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#recit-' + m.id + '">' + ic("pen", 16) + "Récit de BD</a>" : "") + (analyseChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 16) + "Analyse d'image</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + ((m.chapitres || []).some((c) => c.resume) ? '<a class="btn btn-plain btn-sm" href="#lire-' + m.id + '">' + ic("book", 16) + "Lire tout le cours</a>" : "") + (glossary(m).length ? '<a class="btn btn-plain btn-sm" href="#lexique-' + m.id + '">' + ic("search", 16) + "Lexique · " + glossary(m).length + "</a>" : "") + (oralCount(m) ? '<a class="btn btn-ghost btn-sm" href="#oral-' + m.id + '">' + ic("mic", 16) + "Oral</a>" : "") + (playlist(m, audioBase(), "resume").length ? '<a class="btn btn-plain btn-sm" href="#audio-' + m.id + '">' + ic("headphones", 16) + "Écouter</a>" : "") + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
     '<div class="grid" style="min-width:0">' + examCard + pdfCard + '<div class="card"><h2 class="h-card">Documents du cours</h2>' + files + "</div></div></div>";
   return { html, bind: () => { bindDocuments(m); bindEdit(m); } };
 }
@@ -8909,7 +9238,7 @@ return { subjectsView, subjectView };
 })();
 
 // ---- src/main.js
-const __m66 = (() => {
+const __m70 = (() => {
 const { esc } = __m0;
 const { parseRoute } = __m1;
 const { permission } = __m2;
@@ -8921,22 +9250,24 @@ const { $, $$ } = __m10;
 const { renderShell } = __m28;
 const { ic } = __m7;
 const { activateCopy, activateDemo, activateReal, hasBuiltin, openLocal, activeWorkspacePref, storedRoot, switchToDemo } = __m26;
-const { chapterView, mockExamView } = __m42;
-const { dicteeView, epreuveView, flashView } = __m47;
-const { audioView } = __m48;
-const { oralView } = __m49;
-const { analyseView, recitView } = __m51;
-const { homeView } = __m56;
-const { methodeView } = __m57;
-const { defiView } = __m58;
-const { friseView } = __m59;
-const { jeuxView } = __m61;
+const { chapterView, mockExamView } = __m44;
+const { dicteeView, epreuveView, flashView } = __m49;
+const { audioView } = __m50;
+const { oralView } = __m51;
+const { lexiqueView, lireView } = __m52;
+const { analyseView, recitView } = __m54;
+const { homeView } = __m59;
+const { methodeView } = __m60;
+const { defiView } = __m61;
+const { friseView } = __m63;
+const { jeuxView } = __m65;
 const { downloadsView } = __m38;
-const { settingsView } = __m62;
-const { importView } = __m63;
-const { examsView, planningView, revisionView } = __m54;
-const { subjectsView, subjectView } = __m65;
+const { settingsView } = __m66;
+const { importView } = __m67;
+const { examsView, planningView, revisionView } = __m57;
+const { subjectsView, subjectView } = __m69;
 // Point d'entrée : charge l'espace de travail, l'état, puis gère la navigation.
+
 
 
 
@@ -9015,6 +9346,8 @@ function viewFor(r) {
       return { html: "" };
     case "blanc": return r.m ? mockExamView(r.m) : notFoundView("examen blanc");
     case "epreuve": return r.m ? epreuveView(r.m) : notFoundView("examen blanc");
+    case "lire": return r.m ? lireView(r.m) : notFoundView("matière");
+    case "lexique": return r.m ? lexiqueView(r.m) : notFoundView("matière");
     case "oral": return r.m ? oralView(r.m) : notFoundView("matière");
     case "audio": return r.m ? audioView(r.m, r.kind) : notFoundView("matière");
     case "flash": return r.m ? flashView(r.m) : notFoundView("fiche dernière heure");

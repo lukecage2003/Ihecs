@@ -1,15 +1,16 @@
 // Frise des dates : apprendre les dates des tableaux « Date | Événement » du cours.
-// Trois modes : remettre dans l'ordre, retrouver la date, réviser la frise (dates cachées).
+// Quatre modes : retenir (accroches et blocs), remettre dans l'ordre, retrouver la date, réviser la frise.
 // Seuls les records sont enregistrés (plan["frise|ordre"], plan["frise|date"]).
 
 import { esc, safeColor } from "../../core/html.js";
 import { ic } from "../../core/icons.js";
+import { dateBlocks, dateHooks } from "../../domain/datehooks.js";
 import { extractDates, nearbyDates, pickDistinct, yearOf } from "../../domain/timeline.js";
 import { app } from "../app.js";
 import { $, $$, shuffle, toast } from "../dom.js";
 import { confetti } from "./defi.js";
 
-let mode = "ordre";
+let mode = "retenir";
 const ROUNDS = 10;
 const best = (k) => Number(app.state.plan["frise|" + k]) || 0;
 function saveBest(k, v) {
@@ -25,7 +26,7 @@ export function friseView() {
   const html = '<header class="page-head"><div><div class="eyebrow">Jeu · Dates par cœur</div><h1 class="h-large">Frise des dates</h1><p class="lead">' +
     (items.length ? "<b>" + items.length + " dates</b> tirées des tableaux de ton cours (" + subj.map((m) => esc(m.nom)).join(", ") + "). Place-les dans le temps, retrouve-les, puis révise la frise complète." : "") + "</p></div></header>" +
     (items.length
-      ? '<div class="seg" role="group" aria-label="Mode" style="margin-bottom:18px">' + seg("ordre", "Remettre en ordre") + seg("date", "Quelle date ?") + seg("frise", "La frise") + "</div><div id=\"frise-slot\"></div>"
+      ? '<div class="seg" role="group" aria-label="Mode" style="margin-bottom:18px">' + seg("retenir", "Retenir") + seg("ordre", "Remettre en ordre") + seg("date", "Quelle date ?") + seg("frise", "La frise") + "</div><div id=\"frise-slot\"></div>"
       : '<div class="card empty"><p>Aucun tableau « Date | Événement » dans tes cours pour l\'instant.</p></div>');
   return { html, bind: () => bind(items) };
 }
@@ -34,7 +35,8 @@ function bind(items) {
   $$("[data-fmode]").forEach((b) => (b.onclick = () => { mode = b.dataset.fmode; app.render(); }));
   const slot = $("#frise-slot");
   if (!slot) return;
-  if (mode === "ordre") playOrder(slot, items);
+  if (mode === "retenir") showHooks(slot, items);
+  else if (mode === "ordre") playOrder(slot, items);
   else if (mode === "date") playDate(slot, items);
   else showFrise(slot, items);
 }
@@ -132,4 +134,22 @@ function showFrise(slot, items) {
     $$("[data-hole]", slot).forEach((b) => (b.onclick = () => b.classList.add("open")));
   };
   render();
+}
+
+// --- Mode « Retenir » : des accroches entre dates du cours, puis la liste découpée en blocs.
+const TIPS = [
+  ["Raconte une histoire", "Relie les dates d'un bloc par « donc », « alors », « en réaction » : on retient une suite d'événements bien mieux qu'une liste."],
+  ["Accroche les dates entre elles", "Une date que tu sais déjà sert de point d'appui : « 200 ans après la Révolution, le Mur tombe »."],
+  ["Un bloc à la fois", "Apprends un bloc, cache les dates, récite, puis passe au suivant. Le lendemain, revois les blocs d'hier avant d'en ajouter un."],
+  ["Palais de mémoire", "Pour les dates qui résistent : place chaque événement dans une pièce de ta maison, avec une image qui frappe (Napoléon trempé de pluie à Waterloo, dans la cuisine)."]
+];
+function showHooks(slot, items) {
+  const hooks = dateHooks(items, 14), blocks = dateBlocks(items);
+  const li = (x) => '<li><b class="tnum">' + esc(x.date) + "</b> " + esc(x.evt) + "</li>";
+  slot.innerHTML = '<details class="card tips" style="margin-bottom:16px"><summary><b>Comment retenir les dates</b> · 4 méthodes</summary><ul class="blk-list">' + TIPS.map((t) => "<li><b>" + esc(t[0]) + "</b> : " + esc(t[1]) + "</li>").join("") + "</ul></details>" +
+    (hooks.length ? '<div class="card" style="margin-bottom:16px"><h2 class="h-card">Accroches entre les dates de ton cours</h2><p class="small muted">Calculées à partir de tes tableaux : même jour, écarts ronds, années chargées.</p><div class="hooks">' +
+      hooks.map((h) => '<div class="hook"><div class="eyebrow">' + esc(h.titre) + '</div><ul>' + h.items.map(li).join("") + "</ul></div>").join("") + "</div></div>" : "") +
+    '<div class="card"><h2 class="h-card">' + blocks.length + " blocs de " + Math.round(items.length / blocks.length) + ' dates</h2><p class="small muted">La mémoire immédiate tient 4 à 7 éléments : apprends un bloc, touche « Cacher », récite.</p>' +
+    blocks.map((b, i) => '<details class="blk"' + (i === 0 ? " open" : "") + '><summary><b>Bloc ' + (i + 1) + "</b> · " + esc(String(yearOf(b[0].key))) + " → " + esc(String(yearOf(b[b.length - 1].key))) + '</summary><ul class="blk-list">' + b.map(li).join("") + '</ul><button type="button" class="btn btn-plain btn-sm" data-blk>' + ic("eye", 14) + "<span>Cacher les dates</span></button></details>").join("") + "</div>";
+  $$("[data-blk]", slot).forEach((b) => (b.onclick = () => { const d = b.closest(".blk"); const on = d.classList.toggle("hide"); b.querySelector("span").textContent = on ? "Afficher les dates" : "Cacher les dates"; }));
 }

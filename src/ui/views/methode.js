@@ -48,6 +48,7 @@ const SOURCES = [
 ];
 
 const MEMO = [
+  ["search", "Un mot que tu ne comprends pas ? D'abord le comprendre", "On retient mal ce qu'on ne comprend pas. Touche le mot souligné dans le cours (ou cherche-le dans le Lexique), redis la définition avec tes mots, puis trouve un exemple à toi.", "« Booléen » : une valeur qui ne peut être que vrai ou faux, comme un interrupteur allumé ou éteint."],
   ["pen", "Acronymes et phrases-clés", "Prends la première lettre de chaque élément d'une liste et fabrique un mot ou une phrase absurde. Plus c'est drôle, mieux ça colle.", "les causes de 14-18 : « Nos Rivaux Arment Tous leurs Alliés » (nationalismes, rivalités, armements, territoires, alliances)."],
   ["home", "Palais de mémoire", "Imagine un trajet que tu connais par cœur (ta maison). Pose chaque élément à retenir dans une pièce, avec une image frappante. Pour réciter, refais le trajet.", "les dates d'histoire : 1789 dans l'entrée, 1815 dans la cuisine…"],
   ["eye", "Images mentales et double codage", "Associe chaque notion à une image ou un petit schéma. Mot + image = deux chemins vers le souvenir.", "le roseau pensant de Pascal : un roseau qui plie mais réfléchit."],

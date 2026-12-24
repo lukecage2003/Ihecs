@@ -16,6 +16,7 @@ import { statusPill } from "../widgets.js";
 import { bindGuide, guideBanner, guideButton } from "../components/guide.js";
 import { audioPlayer, bindAudio, chapterAudio } from "../components/audio.js";
 import { qeKey } from "../../domain/oral.js";
+import { bindGlossary, glossToggle } from "../components/glossary.js";
 import { qrSegments, resumeSegments } from "../../domain/speech.js";
 
 export function chapterView(m, c, tab) {
@@ -39,7 +40,7 @@ export function chapterView(m, c, tab) {
     body = '<div class="reader"><article class="card" style="padding:clamp(22px,4vw,44px);min-width:0">' +
       audioPlayer(aud, "Écouter le résumé", "tous les chapitres à la suite", "#audio-" + m.id) +
       (tts ? '<div class="tts" id="tts"><button class="btn btn-plain btn-sm" id="tts-play" type="button" aria-pressed="false">' + ic("play", 14) + '<span>Écouter le résumé</span></button><button class="btn btn-plain btn-sm" id="tts-stop" type="button" hidden>' + ic("reset", 14) + "Arrêter</button></div>" : "") +
-      '<div class="prose" id="prose">' + r.html + "</div>" +
+      glossToggle(m) + '<div class="prose" id="prose">' + r.html + "</div>" +
       '<div class="card-flat read-done"><div><b>' + (s.lu ? "Chapitre lu" : "Tu as fini de lire ?") + '</b><div class="small muted">' + (s.lu ? "Passe aux fiches pour mémoriser." : "Marque-le comme lu pour suivre ta progression.") + "</div></div>" +
       (s.lu ? '<a class="btn" href="' + base + 'fiches">Passer aux fiches</a>' : '<button class="btn" id="mark-read" type="button">' + ic("check", 16) + "Marquer comme lu</button>") + "</div></article>" +
       (r.toc.length ? '<nav class="toc" aria-label="Sommaire"><div class="eyebrow">Sommaire</div>' + r.toc.map((t) => '<a href="#' + t.id + '" data-anchor="' + t.id + '">' + inline(t.t) + "</a>").join("") + "</nav>" : "") + "</div>";
@@ -133,6 +134,7 @@ function bindChapter(m, c, tab) {
   if (tab === "essentiel" && $("#recall")) bindRecall(m, c);
   if (tab === "essentiel" && $("#cloze-toggle")) bindCloze(c);
   if (tab === "resume" && $("#tts")) bindSpeech();
+  if (tab === "resume" && $("#prose")) bindGlossary($("#prose"), m, () => app.render());
   if ($(".aud")) bindAudio($(".aud"), { title: c.titre, artist: m.nom }, null, () => (tab === "fiches" ? qrSegments(m, c) : resumeSegments(m, c)));
   if (tab === "examen") bindExamQuestions(m, c);
   if (tab === "fiches") {

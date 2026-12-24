@@ -1,5 +1,13 @@
 # Journal des modifications
 
+## 0.34.0
+
+- **Lire tout le cours** (`#lire-<matière>`) : tous les chapitres d'une matière à la suite, avec sommaire, temps de lecture et « Marquer comme lu » chapitre par chapitre.
+- **Mots expliqués** : dans le résumé, les termes définis dans le cours sont soulignés ; les toucher affiche la définition du cours (interrupteur pour les désactiver).
+- **Lexique** (`#lexique-<matière>`) : toutes les définitions du cours, de A à Z, avec recherche.
+- **Frise des dates, mode « Retenir »** : accroches calculées entre les dates du cours (même jour, écarts ronds, années chargées), dates découpées en blocs à cacher, méthodes pour retenir.
+- Méthode : technique « comprendre un mot avant de l'apprendre ».
+
 ## 0.33.0 — Voix du téléphone, arrêt automatique, cahiers d'entraînement pour tous les examens
 
 ### Ajouté

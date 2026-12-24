@@ -385,7 +385,8 @@ test("tableau de bord : niveau, badges et accès rapides", async ({ page }) => {
 test("frise des dates : remettre dans l'ordre, retrouver la date, réviser la frise", async ({ page }) => {
   await page.goto(APP + "#frise");
   await expect(page.getByRole("heading", { name: "Frise des dates" })).toBeVisible();
-  // Mode ordre : 5 événements, on les touche dans l'ordre affiché, puis correction.
+  // Le mode « Retenir » s'ouvre d'abord ; mode ordre : 5 événements touchés dans l'ordre affiché, puis correction.
+  await page.getByRole("button", { name: "Remettre en ordre" }).click();
   const its = page.locator("[data-oi]");
   await expect(its).toHaveCount(5);
   for (let i = 0; i < 5; i++) await its.nth(i).click();

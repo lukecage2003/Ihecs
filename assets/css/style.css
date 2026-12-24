@@ -1016,3 +1016,29 @@ fieldset.ep-q { padding: clamp(16px, 3vw, 22px); }
 .tts-panel { display: grid; gap: 8px; padding: 10px 12px; border-radius: 12px; background: var(--surface-2); }
 .tts-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .tts-panel select { width: 100%; margin-top: 4px; }
+
+/* Mots expliqués */
+.gloss-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin: 0 0 14px; }
+.term { font: inherit; color: inherit; background: none; border: 0; padding: 0; border-bottom: 2px dotted var(--accent); cursor: help; text-align: inherit; }
+.term:hover, .term:focus-visible { background: var(--accent-soft); outline: none; }
+.term-pop { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(86px + env(safe-area-inset-bottom, 0px)); width: min(520px, calc(100vw - 24px)); z-index: 60; background: var(--surface); color: var(--fg); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 12px 40px rgba(0,0,0,.22); padding: 14px 16px; }
+.term-pop p { margin: 6px 0 8px; line-height: 1.5; }
+.term-pop-head { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+.term-x { border: 0; background: var(--surface-2); color: var(--fg); width: 30px; height: 30px; border-radius: 50%; font-size: 18px; line-height: 1; flex-shrink: 0; }
+@media (min-width: 900px) { .term-pop { bottom: 24px; } }
+/* Lire tout le cours, lexique */
+.lire { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1000px) { .lire { grid-template-columns: 260px minmax(0, 1fr); align-items: start; } .lire-toc { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow: auto; } }
+.lire-toc ol { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 13.5px; }
+.lire-toc a { color: var(--fg); }
+.lire-main { display: grid; gap: 16px; min-width: 0; }
+.lire-ch { padding: clamp(20px, 4vw, 40px); min-width: 0; scroll-margin-top: 80px; }
+.lire-foot { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.lex-q { width: 100%; margin-bottom: 14px; font-size: 16px; }
+.hooks { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); margin-top: 10px; }
+.hook { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.hook ul, .blk-list { margin: 6px 0 0; padding-left: 18px; font-size: 14px; display: grid; gap: 4px; }
+.blk { border-top: 1px solid var(--line); padding: 10px 0; }
+.blk summary { cursor: pointer; }
+.blk-list { margin: 8px 0 10px; }
+.blk.hide .blk-list b { color: transparent; background: var(--surface-2); border-radius: 4px; }
