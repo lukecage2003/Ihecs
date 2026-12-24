@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "ECOP1126 — Économie politique",
- "createdAt": "2026-12-24T15:12:38.000Z",
+ "createdAt": "2026-12-24T15:34:49.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir des slides d'économie politique (Coralie Muylaert, chapitres 0 à 9) et des lectures obligatoires déposés dans le dossier Drive IHECS STUDY OS. Les slides indiquent l'année 2025-2026, Q2."
@@ -223,7 +223,8 @@
       {
        "id": "card:ecop:c1:002",
        "q": "Pourquoi « trouver un emploi » n'est-il pas qu'une question de motivation ?",
-       "r": "Cela dépend de la conjoncture (offre/demande de travail), de la politique industrielle, de la fiscalité du travail et du droit du travail."
+       "r": "Cela dépend de la conjoncture (offre/demande de travail), de la politique industrielle, de la fiscalité du travail et du droit du travail.",
+       "explication": "Ce n'est pas seulement une affaire de volonté individuelle : s'il y a peu d'emplois (crise), que la région manque d'industries ou que le travail coûte cher en impôts, même un candidat motivé peut rester sans emploi."
       },
       {
        "id": "card:ecop:c1:003",
@@ -234,7 +235,8 @@
       {
        "id": "card:ecop:c1:004",
        "q": "Pourquoi l'accès au logement est-il une question d'économie politique ?",
-       "r": "Il dépend des taux d'intérêt et de la politique monétaire de la BCE, de la régulation immobilière et de l'écart entre prix et revenus."
+       "r": "Il dépend des taux d'intérêt et de la politique monétaire de la BCE, de la régulation immobilière et de l'écart entre prix et revenus.",
+       "explication": "Ton loyer ou ton prêt dépend de décisions collectives : les taux de la BCE (le coût du crédit), les règles sur l'immobilier et la construction de logements. C'est pour ça que c'est de l'économie « politique »."
       },
       {
        "id": "card:ecop:c1:005",
@@ -245,7 +247,8 @@
       {
        "id": "card:ecop:c1:006",
        "q": "Quels sont les trois outils climatiques présentés et leurs limites ?",
-       "r": "Taxe carbone (touche plus les ménages modestes sans compensation), subventions (à financer, profitent souvent aux aisés), réglementation (coûts et tensions sociales à court terme)."
+       "r": "Taxe carbone (touche plus les ménages modestes sans compensation), subventions (à financer, profitent souvent aux aisés), réglementation (coûts et tensions sociales à court terme).",
+       "explication": "Chaque outil a son revers : la taxe carbone pèse plus sur les ménages modestes (qui doivent quand même se chauffer et rouler) ; les subventions coûtent de l'argent public et profitent souvent aux plus aisés (qui peuvent acheter une voiture électrique)."
       },
       {
        "id": "card:ecop:c1:007",
@@ -256,7 +259,8 @@
       {
        "id": "card:ecop:c1:008",
        "q": "Définis la politique économique.",
-       "r": "L'ensemble des moyens mis en œuvre par l'État pour atteindre les objectifs fixés afin d'améliorer la situation économique générale du pays."
+       "r": "L'ensemble des moyens mis en œuvre par l'État pour atteindre les objectifs fixés afin d'améliorer la situation économique générale du pays.",
+       "explication": "La politique économique, ce sont les moyens que l'État utilise (impôts, dépenses, règles) pour atteindre ses objectifs : plus d'emploi, moins d'inflation, plus de croissance."
       },
       {
        "id": "card:ecop:c1:009",
@@ -267,7 +271,8 @@
       {
        "id": "card:ecop:c1:010",
        "q": "Quel lien entre communication et politique économique ?",
-       "r": "La communication ne crée pas la politique économique, mais elle conditionne sa légitimité."
+       "r": "La communication ne crée pas la politique économique, mais elle conditionne sa légitimité.",
+       "explication": "Une bonne mesure mal expliquée sera rejetée. La communication ne fait pas la politique, mais elle décide si les citoyens l'acceptent (sa « légitimité »)."
       },
       {
        "id": "card:ecop:c1:011",
@@ -278,7 +283,8 @@
       {
        "id": "card:ecop:c1:012",
        "q": "Qu'étudie l'économie politique de la communication ?",
-       "r": "La concentration et la propriété des médias, leurs modèles de financement et l'influence des marchés sur les contenus."
+       "r": "La concentration et la propriété des médias, leurs modèles de financement et l'influence des marchés sur les contenus.",
+       "explication": "Étudier les médias sous l'angle économique : à qui ils appartiennent (concentration), comment ils gagnent de l'argent (pub, abonnements), et comment ça influence ce qu'ils publient."
       },
       {
        "id": "card:ecop:c1:013",
@@ -301,7 +307,8 @@
       {
        "id": "card:ecop:c1:016",
        "q": "Pourquoi l'efficacité des marchés est-elle remise en question ?",
-       "r": "À cause de ses impacts environnementaux et sociaux, pas économiques."
+       "r": "À cause de ses impacts environnementaux et sociaux, pas économiques.",
+       "explication": "Le marché peut être très efficace pour produire, mais il ne compte pas les dégâts qu'il cause : pollution, inégalités, épuisement des ressources. C'est là qu'on le remet en question."
       },
       {
        "id": "card:ecop:c1:017",
@@ -523,27 +530,32 @@
       {
        "id": "card:ecop:c2:002",
        "q": "Comment Aristote définit-il l'économique ?",
-       "r": "L'art du maître de maison, l'administration domestique, au service de la « vie heureuse »."
+       "r": "L'art du maître de maison, l'administration domestique, au service de la « vie heureuse ».",
+       "explication": "Pour Aristote, l'économie sert à bien vivre (la « vie heureuse »), pas à accumuler de l'argent sans fin. Il distingue la bonne gestion de la maison et la recherche du profit pour lui-même."
       },
       {
        "id": "card:ecop:c2:003",
        "q": "Qui introduit l'expression « économie politique » et quand ?",
-       "r": "Antoine de Montchrestien, Traité de l'économie politique, 1615."
+       "r": "Antoine de Montchrestien, Traité de l'économie politique, 1615.",
+       "explication": "Montchrestien est le premier à parler d'économie « politique » (1615) : l'économie n'est plus seulement celle de la maison, mais celle de tout le royaume."
       },
       {
        "id": "card:ecop:c2:004",
        "q": "Quel est l'apport de Cantillon ?",
-       "r": "Le premier traité systématique d'économie politique (1755) et l'idée qu'une injection de monnaie a un effet progressif et différencié sur les prix."
+       "r": "Le premier traité systématique d'économie politique (1755) et l'idée qu'une injection de monnaie a un effet progressif et différencié sur les prix.",
+       "explication": "Cantillon montre que quand on injecte de la monnaie, les prix ne montent pas tous en même temps : ceux qui reçoivent l'argent les premiers en profitent, les autres subissent la hausse plus tard."
       },
       {
        "id": "card:ecop:c2:005",
        "q": "Quels sont les deux objectifs de l'économie politique selon Adam Smith ?",
-       "r": "Permettre aux gens de se procurer revenu et subsistance ; fournir à l'État un revenu suffisant pour les services publics."
+       "r": "Permettre aux gens de se procurer revenu et subsistance ; fournir à l'État un revenu suffisant pour les services publics.",
+       "explication": "Pour Smith, l'économie politique a deux buts : que les gens puissent vivre de leur travail, et que l'État ait assez d'argent pour les services publics. Il est le père du libéralisme économique (La Richesse des nations, 1776)."
       },
       {
        "id": "card:ecop:c2:006",
        "q": "Quelle est la définition moderne de l'économie politique ?",
-       "r": "Une analyse économique qui prend en compte les conséquences sociales, morales ou environnementales des choix économiques."
+       "r": "Une analyse économique qui prend en compte les conséquences sociales, morales ou environnementales des choix économiques.",
+       "explication": "Aujourd'hui, l'économie politique ne regarde pas seulement les chiffres : elle tient compte des conséquences sur la société, la morale et l'environnement."
       },
       {
        "id": "card:ecop:c2:007",
@@ -560,7 +572,8 @@
       {
        "id": "card:ecop:c2:009",
        "q": "Qui est le chef de file des physiocrates ?",
-       "r": "François Quesnay."
+       "r": "François Quesnay.",
+       "explication": "Quesnay, médecin du roi Louis XV, compare l'économie à la circulation du sang : la richesse circule entre les classes sociales (son « Tableau économique »)."
       },
       {
        "id": "card:ecop:c2:010",
@@ -571,12 +584,14 @@
       {
        "id": "card:ecop:c2:011",
        "q": "Que cherchent les économistes classiques ?",
-       "r": "Des lois économiques universelles ; l'équilibre offre-demande détermine l'échange ; l'État est limité au minimum."
+       "r": "Des lois économiques universelles ; l'équilibre offre-demande détermine l'échange ; l'État est limité au minimum.",
+       "explication": "Les classiques (Smith, Ricardo) cherchent des lois universelles, comme en physique. Pour eux, l'offre et la demande s'équilibrent seules, et l'État doit intervenir le moins possible."
       },
       {
        "id": "card:ecop:c2:012",
        "q": "Comment les marxistes voient-ils l'histoire économique ?",
-       "r": "Comme une succession de modes de production (féodal, capitaliste, puis socialiste/communiste), déterminée par les conditions matérielles."
+       "r": "Comme une succession de modes de production (féodal, capitaliste, puis socialiste/communiste), déterminée par les conditions matérielles.",
+       "explication": "Pour Marx, l'histoire avance par étapes, selon la façon de produire : la féodalité (seigneurs et serfs), le capitalisme (patrons et ouvriers), puis, selon lui, le socialisme et le communisme."
       },
       {
        "id": "card:ecop:c2:013",
@@ -587,7 +602,8 @@
       {
        "id": "card:ecop:c2:014",
        "q": "Quel est le grand livre de Keynes et sa date ?",
-       "r": "Théorie générale de l'emploi, de l'intérêt et de la monnaie, 1936."
+       "r": "Théorie générale de l'emploi, de l'intérêt et de la monnaie, 1936.",
+       "explication": "Le grand livre de Keynes paraît en 1936, après la crise de 1929. Il justifie l'intervention de l'État pour relancer l'économie, et inspire les politiques d'après-guerre."
       },
       {
        "id": "card:ecop:c2:015",
@@ -598,7 +614,8 @@
       {
        "id": "card:ecop:c2:016",
        "q": "Quel est l'objectif d'inflation de la BCE ?",
-       "r": "Environ 2 % à moyen terme."
+       "r": "Environ 2 % à moyen terme.",
+       "explication": "« 2 % à moyen terme » : la BCE veut une petite inflation stable, ni trop (les prix s'emballent) ni trop peu (risque de déflation). Elle accepte des écarts passagers."
       },
       {
        "id": "card:ecop:c2:017",
@@ -836,7 +853,8 @@
       {
        "id": "card:ecop:c3:004",
        "q": "Quelles sont les trois approches du PIB et ce qu'elles montrent ?",
-       "r": "Production (quels secteurs tirent l'activité), dépenses (d'où vient la croissance), revenus (qui capte la richesse)."
+       "r": "Production (quels secteurs tirent l'activité), dépenses (d'où vient la croissance), revenus (qui capte la richesse).",
+       "explication": "Trois façons de compter la même richesse : par ce qu'on produit (quels secteurs), par ce qu'on dépense (consommation, investissement…), et par les revenus distribués (salaires, profits). Les trois donnent le même total."
       },
       {
        "id": "card:ecop:c3:005",
@@ -847,17 +865,20 @@
       {
        "id": "card:ecop:c3:006",
        "q": "Quels sont les secteurs de la comptabilité nationale ?",
-       "r": "Ménages (et ISBLSM), sociétés non financières, administrations publiques, sociétés financières, reste du monde."
+       "r": "Ménages (et ISBLSM), sociétés non financières, administrations publiques, sociétés financières, reste du monde.",
+       "explication": "La comptabilité nationale classe les acteurs en grands groupes : les ménages (et les associations), les entreprises, l'État, les banques et assurances, et le reste du monde (les échanges avec l'étranger). ISBLSM = les associations sans but lucratif."
       },
       {
        "id": "card:ecop:c3:007",
        "q": "Comment valorise-t-on une activité non marchande comme l'éducation ?",
-       "r": "Par un prix imputé sur base des coûts."
+       "r": "Par un prix imputé sur base des coûts.",
+       "explication": "L'école publique ne vend pas ses cours, il n'y a donc pas de prix. Pour l'inclure dans le PIB, on la compte à son coût (salaires des profs, bâtiments)."
       },
       {
        "id": "card:ecop:c3:008",
        "q": "Différence entre récession et dépression ?",
-       "r": "Récession : croissance négative ; dépression : baisse forte et durable de la production et de la consommation sur plusieurs années."
+       "r": "Récession : croissance négative ; dépression : baisse forte et durable de la production et de la consommation sur plusieurs années.",
+       "explication": "Récession : la production baisse (souvent sur deux trimestres de suite). Dépression : une baisse beaucoup plus forte et longue, sur plusieurs années, comme dans les années 1930."
       },
       {
        "id": "card:ecop:c3:009",
@@ -880,7 +901,8 @@
       {
        "id": "card:ecop:c3:012",
        "q": "Pourquoi l'inflation préoccupe-t-elle les économistes ?",
-       "r": "Elle n'est jamais pure : prix et salaires ne montent pas au même rythme, ce qui crée des distorsions."
+       "r": "Elle n'est jamais pure : prix et salaires ne montent pas au même rythme, ce qui crée des distorsions.",
+       "explication": "L'inflation ne touche pas tout le monde pareil : si les prix montent plus vite que les salaires, les travailleurs perdent du pouvoir d'achat ; les épargnants voient leur épargne fondre ; certains emprunteurs y gagnent."
       },
       {
        "id": "card:ecop:c3:013",
@@ -903,12 +925,14 @@
       {
        "id": "card:ecop:c3:016",
        "q": "Qu'est-ce que l'économie souterraine ?",
-       "r": "Les activités engendrant des revenus non déclarés, légaux (babysitting, vente entre particuliers) ou illégaux (drogue, travail au noir)."
+       "r": "Les activités engendrant des revenus non déclarés, légaux (babysitting, vente entre particuliers) ou illégaux (drogue, travail au noir).",
+       "explication": "Exemples légaux mais non déclarés : du babysitting, des cours particuliers payés en liquide. Illégaux : drogue, travail au noir. Comme ces activités échappent aux statistiques, le PIB les sous-estime."
       },
       {
        "id": "card:ecop:c3:017",
        "q": "Quelles sont les conséquences de négliger la production des ménages ?",
-       "r": "Sous-estimation du PIB, fausse impression sur la croissance, comparaisons Nord-Sud difficiles."
+       "r": "Sous-estimation du PIB, fausse impression sur la croissance, comparaisons Nord-Sud difficiles.",
+       "explication": "Si on oublie le travail fait à la maison (cuisine, garde des enfants), le PIB paraît plus faible qu'en réalité, surtout dans les pays pauvres où beaucoup de production est domestique. Les comparaisons entre pays deviennent fausses."
       },
       {
        "id": "card:ecop:c3:018",
@@ -925,12 +949,14 @@
       {
        "id": "card:ecop:c3:020",
        "q": "Que mesure l'épargne véritable ?",
-       "r": "La soutenabilité : la création ou destruction nette de richesse nationale, dommages environnementaux compris (Banque mondiale, 1999)."
+       "r": "La soutenabilité : la création ou destruction nette de richesse nationale, dommages environnementaux compris (Banque mondiale, 1999).",
+       "explication": "L'épargne véritable regarde si un pays s'enrichit vraiment : il faut retirer de sa richesse ce qu'il détruit (forêts coupées, ressources épuisées, pollution). Un pays peut avoir de la croissance tout en s'appauvrissant."
       },
       {
        "id": "card:ecop:c3:021",
        "q": "Qu'est-ce que le BNB ?",
-       "r": "Le bonheur national brut du Bhoutan, fondé sur des seuils de suffisance, inscrit dans la Constitution en 2008."
+       "r": "Le bonheur national brut du Bhoutan, fondé sur des seuils de suffisance, inscrit dans la Constitution en 2008.",
+       "explication": "Le Bhoutan mesure le bien-être de sa population (santé, culture, environnement, gouvernance) au lieu de seulement mesurer la production. Une alternative au PIB."
       }
      ],
      "quiz": [
@@ -1131,12 +1157,14 @@
       {
        "id": "card:ecop:c4:001",
        "q": "Pourquoi les inégalités avaient-elles baissé dans la première moitié du 20e siècle ?",
-       "r": "La crise des années 1930 et la Seconde Guerre ont détruit les patrimoines des plus riches et mis fin à l'opulence des rentiers."
+       "r": "La crise des années 1930 et la Seconde Guerre ont détruit les patrimoines des plus riches et mis fin à l'opulence des rentiers.",
+       "explication": "Les deux guerres mondiales et la crise de 1929 ont détruit beaucoup de grandes fortunes, et les États ont créé des impôts plus élevés sur les riches. Les inégalités ont donc baissé jusqu'aux années 1970."
       },
       {
        "id": "card:ecop:c4:002",
        "q": "Quelles sont les causes de la hausse récente des inégalités ?",
-       "r": "Salariés très bien payés au sommet, inégalités de rémunération, inégalité des chances d'accès aux hauts revenus, affaiblissement des syndicats."
+       "r": "Salariés très bien payés au sommet, inégalités de rémunération, inégalité des chances d'accès aux hauts revenus, affaiblissement des syndicats.",
+       "explication": "Depuis les années 1980, les très hauts salaires ont explosé, les chances d'y accéder sont inégales, et la richesse s'est concentrée. Les inégalités remontent."
       },
       {
        "id": "card:ecop:c4:003",
@@ -1147,12 +1175,14 @@
       {
        "id": "card:ecop:c4:004",
        "q": "Toute différence est-elle une inégalité ?",
-       "r": "Non : il faut qu'elle se traduise en avantages/désavantages et fonde une hiérarchie (ex. couleur de cheveux : différence, pas inégalité, sauf écarts économiques systématiques)."
+       "r": "Non : il faut qu'elle se traduise en avantages/désavantages et fonde une hiérarchie (ex. couleur de cheveux : différence, pas inégalité, sauf écarts économiques systématiques).",
+       "explication": "Une différence n'est une inégalité que si elle donne un avantage ou un désavantage. Avoir les cheveux roux est une différence ; gagner moins parce qu'on est une femme est une inégalité."
       },
       {
        "id": "card:ecop:c4:005",
        "q": "Toute inégalité est-elle injuste ?",
-       "r": "Non (travailler plus pour gagner plus) ; et une distribution égale peut être injuste."
+       "r": "Non (travailler plus pour gagner plus) ; et une distribution égale peut être injuste.",
+       "explication": "Exemple : quelqu'un qui travaille deux fois plus gagne plus, ce n'est pas forcément injuste. À l'inverse, donner exactement la même chose à tout le monde peut être injuste (même aide à un riche et à un pauvre)."
       },
       {
        "id": "card:ecop:c4:006",
@@ -1163,17 +1193,20 @@
       {
        "id": "card:ecop:c4:007",
        "q": "Qu'est-ce qu'une inégalité catégorielle ?",
-       "r": "Un écart entre catégories (genre, origine, pays…), souvent fondé sur les hasards de la naissance."
+       "r": "Un écart entre catégories (genre, origine, pays…), souvent fondé sur les hasards de la naissance.",
+       "explication": "« Catégorielle » = entre groupes (hommes/femmes, origines, pays de naissance). Souvent, on n'a pas choisi ce groupe : c'est le hasard de la naissance qui décide."
       },
       {
        "id": "card:ecop:c4:008",
        "q": "Qu'est-ce que l'inégalité globale ?",
-       "r": "L'inégalité entre tous les individus du monde, égale à la somme des inégalités à l'intérieur des pays et entre pays."
+       "r": "L'inégalité entre tous les individus du monde, égale à la somme des inégalités à l'intérieur des pays et entre pays.",
+       "explication": "L'inégalité globale compare tous les habitants de la planète entre eux. Elle additionne deux choses : les écarts à l'intérieur de chaque pays, et les écarts entre pays riches et pauvres."
       },
       {
        "id": "card:ecop:c4:009",
        "q": "Sur quoi repose le consentement à l'impôt ?",
-       "r": "Sur la conviction que l'impôt finance un État légitime qui protège, et que sa charge est équitablement répartie."
+       "r": "Sur la conviction que l'impôt finance un État légitime qui protège, et que sa charge est équitablement répartie.",
+       "explication": "On accepte de payer des impôts si on pense que l'État les utilise bien (sécurité, écoles, santé) et que chacun paie sa juste part. Si les riches échappent à l'impôt, ce consentement s'effrite."
       },
       {
        "id": "card:ecop:c4:010",
@@ -1184,17 +1217,20 @@
       {
        "id": "card:ecop:c4:011",
        "q": "Quel lien entre inégalités et climat (GIEC 2022) ?",
-       "r": "Les 10 % les plus riches détiennent 76 % de la richesse, 52 % des revenus et causent 48 % des émissions."
+       "r": "Les 10 % les plus riches détiennent 76 % de la richesse, 52 % des revenus et causent 48 % des émissions.",
+       "explication": "Les plus riches ont un mode de vie qui émet beaucoup plus (avions, grandes maisons, consommation) : les 10 % les plus riches causent environ la moitié des émissions. Lutter contre les inégalités aide donc aussi le climat."
       },
       {
        "id": "card:ecop:c4:012",
        "q": "Qu'est-ce que le « milieu manquant » ?",
-       "r": "La raréfaction des emplois à revenus moyens, tandis que les emplois à bas et hauts salaires augmentent."
+       "r": "La raréfaction des emplois à revenus moyens, tandis que les emplois à bas et hauts salaires augmentent.",
+       "explication": "« Milieu manquant » : on crée surtout des emplois très qualifiés et bien payés (informaticiens) et des emplois peu payés (livreurs), mais de moins en moins d'emplois moyens (employés de bureau, ouvriers qualifiés), souvent remplacés par des machines."
       },
       {
        "id": "card:ecop:c4:013",
        "q": "Quelles sont les trois sources de données sur les inégalités et leurs limites ?",
-       "r": "Enquêtes ménages (incertaines pour les hauts revenus), données fiscales (oublient ceux qui ne paient pas d'impôt), salaires sectoriels (ignorent les revenus non salariaux)."
+       "r": "Enquêtes ménages (incertaines pour les hauts revenus), données fiscales (oublient ceux qui ne paient pas d'impôt), salaires sectoriels (ignorent les revenus non salariaux).",
+       "explication": "Chaque source a ses trous : les enquêtes connaissent mal les très riches (ils répondent peu), les données fiscales oublient ceux qui ne paient pas d'impôt ou qui fraudent. Il faut combiner les sources."
       },
       {
        "id": "card:ecop:c4:014",
@@ -1217,12 +1253,14 @@
       {
        "id": "card:ecop:c4:017",
        "q": "Quels sont les effets de l'automatisation sur les inégalités ?",
-       "r": "À court terme, hausse (chômage des tâches routinières, salaires ↑ des compétences complémentaires) ; à long terme, effets opposés ; d'où formation continue et soutien aux emplois de soins/éducation."
+       "r": "À court terme, hausse (chômage des tâches routinières, salaires ↑ des compétences complémentaires) ; à long terme, effets opposés ; d'où formation continue et soutien aux emplois de soins/éducation.",
+       "explication": "À court terme, l'automatisation supprime des emplois routiniers et favorise ceux qui maîtrisent les nouvelles technologies : les inégalités montent. À long terme, l'effet dépend des formations et des politiques."
       },
       {
        "id": "card:ecop:c4:018",
        "q": "Quelle est la thèse centrale du rapport Oxfam ?",
-       "r": "La concentration de la richesse produit une concentration du pouvoir politique et un risque d'érosion démocratique (oligarchie contre démocratie)."
+       "r": "La concentration de la richesse produit une concentration du pouvoir politique et un risque d'érosion démocratique (oligarchie contre démocratie).",
+       "explication": "Oxfam : plus la richesse se concentre chez quelques-uns, plus ils peuvent influencer la politique (médias, campagnes, lobbying). Ça menace la démocratie : on glisse vers une « oligarchie » (le pouvoir de quelques-uns)."
       }
      ],
      "quiz": [
@@ -1589,7 +1627,8 @@
       {
        "id": "card:ecop:c6:003",
        "q": "Quel déterminant s'ajoute pour la demande de marché ?",
-       "r": "Le nombre d'acheteurs."
+       "r": "Le nombre d'acheteurs.",
+       "explication": "La demande d'un marché = l'addition des demandes de tous les acheteurs. Donc s'il y a plus d'acheteurs (une nouvelle population, un nouveau pays qui s'ouvre), la demande totale augmente."
       },
       {
        "id": "card:ecop:c6:004",
@@ -1672,7 +1711,8 @@
       {
        "id": "card:ecop:c6:017",
        "q": "Quels sont les messages clés de la lecture sur la taxe publicitaire ?",
-       "r": "La publicité accroît la demande agrégée ; il faut organiser socialement la sobriété ; une taxe ciblée est préférable ; la taxe seule ne suffit pas."
+       "r": "La publicité accroît la demande agrégée ; il faut organiser socialement la sobriété ; une taxe ciblée est préférable ; la taxe seule ne suffit pas.",
+       "explication": "La lecture dit : la pub pousse à consommer plus (et donc à épargner moins et travailler plus). Pour une société plus sobre, il faut organiser collectivement la baisse de consommation, par exemple avec une taxe ciblée sur la pub."
       }
      ],
      "quiz": [
@@ -1934,7 +1974,8 @@
       {
        "id": "card:ecop:c7:010",
        "q": "Pourquoi le marché concurrentiel est-il efficient ?",
-       "r": "Il attribue les biens aux acheteurs les plus disposés à payer et la production aux vendeurs aux coûts les plus faibles, maximisant le surplus total."
+       "r": "Il attribue les biens aux acheteurs les plus disposés à payer et la production aux vendeurs aux coûts les plus faibles, maximisant le surplus total.",
+       "explication": "Le marché concurrentiel attribue chaque bien à celui qui le valorise le plus, et le fait produire par celui qui le produit le moins cher. Résultat : le surplus total (le gain de tous) est le plus grand possible."
       },
       {
        "id": "card:ecop:c7:011",
@@ -1951,7 +1992,8 @@
       {
        "id": "card:ecop:c7:013",
        "q": "Que se passe-t-il quand la taxe augmente ?",
-       "r": "La perte sèche augmente, et les recettes fiscales aussi (selon le cours)."
+       "r": "La perte sèche augmente, et les recettes fiscales aussi (selon le cours).",
+       "explication": "Plus la taxe est élevée, plus elle supprime d'échanges, donc plus la perte sèche grandit. Selon le cours, les recettes de l'État augmentent aussi. (Au-delà d'un certain niveau, une taxe très haute peut finir par rapporter moins, car il reste très peu d'échanges.)"
       },
       {
        "id": "card:ecop:c7:014",
@@ -2174,7 +2216,8 @@
       {
        "id": "card:ecop:c8:001",
        "q": "Comment se calcule le profit ?",
-       "r": "Chiffre d'affaires − coûts de production."
+       "r": "Chiffre d'affaires − coûts de production.",
+       "explication": "Profit = ce que l'entreprise vend (chiffre d'affaires) − ce que ça lui coûte. Exemple : 10 000 € de ventes − 7 000 € de coûts = 3 000 € de profit."
       },
       {
        "id": "card:ecop:c8:002",
@@ -2233,12 +2276,14 @@
       {
        "id": "card:ecop:c8:011",
        "q": "Quelle est la limite des lois antitrust ?",
-       "r": "Certaines fusions réduisent simplement les coûts : l'État doit distinguer les fusions utiles des autres."
+       "r": "Certaines fusions réduisent simplement les coûts : l'État doit distinguer les fusions utiles des autres.",
+       "explication": "Une fusion peut créer un géant qui écrase la concurrence (mauvais) ou permettre de produire moins cher et de baisser les prix (bon). L'État doit faire la différence, ce qui n'est pas simple."
       },
       {
        "id": "card:ecop:c8:012",
        "q": "Pourquoi beaucoup d'économistes préfèrent-ils un monopole naturel privé ?",
-       "r": "Les actionnaires privés sont incités à réduire les coûts ; une gestion publique défaillante est payée par les clients et les contribuables."
+       "r": "Les actionnaires privés sont incités à réduire les coûts ; une gestion publique défaillante est payée par les clients et les contribuables.",
+       "explication": "L'idée : une entreprise privée a intérêt à réduire ses coûts pour faire du profit. Une entreprise publique mal gérée fait payer ses pertes aux contribuables. Mais il faut alors réguler ses prix."
       },
       {
        "id": "card:ecop:c8:013",
@@ -2452,12 +2497,14 @@
       {
        "id": "card:ecop:c9:001",
        "q": "Pourquoi le chômage wallon n'est-il pas une question de mauvaise volonté ?",
-       "r": "Les Wallons font de plus longs trajets et acceptent des emplois sous-qualifiés : il y a une rareté relative d'emplois et des secteurs industriels condamnés."
+       "r": "Les Wallons font de plus longs trajets et acceptent des emplois sous-qualifiés : il y a une rareté relative d'emplois et des secteurs industriels condamnés.",
+       "explication": "Les Wallons acceptent de longs trajets et des emplois en dessous de leurs qualifications : ce n'est pas qu'ils ne veulent pas travailler, c'est qu'il n'y a pas assez d'emplois près de chez eux."
       },
       {
        "id": "card:ecop:c9:002",
        "q": "Comment expliquer le chômage élevé à Bruxelles ?",
-       "r": "Une grande partie de la population n'a pas les qualifications exigées par un marché très qualifié (et subit des discriminations) : il manque d'emplois peu qualifiés."
+       "r": "Une grande partie de la population n'a pas les qualifications exigées par un marché très qualifié (et subit des discriminations) : il manque d'emplois peu qualifiés.",
+       "explication": "Bruxelles a beaucoup d'emplois, mais très qualifiés (et souvent occupés par des navetteurs). Une partie des Bruxellois n'a pas les diplômes demandés et subit des discriminations : c'est un chômage structurel."
       },
       {
        "id": "card:ecop:c9:003",
@@ -2492,7 +2539,8 @@
       {
        "id": "card:ecop:c9:008",
        "q": "Qui le taux de chômage oublie-t-il ?",
-       "r": "Les travailleurs découragés, ceux qui ne sont pas immédiatement disponibles, les temps partiels sous-employés et les compétences sous-utilisées."
+       "r": "Les travailleurs découragés, ceux qui ne sont pas immédiatement disponibles, les temps partiels sous-employés et les compétences sous-utilisées.",
+       "explication": "Le taux de chômage oublie des gens : ceux qui ont arrêté de chercher par découragement, ceux qui travaillent à temps partiel alors qu'ils voudraient plus, ceux qui ont un emploi en dessous de leurs compétences."
       },
       {
        "id": "card:ecop:c9:009",
@@ -2527,7 +2575,8 @@
       {
        "id": "card:ecop:c9:014",
        "q": "Comment les classiques expliquent-ils le chômage ?",
-       "r": "Syndicats et réglementations augmentent le coût de la main-d'œuvre."
+       "r": "Syndicats et réglementations augmentent le coût de la main-d'œuvre.",
+       "explication": "Pour les classiques, si le chômage existe, c'est que le travail coûte trop cher (syndicats, salaire minimum, règles). Il suffirait de laisser baisser les salaires pour retrouver le plein emploi."
       },
       {
        "id": "card:ecop:c9:015",
@@ -2768,7 +2817,8 @@
       {
        "id": "card:ecop:c10:004",
        "q": "Quand le système des monnaies adossées à l'or s'effondre-t-il ?",
-       "r": "Avec le début de la Première Guerre mondiale."
+       "r": "Avec le début de la Première Guerre mondiale.",
+       "explication": "Avant 1914, chaque billet pouvait en principe être échangé contre une quantité d'or. Avec la guerre, les États ont imprimé beaucoup d'argent pour financer les combats et ont abandonné ce lien avec l'or."
       },
       {
        "id": "card:ecop:c10:005",
@@ -2797,7 +2847,8 @@
       {
        "id": "card:ecop:c10:009",
        "q": "Qu'est-ce que l'obligation de réserve ?",
-       "r": "Les banques doivent détenir une part de leurs dépôts en réserves à la banque centrale, empruntées à d'autres banques ou à la BCE."
+       "r": "Les banques doivent détenir une part de leurs dépôts en réserves à la banque centrale, empruntées à d'autres banques ou à la BCE.",
+       "explication": "La banque doit garder une partie des dépôts de ses clients à la banque centrale (une réserve de sécurité). Si elle n'en a pas assez, elle en emprunte à d'autres banques ou à la BCE."
       },
       {
        "id": "card:ecop:c10:010",
@@ -2814,17 +2865,20 @@
       {
        "id": "card:ecop:c10:012",
        "q": "Qu'est-ce que la tulipomanie ?",
-       "r": "Une bulle aux Pays-Bas (1636-1637), avec un pic en mars 1637, puis l'effondrement du marché et la ruine de nombreux spéculateurs."
+       "r": "Une bulle aux Pays-Bas (1636-1637), avec un pic en mars 1637, puis l'effondrement du marché et la ruine de nombreux spéculateurs.",
+       "explication": "La tulipomanie (Pays-Bas, XVIIe siècle) est la première bulle célèbre : le prix d'un bulbe de tulipe a monté jusqu'à des sommes folles, puis s'est effondré d'un coup en 1637, ruinant les spéculateurs."
       },
       {
        "id": "card:ecop:c10:013",
        "q": "Quels problèmes accompagnent la Grande Modération ?",
-       "r": "Hausse de la dette publique, des prix immobiliers, des inégalités et de la dette privée, favorisée par la déréglementation financière."
+       "r": "Hausse de la dette publique, des prix immobiliers, des inégalités et de la dette privée, favorisée par la déréglementation financière.",
+       "explication": "« Grande Modération » : de la fin des années 1980 à 2007, une période calme (inflation basse, croissance stable). Mais pendant ce calme, les dettes et les prix de l'immobilier gonflaient, préparant la crise de 2008."
       },
       {
        "id": "card:ecop:c10:014",
        "q": "Pourquoi ne tire-t-on pas les leçons des bulles ?",
-       "r": "Raisons psychologiques (optimisme aveugle, comportement grégaire, esprit animal) et économiques (crédit facile, emprunts pour acheter des actifs)."
+       "r": "Raisons psychologiques (optimisme aveugle, comportement grégaire, esprit animal) et économiques (crédit facile, emprunts pour acheter des actifs).",
+       "explication": "On répète les mêmes erreurs parce que l'optimisme rend aveugle (« cette fois, c'est différent »), qu'on suit le groupe, et que le crédit facile permet d'acheter toujours plus cher."
       },
       {
        "id": "card:ecop:c10:015",
@@ -2835,7 +2889,8 @@
       {
        "id": "card:ecop:c10:016",
        "q": "Qu'est-ce que l'Eurosystème ?",
-       "r": "La BCE et les banques centrales nationales de la zone euro."
+       "r": "La BCE et les banques centrales nationales de la zone euro.",
+       "explication": "L'Eurosystème = la BCE (à Francfort) + les banques centrales nationales des pays de l'euro (comme la Banque nationale de Belgique). Ensemble, elles mènent la politique monétaire de la zone euro."
       },
       {
        "id": "card:ecop:c10:017",
@@ -3060,7 +3115,8 @@
       {
        "id": "card:ecop:c11:001",
        "q": "Pourquoi Ostrom a-t-elle reçu le Nobel d'économie en 2009 ?",
-       "r": "Pour son analyse de la gouvernance économique, en particulier des biens communs."
+       "r": "Pour son analyse de la gouvernance économique, en particulier des biens communs.",
+       "explication": "Elinor Ostrom est la première femme à recevoir le Nobel d'économie (2009). Elle a montré, par des études de terrain, que des communautés savent gérer ensemble des ressources partagées sans les détruire."
       },
       {
        "id": "card:ecop:c11:002",
@@ -3089,7 +3145,8 @@
       {
        "id": "card:ecop:c11:006",
        "q": "Pourquoi le modèle des jeux répétés ne satisfait-il pas Ostrom ?",
-       "r": "Presque tout résultat peut y être un équilibre ; et en pratique les gens paient pour punir les tricheurs, ce qui contredit l'intérêt purement personnel."
+       "r": "Presque tout résultat peut y être un équilibre ; et en pratique les gens paient pour punir les tricheurs, ce qui contredit l'intérêt purement personnel.",
+       "explication": "Les modèles théoriques de « jeux répétés » ne prédisent presque rien (beaucoup de résultats sont possibles). Et dans la réalité, les gens sont prêts à payer pour punir les tricheurs, ce que la théorie ne prévoyait pas."
       },
       {
        "id": "card:ecop:c11:007",
@@ -3100,32 +3157,38 @@
       {
        "id": "card:ecop:c11:008",
        "q": "Quelles limites planétaires sont déjà dépassées selon le dossier Donut ?",
-       "r": "Au moins trois : changement climatique, cycle de l'azote, perte de biodiversité."
+       "r": "Au moins trois : changement climatique, cycle de l'azote, perte de biodiversité.",
+       "explication": "Le Donut montre que l'humanité a déjà dépassé au moins trois limites de la planète : le climat, le cycle de l'azote (trop d'engrais) et la perte de biodiversité."
       },
       {
        "id": "card:ecop:c11:009",
        "q": "En quoi le Donut s'oppose-t-il à la croissance ?",
-       "r": "Il demande de dépasser l'obsession de la croissance et de mesurer le progrès autrement (premier des 7 principes : changer notre perception du progrès)."
+       "r": "Il demande de dépasser l'obsession de la croissance et de mesurer le progrès autrement (premier des 7 principes : changer notre perception du progrès).",
+       "explication": "Le Donut ne se demande pas « comment croître plus ? », mais « comment satisfaire les besoins de tous sans dépasser les limites de la planète ? ». La croissance n'est plus le but en soi."
       },
       {
        "id": "card:ecop:c11:010",
        "q": "Quel lien entre le Donut et les inégalités ?",
-       "r": "Réduire les inégalités extrêmes d'accès aux ressources est la clé pour progresser aux deux limites (10 % de la population cause près de la moitié des émissions)."
+       "r": "Réduire les inégalités extrêmes d'accès aux ressources est la clé pour progresser aux deux limites (10 % de la population cause près de la moitié des émissions).",
+       "explication": "Une petite partie de la population consomme une très grande part des ressources. Réduire ces inégalités extrêmes permet à la fois de sortir des gens de la pauvreté et de moins abîmer la planète."
       },
       {
        "id": "card:ecop:c11:011",
        "q": "Quelle est la thèse centrale du rapport Oxfam 2026 ?",
-       "r": "La concentration extrême de richesse se convertit en pouvoir politique (médias, campagnes, IA) et menace la démocratie : oligarchie ou démocratie."
+       "r": "La concentration extrême de richesse se convertit en pouvoir politique (médias, campagnes, IA) et menace la démocratie : oligarchie ou démocratie.",
+       "explication": "Même idée que l'autre fiche Oxfam : la richesse extrême achète de l'influence politique (médias, campagnes, IA), ce qui menace la démocratie."
       },
       {
        "id": "card:ecop:c11:012",
        "q": "Quels chiffres clés retenir du rapport Oxfam ?",
-       "r": "Fortune des milliardaires 3 fois plus rapide en 2025 ; 7 fois plus de risque d'érosion démocratique dans les pays très inégalitaires ; 4 000 fois plus de chances d'occuper un poste politique."
+       "r": "Fortune des milliardaires 3 fois plus rapide en 2025 ; 7 fois plus de risque d'érosion démocratique dans les pays très inégalitaires ; 4 000 fois plus de chances d'occuper un poste politique.",
+       "explication": "Les chiffres à retenir montrent que la richesse des milliardaires a progressé très vite en 2025, et que les pays très inégalitaires risquent beaucoup plus de perdre leur démocratie."
       },
       {
        "id": "card:ecop:c11:013",
        "q": "Quelles sont les trois recommandations d'Oxfam ?",
-       "r": "Réduire radicalement les inégalités ; limiter le pouvoir politique des ultra-riches (taxer, réguler lobbying, médias, campagnes) ; bâtir le pouvoir politique du plus grand nombre."
+       "r": "Réduire radicalement les inégalités ; limiter le pouvoir politique des ultra-riches (taxer, réguler lobbying, médias, campagnes) ; bâtir le pouvoir politique du plus grand nombre.",
+       "explication": "Trois pistes : réduire les inégalités (impôts sur les grandes fortunes), limiter le pouvoir politique des ultra-riches (règles sur le lobbying, les médias et les campagnes) et renforcer la démocratie."
       },
       {
        "id": "card:ecop:c11:014",
@@ -3136,17 +3199,20 @@
       {
        "id": "card:ecop:c11:015",
        "q": "Pourquoi la publicité est-elle un enjeu macroéconomique selon Dupré et Fossard ?",
-       "r": "Elle accroît la demande agrégée : en France, +5,3 % de consommation, moins d'épargne et +6,6 % d'heures travaillées."
+       "r": "Elle accroît la demande agrégée : en France, +5,3 % de consommation, moins d'épargne et +6,6 % d'heures travaillées.",
+       "explication": "La pub fait consommer davantage : selon l'étude, sans elle, les Français consommeraient moins, épargneraient plus et travailleraient moins. C'est donc un enjeu pour toute l'économie, pas seulement pour les marques."
       },
       {
        "id": "card:ecop:c11:016",
        "q": "Pourquoi une taxe ciblée sur la publicité est-elle préférable à une taxe générale ?",
-       "r": "La taxe générale frappe surtout le marketing promotionnel (qui joue sur les prix et aide parfois les plus démunis) ; la publicité construit l'imaginaire consumériste."
+       "r": "La taxe générale frappe surtout le marketing promotionnel (qui joue sur les prix et aide parfois les plus démunis) ; la publicité construit l'imaginaire consumériste.",
+       "explication": "Une taxe sur toute la pub toucherait surtout les promotions (qui font baisser les prix). Une taxe ciblée viserait la pub qui crée de nouveaux désirs (image de marque, produits polluants)."
       },
       {
        "id": "card:ecop:c11:017",
        "q": "Pourquoi la taxe publicitaire ne suffit-elle pas ?",
-       "r": "Il faut aussi une autorité de régulation indépendante, des données publiques et l'interdiction de la publicité pour les produits les plus nocifs."
+       "r": "Il faut aussi une autorité de régulation indépendante, des données publiques et l'interdiction de la publicité pour les produits les plus nocifs.",
+       "explication": "La taxe seule ne suffit pas : il faut aussi une autorité qui contrôle la pub, des données publiques pour mesurer ses effets, et interdire la pub pour les produits les plus nocifs."
       },
       {
        "id": "card:ecop:c11:018",
@@ -3157,7 +3223,8 @@
       {
        "id": "card:ecop:c11:019",
        "q": "Quelles sont les principales critiques des TZCLD ?",
-       "r": "Sélection de fait, places limitées (« zéro » trompeur), salaire au SMIC, exigence de rentabilité, CDI liés à une expérience de 5 ans, risque de workfare."
+       "r": "Sélection de fait, places limitées (« zéro » trompeur), salaire au SMIC, exigence de rentabilité, CDI liés à une expérience de 5 ans, risque de workfare.",
+       "explication": "Le projet est critiqué : on ne prend pas tout le monde (sélection), le nombre de places est limité (« zéro chômeur » n'est pas vrai), le salaire reste au minimum, et il faut trouver des activités rentables."
       }
      ],
      "quiz": [

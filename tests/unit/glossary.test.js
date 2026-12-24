@@ -58,7 +58,7 @@ test("explications « En clair » : chaque définition des cours intégrés en a
 
 test("fiches : explications présentes dans toutes les matières, texte non vide", async () => {
   const fs = await import("node:fs");
-  for (const [fn, min] of [["code-fabrique", 160], ["economie", 120], ["histoire", 60], ["philosophie", 60], ["medias", 90], ["critique-sources", 40], ["expression-ecrite", 70], ["narration", 50]]) {
+  for (const [fn, min] of [["code-fabrique", 265], ["economie", 196], ["histoire", 251], ["philosophie", 160], ["medias", 289], ["critique-sources", 92], ["expression-ecrite", 200], ["narration", 171]]) {
     const d = JSON.parse(fs.readFileSync(new URL("../../cours/" + fn + ".json", import.meta.url), "utf8"));
     const fiches = d.subjects.flatMap((s) => s.chapitres.flatMap((c) => c.fiches || []));
     const ex = fiches.filter((f) => f.explication !== undefined);

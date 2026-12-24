@@ -9,8 +9,8 @@ export const EXPORTS = [
   "kind": "planning",
   "titre": "Planning Code + Histoire",
   "desc": "Jour par jour jusqu'à l'examen, avec les pages « Comprendre » : la logique de chaque partie du cours pour retrouver une réponse en raisonnant.",
-  "pages": 8,
-  "ko": 227
+  "pages": 9,
+  "ko": 451
  },
  {
   "file": "Entrainement-examen-code-image-son.pdf",
@@ -21,8 +21,8 @@ export const EXPORTS = [
   "kind": "examen",
   "titre": "Cahier d'entraînement à l'examen",
   "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
-  "pages": 25,
-  "ko": 482
+  "pages": 28,
+  "ko": 584
  },
  {
   "file": "Fiche-synthese-code-image-son.pdf",
@@ -34,7 +34,7 @@ export const EXPORTS = [
   "titre": "Fiche de synthèse",
   "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
   "pages": 4,
-  "ko": 292
+  "ko": 324
  },
  {
   "file": "Cours-complet-code-image-son.pdf",
@@ -45,8 +45,8 @@ export const EXPORTS = [
   "kind": "complet",
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 55,
-  "ko": 934
+  "pages": 80,
+  "ko": 1595
  },
  {
   "file": "Revision-code-image-son.pdf",
@@ -57,8 +57,8 @@ export const EXPORTS = [
   "kind": "revision",
   "titre": "Pages de révision",
   "desc": "Révision ciblée pour l'examen.",
-  "pages": 43,
-  "ko": 862
+  "pages": 61,
+  "ko": 1168
  },
  {
   "file": "Planning-autres-cours.pdf",
@@ -69,8 +69,8 @@ export const EXPORTS = [
   "kind": "planning",
   "titre": "Planning Critique, Économie, Narration, Expression écrite",
   "desc": "Jour par jour jusqu'à l'examen, avec les pages « Comprendre » : la logique de chaque partie du cours pour retrouver une réponse en raisonnant.",
-  "pages": 7,
-  "ko": 200
+  "pages": 8,
+  "ko": 334
  },
  {
   "file": "Entrainement-examen-critique-des-sources.pdf",
@@ -82,7 +82,7 @@ export const EXPORTS = [
   "titre": "Cahier d'entraînement à l'examen",
   "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
   "pages": 18,
-  "ko": 392
+  "ko": 468
  },
  {
   "file": "Fiche-synthese-critique-des-sources.pdf",
@@ -93,8 +93,8 @@ export const EXPORTS = [
   "kind": "synthese",
   "titre": "Fiche de synthèse",
   "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
-  "pages": 2,
-  "ko": 218
+  "pages": 3,
+  "ko": 247
  },
  {
   "file": "Cours-complet-critique-des-sources.pdf",
@@ -105,8 +105,8 @@ export const EXPORTS = [
   "kind": "complet",
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 29,
-  "ko": 689
+  "pages": 39,
+  "ko": 974
  },
  {
   "file": "Entrainement-examen-expression-ecrite.pdf",
@@ -118,7 +118,7 @@ export const EXPORTS = [
   "titre": "Cahier d'entraînement à l'examen",
   "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
   "pages": 23,
-  "ko": 435
+  "ko": 517
  },
  {
   "file": "Fiche-synthese-expression-ecrite.pdf",
@@ -130,7 +130,7 @@ export const EXPORTS = [
   "titre": "Fiche de synthèse",
   "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
   "pages": 3,
-  "ko": 220
+  "ko": 266
  },
  {
   "file": "Cours-complet-expression-ecrite.pdf",
@@ -141,8 +141,8 @@ export const EXPORTS = [
   "kind": "complet",
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 41,
-  "ko": 810
+  "pages": 58,
+  "ko": 1248
  },
  {
   "file": "Entrainement-examen-histoire.pdf",
@@ -153,8 +153,8 @@ export const EXPORTS = [
   "kind": "examen",
   "titre": "Cahier d'entraînement à l'examen",
   "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
-  "pages": 29,
-  "ko": 515
+  "pages": 35,
+  "ko": 638
  },
  {
   "file": "Fiche-synthese-histoire.pdf",
@@ -166,7 +166,7 @@ export const EXPORTS = [
   "titre": "Fiche de synthèse",
   "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
   "pages": 5,
-  "ko": 302
+  "ko": 338
  },
  {
   "file": "Cours-complet-histoire.pdf",
@@ -177,8 +177,8 @@ export const EXPORTS = [
   "kind": "complet",
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 71,
-  "ko": 1091
+  "pages": 98,
+  "ko": 1598
  },
  {
   "file": "Entrainement-examen-medias.pdf",
@@ -189,8 +189,8 @@ export const EXPORTS = [
   "kind": "examen",
   "titre": "Cahier d'entraînement à l'examen",
   "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
-  "pages": 26,
-  "ko": 517
+  "pages": 32,
+  "ko": 621
  },
  {
   "file": "Fiche-synthese-medias.pdf",
@@ -202,7 +202,7 @@ export const EXPORTS = [
   "titre": "Fiche de synthèse",
   "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
   "pages": 6,
-  "ko": 339
+  "ko": 378
  },
  {
   "file": "Cours-complet-medias.pdf",
@@ -213,8 +213,8 @@ export const EXPORTS = [
   "kind": "complet",
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 91,
-  "ko": 1310
+  "pages": 123,
+  "ko": 1896
  },
  {
   "file": "Entrainement-examen-narration.pdf",
@@ -225,8 +225,8 @@ export const EXPORTS = [
   "kind": "examen",
   "titre": "Cahier d'entraînement à l'examen",
   "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
-  "pages": 20,
-  "ko": 417
+  "pages": 24,
+  "ko": 500
  },
  {
   "file": "Fiche-synthese-narration.pdf",
@@ -238,7 +238,7 @@ export const EXPORTS = [
   "titre": "Fiche de synthèse",
   "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
   "pages": 4,
-  "ko": 248
+  "ko": 268
  },
  {
   "file": "Cours-complet-narration.pdf",
@@ -249,8 +249,8 @@ export const EXPORTS = [
   "kind": "complet",
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 47,
-  "ko": 824
+  "pages": 61,
+  "ko": 1236
  },
  {
   "file": "Planning-philosophie-medias.pdf",
@@ -262,7 +262,7 @@ export const EXPORTS = [
   "titre": "Planning Philosophie + Médias",
   "desc": "Jour par jour jusqu'à l'examen, avec les pages « Comprendre » : la logique de chaque partie du cours pour retrouver une réponse en raisonnant.",
   "pages": 8,
-  "ko": 214
+  "ko": 359
  },
  {
   "file": "Entrainement-examen-philosophie.pdf",
@@ -273,8 +273,8 @@ export const EXPORTS = [
   "kind": "examen",
   "titre": "Cahier d'entraînement à l'examen",
   "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
-  "pages": 38,
-  "ko": 527
+  "pages": 43,
+  "ko": 641
  },
  {
   "file": "Fiche-synthese-philosophie.pdf",
@@ -285,8 +285,8 @@ export const EXPORTS = [
   "kind": "synthese",
   "titre": "Fiche de synthèse",
   "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
-  "pages": 4,
-  "ko": 276
+  "pages": 5,
+  "ko": 311
  },
  {
   "file": "Cours-complet-philosophie.pdf",
@@ -297,8 +297,8 @@ export const EXPORTS = [
   "kind": "complet",
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 67,
-  "ko": 1073
+  "pages": 88,
+  "ko": 1549
  },
  {
   "file": "Entrainement-examen-economie.pdf",
@@ -309,8 +309,8 @@ export const EXPORTS = [
   "kind": "examen",
   "titre": "Cahier d'entraînement à l'examen",
   "desc": "Le jour J, ton suivi, tout le par cœur, deux examens blancs au format réel et les corrigés, à imprimer.",
-  "pages": 25,
-  "ko": 477
+  "pages": 28,
+  "ko": 569
  },
  {
   "file": "Fiche-synthese-economie.pdf",
@@ -322,7 +322,7 @@ export const EXPORTS = [
   "titre": "Fiche de synthèse",
   "desc": "L'essentiel sur quelques pages : points clés, astuces mémoire, définitions. Idéal pour réviser et partager.",
   "pages": 4,
-  "ko": 293
+  "ko": 322
  },
  {
   "file": "Cours-complet-economie.pdf",
@@ -333,7 +333,7 @@ export const EXPORTS = [
   "kind": "complet",
   "titre": "Cours complet",
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
-  "pages": 52,
-  "ko": 855
+  "pages": 72,
+  "ko": 1312
  }
 ];

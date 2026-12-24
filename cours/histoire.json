@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "HIST1117 — Histoire (de 1789 à nos jours)",
- "createdAt": "2026-12-24T15:03:26.000Z",
+ "createdAt": "2026-12-24T15:23:47.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du syllabus d'Histoire 2026-2027 (Vincent Delcorps), du descriptif du cours, de la liste provisoire des dates et des slides déposés dans le dossier Drive IHECS STUDY OS."
@@ -135,12 +135,14 @@
       {
        "id": "card:hist:c1:001",
        "q": "Quels sont les quatre sens du mot « histoire » ?",
-       "r": "Une mise en récit, ce qui est passé, la partie du passé marquée par l'écriture (par opposition à la préhistoire), et la science qui étudie le passé selon une méthode."
+       "r": "Une mise en récit, ce qui est passé, la partie du passé marquée par l'écriture (par opposition à la préhistoire), et la science qui étudie le passé selon une méthode.",
+       "explication": "Le même mot désigne quatre choses : l'histoire qu'on raconte (un récit), ce qui s'est passé (le passé), la période qui commence avec l'écriture (avant, c'est la préhistoire) et la science qui l'étudie avec méthode. À l'examen, précise toujours de quel sens tu parles."
       },
       {
        "id": "card:hist:c1:002",
        "q": "Quels sont les objectifs du cours d'histoire ?",
-       "r": "Maîtriser des faits, développer l'esprit critique (sources, réseaux, ChatGPT), la nuance et la précision, mettre le présent en perspective, approcher la science historique, comprendre l'actualité par ses racines."
+       "r": "Maîtriser des faits, développer l'esprit critique (sources, réseaux, ChatGPT), la nuance et la précision, mettre le présent en perspective, approcher la science historique, comprendre l'actualité par ses racines.",
+       "explication": "Retiens l'idée générale : le cours ne veut pas seulement que tu connaisses des dates, il veut que tu saches vérifier une source, nuancer, et utiliser le passé pour comprendre l'actualité."
       },
       {
        "id": "card:hist:c1:003",
@@ -163,7 +165,8 @@
       {
        "id": "card:hist:c1:006",
        "q": "L'histoire contemporaine est-elle terminée ? Quels arguments ?",
-       "r": "Fukuyama (The End of History, 1992) après la chute du Mur ; le 11-Septembre ; les chocs récents (Covid, Ukraine, fin de la Pax Americana) ; l'IA ; l'anthropocène. Seul le recul permettra de trancher."
+       "r": "Fukuyama (The End of History, 1992) après la chute du Mur ; le 11-Septembre ; les chocs récents (Covid, Ukraine, fin de la Pax Americana) ; l'IA ; l'anthropocène. Seul le recul permettra de trancher.",
+       "explication": "Fukuyama pensait qu'après la chute du Mur, la démocratie libérale avait gagné pour de bon : « la fin de l'histoire ». Les événements suivants (11-Septembre, Covid, Ukraine) montrent que l'histoire continue. Le cours conclut : seul le recul permettra de dire si une nouvelle époque a commencé."
       },
       {
        "id": "card:hist:c1:007",
@@ -180,7 +183,8 @@
       {
        "id": "card:hist:c1:009",
        "q": "Quels sont les grands traits de l'époque contemporaine ?",
-       "r": "Carte du monde transformée, révolutions industrielle et numérique, nouvelle culture politique, explosion démographique (8 milliards en 2022), mondialisation, crise écologique."
+       "r": "Carte du monde transformée, révolutions industrielle et numérique, nouvelle culture politique, explosion démographique (8 milliards en 2022), mondialisation, crise écologique.",
+       "explication": "Pour retenir, pense à six grands changements depuis 1789 : les frontières, les machines (puis le numérique), la politique (démocratie, idéologies), la population (8 milliards), la mondialisation et l'écologie."
       },
       {
        "id": "card:hist:c1:010",
@@ -352,7 +356,8 @@
       {
        "id": "card:hist:c2:001",
        "q": "Pourquoi la Révolution française est-elle la plus importante des révolutions de l'époque ?",
-       "r": "Elle se déroule dans le pays le plus peuplé d'Europe (hors Russie), c'est une révolution sociale de masse, ses idéaux sont universalistes et elle servira de modèle au monde entier."
+       "r": "Elle se déroule dans le pays le plus peuplé d'Europe (hors Russie), c'est une révolution sociale de masse, ses idéaux sont universalistes et elle servira de modèle au monde entier.",
+       "explication": "Quatre raisons à retenir : la France est très peuplée (son exemple compte), tout le peuple y participe (pas seulement une élite), ses idées parlent à tous les humains, et d'autres révolutions s'en inspireront."
       },
       {
        "id": "card:hist:c2:002",
@@ -381,7 +386,8 @@
       {
        "id": "card:hist:c2:006",
        "q": "Que contient la Déclaration des droits de l'homme et du citoyen ?",
-       "r": "Les droits naturels (sûreté, liberté, égalité de droit, propriété, résistance à l'oppression), les libertés publiques (opinion, religion, presse) et des concepts politiques (souveraineté nationale, séparation des pouvoirs, primauté de la loi)."
+       "r": "Les droits naturels (sûreté, liberté, égalité de droit, propriété, résistance à l'oppression), les libertés publiques (opinion, religion, presse) et des concepts politiques (souveraineté nationale, séparation des pouvoirs, primauté de la loi).",
+       "explication": "Droits naturels = des droits que chaque humain a dès sa naissance, que l'État doit seulement protéger. « Résistance à l'oppression » : le droit de s'opposer à un pouvoir injuste, un droit révolutionnaire en 1789."
       },
       {
        "id": "card:hist:c2:007",
@@ -392,7 +398,8 @@
       {
        "id": "card:hist:c2:008",
        "q": "Quelles idées la France révolutionnaire a-t-elle léguées au XIXe siècle ?",
-       "r": "Le clivage gauche/droite, la monarchie constitutionnelle, le libéralisme, le Code civil, la primauté de la loi, le système judiciaire pyramidal et l'appel."
+       "r": "Le clivage gauche/droite, la monarchie constitutionnelle, le libéralisme, le Code civil, la primauté de la loi, le système judiciaire pyramidal et l'appel.",
+       "explication": "Le clivage gauche/droite vient de 1789 : à l'Assemblée, les partisans du changement s'asseyaient à gauche du président, ceux qui défendaient le roi à droite. On utilise encore ces mots aujourd'hui."
       },
       {
        "id": "card:hist:c2:009",
@@ -403,7 +410,8 @@
       {
        "id": "card:hist:c2:010",
        "q": "Comment Napoléon prend-il le pouvoir ?",
-       "r": "Par un coup d'État avec Sieyès le 9 novembre 1799 (18 Brumaire an VIII) : trois consuls puis tous les pouvoirs ; il devient empereur en 1804."
+       "r": "Par un coup d'État avec Sieyès le 9 novembre 1799 (18 Brumaire an VIII) : trois consuls puis tous les pouvoirs ; il devient empereur en 1804.",
+       "explication": "« Coup d'État » = prendre le pouvoir par la force ou l'illégalité, sans élection. 18 Brumaire est une date du calendrier révolutionnaire (le 9 novembre 1799). Napoléon monte par étapes : consul, consul à vie, puis empereur en 1804."
       },
       {
        "id": "card:hist:c2:011",
@@ -414,12 +422,14 @@
       {
        "id": "card:hist:c2:012",
        "q": "Pourquoi l'Empire napoléonien s'effondre-t-il ?",
-       "r": "Crise économique, contrebande britannique, mauvaises récoltes, opposition catholique, lassitude de la bourgeoisie, nationalismes, désastre de Russie (1812), coalition ; abdication en 1814, Waterloo en 1815."
+       "r": "Crise économique, contrebande britannique, mauvaises récoltes, opposition catholique, lassitude de la bourgeoisie, nationalismes, désastre de Russie (1812), coalition ; abdication en 1814, Waterloo en 1815.",
+       "explication": "Classe les causes : économiques (crise, contrebande, récoltes), sociales (catholiques et bourgeois mécontents), extérieures (les nationalismes réveillés par l'occupation française, le désastre de Russie, la coalition des pays européens). Fin : abdication en 1814, Waterloo en 1815."
       },
       {
        "id": "card:hist:c2:013",
        "q": "Quel est le bilan de l'Empire napoléonien ?",
-       "r": "Puissance française au sommet, sentiment national russe renforcé, préfiguration des unités italienne et allemande, leadership britannique, diffusion des idées révolutionnaires (fin de la féodalité, rois constitutionnels)."
+       "r": "Puissance française au sommet, sentiment national russe renforcé, préfiguration des unités italienne et allemande, leadership britannique, diffusion des idées révolutionnaires (fin de la féodalité, rois constitutionnels).",
+       "explication": "Paradoxe à retenir : en conquérant l'Europe, Napoléon y répand les idées de la Révolution (fin des privilèges, Code civil) et réveille le sentiment national des peuples occupés, qui se retournera contre la France."
       }
      ],
      "quiz": [
@@ -600,7 +610,8 @@
       {
        "id": "card:hist:c3:001",
        "q": "Quels sont les grands changements du XIXe siècle ?",
-       "r": "Carte de l'Europe transformée (Allemagne, Italie), lutte révolution/restauration, industrialisation, révolution des communications, transition démographique (187 → 400 millions d'Européens), sécularisation."
+       "r": "Carte de l'Europe transformée (Allemagne, Italie), lutte révolution/restauration, industrialisation, révolution des communications, transition démographique (187 → 400 millions d'Européens), sécularisation.",
+       "explication": "Le XIXe siècle en une phrase : l'Europe se transforme sur tous les plans à la fois, politique (nouvelles nations), économique (usines, trains) et humain (la population double presque, de 187 à 400 millions)."
       },
       {
        "id": "card:hist:c3:002",
@@ -629,17 +640,20 @@
       {
        "id": "card:hist:c3:006",
        "q": "Résumez l'évolution politique de la France de 1830 à 1870.",
-       "r": "Trois Glorieuses (juillet 1830) → monarchie de Juillet de Louis-Philippe → révolution de février 1848 et Deuxième République (suffrage universel masculin, abolition de l'esclavage) → coup d'État de Louis-Napoléon et Second Empire (1852-1870)."
+       "r": "Trois Glorieuses (juillet 1830) → monarchie de Juillet de Louis-Philippe → révolution de février 1848 et Deuxième République (suffrage universel masculin, abolition de l'esclavage) → coup d'État de Louis-Napoléon et Second Empire (1852-1870).",
+       "explication": "Pour suivre, compte les régimes : monarchie (1830, Louis-Philippe) → république (1848) → empire (1852, Napoléon III) → république (1870). La France hésite pendant tout le siècle entre roi, république et empereur."
       },
       {
        "id": "card:hist:c3:007",
        "q": "Comment se fait l'unité allemande ?",
-       "r": "Échec libéral en 1848 ; Bismarck (1862) fait choisir l'unité contre le libéralisme, s'appuie sur l'armée et la menace française ; la guerre de 1870 aboutit au second Empire allemand."
+       "r": "Échec libéral en 1848 ; Bismarck (1862) fait choisir l'unité contre le libéralisme, s'appuie sur l'armée et la menace française ; la guerre de 1870 aboutit au second Empire allemand.",
+       "explication": "Bismarck (le « chancelier de fer ») fait l'unité allemande « par le fer et par le sang », c'est-à-dire par l'armée et la guerre, pas par les idées libérales. La guerre contre la France en 1870 soude les Allemands."
       },
       {
        "id": "card:hist:c3:008",
        "q": "En quoi la période française préfigure-t-elle la Belgique ?",
-       "r": "Annexion de Liège aux autres provinces, 9 départements (futures provinces), communes égales, système judiciaire moderne et Codes, Concordat de 1801."
+       "r": "Annexion de Liège aux autres provinces, 9 départements (futures provinces), communes égales, système judiciaire moderne et Codes, Concordat de 1801.",
+       "explication": "Avant d'exister, la Belgique a été française (1795-1815). Cette période lui laisse une organisation qui deviendra la sienne : des provinces (les anciens départements), des communes, des tribunaux et le Code civil."
       },
       {
        "id": "card:hist:c3:009",
@@ -650,7 +664,8 @@
       {
        "id": "card:hist:c3:010",
        "q": "Donnez la chronologie de la révolution belge.",
-       "r": "25 août 1830 : La Muette de Portici à la Monnaie ; 23-27 septembre : combats à Bruxelles ; 4 octobre : indépendance ; 7 février 1831 : Constitution ; 21 juillet 1831 : serment de Léopold Ier ; 1839 : reconnaissance par les Pays-Bas."
+       "r": "25 août 1830 : La Muette de Portici à la Monnaie ; 23-27 septembre : combats à Bruxelles ; 4 octobre : indépendance ; 7 février 1831 : Constitution ; 21 juillet 1831 : serment de Léopold Ier ; 1839 : reconnaissance par les Pays-Bas.",
+       "explication": "Le fil : un opéra à la Monnaie met le feu aux poudres (août) → combats à Bruxelles (septembre) → indépendance proclamée (4 octobre) → Constitution (février 1831) → premier roi, Léopold Ier (21 juillet 1831, d'où la fête nationale) → reconnaissance par les Pays-Bas (1839)."
       },
       {
        "id": "card:hist:c3:011",
@@ -661,7 +676,8 @@
       {
        "id": "card:hist:c3:012",
        "q": "Quels sont les trois types de nationalisme au XIXe siècle ?",
-       "r": "La nation politique fondée sur la volonté (France) ; la nation fondée sur l'histoire, la langue et un mythe, où le nationalisme précède l'unité (Allemagne, Italie) ; les nations dominées aux revendications sécessionnistes (Hongrie, Belges)."
+       "r": "La nation politique fondée sur la volonté (France) ; la nation fondée sur l'histoire, la langue et un mythe, où le nationalisme précède l'unité (Allemagne, Italie) ; les nations dominées aux revendications sécessionnistes (Hongrie, Belges).",
+       "explication": "Trois façons de fonder une nation : par la volonté de vivre ensemble (France), par une langue et une culture communes (Allemagne, Italie, qui n'étaient pas encore unifiées), ou en se libérant d'un empire étranger (peuples dominés)."
       },
       {
        "id": "card:hist:c3:013",
@@ -672,7 +688,8 @@
       {
        "id": "card:hist:c3:014",
        "q": "Quelles sont les revendications du mouvement démocratique ?",
-       "r": "Le suffrage universel, une souveraineté populaire véritable, une liberté accessible à tous, et l'intervention de l'État pour corriger les inégalités."
+       "r": "Le suffrage universel, une souveraineté populaire véritable, une liberté accessible à tous, et l'intervention de l'État pour corriger les inégalités.",
+       "explication": "C'est l'étape suivante après le libéralisme : la liberté ne suffit pas si seuls les riches votent et en profitent. Les démocrates veulent l'égalité réelle : le vote pour tous et un État qui corrige les inégalités."
       },
       {
        "id": "card:hist:c3:015",
@@ -865,7 +882,8 @@
       {
        "id": "card:hist:c4:002",
        "q": "Pourquoi l'Angleterre est-elle pionnière ?",
-       "r": "Marché intérieur unifié (douanes supprimées en 1688), excellentes communications, richesse et empire, croissance démographique, corporations faibles, aristocratie qui investit, révolution agricole."
+       "r": "Marché intérieur unifié (douanes supprimées en 1688), excellentes communications, richesse et empire, croissance démographique, corporations faibles, aristocratie qui investit, révolution agricole.",
+       "explication": "Retiens l'idée : l'Angleterre a réuni avant les autres tous les ingrédients (un grand marché sans douanes intérieures, de l'argent, un empire, des routes et des canaux, des bras disponibles grâce à la révolution agricole)."
       },
       {
        "id": "card:hist:c4:003",
@@ -876,7 +894,8 @@
       {
        "id": "card:hist:c4:004",
        "q": "Comment la révolution industrielle bouleverse-t-elle la société ?",
-       "r": "La famille devient une structure de consommation, la machine dirige le travail, les capitaux gagnent en importance, la gestion et la mesure du temps s'imposent."
+       "r": "La famille devient une structure de consommation, la machine dirige le travail, les capitaux gagnent en importance, la gestion et la mesure du temps s'imposent.",
+       "explication": "Avant, la famille produisait elle-même (à la ferme, à l'atelier) ; avec l'usine, on travaille dehors et on achète ce dont on a besoin. C'est la machine et l'horloge qui fixent le rythme du travail, plus le soleil ou les saisons."
       },
       {
        "id": "card:hist:c4:005",
@@ -887,27 +906,32 @@
       {
        "id": "card:hist:c4:006",
        "q": "Comment expliquer la baisse de la natalité ?",
-       "r": "Pas par le célibat ni la nuptialité (on se marie plus et plus jeune), mais par la diffusion de la contraception et l'évolution des mentalités (distance envers l'Église, épanouissement des enfants)."
+       "r": "Pas par le célibat ni la nuptialité (on se marie plus et plus jeune), mais par la diffusion de la contraception et l'évolution des mentalités (distance envers l'Église, épanouissement des enfants).",
+       "explication": "Piège : on pourrait croire que les gens ont moins d'enfants parce qu'ils se marient moins. C'est faux : on se marie plus et plus jeune. La vraie raison : la contraception et un changement de mentalités."
       },
       {
        "id": "card:hist:c4:007",
        "q": "Que retenir des migrations européennes au XIXe siècle ?",
-       "r": "≈ 60 millions de départs (1800-1924), surtout vers les États-Unis (32 millions) ; Irlandais et Allemands, puis Italiens, puis Slaves ; dus au choc entre révolutions industrielle et démographique."
+       "r": "≈ 60 millions de départs (1800-1924), surtout vers les États-Unis (32 millions) ; Irlandais et Allemands, puis Italiens, puis Slaves ; dus au choc entre révolutions industrielle et démographique.",
+       "explication": "Pour retenir : environ 60 millions d'Européens partent, plus de la moitié vers les États-Unis. Pourquoi ? Trop de monde (la population explose) pour trop peu d'emplois ou de terres chez eux."
       },
       {
        "id": "card:hist:c4:008",
        "q": "Quelles sont les dates clés des communications en Belgique ?",
-       "r": "1835 : première ligne de chemin de fer publique du continent (Bruxelles-Malines) ; 1887 : première ligne téléphonique internationale (Bruxelles-Paris)."
+       "r": "1835 : première ligne de chemin de fer publique du continent (Bruxelles-Malines) ; 1887 : première ligne téléphonique internationale (Bruxelles-Paris).",
+       "explication": "Fierté belge à retenir : la Belgique a ouvert la première ligne de chemin de fer publique du continent (Bruxelles-Malines, 1835). Petit pays, mais pionnier industriel."
       },
       {
        "id": "card:hist:c4:009",
        "q": "Caractérisez le patronat et la classe ouvrière du XIXe siècle.",
-       "r": "Patronat capitaliste, lié aux banques, politiquement influent, paternaliste. Prolétariat urbain, misérable, sans droits, travaillant jusqu'à 16 h par jour ; il peut subir, migrer ou se révolter."
+       "r": "Patronat capitaliste, lié aux banques, politiquement influent, paternaliste. Prolétariat urbain, misérable, sans droits, travaillant jusqu'à 16 h par jour ; il peut subir, migrer ou se révolter.",
+       "explication": "Deux mondes opposés : le patron possède l'usine et le capital, l'ouvrier n'a que ses bras. « Paternaliste » = le patron se comporte comme un père qui protège (logements, écoles) mais aussi contrôle ses ouvriers."
       },
       {
        "id": "card:hist:c4:010",
        "q": "Pourquoi la colonisation s'accélère-t-elle vers 1860-1870 ?",
-       "r": "Raisons économiques (crise, recherche de débouchés), politiques (rivalités, bases arrière avant une guerre jugée inévitable) et idéologiques (mission civilisatrice et chrétienne)."
+       "r": "Raisons économiques (crise, recherche de débouchés), politiques (rivalités, bases arrière avant une guerre jugée inévitable) et idéologiques (mission civilisatrice et chrétienne).",
+       "explication": "« Débouchés » = des marchés où vendre ce qu'on produit. Pour retenir les trois raisons : économie (vendre et trouver des matières premières), politique (être plus fort que les rivaux), idéologie (la prétendue « mission civilisatrice »)."
       },
       {
        "id": "card:hist:c4:011",
@@ -936,12 +960,14 @@
       {
        "id": "card:hist:c4:015",
        "q": "Quelle est la responsabilité de Léopold II ?",
-       "r": "Pleinement engagée : chef de l'État, informé dès 1895, il ne remet jamais en cause le système d'exploitation ni ne sanctionne sévèrement les agents."
+       "r": "Pleinement engagée : chef de l'État, informé dès 1895, il ne remet jamais en cause le système d'exploitation ni ne sanctionne sévèrement les agents.",
+       "explication": "Le cours tranche : Léopold II ne peut pas dire qu'il ne savait pas. Informé dès 1895, il ne change rien au système. Sa responsabilité est donc « pleinement engagée »."
       },
       {
        "id": "card:hist:c4:016",
        "q": "Qu'advient-il du Congo après 1908 ?",
-       "r": "Reprise par la Belgique : charte coloniale, ministère des Colonies, enseignement et santé confiés aux missions ; uranium pendant la Seconde Guerre ; années 1950 dorées ; indépendance le 30 juin 1960."
+       "r": "Reprise par la Belgique : charte coloniale, ministère des Colonies, enseignement et santé confiés aux missions ; uranium pendant la Seconde Guerre ; années 1950 dorées ; indépendance le 30 juin 1960.",
+       "explication": "Après 1908, le Congo devient une colonie de l'État belge (et plus la propriété du roi). La Belgique l'administre jusqu'à l'indépendance du 30 juin 1960."
       }
      ],
      "quiz": [
@@ -1143,7 +1169,8 @@
       {
        "id": "card:hist:c5:001",
        "q": "Pourquoi la Première Guerre mondiale est-elle une rupture ?",
-       "r": "Près de 20 millions de morts, guerre totale, longue, industrielle et mondiale ; elle annonce la crise de la démocratie, les régimes extrêmes, une seconde guerre et une crise économique mondiale."
+       "r": "Près de 20 millions de morts, guerre totale, longue, industrielle et mondiale ; elle annonce la crise de la démocratie, les régimes extrêmes, une seconde guerre et une crise économique mondiale.",
+       "explication": "« Rupture » = un avant et un après. Après 1914-1918, le monde n'est plus le même : crise de la démocratie, montée des dictatures, crise de 1929, et une seconde guerre encore pire vingt ans plus tard."
       },
       {
        "id": "card:hist:c5:002",
@@ -1154,7 +1181,8 @@
       {
        "id": "card:hist:c5:003",
        "q": "Comment Guillaume II détruit-il l'œuvre de Bismarck ?",
-       "r": "Bismarck stabilisait l'Europe (Triplice, rapprochement russe, France isolée). Guillaume II mène une Weltpolitik agressive, développe la flotte, rompt avec la Russie (1890) et refuse l'alliance britannique."
+       "r": "Bismarck stabilisait l'Europe (Triplice, rapprochement russe, France isolée). Guillaume II mène une Weltpolitik agressive, développe la flotte, rompt avec la Russie (1890) et refuse l'alliance britannique.",
+       "explication": "Bismarck isolait la France pour qu'elle ne puisse pas se venger de 1870, et ménageait la Russie. Guillaume II fait l'inverse : il veut une politique mondiale (Weltpolitik), une grande flotte, et se brouille avec la Russie, qui s'allie à la France. L'Allemagne se retrouve encerclée."
       },
       {
        "id": "card:hist:c5:004",
@@ -1165,7 +1193,8 @@
       {
        "id": "card:hist:c5:005",
        "q": "La guerre a-t-elle éclaté automatiquement ?",
-       "r": "Non : c'est aussi un choix politique. L'Allemagne pousse l'Autriche à l'intransigeance car elle juge le moment favorable, avant le réarmement complet de la Russie."
+       "r": "Non : c'est aussi un choix politique. L'Allemagne pousse l'Autriche à l'intransigeance car elle juge le moment favorable, avant le réarmement complet de la Russie.",
+       "explication": "Nuance importante : les alliances rendent la guerre possible, mais ce sont des décideurs qui la choisissent. L'Allemagne pense que c'est le bon moment, avant que la Russie soit trop forte."
       },
       {
        "id": "card:hist:c5:006",
@@ -1182,22 +1211,26 @@
       {
        "id": "card:hist:c5:008",
        "q": "Quelle est l'attitude de la Belgique en 1914 ?",
-       "r": "Elle choisit de défendre totalement sa neutralité : forts, Anvers, puis l'Yser où Albert Ier fait inonder la plaine ; 75 000 hommes tiennent jusqu'en 1918 sous commandement belge."
+       "r": "Elle choisit de défendre totalement sa neutralité : forts, Anvers, puis l'Yser où Albert Ier fait inonder la plaine ; 75 000 hommes tiennent jusqu'en 1918 sous commandement belge.",
+       "explication": "La Belgique était neutre : elle ne devait participer à aucune guerre. Envahie, elle se défend. À l'Yser, le roi Albert Ier fait inonder la plaine pour bloquer l'avancée allemande : un bout de Belgique reste libre jusqu'en 1918."
       },
       {
        "id": "card:hist:c5:009",
        "q": "Comment se passe l'occupation de la Belgique en 1914-1918 ?",
-       "r": "Invasion violente (massacres, viols, déportations), occupation plus dure qu'en 1940-1945 : réquisitions, taxes, faim ; le Comité national de secours et d'alimentation aide ; durcissement dès 1916."
+       "r": "Invasion violente (massacres, viols, déportations), occupation plus dure qu'en 1940-1945 : réquisitions, taxes, faim ; le Comité national de secours et d'alimentation aide ; durcissement dès 1916.",
+       "explication": "Point surprenant : le cours dit que l'occupation de 1914-1918 fut plus dure que celle de 1940-1945 pour la population (faim, réquisitions, déportations), même si la Seconde Guerre est plus connue."
       },
       {
        "id": "card:hist:c5:010",
        "q": "Pourquoi 1917 est-elle une année tournant ?",
-       "r": "La guerre sous-marine allemande fait entrer les États-Unis en guerre (6 avril) et la révolution russe retire la Russie ; l'apport américain permet la victoire et l'armistice du 11 novembre 1918."
+       "r": "La guerre sous-marine allemande fait entrer les États-Unis en guerre (6 avril) et la révolution russe retire la Russie ; l'apport américain permet la victoire et l'armistice du 11 novembre 1918.",
+       "explication": "Deux événements la même année changent tout : les États-Unis entrent en guerre (des renforts énormes pour les Alliés) et la Russie en sort à cause de la révolution. L'arrivée américaine fait pencher la balance."
       },
       {
        "id": "card:hist:c5:011",
        "q": "Quelles sont les conséquences de la guerre pour l'Europe ?",
-       "r": "Elle perd le monopole du progrès, son autorité morale, sa puissance (démographie, dettes) ; fin des croyances au progrès continu et au modèle libéral (Hobsbawm)."
+       "r": "Elle perd le monopole du progrès, son autorité morale, sa puissance (démographie, dettes) ; fin des croyances au progrès continu et au modèle libéral (Hobsbawm).",
+       "explication": "L'Europe se croyait le centre du monde et le modèle du progrès. Après le massacre, elle a perdu des millions d'hommes, de l'argent (dettes envers les États-Unis) et sa confiance en elle."
       },
       {
        "id": "card:hist:c5:012",
@@ -1208,22 +1241,26 @@
       {
        "id": "card:hist:c5:013",
        "q": "Quels empires disparaissent et qu'en naît-il ?",
-       "r": "Russe (États baltes, Pologne), allemand (colonies, territoires cédés), austro-hongrois (Autriche, Hongrie, Tchécoslovaquie…), ottoman (Turquie, Yougoslavie) ; problème des minorités."
+       "r": "Russe (États baltes, Pologne), allemand (colonies, territoires cédés), austro-hongrois (Autriche, Hongrie, Tchécoslovaquie…), ottoman (Turquie, Yougoslavie) ; problème des minorités.",
+       "explication": "Quatre empires disparaissent : russe, allemand, austro-hongrois, ottoman. À leur place naissent de nouveaux pays (Pologne, Tchécoslovaquie, Yougoslavie…), mais avec des minorités mal intégrées, source de tensions futures."
       },
       {
        "id": "card:hist:c5:014",
        "q": "Pourquoi la SDN échoue-t-elle ?",
-       "r": "Elle n'a ni armée ni pouvoir contraignant, les États-Unis et la Russie n'y sont pas, l'Allemagne et le Japon (1933) puis l'Italie (1937) la quittent. Mais c'est la première organisation internationale moderne."
+       "r": "Elle n'a ni armée ni pouvoir contraignant, les États-Unis et la Russie n'y sont pas, l'Allemagne et le Japon (1933) puis l'Italie (1937) la quittent. Mais c'est la première organisation internationale moderne.",
+       "explication": "SDN = Société des Nations, l'ancêtre de l'ONU. Elle devait garantir la paix, mais sans armée ni sanctions efficaces, et sans les grandes puissances (les États-Unis n'y sont jamais entrés), elle ne pouvait rien imposer."
       },
       {
        "id": "card:hist:c5:015",
        "q": "Que retenir du génocide arménien ?",
-       "r": "1 à 1,5 million de victimes à partir de 1915 (24 avril : arrestation de l'élite) : déportations vers la Mésopotamie, plan de destruction ; la Turquie nie toujours, sujet politique (UE-Turquie)."
+       "r": "1 à 1,5 million de victimes à partir de 1915 (24 avril : arrestation de l'élite) : déportations vers la Mésopotamie, plan de destruction ; la Turquie nie toujours, sujet politique (UE-Turquie).",
+       "explication": "« Génocide » = une volonté organisée de détruire un peuple. Le 24 avril (arrestation des élites arméniennes à Constantinople) est la date de commémoration. Le sujet reste politique parce que la Turquie refuse le terme."
       },
       {
        "id": "card:hist:c5:016",
        "q": "Pourquoi la Russie est-elle mûre pour la révolution ?",
-       "r": "Paysans pauvres, ouvriers organisés, intellectuels réformistes, défaite contre le Japon et dimanche sanglant (1905), Douma consultative, guerre désastreuse (5,5 millions de pertes en 1917)."
+       "r": "Paysans pauvres, ouvriers organisés, intellectuels réformistes, défaite contre le Japon et dimanche sanglant (1905), Douma consultative, guerre désastreuse (5,5 millions de pertes en 1917).",
+       "explication": "Additionne les mécontents : des paysans pauvres, des ouvriers organisés, des intellectuels qui veulent des réformes, et une guerre catastrophique. Le régime du tsar perd tout soutien."
       },
       {
        "id": "card:hist:c5:017",
@@ -1234,7 +1271,8 @@
       {
        "id": "card:hist:c5:018",
        "q": "Comment les bolcheviks consolident-ils leur pouvoir ?",
-       "r": "Paix de Brest-Litovsk, terres, nationalisations ; dissolution de la Constituante où ils n'avaient que 24 % ; victoire dans la guerre civile grâce à l'Armée rouge de Trotsky ; Tcheka ; interdiction des partis ; URSS en 1922."
+       "r": "Paix de Brest-Litovsk, terres, nationalisations ; dissolution de la Constituante où ils n'avaient que 24 % ; victoire dans la guerre civile grâce à l'Armée rouge de Trotsky ; Tcheka ; interdiction des partis ; URSS en 1922.",
+       "explication": "« Tcheka » = la police politique créée par les bolcheviks. Comme ils n'ont que 24 % à l'Assemblée élue, ils la dissolvent : ils gardent le pouvoir par la force et la terreur, pas par les urnes."
       }
      ],
      "quiz": [
@@ -1437,7 +1475,8 @@
       {
        "id": "card:hist:c6:002",
        "q": "Comment se déroule le krach de 1929 ?",
-       "r": "Après une hausse « magique » (1927-1929), le Dow Jones chute le 19 octobre ; le 24 octobre, jeudi noir, panique jusqu'à fin novembre ; −50 % en deux mois ; la crise touche toute l'économie et s'exporte."
+       "r": "Après une hausse « magique » (1927-1929), le Dow Jones chute le 19 octobre ; le 24 octobre, jeudi noir, panique jusqu'à fin novembre ; −50 % en deux mois ; la crise touche toute l'économie et s'exporte.",
+       "explication": "« Krach » = effondrement brutal de la Bourse. Le jeudi 24 octobre 1929, « jeudi noir », tout le monde veut vendre ses actions en même temps. En deux mois, elles perdent la moitié de leur valeur."
       },
       {
        "id": "card:hist:c6:003",
@@ -1448,12 +1487,14 @@
       {
        "id": "card:hist:c6:004",
        "q": "Comment Staline prend-il et exerce-t-il le pouvoir ?",
-       "r": "Secrétaire général dès 1922, il écarte Trotsky (exilé en 1929) et ses rivaux ; il collectivise, industrialise (plans quinquennaux), règne par la terreur (goulag, procès de Moscou 1936, grandes purges 1937) et le culte de la personnalité."
+       "r": "Secrétaire général dès 1922, il écarte Trotsky (exilé en 1929) et ses rivaux ; il collectivise, industrialise (plans quinquennaux), règne par la terreur (goulag, procès de Moscou 1936, grandes purges 1937) et le culte de la personnalité.",
+       "explication": "« Secrétaire général » : un poste d'organisation du parti qui paraît modeste, mais qui permet de placer ses fidèles partout. Staline s'en sert pour éliminer ses rivaux puis règne par la terreur (goulag = camps de travail forcé)."
       },
       {
        "id": "card:hist:c6:005",
        "q": "Quel est le bilan de la politique économique de Staline ?",
-       "r": "Contrasté : famines et catastrophes sociales (collectivisation forcée), mais une industrialisation rapide qui sera indispensable pour gagner la Seconde Guerre mondiale."
+       "r": "Contrasté : famines et catastrophes sociales (collectivisation forcée), mais une industrialisation rapide qui sera indispensable pour gagner la Seconde Guerre mondiale.",
+       "explication": "« Collectivisation » = enlever les terres aux paysans pour en faire de grandes fermes d'État. Bilan en deux colonnes : des famines terribles, mais une industrie lourde qui servira à battre l'Allemagne."
       },
       {
        "id": "card:hist:c6:006",
@@ -1464,7 +1505,8 @@
       {
        "id": "card:hist:c6:007",
        "q": "Pourquoi la guerre d'Espagne est-elle un symbole ?",
-       "r": "Elle oppose (de façon simplifiée) fascisme nationaliste et communisme révolutionnaire, et s'internationalise : Italie et Allemagne (Légion Condor, Guernica) pour Franco ; France et URSS pour les républicains."
+       "r": "Elle oppose (de façon simplifiée) fascisme nationaliste et communisme révolutionnaire, et s'internationalise : Italie et Allemagne (Légion Condor, Guernica) pour Franco ; France et URSS pour les républicains.",
+       "explication": "« Répétition générale » de la Seconde Guerre : on y voit les camps qui s'affronteront plus tard. L'Allemagne y teste ses avions (le bombardement de Guernica, que Picasso a peint)."
       },
       {
        "id": "card:hist:c6:008",
@@ -1475,7 +1517,8 @@
       {
        "id": "card:hist:c6:009",
        "q": "Comment Mussolini arrive-t-il au pouvoir ?",
-       "r": "Il fonde les fasci (1919), les réoriente contre le bolchevisme au service des possédants, crée le PNF (1921), organise la marche sur Rome (28 octobre 1922) et installe la dictature en 1925."
+       "r": "Il fonde les fasci (1919), les réoriente contre le bolchevisme au service des possédants, crée le PNF (1921), organise la marche sur Rome (28 octobre 1922) et installe la dictature en 1925.",
+       "explication": "Mussolini se présente comme le rempart contre le communisme, ce qui lui gagne le soutien des riches. La « marche sur Rome » (1922) n'est pas une vraie bataille : c'est une démonstration de force, et le roi lui confie le pouvoir."
       },
       {
        "id": "card:hist:c6:010",
@@ -1486,12 +1529,14 @@
       {
        "id": "card:hist:c6:011",
        "q": "Retracez l'ascension d'Hitler.",
-       "r": "NSDAP (1921), putsch de Munich (1923), Mein Kampf ; 3 % (1928) puis 18,3 % (1930) ; chancelier début 1933 ; incendie du Reichstag, pleins pouvoirs, nuit des Longs Couteaux (1934), président et chancelier (1934)."
+       "r": "NSDAP (1921), putsch de Munich (1923), Mein Kampf ; 3 % (1928) puis 18,3 % (1930) ; chancelier début 1933 ; incendie du Reichstag, pleins pouvoirs, nuit des Longs Couteaux (1934), président et chancelier (1934).",
+       "explication": "Point clé : Hitler n'a pas pris le pouvoir par un coup d'État, il a été nommé chancelier légalement en 1933, après une montée électorale (de 3 % à 18 %, puis plus encore). Il détruit ensuite la démocratie de l'intérieur."
       },
       {
        "id": "card:hist:c6:012",
        "q": "Quelles étapes de la persécution des juifs et de l'expansion avant 1939 ?",
-       "r": "Lois de Nuremberg (1935), nuit de Cristal (1938) ; remilitarisation de la Rhénanie, annexion de l'Autriche, revendication des Sudètes."
+       "r": "Lois de Nuremberg (1935), nuit de Cristal (1938) ; remilitarisation de la Rhénanie, annexion de l'Autriche, revendication des Sudètes.",
+       "explication": "Deux escalades en parallèle : contre les Juifs (lois de Nuremberg = exclusion légale, nuit de Cristal = violences organisées) et contre les voisins (Rhénanie, Autriche, Sudètes). Personne ne l'arrête."
       }
      ],
      "quiz": [
@@ -1676,7 +1721,8 @@
       {
        "id": "card:hist:c7:001",
        "q": "Quelles sont les origines de la Seconde Guerre mondiale ?",
-       "r": "Le « diktat » de Versailles, la montée des fascismes, la guerre d'Espagne (répétition générale), et les provocations d'Hitler : Rhénanie, Autriche, Sudètes."
+       "r": "Le « diktat » de Versailles, la montée des fascismes, la guerre d'Espagne (répétition générale), et les provocations d'Hitler : Rhénanie, Autriche, Sudètes.",
+       "explication": "Fil logique : la rancune du traité de Versailles → la montée des fascismes → la guerre d'Espagne comme entraînement → les coups de force d'Hitler, tolérés par les démocraties, jusqu'à l'invasion de la Pologne."
       },
       {
        "id": "card:hist:c7:002",
@@ -1687,17 +1733,20 @@
       {
        "id": "card:hist:c7:003",
        "q": "Donnez les grandes étapes de 1939-1941.",
-       "r": "1er septembre 1939 : Pologne ; 3 septembre : France et Royaume-Uni en guerre ; drôle de guerre ; 10 mai 1940 : invasion du Benelux ; 28 mai : capitulation belge ; 22 juin : armistice français ; 22 juin 1941 : Barbarossa ; 7 décembre 1941 : Pearl Harbor."
+       "r": "1er septembre 1939 : Pologne ; 3 septembre : France et Royaume-Uni en guerre ; drôle de guerre ; 10 mai 1940 : invasion du Benelux ; 28 mai : capitulation belge ; 22 juin : armistice français ; 22 juin 1941 : Barbarossa ; 7 décembre 1941 : Pearl Harbor.",
+       "explication": "« Drôle de guerre » : de septembre 1939 à mai 1940, la France et le Royaume-Uni sont en guerre mais presque rien ne se passe à l'Ouest. Puis tout va très vite : Benelux (10 mai), capitulation belge (28 mai), armistice français (22 juin)."
       },
       {
        "id": "card:hist:c7:004",
        "q": "Pourquoi Pearl Harbor est-il un tournant ?",
-       "r": "L'attaque japonaise sans déclaration de guerre fait passer les États-Unis de l'isolationnisme à la guerre (8 décembre 1941) ; leur apport sera décisif à l'Est comme à l'Ouest."
+       "r": "L'attaque japonaise sans déclaration de guerre fait passer les États-Unis de l'isolationnisme à la guerre (8 décembre 1941) ; leur apport sera décisif à l'Est comme à l'Ouest.",
+       "explication": "« Isolationnisme » = rester à l'écart des affaires du monde. Après l'attaque surprise de Pearl Harbor, les Américains entrent en guerre, et leur puissance industrielle change le rapport de force."
       },
       {
        "id": "card:hist:c7:005",
        "q": "Quels événements font basculer la guerre ?",
-       "r": "Coopération alliée et résistances ; El Alamein (octobre 1942), Stalingrad (1943), Sicile et capitulation italienne (1943), Normandie (6 juin 1944)."
+       "r": "Coopération alliée et résistances ; El Alamein (octobre 1942), Stalingrad (1943), Sicile et capitulation italienne (1943), Normandie (6 juin 1944).",
+       "explication": "Trois fronts, trois tournants : en Afrique (El Alamein), à l'Est (Stalingrad, la grande défaite allemande) et à l'Ouest (Italie, puis le débarquement en Normandie le 6 juin 1944)."
       },
       {
        "id": "card:hist:c7:006",
@@ -1708,12 +1757,14 @@
       {
        "id": "card:hist:c7:007",
        "q": "Comment la Belgique est-elle administrée sous l'occupation ?",
-       "r": "Par le comité des secrétaires généraux, contrôlé par l'occupant, et sous l'influence du comité Galopin (politique du moindre mal) ; le gouvernement Pierlot est à Londres."
+       "r": "Par le comité des secrétaires généraux, contrôlé par l'occupant, et sous l'influence du comité Galopin (politique du moindre mal) ; le gouvernement Pierlot est à Londres.",
+       "explication": "« Politique du moindre mal » : collaborer un minimum avec l'occupant pour éviter pire (que les Allemands gèrent tout eux-mêmes). Le vrai gouvernement belge (Pierlot) est en exil à Londres."
       },
       {
        "id": "card:hist:c7:008",
        "q": "Comment vivent les Belges sous l'occupation ?",
-       "r": "Faim et rationnement, fin de la démocratie, travail obligatoire en Allemagne (≈ 190 000 déportés en plus de 200 000 volontaires), persécutions, résistance."
+       "r": "Faim et rationnement, fin de la démocratie, travail obligatoire en Allemagne (≈ 190 000 déportés en plus de 200 000 volontaires), persécutions, résistance.",
+       "explication": "« Travail obligatoire » : les Allemands forcent des Belges à aller travailler dans leurs usines. Retiens le quotidien : faim, peur, absence de liberté, et la résistance de certains."
       },
       {
        "id": "card:hist:c7:009",
@@ -1724,22 +1775,26 @@
       {
        "id": "card:hist:c7:010",
        "q": "Quels sont les deux mythes sur la fin de la guerre ?",
-       "r": "La capitulation allemande est d'abord signée le 7 mai 1945 à Reims (cérémonie refaite le 8 mai pour Staline) ; mai 1945 ne marque que la fin de la guerre en Europe, le Japon capitule en août après Hiroshima et Nagasaki."
+       "r": "La capitulation allemande est d'abord signée le 7 mai 1945 à Reims (cérémonie refaite le 8 mai pour Staline) ; mai 1945 ne marque que la fin de la guerre en Europe, le Japon capitule en août après Hiroshima et Nagasaki.",
+       "explication": "Deux idées reçues : la capitulation n'a pas été signée d'abord le 8 mai mais le 7, à Reims (refaite le 8 pour Staline) ; et la guerre ne s'arrête pas en mai 1945 partout : le Japon capitule en août, après les bombes atomiques."
       },
       {
        "id": "card:hist:c7:011",
        "q": "Pourquoi les bombes atomiques font-elles débat ?",
-       "r": "Pour les Américains, elles ont précipité la fin de la guerre et épargné des vies ; pour d'autres, le Japon allait capituler. Elles montrent aussi la puissance américaine à l'aube de la Guerre froide."
+       "r": "Pour les Américains, elles ont précipité la fin de la guerre et épargné des vies ; pour d'autres, le Japon allait capituler. Elles montrent aussi la puissance américaine à l'aube de la Guerre froide.",
+       "explication": "Les deux positions à connaître : « elles ont évité une invasion meurtrière du Japon » ou « le Japon était déjà prêt à se rendre ». Elles servent aussi d'avertissement à l'URSS : le début de la Guerre froide."
       },
       {
        "id": "card:hist:c7:012",
        "q": "Que décident Yalta et Potsdam ?",
-       "r": "Yalta (février 1945) : zones d'occupation de l'Allemagne (dont une française), réparations, élections libres dans l'Europe libérée. Potsdam (juillet-août 1945) : nouvelle carte de l'Europe de l'Est au profit de l'URSS, Prusse orientale partagée."
+       "r": "Yalta (février 1945) : zones d'occupation de l'Allemagne (dont une française), réparations, élections libres dans l'Europe libérée. Potsdam (juillet-août 1945) : nouvelle carte de l'Europe de l'Est au profit de l'URSS, Prusse orientale partagée.",
+       "explication": "Yalta (février 1945) : on partage l'Allemagne en zones et on promet des élections libres. Potsdam (été 1945) : on redessine l'Est de l'Europe, au profit de l'URSS. Ces conférences préparent la division de l'Europe en deux blocs."
       },
       {
        "id": "card:hist:c7:013",
        "q": "Pourquoi le procès de Nuremberg est-il important ?",
-       "r": "Il juge 20 dignitaires nazis (12 condamnés à mort), invoque pour la première fois le crime contre l'humanité et préfère juger que fusiller : une justice à l'échelle du monde, mais celle des vainqueurs."
+       "r": "Il juge 20 dignitaires nazis (12 condamnés à mort), invoque pour la première fois le crime contre l'humanité et préfère juger que fusiller : une justice à l'échelle du monde, mais celle des vainqueurs.",
+       "explication": "« Crime contre l'humanité » : un crime si grave qu'il concerne l'humanité entière, pas seulement un pays. Nuremberg est la première fois qu'on juge des dirigeants pour cela, au lieu de les exécuter sans procès."
       },
       {
        "id": "card:hist:c7:014",
@@ -1750,7 +1805,8 @@
       {
        "id": "card:hist:c7:015",
        "q": "Quelles institutions économiques naissent après la guerre ?",
-       "r": "Bretton Woods (1944) crée le FMI (stabilité monétaire) et la BIRD (reconstruction) ; le GATT (1947), futur OMC, organise le commerce mondial."
+       "r": "Bretton Woods (1944) crée le FMI (stabilité monétaire) et la BIRD (reconstruction) ; le GATT (1947), futur OMC, organise le commerce mondial.",
+       "explication": "FMI = Fonds monétaire international (stabiliser les monnaies) ; BIRD = l'actuelle Banque mondiale (reconstruire) ; GATT puis OMC = organiser le commerce. Le but : éviter la crise et le protectionnisme des années 1930."
       }
      ],
      "quiz": [
@@ -1969,7 +2025,8 @@
       {
        "id": "card:hist:c8:002",
        "q": "Quand et comment commence la Guerre froide ?",
-       "r": "Pas en 1945 (alliés) : premiers signes (Le Ghait 1945, rideau de fer de Churchill à Fulton en 1946) ; 1947 est retenue, avec le plan Marshall et la rupture consommée."
+       "r": "Pas en 1945 (alliés) : premiers signes (Le Ghait 1945, rideau de fer de Churchill à Fulton en 1946) ; 1947 est retenue, avec le plan Marshall et la rupture consommée.",
+       "explication": "« Rideau de fer » : l'image de Churchill pour la frontière qui coupe l'Europe entre l'Ouest libre et l'Est sous contrôle soviétique. On retient 1947 comme début, avec le plan Marshall et la rupture entre anciens alliés."
       },
       {
        "id": "card:hist:c8:003",
@@ -1980,17 +2037,20 @@
       {
        "id": "card:hist:c8:004",
        "q": "Quels sont les événements clés de 1948-1949 ?",
-       "r": "Condamnation de Tito (1948), coup de Prague (février 1948), blocus de Berlin et pont aérien (1948-1949), création de la RFA et de la RDA (1949), République populaire de Chine (1er octobre 1949)."
+       "r": "Condamnation de Tito (1948), coup de Prague (février 1948), blocus de Berlin et pont aérien (1948-1949), création de la RFA et de la RDA (1949), République populaire de Chine (1er octobre 1949).",
+       "explication": "Retiens que tout se joue en deux ans : les communistes prennent le pouvoir à Prague, Staline bloque Berlin-Ouest (les Américains le ravitaillent par avion), l'Allemagne est coupée en deux (RFA à l'Ouest, RDA à l'Est), et la Chine devient communiste."
       },
       {
        "id": "card:hist:c8:005",
        "q": "Que retenir de la guerre de Corée ?",
-       "r": "Invasion du Sud par le Nord (25 juin 1950), coalition de l'ONU (MacArthur, dont des Belges), intervention chinoise ; armistice du 27 juillet 1953 sans traité de paix ; conflit le plus meurtrier de la seconde moitié du siècle."
+       "r": "Invasion du Sud par le Nord (25 juin 1950), coalition de l'ONU (MacArthur, dont des Belges), intervention chinoise ; armistice du 27 juillet 1953 sans traité de paix ; conflit le plus meurtrier de la seconde moitié du siècle.",
+       "explication": "Premier conflit « chaud » de la Guerre froide : le Nord communiste envahit le Sud. L'ONU intervient (avec des soldats belges), la Chine soutient le Nord. Il n'y a qu'un armistice, pas de paix : les deux Corées sont toujours séparées."
       },
       {
        "id": "card:hist:c8:006",
        "q": "Quelles alliances structurent les deux blocs ?",
-       "r": "À l'Ouest : OECE (1948), traité de Bruxelles (1948), OTAN (1949), élargie à la RFA (1955). À l'Est : Kominform (1947), Pacte de Varsovie (14 mai 1955), « anti-OTAN » sous contrôle soviétique."
+       "r": "À l'Ouest : OECE (1948), traité de Bruxelles (1948), OTAN (1949), élargie à la RFA (1955). À l'Est : Kominform (1947), Pacte de Varsovie (14 mai 1955), « anti-OTAN » sous contrôle soviétique.",
+       "explication": "Les deux camps forment chacun leur alliance militaire : l'OTAN à l'Ouest (1949) et, en réponse à l'entrée de la RFA dans l'OTAN, le Pacte de Varsovie à l'Est (1955)."
       },
       {
        "id": "card:hist:c8:007",
@@ -2001,17 +2061,20 @@
       {
        "id": "card:hist:c8:008",
        "q": "Décrivez les crises de 1956.",
-       "r": "Suez : Nasser nationalise le canal, l'attaque franco-britannique avec Israël est stoppée par les deux Grands. Hongrie : Nagy veut quitter le Pacte, les chars soviétiques écrasent la révolte (4 novembre) sans réaction occidentale."
+       "r": "Suez : Nasser nationalise le canal, l'attaque franco-britannique avec Israël est stoppée par les deux Grands. Hongrie : Nagy veut quitter le Pacte, les chars soviétiques écrasent la révolte (4 novembre) sans réaction occidentale.",
+       "explication": "Deux crises la même année, deux leçons : à Suez, les deux Grands forcent la France et le Royaume-Uni à reculer (fin de leur puissance) ; en Hongrie, l'URSS écrase la révolte et l'Ouest ne bouge pas (chacun reste dans son bloc)."
       },
       {
        "id": "card:hist:c8:009",
        "q": "Pourquoi le Mur de Berlin est-il construit et quand ?",
-       "r": "Pour stopper l'émigration (3 millions d'Allemands de l'Est passés à l'Ouest via Berlin) ; construit dans la nuit du 12 au 13 août 1961."
+       "r": "Pour stopper l'émigration (3 millions d'Allemands de l'Est passés à l'Ouest via Berlin) ; construit dans la nuit du 12 au 13 août 1961.",
+       "explication": "L'Allemagne de l'Est se vidait : 3 millions de personnes étaient passées à l'Ouest par Berlin. Pour arrêter cette fuite, la RDA construit le Mur en une nuit (12-13 août 1961)."
       },
       {
        "id": "card:hist:c8:010",
        "q": "Résumez la crise de Cuba.",
-       "r": "Castro se rapproche de l'URSS ; échec de la baie des Cochons (1961) ; missiles soviétiques découverts, blocus de Kennedy (22 octobre 1962), Khrouchtchev recule (26 octobre) : tension maximale sans étincelle."
+       "r": "Castro se rapproche de l'URSS ; échec de la baie des Cochons (1961) ; missiles soviétiques découverts, blocus de Kennedy (22 octobre 1962), Khrouchtchev recule (26 octobre) : tension maximale sans étincelle.",
+       "explication": "Le moment où le monde a été le plus proche de la guerre nucléaire : des missiles soviétiques à Cuba, à côté des États-Unis. Kennedy bloque l'île, Khrouchtchev retire ses missiles. Ensuite, les deux Grands installent le téléphone rouge."
       },
       {
        "id": "card:hist:c8:011",
@@ -2022,22 +2085,26 @@
       {
        "id": "card:hist:c8:012",
        "q": "Qu'est-ce que le Printemps de Prague ?",
-       "r": "Les réformes de Dubček (1968) pour un « socialisme à visage humain », écrasées par l'invasion du Pacte de Varsovie dans la nuit du 20 au 21 août 1968."
+       "r": "Les réformes de Dubček (1968) pour un « socialisme à visage humain », écrasées par l'invasion du Pacte de Varsovie dans la nuit du 20 au 21 août 1968.",
+       "explication": "« Socialisme à visage humain » : rester communiste mais avec plus de libertés. Moscou refuse : les chars du Pacte de Varsovie envahissent la Tchécoslovaquie. Comme pour la Hongrie en 1956, l'URSS ne laisse pas un pays s'émanciper."
       },
       {
        "id": "card:hist:c8:013",
        "q": "Qu'est-ce que la crise des euromissiles ?",
-       "r": "Déploiement des SS-20 soviétiques (1977), double décision de l'OTAN (1979 : 572 missiles et négociations), fort mouvement pacifiste (300 000 manifestants en Belgique en 1983), puis traité FNI (1987)."
+       "r": "Déploiement des SS-20 soviétiques (1977), double décision de l'OTAN (1979 : 572 missiles et négociations), fort mouvement pacifiste (300 000 manifestants en Belgique en 1983), puis traité FNI (1987).",
+       "explication": "Les deux camps installent des missiles en Europe, la tension remonte, des centaines de milliers de pacifistes manifestent (300 000 en Belgique en 1983). Elle se termine par un traité qui supprime ces missiles (1987)."
       },
       {
        "id": "card:hist:c8:014",
        "q": "Qu'est-ce qui affaiblit idéologiquement l'URSS ?",
-       "r": "Helsinki et les droits de l'homme (comités Helsinki), la distance de la gauche occidentale, l'élection de Jean-Paul II (1978) et son soutien à Solidarność, l'épuisement militaire."
+       "r": "Helsinki et les droits de l'homme (comités Helsinki), la distance de la gauche occidentale, l'élection de Jean-Paul II (1978) et son soutien à Solidarność, l'épuisement militaire.",
+       "explication": "L'URSS perd la bataille des idées : en signant Helsinki, elle s'engage à respecter les droits de l'homme, et les dissidents s'en servent contre elle ; un pape polonais soutient le syndicat libre Solidarność."
       },
       {
        "id": "card:hist:c8:015",
        "q": "Comment se fait la réunification allemande ?",
-       "r": "Chute du Mur (9 novembre 1989), élections libres en RDA (18 mars 1990), union monétaire (1er juillet), traité d'unification (31 août), compromis Mitterrand-Kohl (monnaie unique), règlement final (12 septembre), unification (3 octobre 1990)."
+       "r": "Chute du Mur (9 novembre 1989), élections libres en RDA (18 mars 1990), union monétaire (1er juillet), traité d'unification (31 août), compromis Mitterrand-Kohl (monnaie unique), règlement final (12 septembre), unification (3 octobre 1990).",
+       "explication": "Moins d'un an entre la chute du Mur (9 novembre 1989) et l'unification (3 octobre 1990). La France accepte une Allemagne unie et plus grande en échange d'un engagement vers la monnaie unique (l'euro)."
       },
       {
        "id": "card:hist:c8:016",
@@ -2048,7 +2115,8 @@
       {
        "id": "card:hist:c8:017",
        "q": "La fin de la Guerre froide est-elle une victoire de la démocratie ?",
-       "r": "Pas évidente : guerres en ex-Yougoslavie, Géorgie, Moldavie ; régimes proches de Moscou ; la Russie de Poutine reconstruit sa puissance et l'invasion de l'Ukraine (2022) en refait un adversaire."
+       "r": "Pas évidente : guerres en ex-Yougoslavie, Géorgie, Moldavie ; régimes proches de Moscou ; la Russie de Poutine reconstruit sa puissance et l'invasion de l'Ukraine (2022) en refait un adversaire.",
+       "explication": "Nuance attendue à l'examen : la fin de la Guerre froide n'a pas apporté la démocratie partout. Il y a eu des guerres (ex-Yougoslavie) et la Russie de Poutine cherche à reconstruire sa puissance, jusqu'à l'invasion de l'Ukraine."
       }
      ],
      "quiz": [
@@ -2279,7 +2347,8 @@
       {
        "id": "card:hist:c9:001",
        "q": "Quels sont les cinq traits de la construction européenne ?",
-       "r": "Révolutionnaire (supranationale), toujours plus d'États, compétences toujours plus larges, développement institutionnel complexe, nombreuses crises."
+       "r": "Révolutionnaire (supranationale), toujours plus d'États, compétences toujours plus larges, développement institutionnel complexe, nombreuses crises.",
+       "explication": "« Révolutionnaire » car c'est inédit : des États acceptent de partager leur souveraineté. Le reste résume son histoire : de plus en plus de membres (6 → 27), de plus en plus de domaines, des institutions complexes et beaucoup de crises."
       },
       {
        "id": "card:hist:c9:002",
@@ -2290,12 +2359,14 @@
       {
        "id": "card:hist:c9:003",
        "q": "Quel traité divise l'empire de Charlemagne, et quand ?",
-       "r": "Le traité de Verdun, en 843."
+       "r": "Le traité de Verdun, en 843.",
+       "explication": "Repère lointain : avec le partage de l'empire de Charlemagne en 843, l'Europe occidentale se divise. Les pères de l'Europe chercheront, onze siècles plus tard, à réunir ce qui avait été séparé."
       },
       {
        "id": "card:hist:c9:004",
        "q": "Quels trois dangers Coudenhove-Kalergi veut-il conjurer ?",
-       "r": "Une nouvelle guerre, la domination économique des États-Unis, le danger soviétique."
+       "r": "Une nouvelle guerre, la domination économique des États-Unis, le danger soviétique.",
+       "explication": "Coudenhove-Kalergi lance l'idée « paneuropéenne » dans l'entre-deux-guerres. Ses trois peurs expliquent pourquoi l'Europe veut s'unir : éviter la guerre, rester forte face aux États-Unis, se protéger de l'URSS."
       },
       {
        "id": "card:hist:c9:005",
@@ -2306,12 +2377,14 @@
       {
        "id": "card:hist:c9:006",
        "q": "Quand naît le Conseil de l'Europe et quelle est sa spécialité ?",
-       "r": "Le 5 mai 1949 ; la démocratie et les droits de l'homme (Convention de 1950, Cour en 1959)."
+       "r": "Le 5 mai 1949 ; la démocratie et les droits de l'homme (Convention de 1950, Cour en 1959).",
+       "explication": "À ne pas confondre : le Conseil de l'Europe (1949, Strasbourg) s'occupe des droits de l'homme ; ce n'est pas une institution de l'Union européenne. Sa Cour européenne des droits de l'homme juge les États qui ne respectent pas la Convention."
       },
       {
        "id": "card:hist:c9:007",
        "q": "Que propose la déclaration Schuman du 9 mai 1950 ?",
-       "r": "Mettre en commun le charbon et l'acier français et allemands sous une Haute Autorité commune, ouverte à d'autres pays."
+       "r": "Mettre en commun le charbon et l'acier français et allemands sous une Haute Autorité commune, ouverte à d'autres pays.",
+       "explication": "Le 9 mai est devenu la « Journée de l'Europe ». L'idée géniale : commencer petit et concret (charbon et acier) plutôt qu'une grande union politique, pour créer peu à peu une solidarité de fait."
       },
       {
        "id": "card:hist:c9:008",
@@ -2322,42 +2395,50 @@
       {
        "id": "card:hist:c9:009",
        "q": "Qui est à l'origine de l'initiative Schuman ?",
-       "r": "Jean Monnet, haut fonctionnaire français."
+       "r": "Jean Monnet, haut fonctionnaire français.",
+       "explication": "Jean Monnet est l'inventeur, Robert Schuman (ministre français) celui qui présente le projet. Retiens les deux noms ensemble : Monnet a eu l'idée, Schuman l'a portée."
       },
       {
        "id": "card:hist:c9:010",
        "q": "Quels sont les six États fondateurs de la CECA ?",
-       "r": "France, RFA, Italie, Belgique, Pays-Bas, Luxembourg."
+       "r": "France, RFA, Italie, Belgique, Pays-Bas, Luxembourg.",
+       "explication": "Astuce : les Six = la France, l'Allemagne de l'Ouest, l'Italie et les trois pays du Benelux (Belgique, Pays-Bas, Luxembourg). Le Royaume-Uni n'y est pas."
       },
       {
        "id": "card:hist:c9:011",
        "q": "Quelles sont les quatre institutions de la CECA ?",
-       "r": "Haute Autorité (avec Comité consultatif), Assemblée commune, Conseil spécial de ministres, Cour de justice."
+       "r": "Haute Autorité (avec Comité consultatif), Assemblée commune, Conseil spécial de ministres, Cour de justice.",
+       "explication": "Ces quatre institutions sont les ancêtres de celles d'aujourd'hui : Haute Autorité → Commission ; Assemblée commune → Parlement européen ; Conseil de ministres → Conseil de l'UE ; Cour de justice → Cour de justice."
       },
       {
        "id": "card:hist:c9:012",
        "q": "Que prévoit le plan Pleven ?",
-       "r": "Une armée européenne sous commandement unique, avec ministre européen de la Défense et budget commun, intégrée à l'OTAN (CED)."
+       "r": "Une armée européenne sous commandement unique, avec ministre européen de la Défense et budget commun, intégrée à l'OTAN (CED).",
+       "explication": "CED = Communauté européenne de défense : après le charbon et l'acier, on veut une armée commune. Ce projet très ambitieux échoue parce que la France elle-même le refuse (1954)."
       },
       {
        "id": "card:hist:c9:013",
        "q": "Pourquoi la France rejette-t-elle la CED en 1954 ?",
-       "r": "Souvenir de l'occupation, guerre d'Indochine, détente après la mort de Staline et la fin de la guerre de Corée, irritation face aux pressions américaines."
+       "r": "Souvenir de l'occupation, guerre d'Indochine, détente après la mort de Staline et la fin de la guerre de Corée, irritation face aux pressions américaines.",
+       "explication": "Une armée européenne aurait réarmé l'Allemagne neuf ans après la guerre, et retiré à la France son armée nationale. Avec le climat de détente, beaucoup de Français ne voient plus l'urgence."
       },
       {
        "id": "card:hist:c9:014",
        "q": "Que se passe-t-il à Messine en juin 1955 ?",
-       "r": "Les ministres des Six lancent la « relance » européenne ; un comité présidé par Paul-Henri Spaak prépare le marché commun."
+       "r": "Les ministres des Six lancent la « relance » européenne ; un comité présidé par Paul-Henri Spaak prépare le marché commun.",
+       "explication": "Après l'échec de la CED, l'Europe repart (« relance »), mais par l'économie. Le Belge Paul-Henri Spaak dirige le rapport qui mène aux traités de Rome."
       },
       {
        "id": "card:hist:c9:015",
        "q": "Quelles communautés créent les traités de Rome ?",
-       "r": "La CEE et Euratom (signés en 1957, en vigueur le 1er janvier 1958)."
+       "r": "La CEE et Euratom (signés en 1957, en vigueur le 1er janvier 1958).",
+       "explication": "CEE = Communauté économique européenne, le « marché commun » ; Euratom = la coopération pour l'énergie nucléaire. Signés en 1957, ils s'appliquent dès le 1er janvier 1958."
       },
       {
        "id": "card:hist:c9:016",
        "q": "Pourquoi la Grande-Bretagne demande-t-elle à adhérer en 1961 ?",
-       "r": "Succès de la CEE, peur de l'isolement : liens affaiblis avec les États-Unis depuis Suez, déclin de l'empire et du Commonwealth."
+       "r": "Succès de la CEE, peur de l'isolement : liens affaiblis avec les États-Unis depuis Suez, déclin de l'empire et du Commonwealth.",
+       "explication": "Le Royaume-Uni avait d'abord refusé de participer. Mais la CEE réussit, son empire s'efface et Suez (1956) lui a montré qu'il ne pèse plus seul : il demande à entrer. De Gaulle refuse (veto)."
       },
       {
        "id": "card:hist:c9:017",
@@ -2368,27 +2449,32 @@
       {
        "id": "card:hist:c9:018",
        "q": "Quels pays entrent lors du premier élargissement ?",
-       "r": "Royaume-Uni, Irlande, Danemark (1973) ; la Norvège ne ratifie pas."
+       "r": "Royaume-Uni, Irlande, Danemark (1973) ; la Norvège ne ratifie pas.",
+       "explication": "1973 : après le départ de De Gaulle, le Royaume-Uni entre enfin, avec l'Irlande et le Danemark. La Norvège avait signé mais ses citoyens disent non par référendum."
       },
       {
        "id": "card:hist:c9:019",
        "q": "Quand la Grèce, l'Espagne et le Portugal entrent-ils ?",
-       "r": "Grèce le 1er janvier 1981 ; Espagne et Portugal le 1er janvier 1986."
+       "r": "Grèce le 1er janvier 1981 ; Espagne et Portugal le 1er janvier 1986.",
+       "explication": "Ces trois pays sortent de dictatures dans les années 1970. Leur entrée montre que l'Europe sert aussi à ancrer la démocratie."
       },
       {
        "id": "card:hist:c9:020",
        "q": "Qui crée le Conseil européen et quand ?",
-       "r": "Valéry Giscard d'Estaing, en décembre 1974."
+       "r": "Valéry Giscard d'Estaing, en décembre 1974.",
+       "explication": "Le Conseil européen = la réunion des chefs d'État ou de gouvernement (les « sommets »). À ne pas confondre avec le Conseil de l'UE (les ministres) ni avec le Conseil de l'Europe (droits de l'homme)."
       },
       {
        "id": "card:hist:c9:021",
        "q": "Quand ont lieu les premières élections européennes au suffrage universel ?",
-       "r": "En juin 1979."
+       "r": "En juin 1979.",
+       "explication": "À partir de 1979, les citoyens élisent directement leurs députés européens. Le Parlement européen devient ainsi plus légitime."
       },
       {
        "id": "card:hist:c9:022",
        "q": "Qui préside la Commission de 1985 à 1995 ?",
-       "r": "Jacques Delors."
+       "r": "Jacques Delors.",
+       "explication": "Jacques Delors est associé à deux grands projets : le marché unique (libre circulation) et la préparation de la monnaie unique (l'euro) avec le traité de Maastricht."
       },
       {
        "id": "card:hist:c9:023",
@@ -2399,12 +2485,14 @@
       {
        "id": "card:hist:c9:024",
        "q": "Quels obstacles rencontre la ratification de Maastricht ?",
-       "r": "Non danois (50,7 %, 1992), puis dérogations et oui en 1993 ; oui français de justesse (51,04 %). Entrée en vigueur le 1er novembre 1993."
+       "r": "Non danois (50,7 %, 1992), puis dérogations et oui en 1993 ; oui français de justesse (51,04 %). Entrée en vigueur le 1er novembre 1993.",
+       "explication": "Le traité de Maastricht crée l'Union européenne et prépare l'euro. Il passe de justesse : les Danois disent non une première fois, les Français oui à 51 %. L'Europe divise déjà les opinions."
       },
       {
        "id": "card:hist:c9:025",
        "q": "Quels pays entrent en 1995 ?",
-       "r": "Suède, Autriche, Finlande."
+       "r": "Suède, Autriche, Finlande.",
+       "explication": "1995, l'Europe des 15 : arrivent trois pays neutres pendant la Guerre froide (Suède, Autriche, Finlande). Après la chute de l'URSS, ils peuvent rejoindre l'Union."
       },
       {
        "id": "card:hist:c9:026",
@@ -2415,7 +2503,8 @@
       {
        "id": "card:hist:c9:027",
        "q": "Que se passe-t-il le 1er mai 2004 ?",
-       "r": "Dix États entrent dans l'UE : Pologne, Tchéquie, Slovaquie, Hongrie, Slovénie, Estonie, Lettonie, Lituanie, Malte, Chypre."
+       "r": "Dix États entrent dans l'UE : Pologne, Tchéquie, Slovaquie, Hongrie, Slovénie, Estonie, Lettonie, Lituanie, Malte, Chypre.",
+       "explication": "Le plus grand élargissement de l'histoire de l'UE : 10 pays d'un coup, dont 8 anciens pays communistes. C'est la réunification de l'Europe coupée par le rideau de fer."
       },
       {
        "id": "card:hist:c9:028",
@@ -2426,12 +2515,14 @@
       {
        "id": "card:hist:c9:029",
        "q": "Quel est le résultat du référendum sur le Brexit (2016) ?",
-       "r": "51,89 % pour la sortie ; procédure de l'article 50 ; l'UE reste unie dans les négociations."
+       "r": "51,89 % pour la sortie ; procédure de l'article 50 ; l'UE reste unie dans les négociations.",
+       "explication": "Article 50 = l'article du traité qui permet à un pays de quitter l'Union. Le Royaume-Uni est le premier à l'utiliser. Retiens le chiffre serré : 51,89 %."
       },
       {
        "id": "card:hist:c9:030",
        "q": "Quelles limites révèle la crise migratoire de 2015 ?",
-       "r": "Celles du règlement de Dublin (pays de premier accueil responsable), l'hypocrisie de nombreux États, et les débats sur l'identité européenne."
+       "r": "Celles du règlement de Dublin (pays de premier accueil responsable), l'hypocrisie de nombreux États, et les débats sur l'identité européenne.",
+       "explication": "Règlement de Dublin : c'est le premier pays où le migrant arrive (souvent l'Italie ou la Grèce) qui doit traiter sa demande d'asile. En 2015, ces pays sont débordés et les autres refusent souvent de partager l'effort."
       }
      ],
      "quiz": [
@@ -2665,17 +2756,20 @@
       {
        "id": "card:hist:c10:001",
        "q": "Quelles sont les deux phases de la décolonisation ?",
-       "r": "L'immédiat après-guerre (Proche-Orient, Asie du Sud-Est), puis à partir de 1955 l'Afrique."
+       "r": "L'immédiat après-guerre (Proche-Orient, Asie du Sud-Est), puis à partir de 1955 l'Afrique.",
+       "explication": "Deux vagues : d'abord l'Asie et le Proche-Orient juste après la guerre (l'Inde en 1947), puis l'Afrique à partir de 1955 (dont le Congo en 1960)."
       },
       {
        "id": "card:hist:c10:002",
        "q": "Pourquoi la Seconde Guerre accélère-t-elle la décolonisation ?",
-       "r": "Les colonies ont vu la fragilité des métropoles ; les deux superpuissances sont peu favorables au colonialisme."
+       "r": "Les colonies ont vu la fragilité des métropoles ; les deux superpuissances sont peu favorables au colonialisme.",
+       "explication": "Les colonisés ont vu leurs métropoles vaincues ou affaiblies (la France occupée), et beaucoup ont combattu pour elles. Et les deux nouveaux Grands (États-Unis, URSS) sont, chacun pour ses raisons, contre les empires coloniaux."
       },
       {
        "id": "card:hist:c10:003",
        "q": "Quelle est la position des États-Unis face à la décolonisation ?",
-       "r": "Ambiguë : partagés entre le soutien aux colonisés et leur rôle de partenaire privilégié des Européens."
+       "r": "Ambiguë : partagés entre le soutien aux colonisés et leur rôle de partenaire privilégié des Européens.",
+       "explication": "« Ambiguë » : par principe les États-Unis sont anticolonialistes (ils sont eux-mêmes une ancienne colonie), mais ils ne veulent pas fâcher leurs alliés européens (France, Royaume-Uni) en pleine Guerre froide."
       },
       {
        "id": "card:hist:c10:004",
@@ -2686,72 +2780,86 @@
       {
        "id": "card:hist:c10:005",
        "q": "Quelle est l'attitude de la France face à la décolonisation ?",
-       "r": "Elle refuse d'abord, voulant retrouver son rang grâce à son empire, et ne s'y résout qu'après 1958."
+       "r": "Elle refuse d'abord, voulant retrouver son rang grâce à son empire, et ne s'y résout qu'après 1958.",
+       "explication": "La France, humiliée en 1940, voit dans son empire le moyen de rester une grande puissance. Elle mène des guerres pour le garder (Indochine, Algérie) avant d'accepter les indépendances avec De Gaulle à partir de 1958."
       },
       {
        "id": "card:hist:c10:006",
        "q": "Qu'est-ce que la marche du sel ?",
-       "r": "Marche non violente de Gandhi en 1930 (24 jours, 350 km, environ 90 000 paysans) contre le monopole colonial du sel."
+       "r": "Marche non violente de Gandhi en 1930 (24 jours, 350 km, environ 90 000 paysans) contre le monopole colonial du sel.",
+       "explication": "Les Britanniques avaient le monopole du sel : interdiction pour les Indiens d'en produire. Gandhi marche jusqu'à la mer pour ramasser du sel, un geste simple et non violent qui désobéit à la loi coloniale et mobilise les foules."
       },
       {
        "id": "card:hist:c10:007",
        "q": "Comment l'Inde accède-t-elle à l'indépendance ?",
-       "r": "Indian Independence Bill (juillet 1947), effectif le 15 août 1947 ; partition entre l'Inde et le Pakistan dans la violence."
+       "r": "Indian Independence Bill (juillet 1947), effectif le 15 août 1947 ; partition entre l'Inde et le Pakistan dans la violence.",
+       "explication": "« Partition » : l'Inde britannique est coupée en deux pays, l'Inde (majorité hindoue) et le Pakistan (majorité musulmane). Les déplacements de populations entraînent des violences terribles."
       },
       {
        "id": "card:hist:c10:008",
        "q": "Quand et comment meurt Gandhi ?",
-       "r": "Assassiné par un extrémiste lors d'une prière publique, le 30 janvier 1948."
+       "r": "Assassiné par un extrémiste lors d'une prière publique, le 30 janvier 1948.",
+       "explication": "Ironie tragique : l'apôtre de la non-violence meurt assassiné quelques mois après l'indépendance."
       },
       {
        "id": "card:hist:c10:009",
        "q": "Qui réclame l'autonomie du Congo après la guerre ?",
-       "r": "Les Belges habitant au Congo, et non les Congolais."
+       "r": "Les Belges habitant au Congo, et non les Congolais.",
+       "explication": "Point surprenant à retenir : après la guerre, ce ne sont pas les Congolais qui réclament d'abord l'autonomie, mais les colons belges installés au Congo, qui veulent plus de pouvoir face à Bruxelles."
       },
       {
        "id": "card:hist:c10:010",
        "q": "Quel événement marque le tournant de janvier 1959 au Congo ?",
-       "r": "Les émeutes de Léopoldville (4 janvier), suivies de la promesse d'indépendance du roi Baudouin (13 janvier)."
+       "r": "Les émeutes de Léopoldville (4 janvier), suivies de la promesse d'indépendance du roi Baudouin (13 janvier).",
+       "explication": "Tout va très vite : des émeutes éclatent à Léopoldville (l'actuelle Kinshasa) le 4 janvier, et neuf jours plus tard le roi Baudouin promet l'indépendance."
       },
       {
        "id": "card:hist:c10:011",
        "q": "Que décide la Table ronde de 1960 ?",
-       "r": "L'indépendance du Congo au 30 juin 1960, avec la remise de « toutes les clés » aux Congolais."
+       "r": "L'indépendance du Congo au 30 juin 1960, avec la remise de « toutes les clés » aux Congolais.",
+       "explication": "« Toutes les clés » : la Belgique accepte de transférer tout le pouvoir, très rapidement, sans période de transition. Le Congo devient indépendant le 30 juin 1960, quelques mois seulement après la Table ronde."
       },
       {
        "id": "card:hist:c10:012",
        "q": "Que se passe-t-il dans les premières semaines de l'indépendance congolaise ?",
-       "r": "Mutineries, violences contre les Belges, intervention de troupes belges, rupture diplomatique, sécession du Katanga, crise Kasa-Vubu – Lumumba."
+       "r": "Mutineries, violences contre les Belges, intervention de troupes belges, rupture diplomatique, sécession du Katanga, crise Kasa-Vubu – Lumumba.",
+       "explication": "Les premières semaines tournent au chaos : l'armée se mutine, des Belges fuient, la Belgique envoie des troupes, et la riche province du Katanga fait sécession (veut devenir indépendante). Le président Kasa-Vubu et le Premier ministre Lumumba s'opposent."
       },
       {
        "id": "card:hist:c10:013",
        "q": "Qui prend le pouvoir au Congo en 1965 ?",
-       "r": "Mobutu, par un coup d'État ; il rebaptise le pays Zaïre et en fait une dictature."
+       "r": "Mobutu, par un coup d'État ; il rebaptise le pays Zaïre et en fait une dictature.",
+       "explication": "« Coup d'État » = prise du pouvoir par la force. Mobutu, militaire, prend le pouvoir en 1965 et le garde plus de trente ans. Il rebaptise le pays « Zaïre »."
       },
       {
        "id": "card:hist:c10:014",
        "q": "Quelles sont les trois menaces qui pèsent sur le tiers-monde ?",
-       "r": "Le surarmement, l'endettement et le défi démographique."
+       "r": "Le surarmement, l'endettement et le défi démographique.",
+       "explication": "Trois pièges du développement : dépenser pour les armes au lieu des écoles, emprunter au point de ne plus pouvoir rembourser, et une population qui grandit plus vite que l'économie."
       },
       {
        "id": "card:hist:c10:015",
        "q": "Comment évolue la population mondiale entre 1960 et 2000 ?",
-       "r": "De 3 à 6 milliards, avec une croissance plus forte dans les pays pauvres."
+       "r": "De 3 à 6 milliards, avec une croissance plus forte dans les pays pauvres.",
+       "explication": "Repère simple : la population mondiale double en 40 ans (3 → 6 milliards), et la plus grande partie de cette hausse a lieu dans les pays pauvres."
       },
       {
        "id": "card:hist:c10:016",
        "q": "Quelles sont les cinq tendances du monde vers l'an 2000 ?",
-       "r": "Nouveaux rapports de force, unification, fragmentation, naissance et diversification du tiers-monde, complexification."
+       "r": "Nouveaux rapports de force, unification, fragmentation, naissance et diversification du tiers-monde, complexification.",
+       "explication": "Deux mouvements contraires en même temps : le monde s'unifie (mondialisation, blocs régionaux) et se fragmente (nouveaux pays, conflits identitaires). Il devient plus complexe."
       },
       {
        "id": "card:hist:c10:017",
        "q": "Quels sont les « quatre dragons asiatiques » ?",
-       "r": "Hong Kong, Taïwan, Singapour et la Corée du Sud."
+       "r": "Hong Kong, Taïwan, Singapour et la Corée du Sud.",
+       "explication": "Les « dragons » : de petits pays d'Asie pauvres dans les années 1950, devenus très riches grâce à l'industrie et l'exportation. Ils montrent qu'un pays du Sud peut décoller."
       },
       {
        "id": "card:hist:c10:018",
        "q": "Donne trois exemples de blocs régionaux.",
-       "r": "L'Union européenne, le MERCOSUR, l'ALENA (ou l'UMA)."
+       "r": "L'Union européenne, le MERCOSUR, l'ALENA (ou l'UMA).",
+       "explication": "Un bloc régional = des pays voisins qui s'unissent pour commercer librement entre eux. Mercosur (Amérique du Sud), ALENA (Amérique du Nord), UE (Europe)."
       }
      ],
      "quiz": [
@@ -2942,17 +3050,20 @@
       {
        "id": "card:hist:c11:001",
        "q": "Qu'appelle-t-on les Trente Glorieuses ?",
-       "r": "Les trois décennies après 1945, marquées par une croissance exceptionnelle et l'entrée dans la société de consommation."
+       "r": "Les trois décennies après 1945, marquées par une croissance exceptionnelle et l'entrée dans la société de consommation.",
+       "explication": "Jean Fourastié a inventé l'expression : trente années (1945-1975) où la croissance est très forte, le chômage très bas, et où les ménages s'équipent. Elles se terminent avec le choc pétrolier de 1973."
       },
       {
        "id": "card:hist:c11:002",
        "q": "Quels objets symbolisent les Trente Glorieuses ?",
-       "r": "La machine à laver, le frigo, la télévision et surtout la voiture."
+       "r": "La machine à laver, le frigo, la télévision et surtout la voiture.",
+       "explication": "Ces objets changent la vie quotidienne : moins de travail ménager (machine à laver), nourriture conservée (frigo), loisirs à la maison (télé), liberté de mouvement (voiture). C'est la « société de consommation »."
       },
       {
        "id": "card:hist:c11:003",
        "q": "Pourquoi la télévision est-elle importante politiquement ?",
-       "r": "Elle promeut l'immédiat, fabrique l'événement et devient actrice de la vie politique."
+       "r": "Elle promeut l'immédiat, fabrique l'événement et devient actrice de la vie politique.",
+       "explication": "Avec la télé, l'image et l'émotion comptent plus. Un homme politique doit « passer bien à l'écran ». Le JT décide aussi de ce qui devient un événement."
       },
       {
        "id": "card:hist:c11:004",
@@ -2963,12 +3074,14 @@
       {
        "id": "card:hist:c11:005",
        "q": "Que publie le Club de Rome en 1972 ?",
-       "r": "Les limites à la croissance, première étude de référence sur les dangers de la croissance pour l'environnement."
+       "r": "Les limites à la croissance, première étude de référence sur les dangers de la croissance pour l'environnement.",
+       "explication": "« Les limites à la croissance » (aussi appelé rapport Meadows) : une croissance infinie est impossible dans un monde aux ressources limitées. C'est l'un des premiers grands avertissements écologiques."
       },
       {
        "id": "card:hist:c11:006",
        "q": "Quel est le déclencheur du choc pétrolier de 1973 ?",
-       "r": "La guerre du Kippour (6 octobre 1973) ; le 16 octobre, les pays arabes de l'OPEP augmentent le baril de 70 %, réduisent la production et décrètent des embargos."
+       "r": "La guerre du Kippour (6 octobre 1973) ; le 16 octobre, les pays arabes de l'OPEP augmentent le baril de 70 %, réduisent la production et décrètent des embargos.",
+       "explication": "OPEP = l'organisation des pays exportateurs de pétrole. En pleine guerre israélo-arabe, les pays arabes font flamber le prix du pétrole pour punir les soutiens d'Israël. Fin du pétrole bon marché, fin des Trente Glorieuses."
       },
       {
        "id": "card:hist:c11:007",
@@ -2979,37 +3092,44 @@
       {
        "id": "card:hist:c11:008",
        "q": "Quel est le trait commun des « Mai 68 » ?",
-       "r": "Une révolte contre les autorités, un désir de changement et une mise en question du modèle de développement industriel."
+       "r": "Une révolte contre les autorités, un désir de changement et une mise en question du modèle de développement industriel.",
+       "explication": "Les « Mai 68 » ont lieu dans plusieurs pays (France, États-Unis, Tchécoslovaquie…). Point commun : une jeunesse qui conteste les autorités (parents, profs, État, patrons) et la société de consommation."
       },
       {
        "id": "card:hist:c11:009",
        "q": "Comment commence Mai 68 en France ?",
-       "r": "Par un mouvement étudiant contre la politique éducative (massification sans moyens), suivi de grèves ouvrières."
+       "r": "Par un mouvement étudiant contre la politique éducative (massification sans moyens), suivi de grèves ouvrières.",
+       "explication": "« Massification sans moyens » : beaucoup plus d'étudiants à l'université (baby-boom), mais pas assez de place ni de profs. La révolte étudiante entraîne ensuite des grèves ouvrières dans tout le pays."
       },
       {
        "id": "card:hist:c11:010",
        "q": "Que retenir de Mai 68 ?",
-       "r": "L'ambivalence des manifestants, la fin du mythe du grand soir, la libération des mœurs : un catalyseur plus qu'un vrai tournant."
+       "r": "L'ambivalence des manifestants, la fin du mythe du grand soir, la libération des mœurs : un catalyseur plus qu'un vrai tournant.",
+       "explication": "« Le grand soir » = le mythe d'une révolution qui changerait tout d'un coup. Mai 68 n'a pas renversé le pouvoir, mais il a changé les mentalités (mœurs, rapport à l'autorité) : un « catalyseur » qui accélère des changements déjà en cours."
       },
       {
        "id": "card:hist:c11:011",
        "q": "Qu'est-ce que le Syllabus de Pie IX ?",
-       "r": "Une liste de 80 propositions modernes condamnées, dont le socialisme et le libéralisme."
+       "r": "Une liste de 80 propositions modernes condamnées, dont le socialisme et le libéralisme.",
+       "explication": "Le pape Pie IX (XIXe siècle) condamne la modernité : libéralisme, socialisme, liberté de pensée. L'Église se pose alors contre le monde moderne, jusqu'au concile Vatican II qui l'ouvre."
       },
       {
        "id": "card:hist:c11:012",
        "q": "Pourquoi Pie XII est-il critiqué ?",
-       "r": "Pour son silence public face à l'extermination des Juifs, même si des institutions catholiques en ont caché beaucoup."
+       "r": "Pour son silence public face à l'extermination des Juifs, même si des institutions catholiques en ont caché beaucoup.",
+       "explication": "Le reproche : ne jamais avoir condamné publiquement et clairement l'extermination des Juifs. La nuance : des couvents et institutions catholiques ont caché et sauvé de nombreux Juifs."
       },
       {
        "id": "card:hist:c11:013",
        "q": "Quels sont les apports de Vatican II ?",
-       "r": "Messe en langue courante face à l'assemblée, Église comme peuple de Dieu, respect des autres religions."
+       "r": "Messe en langue courante face à l'assemblée, Église comme peuple de Dieu, respect des autres religions.",
+       "explication": "Vatican II (1962-1965) modernise l'Église : la messe n'est plus en latin mais dans la langue de chacun, le prêtre se tourne vers les fidèles, et l'Église dialogue avec les autres religions."
       },
       {
        "id": "card:hist:c11:014",
        "q": "Quels signes montrent un retour du religieux hors d'Europe ?",
-       "r": "Les partis ultra-orthodoxes en Israël, la révolution iranienne (1979), l'islamisme, le 11 septembre."
+       "r": "Les partis ultra-orthodoxes en Israël, la révolution iranienne (1979), l'islamisme, le 11 septembre.",
+       "explication": "En Europe, la religion recule (sécularisation) ; ailleurs, elle redevient une force politique : l'Iran devient une république islamique (1979), l'islamisme se développe. Le 11-Septembre en est la forme la plus violente."
       },
       {
        "id": "card:hist:c11:015",
@@ -3020,17 +3140,20 @@
       {
        "id": "card:hist:c11:016",
        "q": "Quels sont les trois grands thèmes des revendications féministes ?",
-       "r": "Le suffrage, l'éducation, le corps."
+       "r": "Le suffrage, l'éducation, le corps.",
+       "explication": "Pour retenir les trois combats : voter (le droit politique), étudier (l'accès au savoir et aux métiers), décider de son corps (contraception, avortement)."
       },
       {
        "id": "card:hist:c11:017",
        "q": "Quel est le premier pays à donner le droit de vote aux femmes ?",
-       "r": "La Nouvelle-Zélande, en 1893."
+       "r": "La Nouvelle-Zélande, en 1893.",
+       "explication": "Repère : la Nouvelle-Zélande en 1893, la même année que le suffrage universel masculin (tempéré par le vote plural) en Belgique. Les Belges devront attendre 1948 pour les législatives."
       },
       {
        "id": "card:hist:c11:018",
        "q": "Quand les Belges obtiennent-elles le droit de vote ?",
-       "r": "Aux communales en 1920 ; suffrage vraiment universel en 1948."
+       "r": "Aux communales en 1920 ; suffrage vraiment universel en 1948.",
+       "explication": "Deux étapes : les femmes votent d'abord aux élections communales (1920), puis aux élections nationales (législatives) en 1948. Le suffrage n'est vraiment universel qu'à ce moment-là."
       },
       {
        "id": "card:hist:c11:019",
@@ -3041,32 +3164,38 @@
       {
        "id": "card:hist:c11:020",
        "q": "Qui cofonde la Ligue belge du droit des femmes (1892) ?",
-       "r": "Marie Popelin, juriste de l'ULB à qui l'on avait refusé l'accès au barreau."
+       "r": "Marie Popelin, juriste de l'ULB à qui l'on avait refusé l'accès au barreau.",
+       "explication": "Marie Popelin avait un diplôme de droit, mais on lui refuse de devenir avocate parce qu'elle est une femme. Elle se bat alors pour les droits des femmes en fondant la Ligue."
       },
       {
        "id": "card:hist:c11:021",
        "q": "Pourquoi le féminisme belge revendique-t-il d'abord l'égalité économique et civile ?",
-       "r": "Parce qu'une femme qui vote reste dépendante tant qu'elle est sous l'autorité d'un mari, d'un père ou d'un patron."
+       "r": "Parce qu'une femme qui vote reste dépendante tant qu'elle est sous l'autorité d'un mari, d'un père ou d'un patron.",
+       "explication": "Logique du féminisme belge : avant de voter, une femme doit pouvoir être indépendante (gérer son argent, travailler sans l'autorisation de son mari). Sinon, son vote reste sous influence."
       },
       {
        "id": "card:hist:c11:022",
        "q": "Qu'est-ce que la grève de la FN Herstal (1966) ?",
-       "r": "3 800 ouvrières en grève contre un salaire 25 % inférieur à celui des hommes ; elle lance le débat sur l'inégalité salariale."
+       "r": "3 800 ouvrières en grève contre un salaire 25 % inférieur à celui des hommes ; elle lance le débat sur l'inégalité salariale.",
+       "explication": "« À travail égal, salaire égal » : la grève des ouvrières de la FN à Herstal (1966) est un moment fondateur de la lutte pour l'égalité salariale en Belgique et en Europe."
       },
       {
        "id": "card:hist:c11:023",
        "q": "Que permet la loi Veil (1975) ?",
-       "r": "L'IVG à la demande de la mère et par un médecin : jusqu'à 10 semaines en cas de détresse, ou à tout moment si la grossesse met la mère ou l'enfant en danger."
+       "r": "L'IVG à la demande de la mère et par un médecin : jusqu'à 10 semaines en cas de détresse, ou à tout moment si la grossesse met la mère ou l'enfant en danger.",
+       "explication": "« IVG » = interruption volontaire de grossesse (avortement). La loi porte le nom de Simone Veil, ministre de la Santé, qui l'a défendue au Parlement français en 1975."
       },
       {
        "id": "card:hist:c11:024",
        "q": "Qui est Willy Peers ?",
-       "r": "Gynécologue namurois emprisonné en 1973 pour avoir pratiqué des avortements ; son arrestation fait entrer le débat dans l'espace public."
+       "r": "Gynécologue namurois emprisonné en 1973 pour avoir pratiqué des avortements ; son arrestation fait entrer le débat dans l'espace public.",
+       "explication": "Son arrestation choque une partie de l'opinion : on emprisonne un médecin qui aidait des femmes. Le débat sur l'avortement sort alors du silence en Belgique."
       },
       {
        "id": "card:hist:c11:025",
        "q": "Que se passe-t-il en 1990 en Belgique à propos de l'avortement ?",
-       "r": "La loi Lallemand–Herman-Michielsens le dépénalise partiellement ; Baudouin, refusant de la sanctionner, est placé 36 heures dans l'impossibilité de régner."
+       "r": "La loi Lallemand–Herman-Michielsens le dépénalise partiellement ; Baudouin, refusant de la sanctionner, est placé 36 heures dans l'impossibilité de régner.",
+       "explication": "Le roi doit signer les lois votées. Baudouin refuse en conscience de signer la loi sur l'avortement. Solution trouvée : on le déclare « dans l'impossibilité de régner » pendant 36 heures, le gouvernement signe à sa place, puis il reprend sa fonction."
       }
      ],
      "quiz": [
@@ -3203,37 +3332,44 @@
       {
        "id": "card:hist:c12:001",
        "q": "Que se passe-t-il : Janvier 1789 ?",
-       "r": "convocation des Etats-généraux en France"
+       "r": "convocation des Etats-généraux en France",
+       "explication": "Le roi Louis XVI convoque les États généraux (une assemblée des trois ordres) parce que l'État est en faillite et qu'il a besoin d'argent. C'est le point de départ de la Révolution."
       },
       {
        "id": "card:hist:c12:002",
        "q": "Que se passe-t-il : 14 juillet 1789 ?",
-       "r": "prise de la Bastille"
+       "r": "prise de la Bastille",
+       "explication": "La Bastille est une prison, symbole du pouvoir absolu du roi. Le 14 juillet est devenu la fête nationale française."
       },
       {
        "id": "card:hist:c12:003",
        "q": "Que se passe-t-il : 26 août 1789 ?",
-       "r": "Déclaration des droits de l'homme et du citoyen"
+       "r": "Déclaration des droits de l'homme et du citoyen",
+       "explication": "La Déclaration vient six semaines après la Bastille : en un été, on passe de la révolte à un texte qui pose des droits pour tous les humains."
       },
       {
        "id": "card:hist:c12:004",
        "q": "Que se passe-t-il : 1804 ?",
-       "r": "Napoléon devient empereur"
+       "r": "Napoléon devient empereur",
+       "explication": "Accroche : 1799 coup d'État (consul), 1804 empereur. Il se couronne lui-même, ce qui montre qu'il ne tient son pouvoir de personne d'autre."
       },
       {
        "id": "card:hist:c12:005",
        "q": "Que se passe-t-il : 1804-1814 ?",
-       "r": "Premier Empire"
+       "r": "Premier Empire",
+       "explication": "1804 (empereur) → 1814 (première abdication) : dix ans d'Empire. Puis les Cent-Jours en 1815, jusqu'à Waterloo."
       },
       {
        "id": "card:hist:c12:006",
        "q": "Que se passe-t-il : 1814-1815 ?",
-       "r": "Congrès de Vienne"
+       "r": "Congrès de Vienne",
+       "explication": "Après la chute de Napoléon, les vainqueurs se réunissent à Vienne pour redessiner l'Europe. C'est là que la Belgique est rattachée aux Pays-Bas."
       },
       {
        "id": "card:hist:c12:007",
        "q": "Que se passe-t-il : 1814-1830 ?",
-       "r": "Restauration"
+       "r": "Restauration",
+       "explication": "« Restauration » = retour des rois (Louis XVIII, puis Charles X) après Napoléon. Elle se termine par la révolution de juillet 1830, les « Trois Glorieuses »."
       },
       {
        "id": "card:hist:c12:008",
@@ -3244,52 +3380,62 @@
       {
        "id": "card:hist:c12:009",
        "q": "Que se passe-t-il : 27 septembre 1830 ?",
-       "r": "fin des combats de la révolution belge"
+       "r": "fin des combats de la révolution belge",
+       "explication": "Les combats de septembre 1830 à Bruxelles (dans le parc) se terminent le 27 : les troupes hollandaises se retirent. Une semaine après, l'indépendance est proclamée."
       },
       {
        "id": "card:hist:c12:010",
        "q": "Que se passe-t-il : 4 octobre 1830 ?",
-       "r": "proclamation de l'indépendance de la Belgique"
+       "r": "proclamation de l'indépendance de la Belgique",
+       "explication": "Accroche : septembre combats, 4 octobre indépendance. Dans la même année 1830, la France fait ses « Trois Glorieuses » en juillet."
       },
       {
        "id": "card:hist:c12:011",
        "q": "Que se passe-t-il : 7 février 1831 ?",
-       "r": "adoption de la Constitution belge"
+       "r": "adoption de la Constitution belge",
+       "explication": "La Constitution belge est adoptée avant même de choisir le roi : c'est le texte qui fixe les règles du nouveau pays, avant de lui donner un chef."
       },
       {
        "id": "card:hist:c12:013",
        "q": "Que se passe-t-il : 27-28-29 juillet 1830 ?",
-       "r": "vague révolutionnaire en Europe et « Trois glorieuses » en France"
+       "r": "vague révolutionnaire en Europe et « Trois glorieuses » en France",
+       "explication": "Juillet 1830 : la révolution parisienne (trois journées) renverse Charles X. Elle inspire d'autres mouvements en Europe, dont la révolution belge qui commence fin août."
       },
       {
        "id": "card:hist:c12:012",
        "q": "Que se passe-t-il : 21 juillet 1831 ?",
-       "r": "prestation de serment de Léopold"
+       "r": "prestation de serment de Léopold",
+       "explication": "C'est pour ça que la fête nationale belge est le 21 juillet : le jour où Léopold Ier prête serment comme premier roi des Belges."
       },
       {
        "id": "card:hist:c12:014",
        "q": "Que se passe-t-il : 1839 ?",
-       "r": "reconnaissance de l'indépendance de la Belgique par les Pays-Bas"
+       "r": "reconnaissance de l'indépendance de la Belgique par les Pays-Bas",
+       "explication": "Le roi des Pays-Bas a mis neuf ans (1830 → 1839) à accepter l'indépendance belge. Le traité de 1839 (traité de Londres) règle définitivement la question."
       },
       {
        "id": "card:hist:c12:015",
        "q": "Que se passe-t-il : 1848 ?",
-       "r": "« printemps des peuples »"
+       "r": "« printemps des peuples »",
+       "explication": "« Printemps des peuples » : en 1848, des révolutions éclatent presque partout en Europe en même temps, pour la liberté et pour les nations. La plupart échouent rapidement."
       },
       {
        "id": "card:hist:c12:016",
        "q": "Que se passe-t-il : 1848-1852 ?",
-       "r": "Deuxième République (France)"
+       "r": "Deuxième République (France)",
+       "explication": "Née de la révolution de février 1848 (suffrage universel masculin, abolition de l'esclavage), elle finit quand son président, Louis-Napoléon Bonaparte, fait un coup d'État et devient empereur."
       },
       {
        "id": "card:hist:c12:017",
        "q": "Que se passe-t-il : 1852-1870 ?",
-       "r": "Second Empire (France)"
+       "r": "Second Empire (France)",
+       "explication": "Napoléon III, neveu de Napoléon Ier. Son régime s'effondre avec la défaite contre la Prusse en 1870."
       },
       {
        "id": "card:hist:c12:033",
        "q": "Que se passe-t-il : 1884-1885 ?",
-       "r": "Conférence de Berlin"
+       "r": "Conférence de Berlin",
+       "explication": "À Berlin, les puissances européennes fixent les règles du partage de l'Afrique entre elles, sans les Africains. Léopold II y obtient la reconnaissance de son État indépendant du Congo (1885)."
       },
       {
        "id": "card:hist:c12:018",
@@ -3300,138 +3446,164 @@
       {
        "id": "card:hist:c12:019",
        "q": "Que se passe-t-il : 1921 ?",
-       "r": "révision constitutionnelle instaurant le suffrage universel (réserve aux hommes dans un premier temps) en Belgique"
+       "r": "révision constitutionnelle instaurant le suffrage universel (réserve aux hommes dans un premier temps) en Belgique",
+       "explication": "Après la Première Guerre (où tous les hommes ont combattu), on supprime le vote plural : un homme = une voix. Les femmes devront attendre 1948 pour les législatives."
       },
       {
        "id": "card:hist:c12:034",
        "q": "Que se passe-t-il : 1924 ?",
-       "r": "mort de Lénine"
+       "r": "mort de Lénine",
+       "explication": "Lénine meurt en 1924 ; sa succession ouvre la lutte pour le pouvoir que Staline remporte en écartant Trotsky."
       },
       {
        "id": "card:hist:c12:035",
        "q": "Que se passe-t-il : 1925 ?",
-       "r": "traité de Locarno"
+       "r": "traité de Locarno",
+       "explication": "Locarno : l'Allemagne reconnaît ses frontières à l'Ouest (avec la France et la Belgique). C'est un moment d'espoir de paix dans l'entre-deux-guerres, avant la crise de 1929."
       },
       {
        "id": "card:hist:c12:036",
        "q": "Que se passe-t-il : 24 octobre 1929 ?",
-       "r": "« jeudi noir » à la Bourse de New York"
+       "r": "« jeudi noir » à la Bourse de New York",
+       "explication": "Accroche : jeudi 24 octobre 1929 = jeudi noir. Le krach de Wall Street déclenche la Grande Dépression mondiale, qui aidera Hitler à arriver au pouvoir."
       },
       {
        "id": "card:hist:c12:037",
        "q": "Que se passe-t-il : 1933 ?",
-       "r": "Hitler devient chancelier"
+       "r": "Hitler devient chancelier",
+       "explication": "Accroche : 1929 la crise, 1933 Hitler. Quatre ans seulement entre le krach et la nomination d'Hitler comme chancelier."
       },
       {
        "id": "card:hist:c12:020",
        "q": "Que se passe-t-il : 1936 ?",
-       "r": "Film \"Les Temps modernes\" ; le parti REX obtient 21 députés lors d'élections législatives en Belgique ; remilitarisation de la Rhénanie"
+       "r": "Film \"Les Temps modernes\" ; le parti REX obtient 21 députés lors d'élections législatives en Belgique ; remilitarisation de la Rhénanie",
+       "explication": "Trois faits à retenir pour 1936 : le film de Chaplin sur le travail à la chaîne, la percée de Rex (parti d'extrême droite belge de Léon Degrelle) et la remilitarisation de la Rhénanie par Hitler."
       },
       {
        "id": "card:hist:c12:038",
        "q": "Que se passe-t-il : Septembre 1938 ?",
-       "r": "accords de Munich"
+       "r": "accords de Munich",
+       "explication": "Accroche : septembre 1938 Munich, septembre 1939 la guerre. Céder à Hitler n'a gagné qu'un an."
       },
       {
        "id": "card:hist:c12:039",
        "q": "Que se passe-t-il : Août 1939 ?",
-       "r": "Pacte Molotov-Ribbentrop"
+       "r": "Pacte Molotov-Ribbentrop",
+       "explication": "Accroche : août 1939 le pacte, 1er septembre 1939 l'invasion de la Pologne. Le pacte a ouvert la porte à la guerre."
       },
       {
        "id": "card:hist:c12:040",
        "q": "Que se passe-t-il : 10-28 mai 1940 ?",
-       "r": "« campagne des 18 jours »"
+       "r": "« campagne des 18 jours »",
+       "explication": "La Belgique résiste 18 jours (du 10 au 28 mai 1940) avant la capitulation de l'armée décidée par Léopold III : le point de départ de la Question royale."
       },
       {
        "id": "card:hist:c12:041",
        "q": "Que se passe-t-il : 18 juin 1940 ?",
-       "r": "Appel de Charles de Gaulle"
+       "r": "Appel de Charles de Gaulle",
+       "explication": "Le 18 juin 1940, depuis Londres, De Gaulle appelle les Français à continuer le combat. Accroche : même jour que Waterloo (18 juin 1815)."
       },
       {
        "id": "card:hist:c12:042",
        "q": "Que se passe-t-il : 22 juin 1941 ?",
-       "r": "opération Barbarossa"
+       "r": "opération Barbarossa",
+       "explication": "Barbarossa = l'invasion de l'URSS par l'Allemagne, qui rompt le pacte Molotov-Ribbentrop. Hitler ouvre un deuxième front, qu'il perdra."
       },
       {
        "id": "card:hist:c12:043",
        "q": "Que se passe-t-il : 7 décembre 1941 ?",
-       "r": "attaque japonaise sur Pearl Harbor"
+       "r": "attaque japonaise sur Pearl Harbor",
+       "explication": "Accroche : 1941, l'année où la guerre devient mondiale : l'URSS (juin) puis les États-Unis (décembre) entrent dans le conflit."
       },
       {
        "id": "card:hist:c12:044",
        "q": "Que se passe-t-il : 6 juin 1944 ?",
-       "r": "débarquement allié en Normandie"
+       "r": "débarquement allié en Normandie",
+       "explication": "Le « D-Day » : le plus grand débarquement de l'histoire. Il ouvre le front de l'Ouest et mène à la libération de la France et de la Belgique (septembre 1944)."
       },
       {
        "id": "card:hist:c12:045",
        "q": "Que se passe-t-il : 1944 ?",
-       "r": "naissance de la sécurité sociale en Belgique"
+       "r": "naissance de la sécurité sociale en Belgique",
+       "explication": "Pendant la guerre, patrons et syndicats préparent en secret un « pacte social ». À la Libération (1944), il crée la sécurité sociale belge : chômage, maladie, pensions."
       },
       {
        "id": "card:hist:c12:021",
        "q": "Que se passe-t-il : 1945 ?",
-       "r": "création de l'ONU"
+       "r": "création de l'ONU",
+       "explication": "L'ONU remplace la SDN qui avait échoué. Sa charte est signée à San Francisco en juin 1945, avant même la fin de la guerre contre le Japon."
       },
       {
        "id": "card:hist:c12:046",
        "q": "Que se passe-t-il : 6 et 9 août 1945 ?",
-       "r": "bombes nucléaires sur Hiroshima et Nagasaki"
+       "r": "bombes nucléaires sur Hiroshima et Nagasaki",
+       "explication": "Deux bombes à trois jours d'écart : Hiroshima (6 août), Nagasaki (9 août). Le Japon capitule peu après : c'est la fin de la Seconde Guerre mondiale."
       },
       {
        "id": "card:hist:c12:047",
        "q": "Que se passe-t-il : 5 mars 1946 ?",
-       "r": "discours de Winston Churchill à Fulton (USA)"
+       "r": "discours de Winston Churchill à Fulton (USA)",
+       "explication": "Le discours du « rideau de fer » (à Fulton, aux États-Unis) : Churchill dénonce la division de l'Europe par l'URSS. Un signe annonciateur de la Guerre froide."
       },
       {
        "id": "card:hist:c12:048",
        "q": "Que se passe-t-il : 1947 ?",
-       "r": "Plan Marshall ; indépendance de l'Inde"
+       "r": "Plan Marshall ; indépendance de l'Inde",
+       "explication": "Deux événements de 1947 : à l'Ouest, l'aide américaine du plan Marshall (début de la Guerre froide) ; en Asie, l'indépendance de l'Inde (début de la décolonisation)."
       },
       {
        "id": "card:hist:c12:022",
        "q": "Que se passe-t-il : 1948 ?",
-       "r": "les femmes belges peuvent voter aux élections législatives"
+       "r": "les femmes belges peuvent voter aux élections législatives",
+       "explication": "Accroche : femmes belges 1948, presque 30 ans après la Nouvelle-Zélande (1893) et le vote aux communales (1920)."
       },
       {
        "id": "card:hist:c12:023",
        "q": "Que se passe-t-il : 1949 ?",
        "r": "création de l'OTAN – création de la RFA – création de la RDA",
-       "explication": "Accroche : 1949, les deux Allemagnes naissent la même année que l'OTAN. Le Pacte de Varsovie, la réponse de l'Est, suit en 1955, juste après l'entrée de la RFA dans l'OTAN."
+       "explication": "Accroche : 1949, les deux Allemagnes naissent la même année que l'OTAN. Le Pacte de Varsovie, la réponse de l'Est, suit en 1955."
       },
       {
        "id": "card:hist:c12:049",
        "q": "Que se passe-t-il : Mars 1950 ?",
-       "r": "consultation populaire au sujet du retour de Léopold III"
+       "r": "consultation populaire au sujet du retour de Léopold III",
+       "explication": "La consultation populaire de mars 1950 donne 57,68 % de oui au retour de Léopold III, mais la Wallonie vote non : le pays est divisé."
       },
       {
        "id": "card:hist:c12:024",
        "q": "Que se passe-t-il : 9 mai 1950 ?",
-       "r": "Déclaration Schuman"
+       "r": "Déclaration Schuman",
+       "explication": "Accroche : 9 mai = Journée de l'Europe. 1950 Schuman → 1952 CECA : deux ans de la déclaration à la réalisation."
       },
       {
        "id": "card:hist:c12:050",
        "q": "Que se passe-t-il : Août 1950 ?",
-       "r": "Baudouin devient prince royal"
+       "r": "Baudouin devient prince royal",
+       "explication": "Pour apaiser les tensions après son retour, Léopold III transmet ses pouvoirs à son fils Baudouin, qui devient « prince royal »."
       },
       {
        "id": "card:hist:c12:051",
        "q": "Que se passe-t-il : 1951 ?",
-       "r": "abdication de Léopold III"
+       "r": "abdication de Léopold III",
+       "explication": "Accroche : 1950 retour, 1951 abdication. Baudouin devient roi en 1951, à 20 ans, et le restera jusqu'à sa mort en 1993."
       },
       {
        "id": "card:hist:c12:025",
        "q": "Que se passe-t-il : 1952 ?",
-       "r": "création de la CECA"
+       "r": "création de la CECA",
+       "explication": "La CECA (charbon et acier) est la première communauté européenne : le projet de la déclaration Schuman de 1950 devient réalité."
       },
       {
        "id": "card:hist:c12:052",
        "q": "Que se passe-t-il : 1953 ?",
-       "r": "mort de Staline"
+       "r": "mort de Staline",
+       "explication": "La mort de Staline ouvre une période de détente relative : la « déstalinisation » et la « coexistence pacifique » de Khrouchtchev."
       },
       {
        "id": "card:hist:c12:053",
        "q": "Que se passe-t-il : 1955 ?",
-       "r": "création du Pacte de Varsovie"
+       "r": "création du Pacte de Varsovie",
+       "explication": "Le Pacte de Varsovie est l'alliance militaire de l'Est, réponse à l'entrée de la RFA dans l'OTAN la même année."
       },
       {
        "id": "card:hist:c12:026",
@@ -3442,37 +3614,44 @@
       {
        "id": "card:hist:c12:054",
        "q": "Que se passe-t-il : Août 1961 ?",
-       "r": "construction du Mur de Berlin"
+       "r": "construction du Mur de Berlin",
+       "explication": "Accroche : le Mur se construit en 1961 et tombe en 1989 : il aura duré 28 ans."
       },
       {
        "id": "card:hist:c12:027",
        "q": "Que se passe-t-il : 1968 ?",
-       "r": "le Parti social-chrétien se scinde en deux partis linguistiques distincts (le parti socialiste et le parti libéral suivront). Scission de l'Université catholique de Louvain"
+       "r": "le Parti social-chrétien se scinde en deux partis linguistiques distincts (le parti socialiste et le parti libéral suivront). Scission de l'Université catholique de Louvain",
+       "explication": "En 1968, les partis et l'université catholique se séparent selon la langue : Louvain-la-Neuve est construite pour la partie francophone. La Belgique commence à se diviser entre communautés."
       },
       {
        "id": "card:hist:c12:028",
        "q": "Que se passe-t-il : 1970 ?",
-       "r": "1e réforme de l'Etat belge"
+       "r": "1e réforme de l'Etat belge",
+       "explication": "1970 : première des réformes qui transforment la Belgique unitaire en État fédéral (création des communautés culturelles). Il y en aura plusieurs autres ensuite."
       },
       {
        "id": "card:hist:c12:029",
        "q": "Que se passe-t-il : 1972 ?",
-       "r": "publication de 'Les limites à la croissance (dans un monde fini)' (ou Rapport Meadows) par le Club de Rome"
+       "r": "publication de 'Les limites à la croissance (dans un monde fini)' (ou Rapport Meadows) par le Club de Rome",
+       "explication": "Accroche : 1972 Club de Rome, 1973 choc pétrolier. Juste au moment où l'on dit que la croissance a des limites, la crise du pétrole met fin aux Trente Glorieuses."
       },
       {
        "id": "card:hist:c12:055",
        "q": "Que se passe-t-il : 1973 ?",
-       "r": "crise pétrolière"
+       "r": "crise pétrolière",
+       "explication": "Accroche : 1973 = la guerre du Kippour, le prix du pétrole flambe : fin des Trente Glorieuses."
       },
       {
        "id": "card:hist:c12:056",
        "q": "Que se passe-t-il : 1975 ?",
-       "r": "loi Veil dépénalisant l'avortement en France ; Conférence d'Helsinki"
+       "r": "loi Veil dépénalisant l'avortement en France ; Conférence d'Helsinki",
+       "explication": "Deux faits de 1975 : la loi Veil sur l'avortement en France, et les accords d'Helsinki (frontières reconnues, droits de l'homme) en pleine détente de la Guerre froide."
       },
       {
        "id": "card:hist:c12:057",
        "q": "Que se passe-t-il : 1976 ?",
-       "r": "mort d'André Malraux"
+       "r": "mort d'André Malraux",
+       "explication": "André Malraux : écrivain et homme politique français (ministre de la Culture de De Gaulle). Sa mort est l'une des dates de la liste officielle."
       },
       {
        "id": "card:hist:c12:058",
@@ -3483,32 +3662,38 @@
       {
        "id": "card:hist:c12:030",
        "q": "Que se passe-t-il : 1990 ?",
-       "r": "le roi Baudouin est placé dans l'impossibilité de régner, pour lui permettre de ne pas signer la loi dépénalisant partiellement l'avortement ; unification de l'Allemagne"
+       "r": "le roi Baudouin est placé dans l'impossibilité de régner, pour lui permettre de ne pas signer la loi dépénalisant partiellement l'avortement ; unification de l'Allemagne",
+       "explication": "Deux faits de 1990 : en Belgique, Baudouin est déclaré « dans l'impossibilité de régner » 36 heures pour ne pas signer la loi sur l'avortement ; en Europe, l'Allemagne est réunifiée (3 octobre)."
       },
       {
        "id": "card:hist:c12:059",
        "q": "Que se passe-t-il : 1991 ?",
-       "r": "dissolution de l'URSS"
+       "r": "dissolution de l'URSS",
+       "explication": "Accroche : 1989 le Mur tombe, 1991 l'URSS disparaît. Gorbatchev démissionne le 25 décembre 1991 : la Guerre froide est finie."
       },
       {
        "id": "card:hist:c12:060",
        "q": "Que se passe-t-il : 31 juillet 1993 ?",
-       "r": "mort du roi Baudouin"
+       "r": "mort du roi Baudouin",
+       "explication": "Baudouin a régné de 1951 à 1993 (42 ans). Son frère Albert II lui succède."
       },
       {
        "id": "card:hist:c12:031",
        "q": "Que se passe-t-il : 20 octobre 1996 ?",
-       "r": "Marche blanche dans les rues de Bruxelles"
+       "r": "Marche blanche dans les rues de Bruxelles",
+       "explication": "La Marche blanche : des centaines de milliers de personnes à Bruxelles après l'affaire Dutroux, pour dénoncer les dysfonctionnements de la police et de la justice. Le blanc symbolise l'innocence des enfants."
       },
       {
        "id": "card:hist:c12:061",
        "q": "Que se passe-t-il : 2016 ?",
-       "r": "referendum autour du Brexit"
+       "r": "referendum autour du Brexit",
+       "explication": "Accroche : 2016 le référendum (51,89 % pour partir), mais la sortie effective du Royaume-Uni n'a lieu qu'en 2020."
       },
       {
        "id": "card:hist:c12:032",
        "q": "Que se passe-t-il : 25 mai 2020 ?",
-       "r": "meurtre de George Floyd aux Etats-Unis et amplification du mouvement « Black Lives Matter »"
+       "r": "meurtre de George Floyd aux Etats-Unis et amplification du mouvement « Black Lives Matter »",
+       "explication": "La mort de George Floyd, filmée, provoque des manifestations dans le monde entier contre le racisme et les violences policières. C'est la date la plus récente de la liste."
       }
      ],
      "quiz": [

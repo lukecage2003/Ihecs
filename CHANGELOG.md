@@ -1,5 +1,11 @@
 # Journal des modifications
 
+## 0.41.0
+
+- **Toutes les fiches sont expliquées** : les 1 624 fiches des 8 matières ont maintenant un « Pourquoi · exemple » (905 de plus qu'en 0.40 : Histoire, Philosophie, Médias, Critique des sources, Narration, Expression écrite, Code et Économie). Les explications sont ajoutées pour comprendre ; la réponse à donner à l'examen reste celle de la fiche.
+- **Site plus lisible** : après le retournement d'une fiche, l'explication et « Les mots, en clair » s'affichent dans deux encadrés distincts. Dans « L'essentiel », les points clés sont séparés par une ligne fine et leur étiquette (« Ancien Régime : … ») est en gras. Carte plus compacte sur téléphone.
+- **PDF redessinés** (les 28) : police Inter intégrée, format A4 partout (certains étaient au format US Letter), encadrés arrondis « À savoir par cœur » (vert, avec coches) et « Pour retenir » (jaune), tableaux zébrés, titres de leçon plus visibles, pied de page avec le numéro de page. Dans les cours complets et la révision Code, chaque fiche à réciter montre aussi son explication (« Pourquoi : … »).
+
 ## 0.40.0
 
 - Fiches : l'encadré « Pourquoi · exemple » existe maintenant dans toutes les matières (719 fiches en tout). Il couvre l'Histoire, la Philosophie, les Médias, la Critique des sources, l'Expression écrite (règle et truc pour chaque faute courante), la Narration, le son et l'image du cours de Code, ainsi que le reste de l'Économie. Ce sont des explications ajoutées : la réponse attendue à l'examen reste celle de la fiche.

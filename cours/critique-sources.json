@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "ECRI1108 — Critique des sources (Gilles Dal)",
- "createdAt": "2026-12-24T15:07:31.000Z",
+ "createdAt": "2026-12-24T15:28:53.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du support de cours CRIT-S001 2026-2027 (Gilles Dal) déposé dans le dossier Drive IHECS STUDY OS. Le PDF fait 48 Mo : seules ses 338 premières pages ont pu être lues. Les annexes sont des vidéos et ne sont pas résumées."
@@ -97,7 +97,8 @@
       {
        "id": "card:crit:c1:003",
        "q": "Définition de la critique des sources ?",
-       "r": "L'évaluation de la fiabilité d'une information."
+       "r": "L'évaluation de la fiabilité d'une information.",
+       "explication": "Critiquer une source, c'est se demander : puis-je faire confiance à cette info ? Qui la donne, sur quoi s'appuie-t-elle, comment est-elle présentée ? C'est tout le programme du cours en une phrase."
       },
       {
        "id": "card:crit:c1:004",
@@ -108,7 +109,8 @@
       {
        "id": "card:crit:c1:005",
        "q": "Quelle question pose le traitement médiatique de l'assassinat de Thomas (18 novembre 2023) ?",
-       "r": "Parfum de guerre civile ou simple fait divers ? Deux récits s'opposent, chacun accuse l'autre de propagande : débat verrouillé, culture du « pur slogan »."
+       "r": "Parfum de guerre civile ou simple fait divers ? Deux récits s'opposent, chacun accuse l'autre de propagande : débat verrouillé, culture du « pur slogan ».",
+       "explication": "Le même fait divers (un jeune tué lors d'une fête) est raconté soit comme le signe d'une « guerre civile », soit comme un drame isolé. Chaque camp accuse l'autre de propagande, et on ne débat plus : on se lance des slogans."
       },
       {
        "id": "card:crit:c1:006",
@@ -264,7 +266,8 @@
       {
        "id": "card:crit:c2:003",
        "q": "Quelle vertu du document le cours reconnaît-il avec le témoignage du boulanger ?",
-       "r": "Il faut savoir qui parle ; ne pas le préciser est fâcheux et tendancieux."
+       "r": "Il faut savoir qui parle ; ne pas le préciser est fâcheux et tendancieux.",
+       "explication": "Quand un document fait parler quelqu'un (« un boulanger témoigne »), il faut savoir qui c'est vraiment : simple passant ? militant ? Ne pas le préciser, c'est orienter le spectateur sans qu'il le sache."
       },
       {
        "id": "card:crit:c2:004",
@@ -293,7 +296,8 @@
       {
        "id": "card:crit:c2:008",
        "q": "Que reproche Aron à Sartre, et que prétend Sartre ?",
-       "r": "Aron l'accuse d'avoir cédé au communisme par conformisme social ; Sartre prétend s'en prendre au conformisme social en dénonçant la bourgeoisie."
+       "r": "Aron l'accuse d'avoir cédé au communisme par conformisme social ; Sartre prétend s'en prendre au conformisme social en dénonçant la bourgeoisie.",
+       "explication": "Les deux s'accusent mutuellement de « conformisme » (suivre le groupe sans réfléchir) : Aron dit que Sartre suit la mode communiste des intellectuels, Sartre dit qu'il combat le conformisme bourgeois. Chacun voit le conformisme chez l'autre."
       },
       {
        "id": "card:crit:c2:009",
@@ -304,7 +308,8 @@
       {
        "id": "card:crit:c2:010",
        "q": "À quel mythe Barthes lui-même n'échappe-t-il pas ?",
-       "r": "Celui du pur esprit pourfendant le matérialisme."
+       "r": "Celui du pur esprit pourfendant le matérialisme.",
+       "explication": "Barthes dénonce les « mythes » de la société bourgeoise, mais tombe dans un autre mythe : celui de l'intellectuel pur qui voit clair au-dessus de tous. Même le critique n'échappe pas à ses propres évidences."
       }
      ],
      "quiz": [
@@ -450,7 +455,8 @@
       {
        "id": "card:crit:c3:003",
        "q": "Dénoncer des méthodes discutables fait-il de soi le détenteur de la vérité ?",
-       "r": "Non : cela fait juste de soi un analyste efficace, qui n'est pas exempt de reproches."
+       "r": "Non : cela fait juste de soi un analyste efficace, qui n'est pas exempt de reproches.",
+       "explication": "Repérer un truc de manipulation chez l'autre montre qu'on est un bon observateur, pas qu'on a raison sur le fond. On peut soi-même se tromper ou utiliser d'autres ficelles."
       },
       {
        "id": "card:crit:c3:004",
@@ -473,17 +479,20 @@
       {
        "id": "card:crit:c3:007",
        "q": "Que dit Derrida de la définition de la déconstruction (Lettre à un ami japonais, 1985) ?",
-       "r": "Toute phrase « la déconstruction est x / n'est pas x » manque a priori de pertinence."
+       "r": "Toute phrase « la déconstruction est x / n'est pas x » manque a priori de pertinence.",
+       "explication": "Derrida refuse qu'on enferme la « déconstruction » dans une définition simple, puisque son principe même est de remettre en question les définitions. Une pirouette souvent reprochée."
       },
       {
        "id": "card:crit:c3:008",
        "q": "Que soutient Foucault dans Les Mots et les Choses (1966) ?",
-       "r": "Que « l'homme » est apparu récemment dans notre savoir, né d'une mutation de notre culture."
+       "r": "Que « l'homme » est apparu récemment dans notre savoir, né d'une mutation de notre culture.",
+       "explication": "Foucault veut dire que l'idée de « l'homme » comme objet de science (sciences humaines) est récente, liée à notre culture moderne. Elle pourrait disparaître un jour, « comme un visage de sable au bord de la mer »."
       },
       {
        "id": "card:crit:c3:009",
        "q": "À quoi sert l'exemple du Dictionnaire des idées reçues de Flaubert ?",
-       "r": "À montrer des mécanismes d'observation et des réflexes pour ne pas tout gober, mais pas des « accoucheurs de vérité »."
+       "r": "À montrer des mécanismes d'observation et des réflexes pour ne pas tout gober, mais pas des « accoucheurs de vérité ».",
+       "explication": "Le Dictionnaire des idées reçues de Flaubert se moque des phrases toutes faites qu'on répète sans penser. Il aide à repérer les clichés, mais repérer un cliché ne dit pas quelle est la vérité."
       },
       {
        "id": "card:crit:c3:010",
@@ -494,7 +503,8 @@
       {
        "id": "card:crit:c3:011",
        "q": "Déconstruire un discours le disqualifie-t-il ?",
-       "r": "Pas nécessairement : on n'a fait qu'envisager un autre aspect d'une même réalité."
+       "r": "Pas nécessairement : on n'a fait qu'envisager un autre aspect d'une même réalité.",
+       "explication": "Démonter un discours montre un autre côté de la réalité, mais ne le rend pas faux pour autant. Exemple : montrer qu'une pub joue sur l'émotion ne prouve pas que le produit est mauvais."
       },
       {
        "id": "card:crit:c3:012",
@@ -505,7 +515,8 @@
       {
        "id": "card:crit:c3:013",
        "q": "Que craignait Alain Peyrefitte en 1965 ?",
-       "r": "Que faire parler l'opposition chaque fois qu'elle le veut mène à une campagne électorale permanente, « la foire d'empoigne »."
+       "r": "Que faire parler l'opposition chaque fois qu'elle le veut mène à une campagne électorale permanente, « la foire d'empoigne ».",
+       "explication": "Peyrefitte, ministre de De Gaulle, craignait que donner la parole à l'opposition à la télévision dès qu'elle le veut transforme la politique en dispute permanente."
       },
       {
        "id": "card:crit:c3:014",
@@ -672,12 +683,14 @@
       {
        "id": "card:crit:c4:003",
        "q": "Tout message de masse est-il de la propagande ?",
-       "r": "Non : une dépêche d'agence annonçant un tremblement de terre n'en est pas."
+       "r": "Non : une dépêche d'agence annonçant un tremblement de terre n'en est pas.",
+       "explication": "Une info peut être transmise à des millions de gens sans être de la propagande. La propagande suppose une volonté d'imposer une idéologie, pas seulement d'informer."
       },
       {
        "id": "card:crit:c4:004",
        "q": "Pourquoi la Pravda assumait-elle d'être un organe de propagande ?",
-       "r": "Pour elle, la propagande était la vérité, le marxisme se présentant comme une discipline scientifique."
+       "r": "Pour elle, la propagande était la vérité, le marxisme se présentant comme une discipline scientifique.",
+       "explication": "La Pravda (« vérité » en russe) ne cachait pas qu'elle faisait de la propagande : pour les communistes, leur doctrine était scientifiquement vraie, donc la diffuser revenait à diffuser la vérité."
       },
       {
        "id": "card:crit:c4:005",
@@ -706,12 +719,14 @@
       {
        "id": "card:crit:c4:009",
        "q": "Résume la différence propagande / apparat en une phrase.",
-       "r": "On fait de la propagande afin de devenir ou rester dictateur ; l'apparat est déployé parce qu'on est le roi."
+       "r": "On fait de la propagande afin de devenir ou rester dictateur ; l'apparat est déployé parce qu'on est le roi.",
+       "explication": "Un dictateur doit convaincre pour prendre ou garder le pouvoir (propagande). Un roi de l'Ancien Régime n'a pas à convaincre : ses sujets le reconnaissent déjà, il montre seulement sa grandeur (apparat)."
       },
       {
        "id": "card:crit:c4:010",
        "q": "Qui sont les « spectateurs idéaux » des décors anciens ?",
-       "r": "Le commanditaire, l'artiste et le conseiller en iconographie."
+       "r": "Le commanditaire, l'artiste et le conseiller en iconographie.",
+       "explication": "Les grands décors des palais et églises n'étaient pas d'abord faits pour le public, mais pour ceux qui les commandaient et les concevaient. Ils sont donc mal compris si on les lit comme de la propagande de masse."
       },
       {
        "id": "card:crit:c4:011",
@@ -728,7 +743,8 @@
       {
        "id": "card:crit:c4:013",
        "q": "Quelle idée peut contaminer une foule selon Le Bon ?",
-       "r": "Seulement une idée simple, vague, absolue, présentée sous forme d'image impressionnante."
+       "r": "Seulement une idée simple, vague, absolue, présentée sous forme d'image impressionnante.",
+       "explication": "Le Bon pense qu'une foule ne retient que des idées simples et frappantes, sous forme d'images fortes. Une idée nuancée ne passe pas dans une foule."
       },
       {
        "id": "card:crit:c4:014",
@@ -893,7 +909,8 @@
       {
        "id": "card:crit:c5:001",
        "q": "Pourquoi Arendt range-t-elle nazisme et stalinisme dans une même catégorie ?",
-       "r": "Parce que leurs similitudes sont plus importantes que leurs différences : c'est le totalitarisme."
+       "r": "Parce que leurs similitudes sont plus importantes que leurs différences : c'est le totalitarisme.",
+       "explication": "Arendt compare deux régimes opposés en apparence (l'un d'extrême droite, l'autre communiste) et montre qu'ils fonctionnent de la même façon : terreur, idéologie totale, contrôle des masses. D'où le concept de totalitarisme."
       },
       {
        "id": "card:crit:c5:002",
@@ -904,7 +921,8 @@
       {
        "id": "card:crit:c5:003",
        "q": "Qu'est-ce que la « désolation » chez Arendt ?",
-       "r": "L'essence du totalitarisme : la conjonction de la terreur, de l'idéologie et des masses."
+       "r": "L'essence du totalitarisme : la conjonction de la terreur, de l'idéologie et des masses.",
+       "explication": "« Désolation » = se sentir abandonné de tous, sans aucun lien. Pour Arendt, c'est ce que crée le totalitarisme : des individus isolés par la terreur, encadrés par l'idéologie, perdus dans la masse."
       },
       {
        "id": "card:crit:c5:004",
@@ -915,7 +933,8 @@
       {
        "id": "card:crit:c5:005",
        "q": "Comment Arendt décrit-elle les partis totalitaires ?",
-       "r": "Des « sociétés secrètes établies au grand jour », à structure sectaire et idéologie fataliste."
+       "r": "Des « sociétés secrètes établies au grand jour », à structure sectaire et idéologie fataliste.",
+       "explication": "« Sociétés secrètes au grand jour » : comme une secte, avec des règles et une hiérarchie stricte, mais agissant ouvertement. Leur idéologie présente l'avenir comme inévitable (fataliste)."
       },
       {
        "id": "card:crit:c5:006",
@@ -926,7 +945,8 @@
       {
        "id": "card:crit:c5:007",
        "q": "Cite trois caractéristiques de la LTI.",
-       "r": "Abréviations, style déclamatoire, revalorisation de mots péjoratifs (« fanatique »), néologismes (« aryaniser »), superlatif."
+       "r": "Abréviations, style déclamatoire, revalorisation de mots péjoratifs (« fanatique »), néologismes (« aryaniser »), superlatif.",
+       "explication": "Exemples de la langue nazie : abréviations partout, ton grandiloquent, des mots négatifs devenus positifs (« fanatique » devient un compliment), des mots inventés (« aryaniser »), et des superlatifs (« le plus grand de tous les temps »)."
       },
       {
        "id": "card:crit:c5:008",
@@ -937,12 +957,14 @@
       {
        "id": "card:crit:c5:009",
        "q": "Qu'est-ce qui inquiète le plus Klemperer ?",
-       "r": "Que la terminologie nazie contamine même les adversaires du régime."
+       "r": "Que la terminologie nazie contamine même les adversaires du régime.",
+       "explication": "Ce qui effraie Klemperer : même ceux qui détestaient le nazisme se mettaient à utiliser ses mots sans s'en rendre compte. La langue contamine la pensée."
       },
       {
        "id": "card:crit:c5:010",
        "q": "Que dit Arendt du langage d'Eichmann ?",
-       "r": "Il était incapable de prononcer une phrase qui ne fût pas un cliché ; le langage administratif était devenu son seul langage."
+       "r": "Il était incapable de prononcer une phrase qui ne fût pas un cliché ; le langage administratif était devenu son seul langage.",
+       "explication": "Au procès, Eichmann ne parle qu'en phrases toutes faites et en jargon administratif. Pour Arendt, ce langage montre qu'il avait cessé de penser par lui-même."
       },
       {
        "id": "card:crit:c5:011",
@@ -953,17 +975,20 @@
       {
        "id": "card:crit:c5:012",
        "q": "Quelle différence entre les proverbes des paysans et la langue de bois ?",
-       "r": "Chez les paysans restent un arrière-plan de réalité, une relation à autrui et l'implication du sujet ; la langue de bois n'est tenue par personne."
+       "r": "Chez les paysans restent un arrière-plan de réalité, une relation à autrui et l'implication du sujet ; la langue de bois n'est tenue par personne.",
+       "explication": "Un proverbe de paysan reste lié à une vraie expérience et à quelqu'un qui le dit et s'engage. La langue de bois, elle, ne dit rien de précis et personne n'en est vraiment responsable."
       },
       {
        "id": "card:crit:c5:013",
        "q": "Que reproche le cours à Fitoussi ?",
-       "r": "L'usage d'un « on » trop vague ; et de présenter comme propagande des valeurs diffuses qui ne forment pas un bloc homogène imposé par une minorité."
+       "r": "L'usage d'un « on » trop vague ; et de présenter comme propagande des valeurs diffuses qui ne forment pas un bloc homogène imposé par une minorité.",
+       "explication": "Fitoussi utilise un « on » vague (« on nous impose… ») sans dire qui. Le cours lui reproche aussi de présenter des idées répandues dans la société comme une propagande organisée par un petit groupe."
       },
       {
        "id": "card:crit:c5:014",
        "q": "Qui est Reinhard Höhn ?",
-       "r": "Juriste SS devenu après-guerre formateur au management à Bad Harzburg (600 000 cadres), étudié par Chapoutot dans Libres d'obéir."
+       "r": "Juriste SS devenu après-guerre formateur au management à Bad Harzburg (600 000 cadres), étudié par Chapoutot dans Libres d'obéir.",
+       "explication": "Höhn, ancien juriste SS, est devenu après la guerre un formateur au management très influent en Allemagne. L'historien Chapoutot en tire des liens entre nazisme et management, une thèse discutée dans le cours."
       },
       {
        "id": "card:crit:c5:015",
@@ -1109,22 +1134,26 @@
       {
        "id": "card:crit:c6:001",
        "q": "Combien de courts métrages de propagande Disney produit-il de 1941 à 1945 ?",
-       "r": "77."
+       "r": "77.",
+       "explication": "Pendant la Seconde Guerre mondiale, les studios Disney travaillent pour le gouvernement américain : 77 courts métrages pour soutenir l'effort de guerre."
       },
       {
        "id": "card:crit:c6:002",
        "q": "Quel est l'effet mesuré de The New Spirit (1942) ?",
-       "r": "32,7 millions de spectateurs ; 37 % veulent payer leurs impôts plus vite (12 millions de personnes) ; paiement le plus rapide jamais enregistré."
+       "r": "32,7 millions de spectateurs ; 37 % veulent payer leurs impôts plus vite (12 millions de personnes) ; paiement le plus rapide jamais enregistré.",
+       "explication": "La propagande peut être mesurée : après ce dessin animé, une grande partie des spectateurs voulaient payer leurs impôts plus vite pour financer la guerre. Un exemple d'effet concret."
       },
       {
        "id": "card:crit:c6:003",
        "q": "Quel est le message de The Spirit of '43 ?",
-       "r": "Gaspiller son argent, c'est travailler pour Hitler (le mauvais canard est un agent de Hitler)."
+       "r": "Gaspiller son argent, c'est travailler pour Hitler (le mauvais canard est un agent de Hitler).",
+       "explication": "Le message est simple et répété : gaspiller son argent, c'est aider Hitler ; l'épargner, c'est aider son pays. Le « mauvais » canard est présenté comme un complice de l'ennemi."
       },
       {
        "id": "card:crit:c6:004",
        "q": "Quel est le dessin animé de propagande Disney au plus grand succès ?",
-       "r": "Der Fuehrer's Face (1943), Donald à Nutziland."
+       "r": "Der Fuehrer's Face (1943), Donald à Nutziland.",
+       "explication": "Dans ce dessin animé, Donald vit un cauchemar dans un pays nazi caricatural (« Nutziland »). Il se moque de l'ennemi par l'humour : la propagande peut aussi faire rire."
       },
       {
        "id": "card:crit:c6:005",
@@ -1135,12 +1164,14 @@
       {
        "id": "card:crit:c6:006",
        "q": "Quelle était la mission de Capra au Service du moral ?",
-       "r": "Expliquer aux soldats pourquoi ils se battent : gagner d'abord une guerre psychologique chez soi (série Why We Fight, 7 films)."
+       "r": "Expliquer aux soldats pourquoi ils se battent : gagner d'abord une guerre psychologique chez soi (série Why We Fight, 7 films).",
+       "explication": "Le gouvernement demande au réalisateur Frank Capra d'expliquer aux soldats « pourquoi on se bat ». Il réalise une série de 7 films (Why We Fight) pour gagner d'abord la bataille du moral."
       },
       {
        "id": "card:crit:c6:007",
        "q": "Quelle idée Capra tire-t-il du Triomphe de la volonté ?",
-       "r": "Retourner les films de l'ennemi contre lui."
+       "r": "Retourner les films de l'ennemi contre lui.",
+       "explication": "Capra s'inspire du film de propagande nazi Le Triomphe de la volonté (Leni Riefenstahl) : il reprend ses images pour montrer aux Américains la menace nazie. Retourner l'arme de l'ennemi contre lui."
       },
       {
        "id": "card:crit:c6:008",
@@ -1151,7 +1182,8 @@
       {
        "id": "card:crit:c6:009",
        "q": "Pourquoi Octobre est-il une propagande assumée ?",
-       "r": "C'est une commande officielle pour les 10 ans de la révolution ; il héroïse les révolutionnaires et déforme la réalité."
+       "r": "C'est une commande officielle pour les 10 ans de la révolution ; il héroïse les révolutionnaires et déforme la réalité.",
+       "explication": "Octobre (Eisenstein, 1927) est commandé par l'État soviétique pour les dix ans de la révolution. Il rend les révolutionnaires héroïques et modifie la réalité : c'est une propagande qui ne s'en cache pas."
       },
       {
        "id": "card:crit:c6:010",
@@ -1162,7 +1194,8 @@
       {
        "id": "card:crit:c6:011",
        "q": "Que demande le Pentagone en échange de son aide aux films ?",
-       "r": "Un droit de regard sur le scénario, avec des modifications si l'image de l'armée n'est pas assez positive."
+       "r": "Un droit de regard sur le scénario, avec des modifications si l'image de l'armée n'est pas assez positive.",
+       "explication": "En échange de matériel (avions, bases, soldats), l'armée américaine peut demander de modifier le scénario pour que son image soit positive. Une forme d'influence moins visible que la propagande officielle."
       },
       {
        "id": "card:crit:c6:012",
@@ -1173,7 +1206,8 @@
       {
        "id": "card:crit:c6:013",
        "q": "Qu'est-ce que la commission Creel ?",
-       "r": "La première commission créée par un gouvernement (1917, États-Unis) pour changer l'opinion publique en faveur de la guerre."
+       "r": "La première commission créée par un gouvernement (1917, États-Unis) pour changer l'opinion publique en faveur de la guerre.",
+       "explication": "Créée pendant la Première Guerre mondiale, la commission Creel devait convaincre les Américains, d'abord réticents, de soutenir l'entrée en guerre. C'est la première grande opération de propagande d'un État démocratique."
       },
       {
        "id": "card:crit:c6:014",
@@ -1330,12 +1364,14 @@
       {
        "id": "card:crit:c7:002",
        "q": "La répétition rend-elle crédibles les infos fantaisistes ?",
-       "r": "Non : elles restent jugées peu plausibles ; l'effet joue sur les infos qu'on a peu de chances de connaître."
+       "r": "Non : elles restent jugées peu plausibles ; l'effet joue sur les infos qu'on a peu de chances de connaître.",
+       "explication": "La répétition ne rend pas crédible une info absurde (« la Lune est en fromage »). Elle marche sur les infos qu'on ne peut pas facilement vérifier, celles sur lesquelles on n'a pas d'avis."
       },
       {
        "id": "card:crit:c7:003",
        "q": "Le label « douteux » empêche-t-il l'illusion de vérité ?",
-       "r": "Non : il crée une méfiance immédiate, mais l'exposition répétée augmente quand même la crédulité."
+       "r": "Non : il crée une méfiance immédiate, mais l'exposition répétée augmente quand même la crédulité.",
+       "explication": "Même si une info est marquée « douteuse », la voir plusieurs fois la rend quand même plus familière, donc plus crédible. Les avertissements ne suffisent pas à protéger."
       },
       {
        "id": "card:crit:c7:004",
@@ -1352,27 +1388,32 @@
       {
        "id": "card:crit:c7:006",
        "q": "À quelles dimensions psychologiques la croyance aux fake news est-elle liée (article 3) ?",
-       "r": "Au délire, au dogmatisme, au fondamentalisme et à une pensée analytique réduite."
+       "r": "Au délire, au dogmatisme, au fondamentalisme et à une pensée analytique réduite.",
+       "explication": "Les études montrent que ceux qui croient le plus aux fake news ont souvent une pensée plus rigide (dogmatisme), des croyances extrêmes, et réfléchissent moins de façon analytique."
       },
       {
        "id": "card:crit:c7:007",
        "q": "Qu'est-ce que Canal Détox ?",
-       "r": "La série de l'INSERM (vidéos courtes et textes) qui vérifie les informations en santé et sciences de la vie."
+       "r": "La série de l'INSERM (vidéos courtes et textes) qui vérifie les informations en santé et sciences de la vie.",
+       "explication": "Canal Détox est un outil fiable de l'INSERM (l'institut français de recherche médicale) pour vérifier les infos santé : de courtes vidéos qui démêlent le vrai du faux."
       },
       {
        "id": "card:crit:c7:008",
        "q": "Que dit Canal Détox des défis « sans sucre » ?",
-       "r": "Ils peuvent avoir des effets bénéfiques, mais promettent trop (maigrir n'est pas garanti, l'obésité est complexe) et servent à vendre des compléments inutiles."
+       "r": "Ils peuvent avoir des effets bénéfiques, mais promettent trop (maigrir n'est pas garanti, l'obésité est complexe) et servent à vendre des compléments inutiles.",
+       "explication": "Exemple de nuance : supprimer le sucre peut faire du bien, mais les défis promettent plus qu'ils ne peuvent tenir, et servent souvent à vendre des produits inutiles."
       },
       {
        "id": "card:crit:c7:009",
        "q": "Quelles critiques Mandelbaum adresse-t-il aux Nouveaux Chiens de garde ?",
-       "r": "Le raccourci et la facilité : la charge, les extraits d'archives choisis, des personnes stigmatisées sans droit de réponse."
+       "r": "Le raccourci et la facilité : la charge, les extraits d'archives choisis, des personnes stigmatisées sans droit de réponse.",
+       "explication": "Même un documentaire qui critique les médias peut utiliser des méthodes discutables : charge à sens unique, extraits choisis, personnes accusées sans pouvoir répondre."
       },
       {
        "id": "card:crit:c7:010",
        "q": "Quel paradoxe Reinhardt relève-t-il dans Les Nouveaux Chiens de garde ?",
-       "r": "Le film dénonce une presse politisée, mais il est lui-même politisé."
+       "r": "Le film dénonce une presse politisée, mais il est lui-même politisé.",
+       "explication": "Paradoxe déjà vu dans le cours : un film qui dénonce une presse trop politisée est lui-même très politisé. Le critique tombe dans ce qu'il critique."
       },
       {
        "id": "card:crit:c7:011",
@@ -1389,17 +1430,20 @@
       {
        "id": "card:crit:c7:013",
        "q": "Quels émetteurs de propagande l'UE identifie-t-elle ?",
-       "r": "Le Kremlin, la Chine (relais du Kremlin), le terrorisme jihadiste, l'extrême droite."
+       "r": "Le Kremlin, la Chine (relais du Kremlin), le terrorisme jihadiste, l'extrême droite.",
+       "explication": "L'Union européenne identifie quatre sources de propagande qui la visent : la Russie, la Chine (qui relaie souvent le Kremlin), le jihadisme et l'extrême droite."
       },
       {
        "id": "card:crit:c7:014",
        "q": "Quels sont les trois volets de la lutte européenne contre la propagande ?",
-       "r": "Identifier, supprimer, contrer (sans faire de contre-propagande)."
+       "r": "Identifier, supprimer, contrer (sans faire de contre-propagande).",
+       "explication": "Trois étapes : repérer les contenus de propagande, les faire retirer, et y répondre par des faits, sans faire soi-même de propagande en retour."
       },
       {
        "id": "card:crit:c7:015",
        "q": "Que prévoit le règlement européen du 29 avril 2021 ?",
-       "r": "Les plateformes ont une heure, après injonction, pour supprimer un contenu terroriste."
+       "r": "Les plateformes ont une heure, après injonction, pour supprimer un contenu terroriste.",
+       "explication": "Une heure seulement : après qu'une autorité l'a demandé, les plateformes doivent retirer un contenu terroriste dans l'heure, pour éviter qu'il se propage."
       }
      ],
      "quiz": [

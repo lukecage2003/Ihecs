@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "MEDI1113 — Introduction aux médias numériques et sociologie des médias",
- "createdAt": "2026-12-24T15:06:33.000Z",
+ "createdAt": "2026-12-24T15:28:06.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir des cours IAMN (Bonvoisin, Orban) et du syllabus de sociologie des médias (Raskin) 2026-2027 déposés dans le dossier Drive IHECS STUDY OS."
@@ -182,7 +182,8 @@
       {
        "id": "card:medi:c1:001",
        "q": "Qu'est-ce que l'informatique ?",
-       "r": "Le traitement automatique des données (ex. une machine qui décode le morse à la place des télégraphistes)."
+       "r": "Le traitement automatique des données (ex. une machine qui décode le morse à la place des télégraphistes).",
+       "explication": "« Informatique » = information + automatique. L'exemple du morse : au lieu d'un humain qui traduit les « bips » en lettres, une machine le fait toute seule. C'est ça, traiter des données automatiquement."
       },
       {
        "id": "card:medi:c1:002",
@@ -199,12 +200,14 @@
       {
        "id": "card:medi:c1:004",
        "q": "Hardware et software : définitions ?",
-       "r": "Hardware : matériel physique (écran, processeur, puce). Software : logiciels (systèmes d'exploitation, programmes, jeux)."
+       "r": "Hardware : matériel physique (écran, processeur, puce). Software : logiciels (systèmes d'exploitation, programmes, jeux).",
+       "explication": "Image : le hardware, c'est ce que tu peux toucher (le téléphone, l'écran, la puce) ; le software, ce sont les instructions qui le font fonctionner (Android, Instagram, un jeu). Sans logiciel, le matériel ne fait rien."
       },
       {
        "id": "card:medi:c1:005",
        "q": "Retracez les grandes dates d'ARPANET.",
-       "r": "1966 : le DARPA fonde ARPANET ; 1969 : premières universités connectées ; 1980 : ouverture au civil ; 1983 : adoption de TCP/IP."
+       "r": "1966 : le DARPA fonde ARPANET ; 1969 : premières universités connectées ; 1980 : ouverture au civil ; 1983 : adoption de TCP/IP.",
+       "explication": "ARPANET est l'ancêtre militaire d'Internet (DARPA = l'agence de recherche de la défense américaine). Retiens l'ordre : militaire (1966) → universités (1969) → civils (1980) → langage commun TCP/IP (1983)."
       },
       {
        "id": "card:medi:c1:006",
@@ -233,7 +236,8 @@
       {
        "id": "card:medi:c1:010",
        "q": "Qui sont les précurseurs et l'inventeur du Web ?",
-       "r": "Paul Otlet (banque universelle du savoir, Mundaneum), Vannevar Bush (As We May Think, 1945, le Memex) ; Tim Berners-Lee (CERN) l'annonce le 6 août 1991."
+       "r": "Paul Otlet (banque universelle du savoir, Mundaneum), Vannevar Bush (As We May Think, 1945, le Memex) ; Tim Berners-Lee (CERN) l'annonce le 6 août 1991.",
+       "explication": "Paul Otlet est belge : son Mundaneum (à Mons) voulait classer tout le savoir du monde sur des fiches, une sorte de « Google en papier ». Tim Berners-Lee crée le Web au CERN (Genève) et le rend public en 1991."
       },
       {
        "id": "card:medi:c1:011",
@@ -250,7 +254,8 @@
       {
        "id": "card:medi:c1:013",
        "q": "Quelles sont les six conséquences techniques présentées ?",
-       "r": "Le tout au numérique ; Internet est physique ; il a un coût matériel et environnemental ; il est entretenu et évolue ; il est discipliné ; il implique une politique."
+       "r": "Le tout au numérique ; Internet est physique ; il a un coût matériel et environnemental ; il est entretenu et évolue ; il est discipliné ; il implique une politique.",
+       "explication": "Le message des six conséquences : Internet n'est pas un nuage magique. Il est fait de câbles et de machines (physique), il coûte de l'énergie, il faut l'entretenir, il a des règles, et ces règles sont des choix politiques."
       },
       {
        "id": "card:medi:c1:014",
@@ -279,12 +284,14 @@
       {
        "id": "card:medi:c1:018",
        "q": "Pourquoi la carte Mobib de la STIB pose-t-elle question ?",
-       "r": "Sa puce permet techniquement de retracer les parcours de chacun ; le problème est ce que la STIB pourrait en faire (une société de Hong Kong a vendu des données similaires)."
+       "r": "Sa puce permet techniquement de retracer les parcours de chacun ; le problème est ce que la STIB pourrait en faire (une société de Hong Kong a vendu des données similaires).",
+       "explication": "La carte Mobib enregistre où et quand tu valides. Le problème n'est pas la technique en soi, mais ce que la société de transport pourrait faire de ces données (les garder, les vendre, les donner à la police)."
       },
       {
        "id": "card:medi:c1:019",
        "q": "Qu'est-ce qu'un profil fantôme de Facebook ?",
-       "r": "Un profil de non-inscrit reconstitué en recoupant les carnets d'adresses des membres, utilisé pour envoyer des invitations personnalisées."
+       "r": "Un profil de non-inscrit reconstitué en recoupant les carnets d'adresses des membres, utilisé pour envoyer des invitations personnalisées.",
+       "explication": "Même si tu n'es pas sur Facebook, tes amis qui y sont ont ton nom, ton numéro, ton mail dans leurs contacts. En recoupant, Facebook peut te « connaître » sans que tu sois inscrit."
       },
       {
        "id": "card:medi:c1:020",
@@ -313,7 +320,8 @@
       {
        "id": "card:medi:c1:024",
        "q": "Qu'est-ce que l'hypermnésie numérique ?",
-       "r": "Comme l'hypermnésie médicale, le numérique fait cohabiter passé et présent (ex. l'enfant qui retrouve son village grâce à Google Earth)."
+       "r": "Comme l'hypermnésie médicale, le numérique fait cohabiter passé et présent (ex. l'enfant qui retrouve son village grâce à Google Earth).",
+       "explication": "« Hypermnésie » = mémoire excessive, qui n'oublie rien. Internet garde tout : une vieille photo, un ancien message peut ressurgir des années plus tard, comme si le passé restait toujours présent."
       }
      ],
      "quiz": [
@@ -560,17 +568,20 @@
       {
        "id": "card:medi:c2:001",
        "q": "Quelles sont les quatre caractéristiques de l'information en ligne ?",
-       "r": "Difficile d'accès, abondante, renouvelée (sans forcément s'améliorer), peu fiable."
+       "r": "Difficile d'accès, abondante, renouvelée (sans forcément s'améliorer), peu fiable.",
+       "explication": "Quatre mots à retenir : difficile (trouver la bonne info), abondante (il y en a trop), renouvelée (elle change sans cesse) et peu fiable (n'importe qui peut publier). D'où l'importance de la critique des sources."
       },
       {
        "id": "card:medi:c2:002",
        "q": "Pourquoi parle-t-on de dépendance aux moteurs de recherche ?",
-       "r": "On ne tape plus les URL ; une panne grippe le Web (2009 : −25 % de fréquentation ; 2013 : −40 % au Royaume-Uni) ; le 1er résultat capte 40 % des clics."
+       "r": "On ne tape plus les URL ; une panne grippe le Web (2009 : −25 % de fréquentation ; 2013 : −40 % au Royaume-Uni) ; le 1er résultat capte 40 % des clics.",
+       "explication": "On ne tape plus les adresses des sites, on passe par Google. Résultat : si Google tombe en panne ou change son classement, tout le Web en souffre. Et presque tout le monde clique sur le premier résultat."
       },
       {
        "id": "card:medi:c2:003",
        "q": "Annuaire, portail, moteur : différences ?",
-       "r": "Annuaire : sites classés par catégorie par des humains, incomplet. Portail : sélection de « l'essentiel du jour » pour fidéliser. Moteur : résultats selon les mots-clés de l'internaute."
+       "r": "Annuaire : sites classés par catégorie par des humains, incomplet. Portail : sélection de « l'essentiel du jour » pour fidéliser. Moteur : résultats selon les mots-clés de l'internaute.",
+       "explication": "Annuaire : un catalogue fait à la main (comme les Pages jaunes). Portail : une page d'accueil qui choisit pour toi les infos du jour (comme Yahoo autrefois). Moteur : tu tapes des mots, il cherche dans tout son index."
       },
       {
        "id": "card:medi:c2:004",
@@ -587,12 +598,14 @@
       {
        "id": "card:medi:c2:006",
        "q": "Quelle différence entre résultats naturels et AdWords ?",
-       "r": "Les résultats naturels résultent d'une même règle appliquée à tous ; AdWords permet d'acheter des mots-clés pour apparaître dans les encarts publicitaires."
+       "r": "Les résultats naturels résultent d'une même règle appliquée à tous ; AdWords permet d'acheter des mots-clés pour apparaître dans les encarts publicitaires.",
+       "explication": "Résultats naturels : le moteur les classe avec ses règles, pareil pour tous. AdWords (aujourd'hui Google Ads) : des annonceurs paient pour apparaître en haut quand on tape certains mots. Ce sont des publicités, souvent marquées « sponsorisé »."
       },
       {
        "id": "card:medi:c2:007",
        "q": "Pourquoi l'objectivité des moteurs est-elle discutable ?",
-       "r": "Algorithme opaque (PageRank), entreprise vivant de la publicité, sanctions et déréférencements (presse belge, sites pirates), Safe Search, accords avec la Chine, lutte SEO."
+       "r": "Algorithme opaque (PageRank), entreprise vivant de la publicité, sanctions et déréférencements (presse belge, sites pirates), Safe Search, accords avec la Chine, lutte SEO.",
+       "explication": "Google n'est pas neutre : son algorithme est secret, l'entreprise vit de la pub, elle décide de retirer certains sites, et des entreprises se battent pour apparaître en tête (SEO = optimisation pour les moteurs)."
       },
       {
        "id": "card:medi:c2:008",
@@ -621,7 +634,8 @@
       {
        "id": "card:medi:c2:012",
        "q": "Quels risques les IA génératives font-elles peser sur le Web ?",
-       "r": "Contenus artificiels qui noient les sources humaines et réalimentent les IA (dégradation), stéréotypes renforcés, résultats IA qui invisibilisent les sites sources, entraînement sans accord."
+       "r": "Contenus artificiels qui noient les sources humaines et réalimentent les IA (dégradation), stéréotypes renforcés, résultats IA qui invisibilisent les sites sources, entraînement sans accord.",
+       "explication": "Cercle vicieux : des IA produisent des textes en masse, ces textes envahissent le Web, puis les IA suivantes s'entraînent sur ces textes artificiels, et la qualité baisse. Les sites humains d'origine perdent aussi leurs visiteurs."
       },
       {
        "id": "card:medi:c2:013",
@@ -650,7 +664,8 @@
       {
        "id": "card:medi:c2:017",
        "q": "Pourquoi un buzz doit-il passer par les liens faibles ?",
-       "r": "Les liens forts gardent l'info dans des cercles fermés et homophiles ; pour aller loin, il faut toucher la sensibilité de beaucoup de gens (ex. école du sexe de Vienne vs photo de grand-mère à Coo)."
+       "r": "Les liens forts gardent l'info dans des cercles fermés et homophiles ; pour aller loin, il faut toucher la sensibilité de beaucoup de gens (ex. école du sexe de Vienne vs photo de grand-mère à Coo).",
+       "explication": "Les liens forts sont des cercles fermés (famille, amis proches) où tout le monde se connaît : l'info tourne en rond. Pour qu'un buzz explose, il doit passer d'un cercle à un autre grâce aux liens faibles."
       },
       {
        "id": "card:medi:c2:018",
@@ -661,7 +676,8 @@
       {
        "id": "card:medi:c2:019",
        "q": "Que révèle l'expérience de Facebook de 2013 ?",
-       "r": "Le classement des publications de 700 000 utilisateurs a été manipulé à leur insu pour tester la contagion émotionnelle : le ranking est manipulable, problème éthique."
+       "r": "Le classement des publications de 700 000 utilisateurs a été manipulé à leur insu pour tester la contagion émotionnelle : le ranking est manipulable, problème éthique.",
+       "explication": "Facebook a modifié en secret ce que voyaient 700 000 personnes (plus de contenus tristes ou joyeux) pour voir si leur humeur changeait. Ça prouve que le classement des publications peut influencer nos émotions, et ça pose un problème éthique (pas de consentement)."
       },
       {
        "id": "card:medi:c2:020",
@@ -897,7 +913,8 @@
       {
        "id": "card:medi:c3:002",
        "q": "Quelles visions s'opposent sur l'impact d'Internet sur l'info ?",
-       "r": "Optimiste : révolution citoyenne et démocratique (Printemps arabes). Pessimiste : flot de contenus amateurs faux ou approximatifs, course au buzz, info low cost."
+       "r": "Optimiste : révolution citoyenne et démocratique (Printemps arabes). Pessimiste : flot de contenus amateurs faux ou approximatifs, course au buzz, info low cost.",
+       "explication": "Deux visions extrêmes : Internet donne la parole à tous et aide la démocratie (Printemps arabes), ou Internet noie l'info sérieuse sous les rumeurs et le buzz. Le cours invite à nuancer entre les deux."
       },
       {
        "id": "card:medi:c3:003",
@@ -908,7 +925,8 @@
       {
        "id": "card:medi:c3:004",
        "q": "Pourquoi les formats numériques exigent-ils une vigilance critique ?",
-       "r": "Les propriétés d'un contenu ne tiennent plus à son canal mais à l'intention de l'auteur ; c'est au lecteur de déterminer ce qu'il lit (un faux blog peut passer pour un journal intime)."
+       "r": "Les propriétés d'un contenu ne tiennent plus à son canal mais à l'intention de l'auteur ; c'est au lecteur de déterminer ce qu'il lit (un faux blog peut passer pour un journal intime).",
+       "explication": "Avant, le support disait ce qu'on lisait (un journal = de l'info vérifiée). En ligne, tout se ressemble : un blog peut imiter un journal. C'est au lecteur de vérifier qui parle et dans quel but."
       },
       {
        "id": "card:medi:c3:005",
@@ -919,12 +937,14 @@
       {
        "id": "card:medi:c3:006",
        "q": "Comparez Indymedia, OhmyNews et AgoraVox.",
-       "r": "Indymedia (1999) : militant, modération a posteriori. OhmyNews (2000) : rédaction pro qui valide, 30 % de contenus pros. AgoraVox (2005) : uniquement des amateurs, modérés par d'autres rédacteurs."
+       "r": "Indymedia (1999) : militant, modération a posteriori. OhmyNews (2000) : rédaction pro qui valide, 30 % de contenus pros. AgoraVox (2005) : uniquement des amateurs, modérés par d'autres rédacteurs.",
+       "explication": "Trois modèles de médias citoyens, du plus libre au plus encadré : Indymedia (militant, on publie puis on modère), AgoraVox (amateurs modérés par d'autres amateurs), OhmyNews (amateurs mais une rédaction professionnelle valide)."
       },
       {
        "id": "card:medi:c3:007",
        "q": "Quels sont les défauts des médias citoyens ?",
-       "r": "Qualité inégale (billets d'humeur), modèle économique fragile (HuffPost vendu à AOL), mainmise de réseaux d'opinion (fachosphère), mêmes sujets que les médias classiques et dépendance à l'audience."
+       "r": "Qualité inégale (billets d'humeur), modèle économique fragile (HuffPost vendu à AOL), mainmise de réseaux d'opinion (fachosphère), mêmes sujets que les médias classiques et dépendance à l'audience.",
+       "explication": "Le rêve du « tous journalistes » a des limites : qualité inégale, argent difficile à trouver, risque d'être récupéré par des groupes militants, et au final souvent les mêmes sujets que les grands médias."
       },
       {
        "id": "card:medi:c3:008",
@@ -941,12 +961,14 @@
       {
        "id": "card:medi:c3:010",
        "q": "Comment les médias professionnels ont-ils intégré l'interactivité ?",
-       "r": "Réactions aux articles (à modérer), chats, sondages, directs, blogs et tweets de journalistes, social TV ; pour donner une place au lecteur et mesurer l'engagement."
+       "r": "Réactions aux articles (à modérer), chats, sondages, directs, blogs et tweets de journalistes, social TV ; pour donner une place au lecteur et mesurer l'engagement.",
+       "explication": "Les médias ont ajouté des commentaires, des sondages, des directs et des comptes de journalistes sur les réseaux, pour que le lecteur participe et pour mesurer son intérêt."
       },
       {
        "id": "card:medi:c3:011",
        "q": "Citez des nouvelles formes narratives du journalisme numérique.",
-       "r": "Infographie, titres courts, vidéos explicatives, gamification et newsgames (The refugee challenge du Guardian), webdoc html 5, génération automatique d'articles."
+       "r": "Infographie, titres courts, vidéos explicatives, gamification et newsgames (The refugee challenge du Guardian), webdoc html 5, génération automatique d'articles.",
+       "explication": "« Newsgame » = un jeu qui informe (tu joues un réfugié et tu fais ses choix). « Webdoc » = un documentaire interactif en ligne. Le numérique invente de nouvelles façons de raconter l'actualité."
       },
       {
        "id": "card:medi:c3:012",
@@ -957,7 +979,8 @@
       {
        "id": "card:medi:c3:013",
        "q": "Que montre l'affaire du yaourt Prozac (2012) ?",
-       "r": "Une performance artistique devient une « recette » : la popularité et le crédit de l'éditeur l'emportent sur la vérification ; l'info se fait spectaculaire au détriment de l'exactitude."
+       "r": "Une performance artistique devient une « recette » : la popularité et le crédit de l'éditeur l'emportent sur la vérification ; l'info se fait spectaculaire au détriment de l'exactitude.",
+       "explication": "Une artiste invente un « yaourt au Prozac » comme performance ; des sites le présentent comme une vraie recette sans vérifier. Leçon : la popularité de l'info compte plus que sa vérification, et l'erreur se répand."
       },
       {
        "id": "card:medi:c3:014",
@@ -974,12 +997,14 @@
       {
        "id": "card:medi:c3:016",
        "q": "Quel est l'impact possible de l'IA sur les médias ?",
-       "r": "Contenus synthétiques médiocres, mais aussi outils d'aide ; demain peut-être des journalistes qui nourrissent des agents conversationnels (Ask the Post AI)."
+       "r": "Contenus synthétiques médiocres, mais aussi outils d'aide ; demain peut-être des journalistes qui nourrissent des agents conversationnels (Ask the Post AI).",
+       "explication": "Deux faces : l'IA peut produire des articles médiocres en masse, mais aussi aider les journalistes (traduire, transcrire). Peut-être demain des chatbots nourris par des journalistes qui répondent aux questions des lecteurs."
       },
       {
        "id": "card:medi:c3:017",
        "q": "Pourquoi le public devient-il « évaluateur » ?",
-       "r": "L'interactivité permet de relever les erreurs et critiquer ; les médias doivent être transparents ; on regarde les journalistes travailler. Mais l'opacité s'est déplacée vers les plateformes."
+       "r": "L'interactivité permet de relever les erreurs et critiquer ; les médias doivent être transparents ; on regarde les journalistes travailler. Mais l'opacité s'est déplacée vers les plateformes.",
+       "explication": "Les lecteurs peuvent maintenant corriger les erreurs et critiquer publiquement : les médias doivent être plus transparents. Mais le vrai pouvoir opaque s'est déplacé vers les plateformes et leurs algorithmes."
       }
      ],
      "quiz": [
@@ -1187,12 +1212,14 @@
       {
        "id": "card:medi:c4:001",
        "q": "Qu'apportent Milgram et Granovetter à la théorie des réseaux ?",
-       "r": "Milgram : petit monde, moins de 6 intermédiaires entre deux personnes. Granovetter (1973) : liens forts vs liens faibles ; les liens faibles font pont entre groupes et apportent des infos nouvelles."
+       "r": "Milgram : petit monde, moins de 6 intermédiaires entre deux personnes. Granovetter (1973) : liens forts vs liens faibles ; les liens faibles font pont entre groupes et apportent des infos nouvelles.",
+       "explication": "Deux idées à combiner : le monde est « petit » (peu d'intermédiaires entre deux inconnus, Milgram) et ce sont les liens faibles qui font circuler les infos nouvelles entre groupes (Granovetter)."
       },
       {
        "id": "card:medi:c4:002",
        "q": "Quelles sont les trois caractéristiques d'un réseau social numérique (Mercklé) ?",
-       "r": "Un profil public ou semi-public ; l'accès aux profils des autres ; la possibilité de nouer des relations qui font partie des profils."
+       "r": "Un profil public ou semi-public ; l'accès aux profils des autres ; la possibilité de nouer des relations qui font partie des profils.",
+       "explication": "Pour qu'un site soit un réseau social : 1) tu as un profil ; 2) tu vois les profils des autres ; 3) tu crées des liens (amis, abonnés) qui apparaissent sur les profils. Instagram, LinkedIn, TikTok remplissent ces trois conditions."
       },
       {
        "id": "card:medi:c4:003",
@@ -1209,12 +1236,14 @@
       {
        "id": "card:medi:c4:005",
        "q": "Qu'est-ce que le social commerce ?",
-       "r": "L'achat intégré aux plateformes (boutons, boutiques, live shopping), qui exploite l'émotion pour l'achat impulsif et l'effet d'urgence (ventes flash, stocks limités)."
+       "r": "L'achat intégré aux plateformes (boutons, boutiques, live shopping), qui exploite l'émotion pour l'achat impulsif et l'effet d'urgence (ventes flash, stocks limités).",
+       "explication": "Exemple : un live TikTok où l'on achète en un clic pendant la vidéo, avec un compte à rebours et « plus que 3 articles ». On joue sur l'émotion et l'urgence pour pousser à l'achat impulsif."
       },
       {
        "id": "card:medi:c4:006",
        "q": "Opposez techno-pessimisme et techno-optimisme.",
-       "r": "Pessimisme (Turkle, Seuls ensemble) : hyperconnectés mais isolés, relations superficielles. Optimisme (Mercklé) : les plus connectés ont aussi le plus de contacts hors ligne, complémentarité. Le binaire est insuffisant."
+       "r": "Pessimisme (Turkle, Seuls ensemble) : hyperconnectés mais isolés, relations superficielles. Optimisme (Mercklé) : les plus connectés ont aussi le plus de contacts hors ligne, complémentarité. Le binaire est insuffisant.",
+       "explication": "Pessimistes : les écrans isolent, on a des « amis » mais moins de vraies relations. Optimistes : ceux qui sont le plus en ligne voient aussi le plus de monde en vrai. Le cours dit que la réalité est entre les deux."
       },
       {
        "id": "card:medi:c4:007",
@@ -1237,12 +1266,14 @@
       {
        "id": "card:medi:c4:010",
        "q": "Qu'est-ce que la culture de la chambre (Livingstone) ?",
-       "r": "Le déplacement de la vie médiatique des jeunes du salon vers leur chambre équipée, causé par des évolutions sociales (peur de l'espace public, individualisation, commercialisation) ; la chambre privée devient connectée au monde."
+       "r": "Le déplacement de la vie médiatique des jeunes du salon vers leur chambre équipée, causé par des évolutions sociales (peur de l'espace public, individualisation, commercialisation) ; la chambre privée devient connectée au monde.",
+       "explication": "Avant, la télé familiale était au salon ; aujourd'hui, chaque jeune a ses écrans dans sa chambre. La chambre, lieu privé, devient connectée au monde entier."
       },
       {
        "id": "card:medi:c4:011",
        "q": "Que montre Marie Bergström sur la rencontre amoureuse ?",
-       "r": "Du bal public à l'écran privé : les applications privatisent la recherche de partenaires, hors des cercles d'interconnaissance et du regard des pairs."
+       "r": "Du bal public à l'écran privé : les applications privatisent la recherche de partenaires, hors des cercles d'interconnaissance et du regard des pairs.",
+       "explication": "Avant, on rencontrait son partenaire au bal, à l'école, par des amis : sous le regard du groupe. Avec les applis de rencontre, la recherche devient privée, hors de son cercle social."
       },
       {
        "id": "card:medi:c4:012",
@@ -1259,7 +1290,8 @@
       {
        "id": "card:medi:c4:014",
        "q": "Qu'est-ce que l'identité numérique ?",
-       "r": "L'ensemble des traces laissées en ligne, volontairement ou non, associées à un nom ou pseudo ; une construction dynamique, directe ou indirecte, consciente ou inconsciente, négociée avec le regard des autres."
+       "r": "L'ensemble des traces laissées en ligne, volontairement ou non, associées à un nom ou pseudo ; une construction dynamique, directe ou indirecte, consciente ou inconsciente, négociée avec le regard des autres.",
+       "explication": "Ton identité numérique, c'est tout ce qu'on peut trouver sur toi en ligne : ce que tu publies, mais aussi ce que d'autres publient sur toi, et ce que les sites enregistrent. Elle se construit en partie sans toi."
       },
       {
        "id": "card:medi:c4:015",
@@ -1276,12 +1308,14 @@
       {
        "id": "card:medi:c4:017",
        "q": "En quoi le selfie diffère-t-il du portrait classique ?",
-       "r": "Il recherche l'authenticité du pris sur le vif et s'inscrit dans un contexte (lieu, moment, personnes), là où le portrait vise une représentation quasi objective ; chez les ados, c'est un laboratoire identitaire."
+       "r": "Il recherche l'authenticité du pris sur le vif et s'inscrit dans un contexte (lieu, moment, personnes), là où le portrait vise une représentation quasi objective ; chez les ados, c'est un laboratoire identitaire.",
+       "explication": "Un portrait classique cherche une belle image posée. Un selfie montre « moi, ici, maintenant, avec eux » : il dit un moment et un contexte. Pour les ados, c'est une façon d'essayer des identités."
       },
       {
        "id": "card:medi:c4:018",
        "q": "Que montre Claire Balleys sur les adolescents ?",
-       "r": "L'affichage de soi est d'abord un affichage du lien : officialiser et authentifier les relations, défendre un territoire sentimental. Les réseaux rendent la stigmatisation plus efficace (réification, visibilité, permanence)."
+       "r": "L'affichage de soi est d'abord un affichage du lien : officialiser et authentifier les relations, défendre un territoire sentimental. Les réseaux rendent la stigmatisation plus efficace (réification, visibilité, permanence).",
+       "explication": "Quand un ado poste une photo avec un ami, il ne montre pas seulement lui-même : il affiche « cette personne est mon ami(e) ». Mais les réseaux rendent aussi les moqueries plus visibles et plus durables."
       },
       {
        "id": "card:medi:c4:019",
@@ -1500,12 +1534,14 @@
       {
        "id": "card:medi:c5:001",
        "q": "Donnez la définition onusienne de la gouvernance de l'Internet.",
-       "r": "L'élaboration et l'application par les États, le secteur privé et la société civile, dans leurs rôles respectifs, de principes, normes, règles, procédures de décision et programmes communs qui modèlent l'évolution et l'utilisation de l'Internet."
+       "r": "L'élaboration et l'application par les États, le secteur privé et la société civile, dans leurs rôles respectifs, de principes, normes, règles, procédures de décision et programmes communs qui modèlent l'évolution et l'utilisation de l'Internet.",
+       "explication": "Retiens les trois acteurs (États, entreprises, société civile) et l'idée qu'ils fixent ensemble les règles d'Internet. Personne ne gouverne Internet seul."
       },
       {
        "id": "card:medi:c5:002",
        "q": "Quels principes l'ONU rappelle-t-elle pour Internet ?",
-       "r": "Ouvert, mondial (universel), libre, interopérable, respectueux des droits humains (résolution de décembre 2023)."
+       "r": "Ouvert, mondial (universel), libre, interopérable, respectueux des droits humains (résolution de décembre 2023).",
+       "explication": "Interopérable = des systèmes différents peuvent fonctionner ensemble (un mail Gmail arrive sur Outlook). Les cinq mots : ouvert, mondial, libre, interopérable, respectueux des droits humains."
       },
       {
        "id": "card:medi:c5:003",
@@ -1516,17 +1552,20 @@
       {
        "id": "card:medi:c5:004",
        "q": "Présentez les principaux acteurs techniques.",
-       "r": "ISOC (administration technique depuis 1992, IAB), W3C (1994, normes du Web), UIT (ONU, 1865, fréquences et normes mobiles), ICANN (noms de domaine, droit californien), IGF (forum de concertation)."
+       "r": "ISOC (administration technique depuis 1992, IAB), W3C (1994, normes du Web), UIT (ONU, 1865, fréquences et normes mobiles), ICANN (noms de domaine, droit californien), IGF (forum de concertation).",
+       "explication": "Retiens par fonction : ISOC (la technique d'Internet), W3C (les normes du Web, comme le HTML), UIT (les télécoms et fréquences, agence de l'ONU), ICANN (les noms de domaine), IGF (forum de discussion)."
       },
       {
        "id": "card:medi:c5:005",
        "q": "Pourquoi la puissance américaine reste-t-elle prédominante ?",
-       "r": "Internet est issu du DARPA, les infrastructures sont concentrées aux États-Unis, ses géants technologiques pèsent lourd, et l'ICANN reste de droit californien."
+       "r": "Internet est issu du DARPA, les infrastructures sont concentrées aux États-Unis, ses géants technologiques pèsent lourd, et l'ICANN reste de droit californien.",
+       "explication": "Internet est né aux États-Unis, beaucoup d'infrastructures y sont, les géants (Google, Meta, Amazon) sont américains, et l'ICANN dépend du droit californien. Les États-Unis gardent donc une grande influence."
       },
       {
        "id": "card:medi:c5:006",
        "q": "Pourquoi l'industrie du jeu vidéo a-t-elle créé PEGI ?",
-       "r": "Pour répondre aux critiques sur la violence des jeux en s'autorégulant : une signalétique par âge, gérée par le NICAM et le GRA sur base des déclarations payantes des éditeurs."
+       "r": "Pour répondre aux critiques sur la violence des jeux en s'autorégulant : une signalétique par âge, gérée par le NICAM et le GRA sur base des déclarations payantes des éditeurs.",
+       "explication": "« S'autoréguler » = l'industrie se fixe elle-même des règles, pour éviter que l'État ne lui en impose. PEGI (le logo 3, 7, 12, 16, 18 sur les boîtes de jeux) indique l'âge conseillé."
       },
       {
        "id": "card:medi:c5:007",
@@ -1537,7 +1576,8 @@
       {
        "id": "card:medi:c5:008",
        "q": "Quelles sont les trois fonctions de l'État dans la gouvernance ?",
-       "r": "Élaborer le cadre législatif, contrôler son application via des autorités (APD, CNIL, IBPT), participer aux instances internationales."
+       "r": "Élaborer le cadre législatif, contrôler son application via des autorités (APD, CNIL, IBPT), participer aux instances internationales.",
+       "explication": "Trois rôles : faire les lois, les faire respecter par des autorités spécialisées (APD = Autorité de protection des données en Belgique, IBPT = régulateur des télécoms), et négocier avec les autres pays."
       },
       {
        "id": "card:medi:c5:009",
@@ -1560,7 +1600,8 @@
       {
        "id": "card:medi:c5:012",
        "q": "Quelles nouvelles obligations le DSA impose-t-il aux plateformes ?",
-       "r": "Signaleurs de confiance, traçabilité des vendeurs, transparence de la modération et réclamations, transparence des algorithmes et refus du profilage, interdiction du ciblage des mineurs et des pubs sur données sensibles."
+       "r": "Signaleurs de confiance, traçabilité des vendeurs, transparence de la modération et réclamations, transparence des algorithmes et refus du profilage, interdiction du ciblage des mineurs et des pubs sur données sensibles.",
+       "explication": "Concrètement : tu peux contester une modération, savoir pourquoi un contenu t'est recommandé, refuser le profilage, et les pubs ciblées sur les mineurs sont interdites."
       },
       {
        "id": "card:medi:c5:013",
@@ -1577,17 +1618,20 @@
       {
        "id": "card:medi:c5:015",
        "q": "Comment la société civile pèse-t-elle sur la gouvernance ?",
-       "r": "Par des principes et des usages qui deviennent normes : neutralité du Net, Creative Commons (copyleft), Netiquette ; ils n'ont de force que s'ils sont largement reconnus."
+       "r": "Par des principes et des usages qui deviennent normes : neutralité du Net, Creative Commons (copyleft), Netiquette ; ils n'ont de force que s'ils sont largement reconnus.",
+       "explication": "Les règles ne viennent pas que des lois : des pratiques adoptées par tous deviennent des normes. Creative Commons = des licences qui permettent de partager une œuvre sous conditions ; « Netiquette » = les règles de politesse en ligne."
       },
       {
        "id": "card:medi:c5:016",
        "q": "Comment les utilisateurs se gouvernent-ils eux-mêmes ?",
-       "r": "Wikipédia (médiateurs, blocage d'articles), sanctions graduelles mute/kick/ban, ostracisme des déviants (Casilli), avec méfiance envers l'autorité extérieure."
+       "r": "Wikipédia (médiateurs, blocage d'articles), sanctions graduelles mute/kick/ban, ostracisme des déviants (Casilli), avec méfiance envers l'autorité extérieure.",
+       "explication": "Sur Wikipédia ou dans un jeu en ligne, ce sont souvent les utilisateurs qui font la police : modérateurs, avertissements, puis « mute » (rendu muet), « kick » (exclu un moment), « ban » (banni)."
       },
       {
        "id": "card:medi:c5:017",
        "q": "Pourquoi dire que « la gouvernance est une vision de la société » ?",
-       "r": "Chaque acteur (États, industriels, société civile, usagers) poursuit ses propres finalités et conception des espaces numériques ; la gouvernance est une somme de tensions toujours en négociation."
+       "r": "Chaque acteur (États, industriels, société civile, usagers) poursuit ses propres finalités et conception des espaces numériques ; la gouvernance est une somme de tensions toujours en négociation.",
+       "explication": "Chaque acteur veut un Internet différent : l'État veut contrôler, l'entreprise veut gagner de l'argent, la société civile veut la liberté. La gouvernance est un compromis permanent entre ces visions."
       }
      ],
      "quiz": [
@@ -1809,7 +1853,8 @@
       {
        "id": "card:medi:c6:001",
        "q": "Quelles sont les trois dimensions de l'économie numérique ?",
-       "r": "Le secteur numérique (hardware, software, télécoms, infrastructures), les transformations induites (e-commerce, e-banque, jeux, musique) et les secteurs qui utilisent le numérique pour leur productivité."
+       "r": "Le secteur numérique (hardware, software, télécoms, infrastructures), les transformations induites (e-commerce, e-banque, jeux, musique) et les secteurs qui utilisent le numérique pour leur productivité.",
+       "explication": "Trois cercles : ceux qui fabriquent le numérique (ordinateurs, réseaux), les secteurs transformés par lui (achats en ligne, musique en streaming) et tous les autres qui l'utilisent pour travailler plus efficacement."
       },
       {
        "id": "card:medi:c6:002",
@@ -1820,12 +1865,14 @@
       {
        "id": "card:medi:c6:003",
        "q": "Quelle est l'empreinte environnementale du numérique ?",
-       "r": "2 à 4 % des GES mondiaux (≈ 2× l'aviation) ; ≈ 5 % de l'énergie primaire en 2019 ; moitié production des équipements, moitié utilisation (terminaux, data centers, réseaux)."
+       "r": "2 à 4 % des GES mondiaux (≈ 2× l'aviation) ; ≈ 5 % de l'énergie primaire en 2019 ; moitié production des équipements, moitié utilisation (terminaux, data centers, réseaux).",
+       "explication": "Pour retenir : le numérique émet à peu près deux fois plus de gaz à effet de serre que l'aviation, et la moitié de son impact vient de la fabrication des appareils. Garder son téléphone plus longtemps réduit donc l'impact."
       },
       {
        "id": "card:medi:c6:004",
        "q": "Comment est-on passé du libre au propriétaire ?",
-       "r": "La culture d'origine est libertaire (hacking, open source, philosophie du libre de Stallman) ; le logiciel propriétaire naît avec MS-DOS placé sous licence privée par Bill Gates."
+       "r": "La culture d'origine est libertaire (hacking, open source, philosophie du libre de Stallman) ; le logiciel propriétaire naît avec MS-DOS placé sous licence privée par Bill Gates.",
+       "explication": "« Libre » (open source) = le code est ouvert, chacun peut le lire, le modifier, le partager (comme Linux). « Propriétaire » = le code est secret et on paie une licence (comme Windows, issu de MS-DOS)."
       },
       {
        "id": "card:medi:c6:005",
@@ -1842,17 +1889,20 @@
       {
        "id": "card:medi:c6:007",
        "q": "Pourquoi les entreprises américaines dominent-elles ?",
-       "r": "Technologies nées aux États-Unis (Silicon Valley), capital-risque massif, grand marché homogène (langue, culture)."
+       "r": "Technologies nées aux États-Unis (Silicon Valley), capital-risque massif, grand marché homogène (langue, culture).",
+       "explication": "Trois avantages américains : les technologies y sont nées (Silicon Valley), beaucoup d'argent prêt à parier sur des start-up (capital-risque), et un immense marché qui parle la même langue."
       },
       {
        "id": "card:medi:c6:008",
        "q": "Qu'est-ce que l'accord fiscal de l'OCDE de 2021 ?",
-       "r": "140 pays s'accordent sur un impôt minimum de 15 % sur les bénéfices des multinationales, appliqué au 1er janvier 2024, indépendamment de leur présence physique (≈ 150 milliards $/an)."
+       "r": "140 pays s'accordent sur un impôt minimum de 15 % sur les bénéfices des multinationales, appliqué au 1er janvier 2024, indépendamment de leur présence physique (≈ 150 milliards $/an).",
+       "explication": "Les multinationales du numérique payaient très peu d'impôts en installant leurs bénéfices dans des pays à fiscalité faible. L'accord fixe un impôt minimum de 15 % partout, même sans bureaux dans le pays."
       },
       {
        "id": "card:medi:c6:009",
        "q": "Que proposait le rapport du Congrès américain de 2020 ?",
-       "r": "Des séparations structurelles (Google moteur/Android, Facebook/Instagram/WhatsApp, Apple services/App Store), un contrôle durci des rachats et un retour de l'antitrust (loi Sherman, 1890)."
+       "r": "Des séparations structurelles (Google moteur/Android, Facebook/Instagram/WhatsApp, Apple services/App Store), un contrôle durci des rachats et un retour de l'antitrust (loi Sherman, 1890).",
+       "explication": "L'idée : découper les géants trop puissants (séparer Instagram et WhatsApp de Facebook, par exemple) et contrôler leurs rachats. La loi Sherman (1890) est la vieille loi américaine contre les monopoles."
       },
       {
        "id": "card:medi:c6:010",
@@ -1869,7 +1919,8 @@
       {
        "id": "card:medi:c6:012",
        "q": "Comment Google, YouTube et Facebook sont-ils devenus rentables ?",
-       "r": "Google : régie Google Ads (Eric Schmidt, 2001), 80 % des revenus. YouTube : déficitaire jusqu'aux années 2010, puis pub, formules payantes et partage avec les créateurs. Facebook : régie en 2007, rentable en 2009."
+       "r": "Google : régie Google Ads (Eric Schmidt, 2001), 80 % des revenus. YouTube : déficitaire jusqu'aux années 2010, puis pub, formules payantes et partage avec les créateurs. Facebook : régie en 2007, rentable en 2009.",
+       "explication": "Le modèle de base : offrir un service gratuit, attirer des milliards d'utilisateurs, puis vendre de la publicité ciblée. Google Ads représente l'essentiel des revenus de Google."
       },
       {
        "id": "card:medi:c6:013",
@@ -1886,7 +1937,8 @@
       {
        "id": "card:medi:c6:015",
        "q": "Pourquoi Uber et Airbnb ne relèvent-ils pas de l'économie collaborative ?",
-       "r": "Ils ne produisent pas de biens communs ouverts, captent la valeur créée par les utilisateurs sans la produire, et mettent les travailleurs en concurrence sous pression algorithmique : c'est du capitalisme de plateforme."
+       "r": "Ils ne produisent pas de biens communs ouverts, captent la valeur créée par les utilisateurs sans la produire, et mettent les travailleurs en concurrence sous pression algorithmique : c'est du capitalisme de plateforme.",
+       "explication": "« Collaboratif » voudrait dire que les gens partagent entre eux. Mais Uber et Airbnb prennent une commission sur chaque échange, ne produisent rien eux-mêmes et mettent les chauffeurs en concurrence via l'appli : c'est un « capitalisme de plateforme »."
       },
       {
        "id": "card:medi:c6:016",
@@ -1897,7 +1949,8 @@
       {
        "id": "card:medi:c6:017",
        "q": "Pourquoi le nom « Mechanical Turk » est-il un aveu ?",
-       "r": "Le Turc mécanique était un automate joueur d'échecs du XVIIIe siècle qui cachait un humain : derrière l'automatisation se cache du travail humain."
+       "r": "Le Turc mécanique était un automate joueur d'échecs du XVIIIe siècle qui cachait un humain : derrière l'automatisation se cache du travail humain.",
+       "explication": "Le « Turc mécanique » était un faux robot joueur d'échecs du XVIIIe siècle : un vrai joueur était caché dedans. Amazon a choisi ce nom pour un service où des humains font des micro-tâches que les machines ne savent pas faire."
       },
       {
        "id": "card:medi:c6:018",
@@ -1908,7 +1961,8 @@
       {
        "id": "card:medi:c6:019",
        "q": "Quel est l'enjeu du statut des travailleurs de plateforme ?",
-       "r": "≈ 30 millions de personnes en Europe : sont-ils salariés ? En Belgique, loi P2P (2018), mais une procédure a reconnu les coursiers Deliveroo comme salariés (subordination)."
+       "r": "≈ 30 millions de personnes en Europe : sont-ils salariés ? En Belgique, loi P2P (2018), mais une procédure a reconnu les coursiers Deliveroo comme salariés (subordination).",
+       "explication": "La question : un livreur Deliveroo est-il indépendant ou salarié ? S'il doit obéir aux ordres de l'appli (subordination), il ressemble à un salarié et devrait en avoir les droits (assurance, congés)."
       }
      ],
      "quiz": [
@@ -2135,12 +2189,14 @@
       {
        "id": "card:medi:c7:001",
        "q": "Quels sont les cinq constats de l'enquête française de 2008 sur les pratiques culturelles ?",
-       "r": "Généralisation de l'écran (31 h/semaine), popularisation de la prise d'images, musique plus écoutée et portable, usage intense d'Internet = plus de consommation culturelle classique, accès plus démocratique et plus d'expression."
+       "r": "Généralisation de l'écran (31 h/semaine), popularisation de la prise d'images, musique plus écoutée et portable, usage intense d'Internet = plus de consommation culturelle classique, accès plus démocratique et plus d'expression.",
+       "explication": "En 2008, l'écran est partout, tout le monde prend des photos, la musique devient portable, et Internet ne remplace pas la culture classique : ceux qui sont le plus en ligne vont aussi plus au cinéma, au concert."
       },
       {
        "id": "card:medi:c7:002",
        "q": "Le numérique fait-il concurrence aux pratiques culturelles classiques ?",
-       "r": "Non : les gros utilisateurs d'Internet consomment aussi le plus de culture hors ligne ; l'enquête 2018 montre une croissance globale, pas une compétition entre médias."
+       "r": "Non : les gros utilisateurs d'Internet consomment aussi le plus de culture hors ligne ; l'enquête 2018 montre une croissance globale, pas une compétition entre médias.",
+       "explication": "Idée reçue démentie : Internet ne vole pas le public des livres ou des musées. Les gros utilisateurs d'Internet sont aussi les plus grands consommateurs de culture « classique »."
       },
       {
        "id": "card:medi:c7:003",
@@ -2151,27 +2207,32 @@
       {
        "id": "card:medi:c7:004",
        "q": "Pourquoi l'analogie mème/gène a-t-elle des limites ?",
-       "r": "La fonction d'un mème change complètement selon ses usages (de l'humour au politique), alors qu'un gène garde sa fonction ; le darwinisme culturel est peu démontré."
+       "r": "La fonction d'un mème change complètement selon ses usages (de l'humour au politique), alors qu'un gène garde sa fonction ; le darwinisme culturel est peu démontré.",
+       "explication": "Un gène garde la même fonction (il donne les yeux bleus). Un mème change complètement de sens selon qui l'utilise : une image drôle peut devenir un symbole politique. L'analogie a donc ses limites."
       },
       {
        "id": "card:medi:c7:005",
        "q": "Que signifie une réception culturelle active ?",
-       "r": "Le public s'approprie la culture de masse par le détournement, le remix et la parodie (Gotye, Gangnam Style, neurchis) : il devient actif et collectif."
+       "r": "Le public s'approprie la culture de masse par le détournement, le remix et la parodie (Gotye, Gangnam Style, neurchis) : il devient actif et collectif.",
+       "explication": "« Réception active » : le public ne fait pas que regarder, il transforme. Exemple : des milliers de parodies du Gangnam Style. Il s'approprie la culture de masse et en fait quelque chose de collectif."
       },
       {
        "id": "card:medi:c7:006",
        "q": "En quoi sommes-nous tous producteurs, critiques et diffuseurs ?",
-       "r": "Producteurs d'images (Instagram, YouTube, Bieber) ; critiques via notes et avis (IMDb) qui concurrencent la critique professionnelle ; diffuseurs par le bouche-à-oreille, le P2P et le subbing."
+       "r": "Producteurs d'images (Instagram, YouTube, Bieber) ; critiques via notes et avis (IMDb) qui concurrencent la critique professionnelle ; diffuseurs par le bouche-à-oreille, le P2P et le subbing.",
+       "explication": "Avant, quelques professionnels produisaient, critiquaient et diffusaient la culture. Aujourd'hui chacun peut publier des vidéos, noter un film sur IMDb, et partager. « Subbing » = des fans qui sous-titrent bénévolement des séries."
       },
       {
        "id": "card:medi:c7:007",
        "q": "Quel lien entre flash mobs, planking et situationnisme ?",
-       "r": "Ce sont des « situations construites » qui détournent la banalité du quotidien, dans l'esprit de Guy Debord ; mais sans la dimension politique et contestataire (usages commerciaux)."
+       "r": "Ce sont des « situations construites » qui détournent la banalité du quotidien, dans l'esprit de Guy Debord ; mais sans la dimension politique et contestataire (usages commerciaux).",
+       "explication": "Flash mob = des inconnus se réunissent soudain pour une action surprise (danser dans une gare). Le situationnisme (Guy Debord, années 1960) voulait « construire des situations » qui cassent la routine, mais avec un but politique, que les flash mobs ont souvent perdu."
       },
       {
        "id": "card:medi:c7:008",
        "q": "Quelles sont les techniques de téléchargement illégal ?",
-       "r": "P2P (paquets reçus de plusieurs internautes, indexés par ed2k ou bittorrent), direct download depuis un serveur, streaming (qui reste du téléchargement), Usenet."
+       "r": "P2P (paquets reçus de plusieurs internautes, indexés par ed2k ou bittorrent), direct download depuis un serveur, streaming (qui reste du téléchargement), Usenet.",
+       "explication": "P2P (pair à pair) = tu télécharges des petits morceaux du fichier chez plusieurs internautes en même temps. Direct download = depuis un seul serveur. Le streaming copie aussi le fichier, même temporairement."
       },
       {
        "id": "card:medi:c7:009",
@@ -2182,12 +2243,14 @@
       {
        "id": "card:medi:c7:010",
        "q": "Qui profite économiquement du téléchargement illégal ?",
-       "r": "Les fournisseurs d'accès, les hébergeurs payants, les sites financés par la publicité (et Google), les logiciels (VLC, Winamp) et le hardware (baladeurs, platines DivX)."
+       "r": "Les fournisseurs d'accès, les hébergeurs payants, les sites financés par la publicité (et Google), les logiciels (VLC, Winamp) et le hardware (baladeurs, platines DivX).",
+       "explication": "Ironie : le piratage profite à beaucoup d'acteurs légaux. Les fournisseurs d'accès (on s'abonne pour télécharger), les sites avec pub, les fabricants de lecteurs et de logiciels."
       },
       {
        "id": "card:medi:c7:011",
        "q": "Pourquoi les chiffres de pertes des industries sont-ils contestés ?",
-       "r": "Corrélation non prouvée (ventes de DVD en hausse en 2009), budgets culturels en hausse, report de dépenses vers d'autres secteurs, fréquentation record des salles ; les gros téléchargeurs dépensent le plus en culture."
+       "r": "Corrélation non prouvée (ventes de DVD en hausse en 2009), budgets culturels en hausse, report de dépenses vers d'autres secteurs, fréquentation record des salles ; les gros téléchargeurs dépensent le plus en culture.",
+       "explication": "Une perte n'est pas prouvée : celui qui télécharge un film ne l'aurait pas forcément acheté. Et ceux qui téléchargent le plus sont souvent ceux qui dépensent le plus en culture."
       },
       {
        "id": "card:medi:c7:012",
@@ -2204,12 +2267,14 @@
       {
        "id": "card:medi:c7:014",
        "q": "Pourquoi parle-t-on de « casse du siècle » avec l'IA ?",
-       "r": "Les IA génératives sont entraînées sur des œuvres sans autorisation ni rémunération et produisent des images « à la façon de » : les artistes subissent une captation comparable à celle des éditeurs de presse."
+       "r": "Les IA génératives sont entraînées sur des œuvres sans autorisation ni rémunération et produisent des images « à la façon de » : les artistes subissent une captation comparable à celle des éditeurs de presse.",
+       "explication": "« Casse du siècle » : les IA ont été entraînées sur des millions d'œuvres (dessins, textes, photos) sans demander l'accord ni payer les auteurs, puis produisent des images « à la manière de » ces artistes."
       },
       {
        "id": "card:medi:c7:015",
        "q": "Que révèle le piratage sur l'économie numérique ?",
-       "r": "Le choc entre l'économie marchande et l'économie du don et contre-don (rips, sous-titres bénévoles, archives de passionnés) qui a démocratisé la circulation culturelle."
+       "r": "Le choc entre l'économie marchande et l'économie du don et contre-don (rips, sous-titres bénévoles, archives de passionnés) qui a démocratisé la circulation culturelle.",
+       "explication": "« Don et contre-don » : des fans partagent gratuitement (sous-titres, archives), pas pour l'argent mais par passion et pour la communauté. Cette économie du partage s'oppose à l'économie marchande."
       },
       {
        "id": "card:medi:c7:016",
@@ -2220,22 +2285,26 @@
       {
        "id": "card:medi:c7:017",
        "q": "Pourquoi les jeux vidéo reposent-ils sur des stéréotypes ?",
-       "r": "Pour que le joueur sache quoi faire, il faut une culture commune et des codes familiers (orcs brutaux, elfes raffinés) ; un jeu qui réinvente tout s'impose difficilement. Mais critique des clichés sexistes."
+       "r": "Pour que le joueur sache quoi faire, il faut une culture commune et des codes familiers (orcs brutaux, elfes raffinés) ; un jeu qui réinvente tout s'impose difficilement. Mais critique des clichés sexistes.",
+       "explication": "Pour qu'un joueur comprenne vite quoi faire, le jeu reprend des codes connus (l'orc méchant, l'elfe gracieux). Mais ces raccourcis peuvent aussi reproduire des clichés, notamment sexistes."
       },
       {
        "id": "card:medi:c7:018",
        "q": "Citez des pratiques culturelles nées des jeux vidéo.",
-       "r": "Fan fiction et fan art (Fifty Shades of Grey), machinimas, cosplay, jeux de rôle grandeur nature, guildes, eSport, streaming sur Twitch."
+       "r": "Fan fiction et fan art (Fifty Shades of Grey), machinimas, cosplay, jeux de rôle grandeur nature, guildes, eSport, streaming sur Twitch.",
+       "explication": "Le jeu vidéo a fait naître toute une culture autour de lui : histoires écrites par les fans (fan fiction), films tournés dans les jeux (machinimas), costumes (cosplay), compétitions (eSport), streaming sur Twitch."
       },
       {
        "id": "card:medi:c7:019",
        "q": "Le numérique renforce-t-il le mainstream ?",
-       "r": "Oui : les films les plus piratés sont les blockbusters anglo-saxons. Mais Frédéric Martel (Smart) montre un Web localisé ; le masque de V est un mème mondial réapproprié localement."
+       "r": "Oui : les films les plus piratés sont les blockbusters anglo-saxons. Mais Frédéric Martel (Smart) montre un Web localisé ; le masque de V est un mème mondial réapproprié localement.",
+       "explication": "Le numérique renforce les gros succès mondiaux (les blockbusters américains sont les plus piratés), mais chaque pays garde aussi son Web et ses usages locaux. Le masque de V devient mondial mais prend un sens différent dans chaque pays."
       },
       {
        "id": "card:medi:c7:020",
        "q": "Que retenir de Lev Manovich ?",
-       "r": "La culture numérique s'offre comme une base de données (réservoir de citations et de remix) et ses données calculables se prêtent au couper/coller."
+       "r": "La culture numérique s'offre comme une base de données (réservoir de citations et de remix) et ses données calculables se prêtent au couper/coller.",
+       "explication": "Pour Manovich, la culture numérique ressemble à une base de données : un grand réservoir d'éléments qu'on peut chercher, copier, coller, remixer."
       }
      ],
      "quiz": [
@@ -2421,7 +2490,8 @@
       {
        "id": "card:medi:c8:001",
        "q": "Comment la notion de fracture numérique a-t-elle évolué ?",
-       "r": "D'une inégalité d'accès (info-riches / info-pauvres, vision techniciste de premier niveau) à l'ensemble des inégalités liées au numérique, en trois degrés."
+       "r": "D'une inégalité d'accès (info-riches / info-pauvres, vision techniciste de premier niveau) à l'ensemble des inégalités liées au numérique, en trois degrés.",
+       "explication": "Avant, on parlait seulement de qui a ou n'a pas Internet. Maintenant, on regarde toutes les inégalités : savoir s'en servir, et en tirer un vrai bénéfice. D'où les trois degrés."
       },
       {
        "id": "card:medi:c8:002",
@@ -2432,7 +2502,8 @@
       {
        "id": "card:medi:c8:003",
        "q": "Qu'est-ce que la fracture verticale ?",
-       "r": "L'inégalité Nord/Sud : Pippa Norris (2000) craint un impérialisme culturel ; le PNUD décrit deux systèmes parallèles. Elle persiste mais le Sud rattrape grâce à la téléphonie mobile."
+       "r": "L'inégalité Nord/Sud : Pippa Norris (2000) craint un impérialisme culturel ; le PNUD décrit deux systèmes parallèles. Elle persiste mais le Sud rattrape grâce à la téléphonie mobile.",
+       "explication": "« Verticale » = entre pays riches (Nord) et pays pauvres (Sud). Le téléphone mobile a permis à l'Afrique de rattraper une partie du retard, sans passer par l'ordinateur fixe."
       },
       {
        "id": "card:medi:c8:004",
@@ -2449,37 +2520,44 @@
       {
        "id": "card:medi:c8:006",
        "q": "Pourquoi l'accès ne suffit-il pas (2e degré) ?",
-       "r": "Il faut aussi des compétences (ou se reconnaître capable), un support social et percevoir un intérêt à utiliser les TIC pour en tirer un bénéfice (Brotcorne et al.)."
+       "r": "Il faut aussi des compétences (ou se reconnaître capable), un support social et percevoir un intérêt à utiliser les TIC pour en tirer un bénéfice (Brotcorne et al.).",
+       "explication": "Avoir un ordinateur ne suffit pas : il faut savoir s'en servir, se sentir capable, avoir quelqu'un pour aider, et voir à quoi ça peut servir dans sa vie. Sinon, l'outil reste inutilisé."
       },
       {
        "id": "card:medi:c8:007",
        "q": "Quels sont les cinq domaines de compétences du cadre européen ?",
-       "r": "Information et données, communication et collaboration, création de contenu, résolution de problèmes, sécurité."
+       "r": "Information et données, communication et collaboration, création de contenu, résolution de problèmes, sécurité.",
+       "explication": "Ce sont les 5 domaines du cadre européen DigComp : savoir chercher une info, communiquer, créer du contenu, résoudre un problème technique, et se protéger (mots de passe, vie privée)."
       },
       {
        "id": "card:medi:c8:008",
        "q": "Qu'est-ce qu'un service numérique essentiel ?",
-       "r": "Un service dont le non-usage peut discriminer l'accès aux droits sociaux (e-administration, e-banque), aux soins (e-santé) ou à la consommation (e-commerce)."
+       "r": "Un service dont le non-usage peut discriminer l'accès aux droits sociaux (e-administration, e-banque), aux soins (e-santé) ou à la consommation (e-commerce).",
+       "explication": "Exemple : si ta banque ou ta commune ne fonctionne plus qu'en ligne, celui qui ne sait pas utiliser Internet perd l'accès à ses droits. Le numérique devient alors essentiel, pas optionnel."
       },
       {
        "id": "card:medi:c8:009",
        "q": "Quelles politiques d'inclusion numérique existent ?",
-       "r": "Prêt social et tarif social (1er degré), Espaces publics numériques et éducation tout au long de la vie (2e degré), alternatives non numériques (Comité humain du numérique, loi Matz)."
+       "r": "Prêt social et tarif social (1er degré), Espaces publics numériques et éducation tout au long de la vie (2e degré), alternatives non numériques (Comité humain du numérique, loi Matz).",
+       "explication": "Une solution par degré : tarif social et prêt de matériel (accès), formations dans des espaces publics (compétences), et garder des alternatives non numériques pour ceux qui ne peuvent pas (loi Matz)."
       },
       {
        "id": "card:medi:c8:010",
        "q": "Que garantit la loi Matz ?",
-       "r": "Adoptée en juillet 2026, elle garantit l'accès aux services publics fédéraux belges par trois alternatives non numériques : téléphone, guichet physique, courrier."
+       "r": "Adoptée en juillet 2026, elle garantit l'accès aux services publics fédéraux belges par trois alternatives non numériques : téléphone, guichet physique, courrier.",
+       "explication": "Concrètement : pour les services publics fédéraux belges, tu dois toujours pouvoir passer par le téléphone, un guichet ou une lettre, pas seulement par Internet."
       },
       {
        "id": "card:medi:c8:011",
        "q": "Qu'est-ce que l'accessibilité numérique et quel est son cadre légal ?",
-       "r": "Permettre à tous, quelles que soient leurs capacités, d'accéder aux contenus. D'abord des labels (AnySurfer), puis l'European Accessibility Act (2019), pleinement applicable depuis 2025."
+       "r": "Permettre à tous, quelles que soient leurs capacités, d'accéder aux contenus. D'abord des labels (AnySurfer), puis l'European Accessibility Act (2019), pleinement applicable depuis 2025.",
+       "explication": "Accessibilité = un site utilisable par tous, y compris les personnes aveugles, sourdes ou à mobilité réduite. Depuis 2025, l'European Accessibility Act l'impose à beaucoup de services."
       },
       {
        "id": "card:medi:c8:012",
        "q": "Citez des règles pour rendre un site accessible.",
-       "r": "Contrastes élevés, navigation au clavier, compatibilité avec les synthèses vocales, balises alt sur les images, sous-titres et transcriptions."
+       "r": "Contrastes élevés, navigation au clavier, compatibilité avec les synthèses vocales, balises alt sur les images, sous-titres et transcriptions.",
+       "explication": "Exemple : une personne aveugle utilise un lecteur d'écran qui lit les pages à voix haute ; si les images n'ont pas de texte « alt » (description), elle ne sait pas ce qu'elles montrent."
       }
      ],
      "quiz": [
@@ -2640,22 +2718,26 @@
       {
        "id": "card:medi:c14:001",
        "q": "Que dit le rapport Frank La Rue (ONU, 2011) ?",
-       "r": "L'accès à Internet est essentiel à la liberté d'expression (art. 19 DUDH) ; seules des lois précises défendant d'autres droits fondamentaux justifient une restriction ; la propriété intellectuelle ne suffit pas."
+       "r": "L'accès à Internet est essentiel à la liberté d'expression (art. 19 DUDH) ; seules des lois précises défendant d'autres droits fondamentaux justifient une restriction ; la propriété intellectuelle ne suffit pas.",
+       "explication": "Le rapport dit : l'accès à Internet fait partie de la liberté d'expression. On ne peut couper ou restreindre Internet que pour protéger d'autres droits fondamentaux, et pas simplement pour défendre des droits d'auteur."
       },
       {
        "id": "card:medi:c14:002",
        "q": "Que dit l'article 19 de la DUDH ?",
-       "r": "Droit à la liberté d'opinion et d'expression : chercher, recevoir et répandre informations et idées, sans considération de frontières, par quelque moyen que ce soit."
+       "r": "Droit à la liberté d'opinion et d'expression : chercher, recevoir et répandre informations et idées, sans considération de frontières, par quelque moyen que ce soit.",
+       "explication": "DUDH = Déclaration universelle des droits de l'homme (ONU, 1948). L'article 19 est la base de la liberté d'expression : chercher, recevoir et partager des idées, par tous les moyens, au-delà des frontières."
       },
       {
        "id": "card:medi:c14:003",
        "q": "Affaire SABAM vs Scarlet ?",
-       "r": "En 2007, la SABAM obtient que le FAI Scarlet filtre le P2P ; la CJUE (24/11/2011) juge que la propriété intellectuelle doit être mise en balance avec les autres droits fondamentaux : pas de filtrage préventif généralisé."
+       "r": "En 2007, la SABAM obtient que le FAI Scarlet filtre le P2P ; la CJUE (24/11/2011) juge que la propriété intellectuelle doit être mise en balance avec les autres droits fondamentaux : pas de filtrage préventif généralisé.",
+       "explication": "SABAM = la société belge des auteurs. Elle voulait que le fournisseur Scarlet filtre tout le téléchargement. La Cour de justice de l'UE a dit non : on ne peut pas surveiller tout le monde pour protéger le droit d'auteur."
       },
       {
        "id": "card:medi:c14:004",
        "q": "Qu'est-ce que la neutralité du Net ?",
-       "r": "Le réseau ne doit pas discriminer les informations selon leur contenu (« un bit vaut un bit ») ; lois aux Pays-Bas, au Pérou et au Chili."
+       "r": "Le réseau ne doit pas discriminer les informations selon leur contenu (« un bit vaut un bit ») ; lois aux Pays-Bas, au Pérou et au Chili.",
+       "explication": "« Un bit vaut un bit » : le fournisseur d'accès ne doit pas privilégier ou ralentir certaines données selon leur contenu ou leur origine."
       },
       {
        "id": "card:medi:c14:005",
@@ -2666,102 +2748,122 @@
       {
        "id": "card:medi:c14:006",
        "q": "Paradoxes de la politique numérique des USA ?",
-       "r": "Ils soutiennent les activistes et les régimes qui les répriment ; des entreprises US aident à surveiller ; et la liberté d'Internet ouvre aussi des marchés aux entreprises américaines (soft power)."
+       "r": "Ils soutiennent les activistes et les régimes qui les répriment ; des entreprises US aident à surveiller ; et la liberté d'Internet ouvre aussi des marchés aux entreprises américaines (soft power).",
+       "explication": "Contradiction : les États-Unis défendent la liberté sur Internet mais coopèrent avec des régimes autoritaires, et leurs entreprises vendent des outils de surveillance. Et la liberté d'Internet sert aussi leurs intérêts économiques (soft power = influence par l'attraction)."
       },
       {
        "id": "card:medi:c14:007",
        "q": "Google Loon et One Laptop Per Child ?",
-       "r": "Projets de développement numérique (ballons ; ordinateur à 100 dollars) aux effets limités et abandonnés : c'est le marché qui a équipé la planète."
+       "r": "Projets de développement numérique (ballons ; ordinateur à 100 dollars) aux effets limités et abandonnés : c'est le marché qui a équipé la planète.",
+       "explication": "Deux projets de « bonne volonté » (des ballons pour donner Internet, un ordinateur à 100 $ pour chaque enfant) qui ont échoué. C'est finalement le marché (les smartphones bon marché) qui a équipé le monde."
       },
       {
        "id": "card:medi:c14:008",
        "q": "Le dispositif chinois de contrôle d'Internet ?",
-       "r": "Bouclier d'or et Grande Muraille pare-feu, 20 à 30 000 cyberpoliciers, honkers (« parti des 50 cents »), trolls, ~16 % des messages effacés sur Weibo."
+       "r": "Bouclier d'or et Grande Muraille pare-feu, 20 à 30 000 cyberpoliciers, honkers (« parti des 50 cents »), trolls, ~16 % des messages effacés sur Weibo.",
+       "explication": "La « grande muraille » numérique : la Chine filtre Internet (sites étrangers bloqués), emploie des milliers de cyberpoliciers et paie des internautes pour publier des messages favorables au régime (« parti des 50 cents »)."
       },
       {
        "id": "card:medi:c14:009",
        "q": "Les 4 catégories de censure et de filtrage (OpenNet) ?",
-       "r": "Raisons politiques, raisons sociales (pornographie, jeu…), raisons de sécurité (terrorisme…), outils Internet (navigateurs, mails, téléphone)."
+       "r": "Raisons politiques, raisons sociales (pornographie, jeu…), raisons de sécurité (terrorisme…), outils Internet (navigateurs, mails, téléphone).",
+       "explication": "On censure pour quatre types de raisons : politiques (opposants), sociales (pornographie, jeux d'argent), sécurité (terrorisme) et pour bloquer les outils eux-mêmes (VPN, messageries)."
       },
       {
        "id": "card:medi:c14:010",
        "q": "Une démocratie qui a coupé un service : exemple du cours ?",
-       "r": "La France a bloqué TikTok en Nouvelle-Calédonie en 2024 (jugé illégal ensuite par le Conseil d'État)."
+       "r": "La France a bloqué TikTok en Nouvelle-Calédonie en 2024 (jugé illégal ensuite par le Conseil d'État).",
+       "explication": "Même une démocratie peut couper un réseau social : la France l'a fait en Nouvelle-Calédonie pendant des émeutes. Mais le Conseil d'État (le juge administratif) a jugé ce blocage illégal."
       },
       {
        "id": "card:medi:c14:011",
        "q": "Qu'est-ce que l'e-administration ?",
-       "r": "Utiliser le numérique pour transformer ou dédoubler les services publics (Tax-on-Web, e-ID, e-voting) : économies, efficacité et plus de moyens de gouvernance (data mining)."
+       "r": "Utiliser le numérique pour transformer ou dédoubler les services publics (Tax-on-Web, e-ID, e-voting) : économies, efficacité et plus de moyens de gouvernance (data mining).",
+       "explication": "Exemples belges : Tax-on-web (déclarer ses impôts en ligne), la carte d'identité électronique (eID), Itsme. Ça fait gagner du temps et de l'argent, mais donne aussi plus de moyens de contrôle à l'État."
       },
       {
        "id": "card:medi:c14:012",
        "q": "Le data mining fiscal ?",
-       "r": "Croiser informatiquement les données pour cibler les incohérences qui peuvent indiquer une fraude, au lieu de contrôles manuels au hasard."
+       "r": "Croiser informatiquement les données pour cibler les incohérences qui peuvent indiquer une fraude, au lieu de contrôles manuels au hasard.",
+       "explication": "« Data mining » = fouiller de grandes quantités de données pour trouver des anomalies. Au lieu de contrôler au hasard, le fisc croise les données et cible les déclarations suspectes."
       },
       {
        "id": "card:medi:c14:013",
        "q": "L'e-voting estonien ?",
-       "r": "Vote en ligne depuis 2001 grâce à la carte d'identité électronique ; plus d'un votant sur deux aux législatives de 2023."
+       "r": "Vote en ligne depuis 2001 grâce à la carte d'identité électronique ; plus d'un votant sur deux aux législatives de 2023.",
+       "explication": "L'Estonie est pionnière : grâce à la carte d'identité électronique, on peut voter de chez soi en ligne. Plus de la moitié des votants l'ont fait en 2023."
       },
       {
        "id": "card:medi:c14:014",
        "q": "Vulnérabilité numérique en Belgique (Fondation Roi Baudouin, 2022) ?",
-       "r": "Un Belge sur deux ; la numérisation des services publics (accélérée par le Covid) la renforce."
+       "r": "Un Belge sur deux ; la numérisation des services publics (accélérée par le Covid) la renforce.",
+       "explication": "Un Belge sur deux est en difficulté avec le numérique. Quand les services publics passent au tout-numérique (accéléré par le Covid), ces personnes risquent d'être exclues."
       },
       {
        "id": "card:medi:c14:015",
        "q": "Qu'est-ce qu'Echelon ?",
-       "r": "Système de surveillance des communications mené par les États anglo-saxons (traité UKUSA), qui repère les messages via des dictionnaires de mots-clés suspects."
+       "r": "Système de surveillance des communications mené par les États anglo-saxons (traité UKUSA), qui repère les messages via des dictionnaires de mots-clés suspects.",
+       "explication": "Echelon : un réseau d'espionnage des pays anglo-saxons (États-Unis, Royaume-Uni, Canada, Australie, Nouvelle-Zélande) qui intercepte les communications et repère les mots-clés suspects."
       },
       {
        "id": "card:medi:c14:016",
        "q": "Qu'est-ce que PRISM ?",
-       "r": "Programme de la NSA révélé par Edward Snowden (2013) : collecte massive de données copiées sur les câbles et routeurs, analysées par data mining."
+       "r": "Programme de la NSA révélé par Edward Snowden (2013) : collecte massive de données copiées sur les câbles et routeurs, analysées par data mining.",
+       "explication": "Edward Snowden, ancien employé de la NSA (l'agence de renseignement américaine), a révélé en 2013 que les États-Unis collectaient massivement les données de communication du monde entier."
       },
       {
        "id": "card:medi:c14:017",
        "q": "Limite de la surveillance de masse ?",
-       "r": "Traiter une masse énorme d'informations est très difficile : la collecte de masse sert surtout à faciliter la surveillance ciblée de suspects ou d'opposants."
+       "r": "Traiter une masse énorme d'informations est très difficile : la collecte de masse sert surtout à faciliter la surveillance ciblée de suspects ou d'opposants.",
+       "explication": "Collecter tout ne permet pas de tout lire : il y a trop de données. En pratique, la surveillance de masse sert surtout à surveiller plus facilement certaines personnes ciblées."
       },
       {
        "id": "card:medi:c14:018",
        "q": "Le crédit social chinois ?",
-       "r": "Score citoyen qui monte ou baisse selon les comportements et conditionne l'accès aux services ; déploiement local et inégal ; mise sur l'autocensure."
+       "r": "Score citoyen qui monte ou baisse selon les comportements et conditionne l'accès aux services ; déploiement local et inégal ; mise sur l'autocensure.",
+       "explication": "Un score comme une note : bien te comporter fait monter ton score (accès facilité aux services), mal te comporter le fait baisser. Comme on se sait noté, on s'autocensure."
       },
       {
        "id": "card:medi:c14:019",
        "q": "Qu'est-ce qu'un policeware ?",
-       "r": "Logiciel espion policier installé à l'insu de l'utilisateur pour capter ses données (autorisé en France par LOPPSI 2 dans une enquête judiciaire)."
+       "r": "Logiciel espion policier installé à l'insu de l'utilisateur pour capter ses données (autorisé en France par LOPPSI 2 dans une enquête judiciaire).",
+       "explication": "« Policeware » : un logiciel espion installé par la police sur l'appareil d'un suspect, sans qu'il le sache, dans le cadre d'une enquête autorisée par un juge."
       },
       {
        "id": "card:medi:c14:020",
        "q": "Exemples de cyberguerre ?",
-       "r": "Estonie 2007 (attaque attribuée à la Russie), Stuxnet contre le nucléaire iranien (2011), Flame (2012), intrusions au SPF Affaires étrangères et au « 16 » en Belgique."
+       "r": "Estonie 2007 (attaque attribuée à la Russie), Stuxnet contre le nucléaire iranien (2011), Flame (2012), intrusions au SPF Affaires étrangères et au « 16 » en Belgique.",
+       "explication": "« Cyberguerre » : attaquer un pays par l'informatique. Exemples : l'Estonie paralysée en 2007, le virus Stuxnet qui a saboté le programme nucléaire iranien."
       },
       {
        "id": "card:medi:c14:021",
        "q": "Pourquoi la campagne d'Obama 2008 est-elle un modèle ?",
-       "r": "Micro-dons en ligne (500 millions $, longue traîne des petits donateurs) et électeurs transformés en relais ; marketing ciblé repris ensuite par tous."
+       "r": "Micro-dons en ligne (500 millions $, longue traîne des petits donateurs) et électeurs transformés en relais ; marketing ciblé repris ensuite par tous.",
+       "explication": "Obama a récolté énormément d'argent par de petits dons en ligne (la « longue traîne » des donateurs) et a transformé ses électeurs en militants qui relaient le message. Tous les partis l'ont copié depuis."
       },
       {
        "id": "card:medi:c14:022",
        "q": "Cambridge Analytica : impact réel ?",
-       "r": "Très médiatisé (vol de données Facebook pour cibler Trump/Brexit) mais des analyses plus fines suggèrent un impact plutôt marginal."
+       "r": "Très médiatisé (vol de données Facebook pour cibler Trump/Brexit) mais des analyses plus fines suggèrent un impact plutôt marginal.",
+       "explication": "Leçon de critique des sources : une affaire très médiatisée (Cambridge Analytica) n'a pas forcément eu un grand effet réel. Les études plus sérieuses parlent d'un impact faible."
       },
       {
        "id": "card:medi:c14:023",
        "q": "Vlaams Belang et pubs Facebook : que conclure ?",
-       "r": "Champion européen des pubs Facebook en 2019, mais c'est une corrélation, pas une démonstration (le PVV gagne en 2023 presque sans réseaux sociaux)."
+       "r": "Champion européen des pubs Facebook en 2019, mais c'est une corrélation, pas une démonstration (le PVV gagne en 2023 presque sans réseaux sociaux).",
+       "explication": "« Corrélation n'est pas causalité » : le Vlaams Belang dépensait beaucoup en pubs Facebook et a gagné des voix, mais on ne peut pas prouver que c'est grâce aux pubs. Le PVV néerlandais a gagné presque sans réseaux sociaux."
       },
       {
        "id": "card:medi:c14:024",
        "q": "Pourquoi relativiser les « révolutions 2.0 » ?",
-       "r": "Taux d'internautes très variables (Libye 5 %), rôle des médias traditionnels (Al Jazeera), causes démographiques et sociales, biais des médias occidentaux."
+       "r": "Taux d'internautes très variables (Libye 5 %), rôle des médias traditionnels (Al Jazeera), causes démographiques et sociales, biais des médias occidentaux.",
+       "explication": "Les révolutions arabes n'étaient pas des « révolutions Facebook » : dans certains pays très peu de gens étaient en ligne, la télé (Al Jazeera) a joué un grand rôle, et les causes profondes étaient sociales (chômage des jeunes, pauvreté)."
       },
       {
        "id": "card:medi:c14:025",
        "q": "Les 4 mécanismes numériques des mouvements sociaux ?",
-       "r": "1. Création d'icônes (Neda, masque de V) ; 2. contre-information (Gaza 2009, vidéos de violences policières) ; 3. l'émotion devient opinion (Yue Yue, #MeToo) ; 4. communautés numériques (groupes Facebook, Discord)."
+       "r": "1. Création d'icônes (Neda, masque de V) ; 2. contre-information (Gaza 2009, vidéos de violences policières) ; 3. l'émotion devient opinion (Yue Yue, #MeToo) ; 4. communautés numériques (groupes Facebook, Discord).",
+       "explication": "Quatre façons dont le numérique aide les mouvements : créer des images symboles, diffuser une autre version des faits (vidéos de violences), transformer une émotion collective en opinion (#MeToo), et rassembler des communautés en ligne."
       },
       {
        "id": "card:medi:c14:026",
@@ -2772,7 +2874,8 @@
       {
        "id": "card:medi:c14:027",
        "q": "Les partis pirates ?",
-       "r": "Nés en Suède en 2006 (procès The Pirate Bay) : libertés en ligne, réforme du droit d'auteur, partage non commercial, transparence ; programmes vagues sur le reste."
+       "r": "Nés en Suède en 2006 (procès The Pirate Bay) : libertés en ligne, réforme du droit d'auteur, partage non commercial, transparence ; programmes vagues sur le reste.",
+       "explication": "Le Parti pirate est né en Suède après le procès de The Pirate Bay (un site de téléchargement). Il défend la liberté en ligne et le partage, mais a peu de propositions sur les autres sujets."
       },
       {
        "id": "card:medi:c14:028",
@@ -2783,12 +2886,14 @@
       {
        "id": "card:medi:c14:029",
        "q": "La décentralisation des contre-pouvoirs ?",
-       "r": "Le réseau horizontal (Wikipédia, Anonymous) fragilise la pyramide du pouvoir et ne produit pas de figure centrale, sans garantie de corriger les asymétries réelles."
+       "r": "Le réseau horizontal (Wikipédia, Anonymous) fragilise la pyramide du pouvoir et ne produit pas de figure centrale, sans garantie de corriger les asymétries réelles.",
+       "explication": "« Horizontal » = sans chef au sommet. Sur Wikipédia ou chez Anonymous, il n'y a pas de leader unique : c'est plus difficile à contrôler pour le pouvoir, mais ça ne garantit pas de résoudre les vraies inégalités."
       },
       {
        "id": "card:medi:c14:030",
        "q": "Hacktivisme : exemples ?",
-       "r": "Anonymous (nébuleuse de hackers, masque de Guy Fawkes) et Telecomix (aide technique pour contourner la censure)."
+       "r": "Anonymous (nébuleuse de hackers, masque de Guy Fawkes) et Telecomix (aide technique pour contourner la censure).",
+       "explication": "« Hacktivisme » = hacker + activisme : utiliser le piratage informatique pour une cause politique. Anonymous attaque des sites, Telecomix aide les gens à contourner la censure."
       }
      ],
      "quiz": [
@@ -3010,72 +3115,86 @@
       {
        "id": "card:medi:c15:001",
        "q": "Les 4 enjeux de l'éducation au numérique (Boussole numérique 2030) ?",
-       "r": "Compétitivité, employabilité, e-inclusion, apprentissage."
+       "r": "Compétitivité, employabilité, e-inclusion, apprentissage.",
+       "explication": "Quatre buts de l'éducation au numérique selon l'UE : être compétitif (économie), trouver un emploi, ne laisser personne de côté (inclusion) et apprendre mieux."
       },
       {
        "id": "card:medi:c15:002",
        "q": "Les 4 points cardinaux suivis par l'indice DESI ?",
-       "r": "Infrastructures sûres et durables, transformation numérique des entreprises, compétences numériques, numérisation des services publics."
+       "r": "Infrastructures sûres et durables, transformation numérique des entreprises, compétences numériques, numérisation des services publics.",
+       "explication": "DESI = l'indice européen qui compare les pays sur 4 points : de bons réseaux, des entreprises numériques, des citoyens compétents et des services publics en ligne."
       },
       {
        "id": "card:medi:c15:003",
        "q": "Les 3 niveaux de compétences numériques (Brotcorne, Valenduc et al.) ?",
-       "r": "Instrumentales (manipuler), structurelles/informationnelles (formelles et substantielles), stratégiques (agir) ; ils sont hiérarchiques."
+       "r": "Instrumentales (manipuler), structurelles/informationnelles (formelles et substantielles), stratégiques (agir) ; ils sont hiérarchiques.",
+       "explication": "Trois marches : instrumentales (savoir manipuler l'outil, allumer, cliquer), informationnelles (trouver et évaluer l'info), stratégiques (s'en servir pour atteindre ses buts dans la vie). Il faut monter dans l'ordre."
       },
       {
        "id": "card:medi:c15:004",
        "q": "Compétences informationnelles formelles vs substantielles (Van Dijk) ?",
-       "r": "Formelles : le format (structure des fichiers, hypertexte, sources dispersées). Substantielles : le contenu (chercher, sélectionner, évaluer, combiner)."
+       "r": "Formelles : le format (structure des fichiers, hypertexte, sources dispersées). Substantielles : le contenu (chercher, sélectionner, évaluer, combiner).",
+       "explication": "Formelles : savoir naviguer (les liens, les fichiers, où trouver quoi). Substantielles : savoir juger le contenu (cette info est-elle fiable ? pertinente ?). On peut être très bon en formel et faible en substantiel."
       },
       {
        "id": "card:medi:c15:005",
        "q": "Compétences stratégiques ?",
-       "r": "Utiliser l'information de manière proactive, lui donner du sens dans sa vie et décider pour agir sur son environnement."
+       "r": "Utiliser l'information de manière proactive, lui donner du sens dans sa vie et décider pour agir sur son environnement.",
+       "explication": "Le plus haut niveau : utiliser l'information pour agir dans sa vie. Exemple : comparer des offres en ligne, puis choisir et décider, au lieu de seulement lire."
       },
       {
        "id": "card:medi:c15:006",
        "q": "Définition de la compétence numérique selon DigComp ?",
-       "r": "« L'utilisation confiante, critique et responsable des technologies numériques […] aux fins de l'apprentissage, du travail et de la participation à la société »."
+       "r": "« L'utilisation confiante, critique et responsable des technologies numériques […] aux fins de l'apprentissage, du travail et de la participation à la société ».",
+       "explication": "Les trois mots importants : « confiante » (ne pas avoir peur), « critique » (ne pas tout croire), « responsable » (respecter les autres et soi-même)."
       },
       {
        "id": "card:medi:c15:007",
        "q": "Les 5 domaines du DigComp ?",
-       "r": "1. Information et données ; 2. Communication et collaboration ; 3. Création de contenu ; 4. Sécurité, bien-être, usage responsable ; 5. Résolution de problèmes."
+       "r": "1. Information et données ; 2. Communication et collaboration ; 3. Création de contenu ; 4. Sécurité, bien-être, usage responsable ; 5. Résolution de problèmes.",
+       "explication": "DigComp = le cadre européen des compétences numériques, avec 5 domaines : chercher l'info, communiquer, créer, se protéger, résoudre des problèmes."
       },
       {
        "id": "card:medi:c15:008",
        "q": "DigComp en chiffres ?",
-       "r": "5 domaines, 21 compétences, 4 niveaux de maîtrise (de base, intermédiaire, avancé, très avancé)."
+       "r": "5 domaines, 21 compétences, 4 niveaux de maîtrise (de base, intermédiaire, avancé, très avancé).",
+       "explication": "Les chiffres à retenir : 5 domaines, 21 compétences, 4 grands niveaux. C'est un référentiel qui sert à évaluer et à construire des formations."
       },
       {
        "id": "card:medi:c15:009",
        "q": "Qu'est devenu le certificat européen EDSC ?",
-       "r": "Abandonné après une étude de faisabilité (2022-2024) : plus-value jugée insuffisante ; on recommande plutôt de mettre à jour DigComp."
+       "r": "Abandonné après une étude de faisabilité (2022-2024) : plus-value jugée insuffisante ; on recommande plutôt de mettre à jour DigComp.",
+       "explication": "L'UE voulait créer un certificat européen de compétences numériques (EDSC), mais l'étude a conclu qu'il n'apporterait pas assez. On préfère améliorer le cadre DigComp existant."
       },
       {
        "id": "card:medi:c15:010",
        "q": "Pix : intérêt et critiques ?",
-       "r": "Plateforme de certification (France, FWB) : objectivation et certification, mais compétences décontextualisées et portée idéologique."
+       "r": "Plateforme de certification (France, FWB) : objectivation et certification, mais compétences décontextualisées et portée idéologique.",
+       "explication": "Pix certifie tes compétences numériques par des tests en ligne. Avantage : une mesure objective. Critique : on teste des compétences hors de tout contexte réel, et le choix de ce qu'on teste n'est pas neutre."
       },
       {
        "id": "card:medi:c15:011",
        "q": "Éducation PAR le numérique ?",
-       "r": "Le numérique est un moyen d'apprendre (tablette en maths, serious game, IA pour structurer un exposé)."
+       "r": "Le numérique est un moyen d'apprendre (tablette en maths, serious game, IA pour structurer un exposé).",
+       "explication": "« Par » le numérique = l'outil sert à apprendre autre chose (une appli pour réviser les maths). Ne pas confondre avec « au » numérique, où le numérique est lui-même le sujet."
       },
       {
        "id": "card:medi:c15:012",
        "q": "Éducation AU numérique ?",
-       "r": "Le numérique est l'objet d'apprentissage, approche technique et fonctionnelle (utiliser, comprendre Internet, coder, sécurité)."
+       "r": "Le numérique est l'objet d'apprentissage, approche technique et fonctionnelle (utiliser, comprendre Internet, coder, sécurité).",
+       "explication": "« Au » numérique = on apprend le numérique lui-même : comment fonctionne Internet, coder, protéger ses données. Retiens : PAR = moyen, AU = objet."
       },
       {
        "id": "card:medi:c15:013",
        "q": "Éducation aux médias (CSEM, 2022) ?",
-       "r": "Pratiques qui développent la littératie médiatique pour rendre actif, autonome, critique, réflexif et créatif dans ses usages des médias."
+       "r": "Pratiques qui développent la littératie médiatique pour rendre actif, autonome, critique, réflexif et créatif dans ses usages des médias.",
+       "explication": "CSEM = Conseil supérieur de l'éducation aux médias (Fédération Wallonie-Bruxelles). « Littératie médiatique » = savoir « lire » les médias comme on sait lire un texte : les comprendre, les critiquer, les créer."
       },
       {
        "id": "card:medi:c15:014",
        "q": "Cadre légal de l'éducation aux médias en FWB ?",
-       "r": "Décret du 16 mai 2024 (multisectoriel) ; axe transversal du tronc commun (Pacte pour un Enseignement d'excellence)."
+       "r": "Décret du 16 mai 2024 (multisectoriel) ; axe transversal du tronc commun (Pacte pour un Enseignement d'excellence).",
+       "explication": "En FWB, l'éducation aux médias est désormais dans la loi (décret de 2024) et fait partie du tronc commun à l'école."
       },
       {
        "id": "card:medi:c15:015",
@@ -3086,12 +3205,14 @@
       {
        "id": "card:medi:c15:016",
        "q": "Que dire des « effets des médias » (cyberdépendance…) ?",
-       "r": "Pas de consensus scientifique ; le contexte compte ; on parle d'usages problématiques ou excessifs."
+       "r": "Pas de consensus scientifique ; le contexte compte ; on parle d'usages problématiques ou excessifs.",
+       "explication": "Les études ne sont pas d'accord sur une « addiction » aux écrans. Le contexte compte beaucoup (âge, situation familiale). On parle donc plutôt d'usages excessifs ou problématiques."
       },
       {
        "id": "card:medi:c15:017",
        "q": "Les 3 confusions dans l'analyse des dangers d'Internet ?",
-       "r": "1. Exposition au risque vs intensité du traumatisme ; 2. cause vs symptôme ; 3. manifestation numérique vs enjeu éducatif lui-même."
+       "r": "1. Exposition au risque vs intensité du traumatisme ; 2. cause vs symptôme ; 3. manifestation numérique vs enjeu éducatif lui-même.",
+       "explication": "Trois confusions : 1) être exposé à un risque n'est pas être traumatisé ; 2) l'écran peut être le symptôme d'un mal-être, pas sa cause ; 3) un problème qui se voit en ligne (harcèlement) est d'abord un problème éducatif, pas technique."
       },
       {
        "id": "card:medi:c15:018",
@@ -3102,12 +3223,14 @@
       {
        "id": "card:medi:c15:019",
        "q": "Posture protectrice ?",
-       "r": "Protéger des médias : interdictions, filtres, contrôle parental ; postulats : médias dangereux, faible capacité des usagers ; paradoxe : la technologie pour se protéger de la technologie."
+       "r": "Protéger des médias : interdictions, filtres, contrôle parental ; postulats : médias dangereux, faible capacité des usagers ; paradoxe : la technologie pour se protéger de la technologie.",
+       "explication": "Interdire et filtrer, c'est la posture protectrice. Elle suppose que les médias sont dangereux et les jeunes incapables de se défendre. Paradoxe : on utilise des outils technologiques (filtres) pour se protéger de la technologie."
       },
       {
        "id": "card:medi:c15:020",
        "q": "Posture sélective ?",
-       "r": "L'adulte choisit les « bons » médias selon des critères moraux et subjectifs (JT plutôt que youtubeur)."
+       "r": "L'adulte choisit les « bons » médias selon des critères moraux et subjectifs (JT plutôt que youtubeur).",
+       "explication": "L'adulte choisit pour l'enfant les « bons » médias (le JT plutôt que le youtubeur) selon ses propres goûts et valeurs. Le risque : un jugement subjectif présenté comme une évidence."
       },
       {
        "id": "card:medi:c15:021",
@@ -3118,7 +3241,8 @@
       {
        "id": "card:medi:c15:022",
        "q": "Les 4 controverses fécondes (Gonnet) ?",
-       "r": "Éducation vs protection ; éducation vs régulation ; éducation vs industries médiatiques ; compétences numériques vs compétences médiatiques."
+       "r": "Éducation vs protection ; éducation vs régulation ; éducation vs industries médiatiques ; compétences numériques vs compétences médiatiques.",
+       "explication": "Quatre débats qui restent ouverts : éduquer ou protéger ? éduquer ou réglementer ? éduquer avec ou contre les entreprises des médias ? compétences techniques ou regard critique ? Le cours dit que ces tensions sont « fécondes » (utiles)."
       }
      ],
      "quiz": [
@@ -3292,52 +3416,62 @@
       {
        "id": "card:medi:c16:001",
        "q": "Ertzscheid : pourquoi ouvrir le code ne suffit plus ?",
-       "r": "Les algorithmes changent sans cesse, les plateformes mentent sur leurs métriques, on n'y apprend plus grand-chose, et le problème est plus large (architectures techniques toxiques, infrastructures extractivistes)."
+       "r": "Les algorithmes changent sans cesse, les plateformes mentent sur leurs métriques, on n'y apprend plus grand-chose, et le problème est plus large (architectures techniques toxiques, infrastructures extractivistes).",
+       "explication": "Avant, on disait : « il suffit de publier le code des algorithmes pour les comprendre ». Ertzscheid répond : le code change tout le temps, les plateformes mentent sur leurs chiffres, et le problème est plus large que l'algorithme."
       },
       {
        "id": "card:medi:c16:002",
        "q": "Ertzscheid : qu'a montré l'ouverture du code de Twitter/X ?",
-       "r": "Les métriques de visibilité : un like vaut plus qu'un retweet, images et vidéos favorisées, liens vers des concurrents pénalisés, compte de Musk mis en avant…"
+       "r": "Les métriques de visibilité : un like vaut plus qu'un retweet, images et vidéos favorisées, liens vers des concurrents pénalisés, compte de Musk mis en avant…",
+       "explication": "Quand X (Twitter) a publié une partie de son code, on a vu concrètement ses choix : un like compte plus qu'un retweet, les liens vers d'autres sites sont pénalisés, et le compte d'Elon Musk est mis en avant."
       },
       {
        "id": "card:medi:c16:003",
        "q": "Ertzscheid : « architectures techniques toxiques » ?",
-       "r": "Pas seulement les algorithmes : l'imbrication avec les autres médias, les secteurs économiques des plateformes et les infrastructures extractivistes qu'elles masquent."
+       "r": "Pas seulement les algorithmes : l'imbrication avec les autres médias, les secteurs économiques des plateformes et les infrastructures extractivistes qu'elles masquent.",
+       "explication": "« Extractiviste » = qui extrait des ressources, comme une mine. Les plateformes « extraient » nos données et notre attention, et s'appuient sur des data centers qui consomment énormément. Le problème, c'est tout ce système, pas seulement l'algorithme."
       },
       {
        "id": "card:medi:c16:004",
        "q": "Ertzscheid : différence entre un média classique et un réseau social ?",
-       "r": "Face à un média classique, on choisit de regarder ou non ; sur un réseau social, on négocie en permanence, entretenu par la FOMO et la déception."
+       "r": "Face à un média classique, on choisit de regarder ou non ; sur un réseau social, on négocie en permanence, entretenu par la FOMO et la déception.",
+       "explication": "La télé, tu l'allumes ou pas. Sur un réseau social, tu es toujours en train de négocier : encore une vidéo ? répondre ou pas ? Tu y restes par peur de rater quelque chose (FOMO), même si tu en ressors déçu."
       },
       {
        "id": "card:medi:c16:005",
        "q": "Citation de Casilli reprise par Ertzscheid ?",
-       "r": "« Il n'y a pas d'algorithme, il n'y a que la décision de quelqu'un d'autre. »"
+       "r": "« Il n'y a pas d'algorithme, il n'y a que la décision de quelqu'un d'autre. »",
+       "explication": "La phrase signifie : derrière chaque « algorithme », il y a des humains qui ont fait des choix (quoi mettre en avant, quoi cacher). Ce n'est pas une force neutre et automatique."
       },
       {
        "id": "card:medi:c16:006",
        "q": "Ertzscheid : le « troisième grand mensonge » ?",
-       "r": "Après le tabac et le pétrole, celui des industries extractivistes de l'information (le cloud cache une industrie lourde, le data mining des travailleurs)."
+       "r": "Après le tabac et le pétrole, celui des industries extractivistes de l'information (le cloud cache une industrie lourde, le data mining des travailleurs).",
+       "explication": "Comme les industries du tabac et du pétrole ont caché leurs effets néfastes, les industries numériques cachent leur réalité : le « cloud » est fait d'usines lourdes, et l'IA de travail humain invisible."
       },
       {
        "id": "card:medi:c16:007",
        "q": "Lachance : pourquoi des ados choisissent l'IA comme confidente ?",
-       "r": "Discrète, disponible H24, elle comprend quelle que soit la formulation, et on peut poser une question sans tester la relation, donc sans risque d'invalidation."
+       "r": "Discrète, disponible H24, elle comprend quelle que soit la formulation, et on peut poser une question sans tester la relation, donc sans risque d'invalidation.",
+       "explication": "L'IA ne juge pas, ne se moque pas, répond à 3 h du matin, et on peut lui demander n'importe quoi sans risquer d'être rejeté. Pour un ado fragile, c'est rassurant."
       },
       {
        "id": "card:medi:c16:008",
        "q": "Lachance : attente minimale vs attente abolie ?",
-       "r": "Avant, l'interlocuteur (même en ligne) n'était pas disponible en permanence ; avec l'IA, la réponse est immédiate, donc attendre un humain demande une justification."
+       "r": "Avant, l'interlocuteur (même en ligne) n'était pas disponible en permanence ; avec l'IA, la réponse est immédiate, donc attendre un humain demande une justification.",
+       "explication": "Avant, même en ligne, il fallait attendre la réponse d'un ami. Avec l'IA, la réponse est immédiate : attendre un humain devient presque anormal, il faut une raison."
       },
       {
        "id": "card:medi:c16:009",
        "q": "Lachance : la « fin du mystère » ?",
-       "r": "Les adultes ne peuvent plus compter sur le silence ; l'IA abolit même l'errance de la recherche en ligne et devient médiatrice entre soi et soi-même."
+       "r": "Les adultes ne peuvent plus compter sur le silence ; l'IA abolit même l'errance de la recherche en ligne et devient médiatrice entre soi et soi-même.",
+       "explication": "Avant, les adultes savaient qu'un ado silencieux cachait peut-être quelque chose. Maintenant, l'ado peut confier ses questions à l'IA, sans en parler à personne : l'IA devient un intermédiaire entre lui et ses propres pensées."
       },
       {
        "id": "card:medi:c16:010",
        "q": "Lachance : quels jeunes privilégient l'IA ?",
-       "r": "Souvent les jeunes fragiles ou en difficulté ponctuelle, pour qui une invalidation serait insoutenable : être rassuré plutôt que confronté."
+       "r": "Souvent les jeunes fragiles ou en difficulté ponctuelle, pour qui une invalidation serait insoutenable : être rassuré plutôt que confronté.",
+       "explication": "Ce sont souvent les jeunes les plus fragiles qui préfèrent l'IA : pour eux, être rejetés ou contredits par une personne serait trop dur. Ils cherchent à être rassurés plutôt que confrontés."
       }
      ],
      "quiz": [
@@ -3492,32 +3626,38 @@
       {
        "id": "card:medi:c9:001",
        "q": "Quelle est l'approche du cours de Raskin ?",
-       "r": "Relier l'histoire des techniques de communication et la sociologie des médias : une technique prend sens dans un contexte ; les médias ne sont ni neutres ni déterminants mécaniquement."
+       "r": "Relier l'histoire des techniques de communication et la sociologie des médias : une technique prend sens dans un contexte ; les médias ne sont ni neutres ni déterminants mécaniquement.",
+       "explication": "Idée centrale : une technique ne crée pas seule son usage. Le contexte social décide de ce qu'on en fait. Les médias ne sont ni neutres ni tout-puissants."
       },
       {
        "id": "card:medi:c9:002",
        "q": "Retracez l'évolution de l'écriture.",
-       "r": "Signes arbitraires (≈ 30 000 av. J.-C.), écriture cunéiforme (≈ 3000 av. J.-C.), écriture alphabétique phénicienne (≈ 2000 av. J.-C., Byblos et Tyr), à l'origine des alphabets hébreu, arabe, grec, latin, cyrillique."
+       "r": "Signes arbitraires (≈ 30 000 av. J.-C.), écriture cunéiforme (≈ 3000 av. J.-C.), écriture alphabétique phénicienne (≈ 2000 av. J.-C., Byblos et Tyr), à l'origine des alphabets hébreu, arabe, grec, latin, cyrillique.",
+       "explication": "Les étapes : des signes (−30 000), l'écriture en forme de clous des Mésopotamiens (cunéiforme, −3000), puis l'alphabet phénicien (−2000) dont descendent presque tous nos alphabets (latin, grec, arabe, hébreu, cyrillique)."
       },
       {
        "id": "card:medi:c9:003",
        "q": "Quel est l'apport de Gutenberg et le contexte de son invention ?",
-       "r": "Vers 1450 à Mayence : caractères mobiles métalliques et presse à imprimer. Contexte : papier (Chine, via Arabes et Croisés), services postaux, essor urbain. La Renaissance fait du livre un instrument de communication."
+       "r": "Vers 1450 à Mayence : caractères mobiles métalliques et presse à imprimer. Contexte : papier (Chine, via Arabes et Croisés), services postaux, essor urbain. La Renaissance fait du livre un instrument de communication.",
+       "explication": "Les « caractères mobiles » : des petites lettres en métal qu'on assemble pour former une page, puis qu'on réutilise. On peut imprimer vite et beaucoup : les livres deviennent accessibles et les idées circulent."
       },
       {
        "id": "card:medi:c9:004",
        "q": "Pourquoi La Gazette de Renaudot (1631) est-elle un prototype ?",
-       "r": "Première publication de nouvelles imprimées à périodicité régulière ; organe officieux du pouvoir, mais refus de céder la rédaction aux annonceurs."
+       "r": "Première publication de nouvelles imprimées à périodicité régulière ; organe officieux du pouvoir, mais refus de céder la rédaction aux annonceurs.",
+       "explication": "Premier journal régulier en France (1631). Il est lié au pouvoir (Richelieu le soutient), mais Renaudot refuse de laisser les annonceurs décider du contenu."
       },
       {
        "id": "card:medi:c9:005",
        "q": "Quel rôle prend la presse au siècle des Lumières ?",
-       "r": "Elle devient un lieu d'échange d'avis et de discussion politique, médiatrice entre citoyens et pouvoir ; liberté de la presse garantie (Tocqueville : pas de milieu entre la servitude et la licence)."
+       "r": "Elle devient un lieu d'échange d'avis et de discussion politique, médiatrice entre citoyens et pouvoir ; liberté de la presse garantie (Tocqueville : pas de milieu entre la servitude et la licence).",
+       "explication": "Au XVIIIe siècle, on discute des journaux dans les cafés et les salons : la presse devient un lieu de débat politique entre citoyens et pouvoir. Sa liberté devient un enjeu."
       },
       {
        "id": "card:medi:c9:006",
        "q": "Quelles sont les conditions et conséquences du télégraphe électrique ?",
-       "r": "Il sert une activité préexistante, s'inscrit dans un ensemble de changements, pose la question des réseaux (public en Europe, privé aux États-Unis) et suscite peurs et manipulations (partage du monde par Reuter, Havas, Wolff en 1871)."
+       "r": "Il sert une activité préexistante, s'inscrit dans un ensemble de changements, pose la question des réseaux (public en Europe, privé aux États-Unis) et suscite peurs et manipulations (partage du monde par Reuter, Havas, Wolff en 1871).",
+       "explication": "Le télégraphe transmet des messages par fil électrique, presque instantanément. Trois agences (Reuter, Havas, Wolff) se partagent le monde en 1871 pour vendre les nouvelles : l'info devient un marché contrôlé."
       },
       {
        "id": "card:medi:c9:007",
@@ -3534,12 +3674,14 @@
       {
        "id": "card:medi:c9:009",
        "q": "Que montre l'histoire du cinéma sur les usages d'une invention ?",
-       "r": "Ils ne sont pas décidés d'avance : les Lumière y voyaient un jouet passager, Edison misait sur le kinétoscope ; le média se construit par négociations entre technique, contenus et goût du public."
+       "r": "Ils ne sont pas décidés d'avance : les Lumière y voyaient un jouet passager, Edison misait sur le kinétoscope ; le média se construit par négociations entre technique, contenus et goût du public.",
+       "explication": "Les frères Lumière pensaient que le cinéma serait une curiosité passagère. Ce sont les spectateurs, les créateurs et les commerçants qui en ont fait un art et une industrie. L'usage d'une invention n'est pas décidé d'avance."
       },
       {
        "id": "card:medi:c9:010",
        "q": "La photographie donne-t-elle une image fidèle de la réalité ?",
-       "r": "Non : elle représente le monde à travers les schémas esthétiques et culturels de son temps ; le regard du photographe et du spectateur est éduqué."
+       "r": "Non : elle représente le monde à travers les schémas esthétiques et culturels de son temps ; le regard du photographe et du spectateur est éduqué.",
+       "explication": "Une photo n'est pas la réalité brute : le photographe choisit le cadre, l'angle, le moment, selon les goûts de son époque. Et le spectateur la lit avec sa propre culture."
       },
       {
        "id": "card:medi:c9:011",
@@ -3550,22 +3692,26 @@
       {
        "id": "card:medi:c9:012",
        "q": "Comparez les modèles américain et britannique de la radio.",
-       "r": "États-Unis : stations privées financées par la publicité, mesure d'audience (Nielsen), Federal Radio Commission (1927). Royaume-Uni : monopole public de la BBC (1927), sans publicité, souci de qualité culturelle."
+       "r": "États-Unis : stations privées financées par la publicité, mesure d'audience (Nielsen), Federal Radio Commission (1927). Royaume-Uni : monopole public de la BBC (1927), sans publicité, souci de qualité culturelle.",
+       "explication": "Deux modèles opposés : aux États-Unis, la radio est privée et vit de la pub (on mesure l'audience) ; au Royaume-Uni, la BBC est publique, sans pub, financée par une redevance, avec une mission culturelle."
       },
       {
        "id": "card:medi:c9:013",
        "q": "Quels sont les trois faits majeurs de la radio pendant la Seconde Guerre mondiale ?",
-       "r": "Elle participe à la construction de l'opinion publique, devient un média d'information légitime et institutionnel, et restructure l'espace social (retour de l'oralité)."
+       "r": "Elle participe à la construction de l'opinion publique, devient un média d'information légitime et institutionnel, et restructure l'espace social (retour de l'oralité).",
+       "explication": "Pendant la guerre, la radio fait l'opinion (Radio Londres), devient la source d'info officielle et ramène la parole au centre de la vie : les familles se réunissent autour du poste."
       },
       {
        "id": "card:medi:c9:014",
        "q": "Comment est née la télévision ?",
-       "r": "De la conjonction de la photoélectricité, de l'analyse ligne à ligne, de la transmission hertzienne et du balayage cathodique ; télévision mécanique (Baird) puis électronique (Zworykin, EMI)."
+       "r": "De la conjonction de la photoélectricité, de l'analyse ligne à ligne, de la transmission hertzienne et du balayage cathodique ; télévision mécanique (Baird) puis électronique (Zworykin, EMI).",
+       "explication": "La télévision combine plusieurs inventions : capter la lumière (photoélectricité), découper l'image en lignes, l'envoyer par ondes, la réafficher sur un tube. D'abord mécanique (disque tournant), puis électronique."
       },
       {
        "id": "card:medi:c9:015",
        "q": "Quels sont les trois âges de l'information audiovisuelle ?",
-       "r": "La parole (le speaker), la sensation (le spectateur sans distance, journaux à scandale), le document et l'authenticité."
+       "r": "La parole (le speaker), la sensation (le spectateur sans distance, journaux à scandale), le document et l'authenticité.",
+       "explication": "Trois âges du JT : le présentateur qui lit les nouvelles (parole), puis le spectacle et l'émotion (sensation), puis la recherche de preuves et de témoignages authentiques (document)."
       },
       {
        "id": "card:medi:c9:016",
@@ -3576,7 +3722,8 @@
       {
        "id": "card:medi:c9:017",
        "q": "Quels sont les trois territoires des techniques de communication ?",
-       "r": "Les médias (rhétorique, persuasion), les télécommunications (codage, fiabilité, Shannon) et l'informatique (logique, preuve) ; ils convergent avec le numérique."
+       "r": "Les médias (rhétorique, persuasion), les télécommunications (codage, fiabilité, Shannon) et l'informatique (logique, preuve) ; ils convergent avec le numérique.",
+       "explication": "Trois familles qui se rejoignent avec le numérique : les médias (convaincre), les télécoms (transmettre sans erreur) et l'informatique (calculer). Ton smartphone réunit les trois."
       },
       {
        "id": "card:medi:c9:018",
@@ -3587,12 +3734,14 @@
       {
        "id": "card:medi:c9:019",
        "q": "Quels sont les avantages et inconvénients des réseaux sociaux selon le cours ?",
-       "r": "Avantages : communication et mobilisation, rapprochement, partage et dénonciation (#MeToo), nouvelles relations. Inconvénients : harcèlement, criminalité, vie privée exposée, cybercriminalité, désinformation, baisse de l'estime de soi."
+       "r": "Avantages : communication et mobilisation, rapprochement, partage et dénonciation (#MeToo), nouvelles relations. Inconvénients : harcèlement, criminalité, vie privée exposée, cybercriminalité, désinformation, baisse de l'estime de soi.",
+       "explication": "Le cours dresse un bilan équilibré : les réseaux permettent de communiquer, se mobiliser et dénoncer (#MeToo), mais aussi de harceler, désinformer et abîmer l'estime de soi."
       },
       {
        "id": "card:medi:c9:020",
        "q": "Quels sont les effets de la convergence ?",
-       "r": "Retour du local, communication-monde (utopie démentie, village global de McLuhan), imaginaire publicitaire (citoyen → consommateur), dérégulation et inégalités, perte de sens ? (Bougnoux : la réception est un pacte imprévisible)."
+       "r": "Retour du local, communication-monde (utopie démentie, village global de McLuhan), imaginaire publicitaire (citoyen → consommateur), dérégulation et inégalités, perte de sens ? (Bougnoux : la réception est un pacte imprévisible).",
+       "explication": "« Village global » (McLuhan) : l'idée que les médias relient le monde entier comme un village. La réalité est plus compliquée : retour du local, inégalités, et le citoyen traité de plus en plus comme un consommateur."
       }
      ],
      "quiz": [
@@ -3774,7 +3923,8 @@
       {
        "id": "card:medi:c10:002",
        "q": "Quelles critiques adresse-t-on au fonctionnalisme ?",
-       "r": "Il minimise les conflits et inégalités (les médias servent aussi les groupes dominants, cf. Chomsky) et néglige la complexité des interactions et la diversité des interprétations."
+       "r": "Il minimise les conflits et inégalités (les médias servent aussi les groupes dominants, cf. Chomsky) et néglige la complexité des interactions et la diversité des interprétations.",
+       "explication": "Le fonctionnalisme suppose que les médias servent toute la société. Les critiques répondent : ils servent surtout les groupes dominants (Chomsky), et chaque public interprète les messages à sa façon."
       },
       {
        "id": "card:medi:c10:003",
@@ -3785,12 +3935,14 @@
       {
        "id": "card:medi:c10:004",
        "q": "Comment les médias contribuent-ils au maintien de l'ordre social ?",
-       "r": "En informant sur les normes, en formant l'opinion, en encadrant les discours (storytelling), en surveillant les pouvoirs (chiens de garde), en promouvant la cohésion et en expliquant les crises."
+       "r": "En informant sur les normes, en formant l'opinion, en encadrant les discours (storytelling), en surveillant les pouvoirs (chiens de garde), en promouvant la cohésion et en expliquant les crises.",
+       "explication": "Les médias maintiennent l'ordre en rappelant les règles, en orientant l'opinion, en racontant des histoires (storytelling), mais aussi en surveillant les puissants (le rôle de « chien de garde » de la démocratie)."
       },
       {
        "id": "card:medi:c10:005",
        "q": "Quel exemple illustre le déséquilibre de traitement médiatique ?",
-       "r": "Réforme des retraites (Le Monde diplomatique, 2023) : TF1 donne 3 min 47 aux grévistes contre 14 min 05 à leurs détracteurs ; France 2, 1 min 30 contre 8 min 50."
+       "r": "Réforme des retraites (Le Monde diplomatique, 2023) : TF1 donne 3 min 47 aux grévistes contre 14 min 05 à leurs détracteurs ; France 2, 1 min 30 contre 8 min 50.",
+       "explication": "Exemple chiffré de déséquilibre : sur la réforme des retraites, les chaînes donnent beaucoup plus de temps aux opposants des grévistes qu'aux grévistes eux-mêmes. Compter les minutes est une méthode simple pour mesurer un biais."
       },
       {
        "id": "card:medi:c10:006",
@@ -3801,12 +3953,14 @@
       {
        "id": "card:medi:c10:007",
        "q": "Quelle influence garde l'École de Francfort ?",
-       "r": "Sur les mouvements sociaux : critique de la culture de masse, intersectionnalité, résistance à l'aliénation, critique de la technologie comme solution miracle."
+       "r": "Sur les mouvements sociaux : critique de la culture de masse, intersectionnalité, résistance à l'aliénation, critique de la technologie comme solution miracle.",
+       "explication": "L'école de Francfort inspire encore les critiques de la consommation, des inégalités et de la technologie présentée comme solution à tout."
       },
       {
        "id": "card:medi:c10:008",
        "q": "Quelles critiques vise la théorie critique de Francfort ?",
-       "r": "Elle projette Marx sur la culture, nie la capacité d'interprétation et de résistance des publics, manque d'études empiriques, est jargonneuse, pessimiste et sans solutions."
+       "r": "Elle projette Marx sur la culture, nie la capacité d'interprétation et de résistance des publics, manque d'études empiriques, est jargonneuse, pessimiste et sans solutions.",
+       "explication": "On lui reproche de voir le public comme une masse passive et manipulée, sans preuves concrètes (peu d'études de terrain), avec un vocabulaire compliqué et sans proposer de solutions."
       },
       {
        "id": "card:medi:c10:009",
@@ -3817,7 +3971,8 @@
       {
        "id": "card:medi:c10:010",
        "q": "Quels effets les médias ont-ils sur la perception de la réalité chez les jeunes ?",
-       "r": "Construction des normes, idéalisation des modes de vie (influenceurs), normalisation de la violence, relations stéréotypées, effets sur la santé mentale (anxiété, comparaison sociale)."
+       "r": "Construction des normes, idéalisation des modes de vie (influenceurs), normalisation de la violence, relations stéréotypées, effets sur la santé mentale (anxiété, comparaison sociale).",
+       "explication": "Les médias (et surtout les influenceurs) donnent aux jeunes des modèles de vie idéalisés, peuvent banaliser la violence et les stéréotypes, et pousser à se comparer, ce qui peut créer de l'anxiété."
       }
      ],
      "quiz": [
@@ -3984,12 +4139,14 @@
       {
        "id": "card:medi:c11:001",
        "q": "Comment naît le concept moderne d'opinion publique ?",
-       "r": "Le terme vient de Rousseau (1762) ; au XVIIIe siècle naît un discours utilisé dans la lutte pour le pouvoir, avec une double mission : résister au pouvoir et élaborer les lois. L'opinion devient la légitimité de l'État ; la presse favorise son émergence."
+       "r": "Le terme vient de Rousseau (1762) ; au XVIIIe siècle naît un discours utilisé dans la lutte pour le pouvoir, avec une double mission : résister au pouvoir et élaborer les lois. L'opinion devient la légitimité de l'État ; la presse favorise son émergence.",
+       "explication": "Au XVIIIe siècle, l'« opinion publique » devient une force : le pouvoir doit en tenir compte pour être légitime. Le mot vient de Rousseau, et la presse aide à la faire naître."
       },
       {
        "id": "card:medi:c11:002",
        "q": "Pourquoi l'opinion publique n'est-elle pas l'addition des opinions individuelles ?",
-       "r": "Elle naît de la discussion entre individus (Habermas) ; c'est un phénomène collectif d'interaction, « le sentiment dominant […] accompagné de l'impression que ce sentiment est commun » (Stoetzel)."
+       "r": "Elle naît de la discussion entre individus (Habermas) ; c'est un phénomène collectif d'interaction, « le sentiment dominant […] accompagné de l'impression que ce sentiment est commun » (Stoetzel).",
+       "explication": "L'opinion publique n'est pas un simple total de sondage : elle naît des discussions entre les gens. C'est le sentiment que « tout le monde pense ça »."
       },
       {
        "id": "card:medi:c11:003",
@@ -4000,7 +4157,8 @@
       {
        "id": "card:medi:c11:004",
        "q": "Que dit Gabriel Tarde sur l'opinion ?",
-       "r": "Dans L'Opinion et la Foule (1901), l'opinion est liée aux publics (distincts des foules) ; la presse impose les sujets des conversations et sert de ciment social ; l'imitation fonde l'organisation sociale."
+       "r": "Dans L'Opinion et la Foule (1901), l'opinion est liée aux publics (distincts des foules) ; la presse impose les sujets des conversations et sert de ciment social ; l'imitation fonde l'organisation sociale.",
+       "explication": "Pour Tarde, la presse décide de quoi on parle dans les conversations de tous les jours : elle crée des « publics » qui partagent les mêmes sujets, sans être réunis au même endroit comme une foule."
       },
       {
        "id": "card:medi:c11:005",
@@ -4011,7 +4169,8 @@
       {
        "id": "card:medi:c11:006",
        "q": "Quelles sont les limites du two-step flow ?",
-       "r": "Il réduit la communication à la persuasion, est élitiste, oppose de façon simpliste actifs et passifs, et ignore l'influence directe des médias sur les suiveurs."
+       "r": "Il réduit la communication à la persuasion, est élitiste, oppose de façon simpliste actifs et passifs, et ignore l'influence directe des médias sur les suiveurs.",
+       "explication": "Le modèle oublie que les médias touchent aussi directement les gens, et réduit tout à « qui convainc qui ». Il sépare trop simplement les leaders actifs et les suiveurs passifs."
       },
       {
        "id": "card:medi:c11:007",
@@ -4028,32 +4187,38 @@
       {
        "id": "card:medi:c11:009",
        "q": "Comment Wolton et Bourdieu jugent-ils la télévision comme lien social ?",
-       "r": "Bourdieu : elle divise (ceux qui lisent la presse sérieuse vs ceux qui n'ont que la TV). Wolton : « omniprésente, irritante, mais irremplaçable » ; un pont entre classes et âges, un lien spéculaire et un miroir de la société."
+       "r": "Bourdieu : elle divise (ceux qui lisent la presse sérieuse vs ceux qui n'ont que la TV). Wolton : « omniprésente, irritante, mais irremplaçable » ; un pont entre classes et âges, un lien spéculaire et un miroir de la société.",
+       "explication": "Bourdieu : la télé sépare ceux qui lisent aussi la presse sérieuse et ceux qui n'ont qu'elle. Wolton : la télé est irritante mais elle crée un lien entre classes sociales et âges, parce que tout le monde regarde les mêmes programmes."
       },
       {
        "id": "card:medi:c11:010",
        "q": "Qu'est-ce que le fast thinking selon Bourdieu ?",
-       "r": "La pensée rapide imposée par l'urgence et la concurrence (audimat) : la TV privilégie des « fast thinkers » qui livrent du fast-food culturel, alors que la pensée demande du temps."
+       "r": "La pensée rapide imposée par l'urgence et la concurrence (audimat) : la TV privilégie des « fast thinkers » qui livrent du fast-food culturel, alors que la pensée demande du temps.",
+       "explication": "« Fast thinking » = la pensée rapide, comme le fast-food. À la télé, il faut répondre en 30 secondes ; ceux qui réussissent ont des avis prêts à servir, pas une pensée approfondie."
       },
       {
        "id": "card:medi:c11:011",
        "q": "Quelles formes prend la superficialisation du message télévisé ?",
-       "r": "Info omnibus sans aspérité, monopole des journalistes sur la diffusion (autocensure), spontanéisme (talk-shows, micros-trottoirs), fast thinking, monopole de la représentation (« maîtres à représenter »)."
+       "r": "Info omnibus sans aspérité, monopole des journalistes sur la diffusion (autocensure), spontanéisme (talk-shows, micros-trottoirs), fast thinking, monopole de la représentation (« maîtres à représenter »).",
+       "explication": "Tout tend à rendre le message télé superficiel : une info lisse pour plaire à tous, des débats spontanés sans fond, des micros-trottoirs, et toujours les mêmes « experts » qui parlent au nom de tous."
       },
       {
        "id": "card:medi:c11:012",
        "q": "Qu'est-ce qu'une « manifestation médiatique » (Champagne) ?",
-       "r": "Une manifestation conçue pour attirer les journalistes (déguisements, ambiance festive, passer au 20 h) ; les journalistes participent à construire l'événement."
+       "r": "Une manifestation conçue pour attirer les journalistes (déguisements, ambiance festive, passer au 20 h) ; les journalistes participent à construire l'événement.",
+       "explication": "Exemple : des manifestants se déguisent et créent des images spectaculaires pour être filmés au JT. La manifestation est pensée pour les caméras, et les journalistes participent à construire l'événement."
       },
       {
        "id": "card:medi:c11:013",
        "q": "Que signifie le passage du débat d'idées au combat d'images ?",
-       "r": "À la TV, les partis personnalisent leur concurrence et choisissent des leaders télégéniques ; l'opinion se fonde sur l'apparence (« pas de fumée sans feu »)."
+       "r": "À la TV, les partis personnalisent leur concurrence et choisissent des leaders télégéniques ; l'opinion se fonde sur l'apparence (« pas de fumée sans feu »).",
+       "explication": "À la télé, on vote pour une personne et son image plus que pour des idées. Les partis choisissent des leaders qui passent bien à l'écran."
       },
       {
        "id": "card:medi:c11:014",
        "q": "Qu'est-ce que la communication politique selon Wolton et ses limites ?",
-       "r": "L'espace où s'échangent les discours des politiques, des journalistes et de l'opinion via les sondages. Limites : oublie la publicité politique, seuls les politiques ont un mandat, le sondage est un artefact, le citoyen reste spectateur."
+       "r": "L'espace où s'échangent les discours des politiques, des journalistes et de l'opinion via les sondages. Limites : oublie la publicité politique, seuls les politiques ont un mandat, le sondage est un artefact, le citoyen reste spectateur.",
+       "explication": "La communication politique est le lieu où politiques, journalistes et opinion (via les sondages) échangent. Limites : seuls les politiques ont été élus, et le citoyen reste souvent spectateur."
       },
       {
        "id": "card:medi:c11:015",
@@ -4274,27 +4439,32 @@
       {
        "id": "card:medi:c12:001",
        "q": "Quels sont les concepts clés de l'étude des publics ?",
-       "r": "Les publics pluriels, les études d'audience (méthodes quantitatives et qualitatives combinées) et la personnalisation des contenus."
+       "r": "Les publics pluriels, les études d'audience (méthodes quantitatives et qualitatives combinées) et la personnalisation des contenus.",
+       "explication": "« Publics » au pluriel : il n'y a pas un public mais beaucoup, différents. On les mesure (chiffres d'audience) et on les comprend (enquêtes qualitatives), puis on leur propose des contenus personnalisés."
       },
       {
        "id": "card:medi:c12:002",
        "q": "Quels outils mesurent l'audience des médias ?",
-       "r": "Médiamétrie (France) / CIM (Belgique), Google Analytics, Chartbeat (temps réel), Nielsen (audimètres, C3), outils Big Data."
+       "r": "Médiamétrie (France) / CIM (Belgique), Google Analytics, Chartbeat (temps réel), Nielsen (audimètres, C3), outils Big Data.",
+       "explication": "Exemples : le CIM mesure l'audience des médias belges, Google Analytics compte les visites d'un site, Nielsen utilise des boîtiers (audimètres) dans des foyers pour mesurer qui regarde quoi."
       },
       {
        "id": "card:medi:c12:003",
        "q": "Citez les types de publics des médias.",
-       "r": "Publics cibles (démographie, intérêts, comportements ; passifs ou actifs), publics institutionnels, publics spécialisés, communautés d'intérêt, publics émergents."
+       "r": "Publics cibles (démographie, intérêts, comportements ; passifs ou actifs), publics institutionnels, publics spécialisés, communautés d'intérêt, publics émergents.",
+       "explication": "On distingue les publics selon qui ils sont : un public cible (les 18-25 ans), des institutions (écoles, entreprises), des spécialistes, des communautés de passionnés, ou de nouveaux publics qui émergent."
       },
       {
        "id": "card:medi:c12:004",
        "q": "Quelle est la thèse de Tchakhotine et comment Lazarsfeld y répond-il ?",
-       "r": "Tchakhotine (Le Viol des foules) : par la répétition et le réflexe conditionné, la propagande soumet un public passif. Lazarsfeld : le consommateur est actif, influencé par ses groupes et l'exposition sélective."
+       "r": "Tchakhotine (Le Viol des foules) : par la répétition et le réflexe conditionné, la propagande soumet un public passif. Lazarsfeld : le consommateur est actif, influencé par ses groupes et l'exposition sélective.",
+       "explication": "Tchakhotine voit le public comme des chiens de Pavlov qu'on conditionne par la répétition. Lazarsfeld répond : les gens choisissent ce qu'ils regardent et sont influencés par leurs proches, pas seulement par les médias."
       },
       {
        "id": "card:medi:c12:005",
        "q": "Que disent Marcuse, Habermas et McLuhan de la publicité ?",
-       "r": "Marcuse : les produits endoctrinent, fausse conscience. Habermas : on passe d'un public qui discute la culture à un public qui la consomme. McLuhan : la publicité est un médium d'information collective plus important que les produits."
+       "r": "Marcuse : les produits endoctrinent, fausse conscience. Habermas : on passe d'un public qui discute la culture à un public qui la consomme. McLuhan : la publicité est un médium d'information collective plus important que les produits.",
+       "explication": "Trois regards : Marcuse (la pub crée de faux besoins), Habermas (on ne discute plus la culture, on la consomme), McLuhan (la pub est elle-même une source d'information collective)."
       },
       {
        "id": "card:medi:c12:006",
@@ -4317,17 +4487,20 @@
       {
        "id": "card:medi:c12:009",
        "q": "Que montre Gustave Le Bon dans Psychologie des foules (1895) ?",
-       "r": "La foule n'est pas la somme des individus (âme collective) ; elle est impulsive, crédule, intolérante, suggestible, pense par images, et suit des meneurs."
+       "r": "La foule n'est pas la somme des individus (âme collective) ; elle est impulsive, crédule, intolérante, suggestible, pense par images, et suit des meneurs.",
+       "explication": "Pour Le Bon, la foule a une « âme collective » : en groupe, les gens deviennent impulsifs, crédules, pensent en images et suivent un meneur. Ses idées ont inspiré la propagande du XXe siècle."
       },
       {
        "id": "card:medi:c12:010",
        "q": "Quelles sont les quatre pulsions exploitées par la propagande selon Tchakhotine ?",
-       "r": "Alimentaire et combative (conservation de l'individu), sexuelle et parentale (conservation de l'espèce)."
+       "r": "Alimentaire et combative (conservation de l'individu), sexuelle et parentale (conservation de l'espèce).",
+       "explication": "Tchakhotine pense que la propagande joue sur nos instincts de base : se nourrir, se battre, l'attirance sexuelle et protéger ses enfants. Elle touche les émotions plutôt que la raison."
       },
       {
        "id": "card:medi:c12:011",
        "q": "Quelles sont les caractéristiques externes et les procédés de la propagande moderne ?",
-       "r": "Externes : s'adresse à l'individu et à la masse, totale, continue, organisée. Procédés : simplification, grossissement, orchestration (répétition), transfusion, contagion."
+       "r": "Externes : s'adresse à l'individu et à la masse, totale, continue, organisée. Procédés : simplification, grossissement, orchestration (répétition), transfusion, contagion.",
+       "explication": "Les procédés à retenir : simplifier (un seul ennemi), grossir (exagérer), orchestrer (répéter partout), transfuser (s'appuyer sur ce que les gens croient déjà) et contaminer (faire croire que tout le monde pense pareil)."
       },
       {
        "id": "card:medi:c12:012",
@@ -4338,7 +4511,8 @@
       {
        "id": "card:medi:c12:013",
        "q": "Quelles phases médiatiques a connues la première guerre du Golfe selon Wolton ?",
-       "r": "Médiadiplomatie, info-spectacle, censure, puis débat sur la désinformation : plus d'information ne signifie pas plus de vérité."
+       "r": "Médiadiplomatie, info-spectacle, censure, puis débat sur la désinformation : plus d'information ne signifie pas plus de vérité.",
+       "explication": "Lors de la guerre du Golfe (1991), on a cru tout voir en direct à la télé, mais l'info était filtrée par l'armée. Wolton conclut : plus d'images ne veut pas dire plus de vérité."
       }
      ],
      "quiz": [
@@ -4518,22 +4692,26 @@
       {
        "id": "card:medi:c13:001",
        "q": "Retracez les grandes étapes de l'histoire du journalisme.",
-       "r": "Canards et libelles (XVIe), censure (1561), privilèges (XVIIe), journalisme engagé et liberté de la presse (1789, 1791), âge d'or des quotidiens et agences (XIXe), déclin face à la radio (XXe)."
+       "r": "Canards et libelles (XVIe), censure (1561), privilèges (XVIIe), journalisme engagé et liberté de la presse (1789, 1791), âge d'or des quotidiens et agences (XIXe), déclin face à la radio (XXe).",
+       "explication": "Retiens les grandes étapes : feuilles volantes et pamphlets (XVIe), censure et privilèges royaux (XVIIe), liberté de la presse avec la Révolution (1789), âge d'or des journaux (XIXe), puis concurrence de la radio (XXe)."
       },
       {
        "id": "card:medi:c13:002",
        "q": "Quels nouveaux métiers naissent au XIXe siècle ?",
-       "r": "Correspondants permanents (John Walter, Times, 1815), envoyés spéciaux et correspondants de guerre (Crimée, Sécession, 1870), agences de presse (Havas, Associated Press 1848, Reuter 1851)."
+       "r": "Correspondants permanents (John Walter, Times, 1815), envoyés spéciaux et correspondants de guerre (Crimée, Sécession, 1870), agences de presse (Havas, Associated Press 1848, Reuter 1851).",
+       "explication": "Au XIXe siècle naissent les métiers qu'on connaît : le correspondant installé à l'étranger, l'envoyé spécial et le reporter de guerre, et les agences de presse (Havas, AP, Reuters) qui vendent les nouvelles aux journaux."
       },
       {
        "id": "card:medi:c13:003",
        "q": "Comment naît la distinction presse sérieuse / presse populaire ?",
-       "r": "En Angleterre au XIXe s. : la baisse des taxes et des prix (presse à un penny, Star à un demi-penny) crée une presse à grand tirage misant sur les faits divers et la distraction (tabloïds), face au Times."
+       "r": "En Angleterre au XIXe s. : la baisse des taxes et des prix (presse à un penny, Star à un demi-penny) crée une presse à grand tirage misant sur les faits divers et la distraction (tabloïds), face au Times.",
+       "explication": "Quand les taxes baissent, les journaux deviennent très bon marché (un penny). Une presse populaire naît, avec faits divers et distraction (les tabloïds). En face, la presse sérieuse comme le Times reste chère."
       },
       {
        "id": "card:medi:c13:004",
        "q": "Quels défis la télévision affronte-t-elle aujourd'hui ?",
-       "r": "Crise du service public, guerre de l'audience (téléréalité), succès des plateformes payantes, et concurrence de YouTube devenu « la première chaîne de télévision » en France."
+       "r": "Crise du service public, guerre de l'audience (téléréalité), succès des plateformes payantes, et concurrence de YouTube devenu « la première chaîne de télévision » en France.",
+       "explication": "La télé est concurrencée de partout : les services publics manquent d'argent, la téléréalité court après l'audience, Netflix attire les abonnés et YouTube devient la première « chaîne » chez les jeunes."
       },
       {
        "id": "card:medi:c13:005",
@@ -4556,7 +4734,8 @@
       {
        "id": "card:medi:c13:008",
        "q": "Comment l'agenda setting a-t-il été nuancé ?",
-       "r": "Missika et Bregman (1986) : les agendas médias, politiques et électeurs ne coïncident pas. 2002 : le contexte informationnel plus que la campagne. Gerstlé : la focalisation de l'attention est plus vraisemblable que le transfert."
+       "r": "Missika et Bregman (1986) : les agendas médias, politiques et électeurs ne coïncident pas. 2002 : le contexte informationnel plus que la campagne. Gerstlé : la focalisation de l'attention est plus vraisemblable que le transfert.",
+       "explication": "L'agenda setting a été nuancé : les sujets des médias, des politiques et des électeurs ne sont pas toujours les mêmes. Les médias attirent surtout l'attention sur certains sujets, sans tout décider."
       },
       {
        "id": "card:medi:c13:009",
@@ -4567,17 +4746,20 @@
       {
        "id": "card:medi:c13:010",
        "q": "Pourquoi parle-t-on d'hyper-suspicion plutôt que de manipulation ?",
-       "r": "La masse est fragmentée ; la méfiance envers les médias est telle qu'elle peut mener au complotisme ; la critique des médias devient un fonds de commerce, alors que tous sont média-dépendants."
+       "r": "La masse est fragmentée ; la méfiance envers les médias est telle qu'elle peut mener au complotisme ; la critique des médias devient un fonds de commerce, alors que tous sont média-dépendants.",
+       "explication": "Aujourd'hui, le problème n'est plus seulement la manipulation : beaucoup de gens se méfient de tous les médias, ce qui peut mener au complotisme. Et critiquer les médias est devenu un business."
       },
       {
        "id": "card:medi:c13:011",
        "q": "Comment les médias consacrent-ils les élites selon Henri Maler ?",
-       "r": "Ils consacrent l'appartenance aux élites et légitiment leur domination (cercle de la Raison), en sollicitant toujours les mêmes experts et en stigmatisant le « populisme » (Collovald)."
+       "r": "Ils consacrent l'appartenance aux élites et légitiment leur domination (cercle de la Raison), en sollicitant toujours les mêmes experts et en stigmatisant le « populisme » (Collovald).",
+       "explication": "Pour Henri Maler, les médias invitent toujours les mêmes experts et élites, ce qui leur donne de la légitimité. Ceux qui critiquent ces élites sont vite étiquetés « populistes »."
       },
       {
        "id": "card:medi:c13:012",
        "q": "Quelles compétences demande le nouveau journalisme ?",
-       "r": "Vérification, indépendance, impartialité, responsabilité, plus polyvalence multimédia, SEO et réseaux sociaux, réactivité, culture générale, langues, datajournalisme et éthique."
+       "r": "Vérification, indépendance, impartialité, responsabilité, plus polyvalence multimédia, SEO et réseaux sociaux, réactivité, culture générale, langues, datajournalisme et éthique.",
+       "explication": "Le journaliste d'aujourd'hui doit garder les bases (vérifier, être indépendant, impartial) et ajouter de nouvelles compétences : vidéo, réseaux sociaux, référencement (SEO), données, langues."
       },
       {
        "id": "card:medi:c13:013",
@@ -4588,12 +4770,14 @@
       {
        "id": "card:medi:c13:014",
        "q": "Citez les applications de l'IA dans les médias.",
-       "r": "Création (musique, scénarios, images GAN), recommandations (filtrage collaboratif, par contenu, hybride), effets visuels et deepfakes, traitement du langage (sous-titres, traduction), modération et curation."
+       "r": "Création (musique, scénarios, images GAN), recommandations (filtrage collaboratif, par contenu, hybride), effets visuels et deepfakes, traitement du langage (sous-titres, traduction), modération et curation.",
+       "explication": "L'IA dans les médias : créer (images, musique), recommander (ce que Netflix te propose), modifier les images (deepfakes), traduire ou sous-titrer, et modérer les commentaires."
       },
       {
        "id": "card:medi:c13:015",
        "q": "Quels sont les 7 défis des médias face à l'IA (Becquet) ?",
-       "r": "Définir ce que l'IA peut faire, gouverner les usages et former, mesurer les gains, repenser l'accès à l'info, défendre l'économie du lien, préserver l'autonomie technologique, vérifier dans un espace saturé."
+       "r": "Définir ce que l'IA peut faire, gouverner les usages et former, mesurer les gains, repenser l'accès à l'info, défendre l'économie du lien, préserver l'autonomie technologique, vérifier dans un espace saturé.",
+       "explication": "Les sept défis se résument à : comprendre et encadrer l'IA, former les journalistes, protéger le lien avec les lecteurs, rester indépendant des géants technologiques, et continuer à vérifier dans un monde rempli de contenus artificiels."
       },
       {
        "id": "card:medi:c13:016",
@@ -4604,12 +4788,14 @@
       {
        "id": "card:medi:c13:017",
        "q": "Quelles sont les quatre exigences de la RTBF sur l'IA ?",
-       "r": "Supervision éditoriale humaine, pas de réplication de l'image ou de la voix de personnes réelles (sauf expérimentation identifiée), aucune donnée confidentielle, identification des contenus significativement générés."
+       "r": "Supervision éditoriale humaine, pas de réplication de l'image ou de la voix de personnes réelles (sauf expérimentation identifiée), aucune donnée confidentielle, identification des contenus significativement générés.",
+       "explication": "Les règles de la RTBF : un humain garde toujours le contrôle éditorial, on n'imite pas la voix ou le visage de vraies personnes, on ne donne pas de données confidentielles à l'IA, et on signale les contenus générés."
       },
       {
        "id": "card:medi:c13:018",
        "q": "Que montre Patrick Champagne dans Faire l'opinion (1991) ?",
-       "r": "L'opinion publique est produite par des acteurs (sondeurs, journalistes, politologues) qui choisissent les questions et interprètent ; publié, le sondage devient un élément du jeu politique."
+       "r": "L'opinion publique est produite par des acteurs (sondeurs, journalistes, politologues) qui choisissent les questions et interprètent ; publié, le sondage devient un élément du jeu politique.",
+       "explication": "Pour Champagne, l'opinion publique est « fabriquée » : ceux qui posent les questions des sondages et les interprètent choisissent déjà ce qu'on mesure. Publié, le sondage influence à son tour le débat."
       },
       {
        "id": "card:medi:c13:019",
@@ -4620,7 +4806,8 @@
       {
        "id": "card:medi:c13:020",
        "q": "Le citoyen est-il spectateur ou acteur ?",
-       "r": "Les degrés d'implication varient selon les sujets ; le spectateur n'est pas passif (il juge, discute), mais les possibilités de s'informer et de peser sont inégales. L'opinion publique est un processus."
+       "r": "Les degrés d'implication varient selon les sujets ; le spectateur n'est pas passif (il juge, discute), mais les possibilités de s'informer et de peser sont inégales. L'opinion publique est un processus.",
+       "explication": "Le citoyen n'est ni totalement passif ni totalement acteur : il juge et discute, mais tout le monde n'a pas les mêmes moyens de s'informer et de peser. L'opinion se construit en continu."
       }
      ],
      "quiz": [

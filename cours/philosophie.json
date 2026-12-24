@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "FILO1114 — Philosophie (Pascal Chabot)",
- "createdAt": "2026-12-24T15:04:43.000Z",
+ "createdAt": "2026-12-24T15:25:20.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du syllabus FILO1114 2026-2027 (Pascal Chabot) déposé dans le dossier Drive IHECS STUDY OS."
@@ -146,7 +146,8 @@
       {
        "id": "card:filo:c1:001",
        "q": "Qui était Socrate ?",
-       "r": "Le père de la philosophie (470 – 399 av. J.-C.). Il n'a rien écrit ; on connaît sa pensée par les dialogues de Platon. Il vivait de manière ascétique et irritait ses contemporains par son ironie et sa mise en doute de leurs certitudes."
+       "r": "Le père de la philosophie (470 – 399 av. J.-C.). Il n'a rien écrit ; on connaît sa pensée par les dialogues de Platon. Il vivait de manière ascétique et irritait ses contemporains par son ironie et sa mise en doute de leurs certitudes.",
+       "explication": "« Ascétique » = qui vit avec très peu, sans luxe. Comme Socrate n'a rien écrit, tout ce qu'on sait de lui passe par Platon, son élève : on lit Socrate à travers les yeux d'un autre."
       },
       {
        "id": "card:filo:c1:002",
@@ -157,7 +158,8 @@
       {
        "id": "card:filo:c1:003",
        "q": "Quelles sont les deux grandes maximes de l'enseignement de Socrate ?",
-       "r": "« Je sais que je ne sais rien » et « Connais-toi toi-même »."
+       "r": "« Je sais que je ne sais rien » et « Connais-toi toi-même ».",
+       "explication": "Les deux vont ensemble : reconnaître ce qu'on ignore (« je sais que je ne sais rien ») est le point de départ pour chercher la vérité, en commençant par soi-même (« connais-toi toi-même », inscrit au temple de Delphes)."
       },
       {
        "id": "card:filo:c1:004",
@@ -186,12 +188,14 @@
       {
        "id": "card:filo:c1:008",
        "q": "Quel lien le Banquet établit-il entre l'amour et la philosophie ?",
-       "r": "L'initiation amoureuse décrit le cheminement de la philosophie : s'élever des beautés d'ici-bas jusqu'à la science et à la contemplation du beau en soi."
+       "r": "L'initiation amoureuse décrit le cheminement de la philosophie : s'élever des beautés d'ici-bas jusqu'à la science et à la contemplation du beau en soi.",
+       "explication": "Même mouvement dans l'amour et la philosophie : partir de ce qui nous attire ici-bas (un beau visage) pour s'élever vers ce qui est plus vrai et plus durable (la beauté en elle-même). Le philosophe est un amoureux du savoir."
       },
       {
        "id": "card:filo:c1:009",
        "q": "Quels furent les arguments des juges athéniens qui condamnèrent Socrate ?",
-       "r": "L'impiété (ne pas croire aux dieux de l'État et introduire de nouvelles divinités) et la corruption de la jeunesse. Contexte : Athènes affaiblie par 30 ans de guerres cherchait des boucs émissaires."
+       "r": "L'impiété (ne pas croire aux dieux de l'État et introduire de nouvelles divinités) et la corruption de la jeunesse. Contexte : Athènes affaiblie par 30 ans de guerres cherchait des boucs émissaires.",
+       "explication": "« Impiété » = manque de respect envers les dieux. Le contexte compte : Athènes, battue après de longues guerres, cherche des coupables. Socrate, qui dérange avec ses questions, devient un « bouc émissaire »."
       },
       {
        "id": "card:filo:c1:010",
@@ -226,7 +230,8 @@
       {
        "id": "card:filo:c1:015",
        "q": "Comment Aristote utilise-t-il le juste milieu pour déterminer le meilleur régime ?",
-       "r": "Il préfère les régimes modérés où la classe moyenne joue un rôle important, et craint les excès des gouvernements des très riches ou des très pauvres."
+       "r": "Il préfère les régimes modérés où la classe moyenne joue un rôle important, et craint les excès des gouvernements des très riches ou des très pauvres.",
+       "explication": "Le juste milieu appliqué à la politique : ni le gouvernement des très riches, ni celui des très pauvres, mais un régime où une large classe moyenne équilibre les deux. Pas d'excès, donc plus de stabilité."
       },
       {
        "id": "card:filo:c1:016",
@@ -513,7 +518,8 @@
       {
        "id": "card:filo:c2:003",
        "q": "Pour Descartes, la connaissance provient-elle de l'esprit ou des sensations ?",
-       "r": "De l'esprit (l'entendement). Notre vision est toujours déjà construite par l'esprit."
+       "r": "De l'esprit (l'entendement). Notre vision est toujours déjà construite par l'esprit.",
+       "explication": "« Entendement » = la capacité de comprendre, la raison. Pour Descartes, ce que tu vois est déjà interprété par ton esprit : c'est lui qui donne forme à ce que les sens reçoivent."
       },
       {
        "id": "card:filo:c2:004",
@@ -530,27 +536,32 @@
       {
        "id": "card:filo:c2:006",
        "q": "Pourquoi les distinctions cartésiennes ont-elles été souvent critiquées ?",
-       "r": "La première réduit le monde à l'étendue géométrique (mathématisation du monde) ; la seconde sépare l'esprit et le corps et éloigne la philosophie du sensible et du concret (la « catastrophe cartésienne » selon Koestler)."
+       "r": "La première réduit le monde à l'étendue géométrique (mathématisation du monde) ; la seconde sépare l'esprit et le corps et éloigne la philosophie du sensible et du concret (la « catastrophe cartésienne » selon Koestler).",
+       "explication": "Deux critiques : 1) voir le monde seulement comme des formes et des mesures (tout devient chiffres) ; 2) séparer l'esprit du corps comme deux choses étrangères, alors que nous vivons nos émotions avec notre corps."
       },
       {
        "id": "card:filo:c2:007",
        "q": "En quoi la philosophie cartésienne est-elle emblématique du projet moderne ?",
-       "r": "Elle privilégie la méditation personnelle, prend la science pour modèle de vérité et veut nous rendre « comme maîtres et possesseurs de la nature » pour améliorer la vie, notamment la santé."
+       "r": "Elle privilégie la méditation personnelle, prend la science pour modèle de vérité et veut nous rendre « comme maîtres et possesseurs de la nature » pour améliorer la vie, notamment la santé.",
+       "explication": "« Projet moderne » : faire confiance à sa propre raison (pas à la tradition), prendre la science comme modèle, et maîtriser la nature pour améliorer la vie (médecine, technique). Descartes en est le symbole."
       },
       {
        "id": "card:filo:c2:008",
        "q": "Quelles critiques adresse-t-on à l'idéal de maîtrise de la nature ?",
-       "r": "Une nature exploitée et défigurée, devenue étrangère (inquiétude environnementaliste), et la capacité humaine de s'autodétruire grâce aux techniques."
+       "r": "Une nature exploitée et défigurée, devenue étrangère (inquiétude environnementaliste), et la capacité humaine de s'autodétruire grâce aux techniques.",
+       "explication": "L'envers de la maîtrise : à force d'exploiter la nature, on l'abîme (crise écologique) ; et la technique qui devait nous servir peut nous détruire (la bombe atomique)."
       },
       {
        "id": "card:filo:c2:009",
        "q": "En quoi Pascal était-il bien plus qu'un philosophe ?",
-       "r": "Mathématicien précoce, inventeur de la Pascaline (ancêtre des calculatrices) et de l'ancêtre de l'autobus, théologien proche du jansénisme et grand prosateur."
+       "r": "Mathématicien précoce, inventeur de la Pascaline (ancêtre des calculatrices) et de l'ancêtre de l'autobus, théologien proche du jansénisme et grand prosateur.",
+       "explication": "Pour retenir Pascal : un génie des maths (la Pascaline, la première machine à calculer mécanique), un croyant passionné et un grand écrivain (les Pensées). Philosophie, science et foi chez une même personne."
       },
       {
        "id": "card:filo:c2:010",
        "q": "Quel événement a bouleversé la vie et la vocation de Pascal ?",
-       "r": "En 1654, un accident de carrosse, puis la nuit mystique du 23 novembre 1654 consignée dans le Mémorial : la recherche de Dieu devient le centre de sa vie."
+       "r": "En 1654, un accident de carrosse, puis la nuit mystique du 23 novembre 1654 consignée dans le Mémorial : la recherche de Dieu devient le centre de sa vie.",
+       "explication": "« Mémorial » : un petit papier où Pascal raconte sa nuit d'extase religieuse ; il l'a cousu dans son vêtement et l'a gardé sur lui jusqu'à sa mort. Après cette nuit, Dieu devient le centre de sa vie."
       },
       {
        "id": "card:filo:c2:011",
@@ -852,22 +863,26 @@
       {
        "id": "card:filo:c3:001",
        "q": "Qui était Emmanuel Kant ?",
-       "r": "Le plus illustre philosophe allemand (1724 – 1804), marqué par le piétisme, auteur des trois Critiques et de la révolution philosophique la plus profonde. Vie d'une grande rigueur."
+       "r": "Le plus illustre philosophe allemand (1724 – 1804), marqué par le piétisme, auteur des trois Critiques et de la révolution philosophique la plus profonde. Vie d'une grande rigueur.",
+       "explication": "« Piétisme » = un courant protestant qui insiste sur la morale et la foi intérieure, sans grands rituels. On raconte que Kant était si régulier dans ses promenades que ses voisins réglaient leur montre sur lui."
       },
       {
        "id": "card:filo:c3:002",
        "q": "Quelles sont pour Kant les quatre questions fondamentales de la philosophie ?",
-       "r": "Que puis-je savoir ? (métaphysique) Que dois-je faire ? (morale) Que m'est-il permis d'espérer ? (religion) Qu'est-ce que l'homme ? (anthropologie, à laquelle les trois autres se ramènent)."
+       "r": "Que puis-je savoir ? (métaphysique) Que dois-je faire ? (morale) Que m'est-il permis d'espérer ? (religion) Qu'est-ce que l'homme ? (anthropologie, à laquelle les trois autres se ramènent).",
+       "explication": "Les quatre questions couvrent toute la vie : connaître (que puis-je savoir ?), agir (que dois-je faire ?), espérer (que m'est-il permis d'espérer ?). Elles mènent toutes à la dernière : qu'est-ce que l'homme ?"
       },
       {
        "id": "card:filo:c3:003",
        "q": "Pourquoi la connaissance philosophique demeure-t-elle « subjectivement historique » ?",
-       "r": "La philosophie est infinie et jamais achevée ; le philosophe pense avec les concepts et le savoir de son époque. À l'inverse, les mathématiques ont une validité indépendante de l'époque (2 + 2 = 4)."
+       "r": "La philosophie est infinie et jamais achevée ; le philosophe pense avec les concepts et le savoir de son époque. À l'inverse, les mathématiques ont une validité indépendante de l'époque (2 + 2 = 4).",
+       "explication": "2 + 2 = 4 est vrai en tout temps. Un philosophe, lui, pense avec les connaissances et les questions de son époque. On ne peut pas « apprendre » la philosophie une fois pour toutes, il faut apprendre à philosopher."
       },
       {
        "id": "card:filo:c3:004",
        "q": "Qu'est-ce qu'un misologue ?",
-       "r": "Étymologiquement, celui qui n'aime pas le savoir : un philosophe coupé des sciences de son temps, dont la sagesse reste incomplète."
+       "r": "Étymologiquement, celui qui n'aime pas le savoir : un philosophe coupé des sciences de son temps, dont la sagesse reste incomplète.",
+       "explication": "« Miso » = détester, « logos » = savoir, raison (comme dans « misogyne »). Le misologue est le philosophe qui ignore les sciences de son temps : sa réflexion reste incomplète."
       },
       {
        "id": "card:filo:c3:005",
@@ -914,7 +929,8 @@
       {
        "id": "card:filo:c3:012",
        "q": "Pourquoi la pensée de Kant est-elle emblématique des Lumières ?",
-       "r": "Confiance dans la raison, sujet au centre de la connaissance, autonomie morale sans dépendre des dogmes religieux ; « Sapere aude » ; sortie de la minorité ; soutien à la Révolution française."
+       "r": "Confiance dans la raison, sujet au centre de la connaissance, autonomie morale sans dépendre des dogmes religieux ; « Sapere aude » ; sortie de la minorité ; soutien à la Révolution française.",
+       "explication": "« Sapere aude » = « ose savoir » (penser par toi-même). « Sortir de la minorité » = devenir adulte dans sa pensée. Kant fait confiance à la raison de chacun, sans dépendre d'une Église ou d'un maître."
       },
       {
        "id": "card:filo:c3:013",
@@ -925,7 +941,8 @@
       {
        "id": "card:filo:c3:014",
        "q": "Que retient Michel Foucault du texte de Kant sur les Lumières ?",
-       "r": "Les Lumières sont la première époque qui pense sa propre actualité : la philosophie problématise son présent comme un événement."
+       "r": "Les Lumières sont la première époque qui pense sa propre actualité : la philosophie problématise son présent comme un événement.",
+       "explication": "Foucault remarque que Kant est le premier à se demander « qu'est-ce qui se passe aujourd'hui ? ». La philosophie ne parle plus seulement de vérités éternelles, elle réfléchit à son propre présent."
       }
      ],
      "quiz": [
@@ -1167,7 +1184,8 @@
       {
        "id": "card:filo:c4:002",
        "q": "En quoi Schopenhauer hérite-t-il de la distinction kantienne phénomène / noumène et la transforme-t-il ?",
-       "r": "Il garde la distinction mais affirme que la chose en soi peut être connue : c'est la volonté, force qui anime la nature et la conduite humaine."
+       "r": "Il garde la distinction mais affirme que la chose en soi peut être connue : c'est la volonté, force qui anime la nature et la conduite humaine.",
+       "explication": "Kant disait : la chose en soi est inconnaissable. Schopenhauer répond : on peut la connaître de l'intérieur, en sentant en nous ce désir aveugle de vivre. Ce vouloir-vivre est la chose en soi de tout l'univers."
       },
       {
        "id": "card:filo:c4:003",
@@ -1178,12 +1196,14 @@
       {
        "id": "card:filo:c4:004",
        "q": "Qu'est-ce qui peut atténuer la souffrance selon Schopenhauer ?",
-       "r": "L'art, surtout la musique ; la pitié (empruntée à la pensée hindoue) ; et un détachement radical du désir, une sorte de Nirvana."
+       "r": "L'art, surtout la musique ; la pitié (empruntée à la pensée hindoue) ; et un détachement radical du désir, une sorte de Nirvana.",
+       "explication": "Trois remèdes : l'art (surtout la musique, qui nous fait oublier nos désirs un moment), la pitié (souffrir avec les autres nous relie à eux) et le renoncement au désir (comme dans le bouddhisme, le « Nirvana »)."
       },
       {
        "id": "card:filo:c4:005",
        "q": "Quelle influence Schopenhauer exerça-t-il sur Nietzsche ?",
-       "r": "Nietzsche (Schopenhauer éducateur) reprend l'idée que la chose en soi est une volonté, mais en fait une volonté de puissance, animée par la domination."
+       "r": "Nietzsche (Schopenhauer éducateur) reprend l'idée que la chose en soi est une volonté, mais en fait une volonté de puissance, animée par la domination.",
+       "explication": "Point commun : la volonté. Différence : pour Schopenhauer, la volonté fait souffrir, il faut s'en détacher (pessimisme) ; pour Nietzsche, la volonté de puissance est une force créatrice qu'il faut affirmer."
       },
       {
        "id": "card:filo:c4:006",
@@ -1206,7 +1226,8 @@
       {
        "id": "card:filo:c4:009",
        "q": "Qu'est-ce que le ressentiment qui anime la morale des esclaves ?",
-       "r": "Une réaction au sentiment de puissance d'autrui : jalousie, rancœur, amertume de ceux qui ne savent pas créer. Il fonde les valeurs traditionnelles de bien et de mal."
+       "r": "Une réaction au sentiment de puissance d'autrui : jalousie, rancœur, amertume de ceux qui ne savent pas créer. Il fonde les valeurs traditionnelles de bien et de mal.",
+       "explication": "Exemple : quelqu'un qui n'arrive pas à réussir et dit que « réussir, c'est mal », par jalousie. Le ressentiment transforme une faiblesse en valeur morale. Pour Nietzsche, beaucoup de valeurs traditionnelles en sont nées."
       },
       {
        "id": "card:filo:c4:010",
@@ -1217,7 +1238,8 @@
       {
        "id": "card:filo:c4:011",
        "q": "Quelle différence Nietzsche fait-il entre grand et petit égoïsme ?",
-       "r": "Le petit égoïsme préserve mesquinement ses intérêts ; le grand égoïsme est une affirmation créatrice de sa puissance, que les morales condamnent à tort par ressentiment."
+       "r": "Le petit égoïsme préserve mesquinement ses intérêts ; le grand égoïsme est une affirmation créatrice de sa puissance, que les morales condamnent à tort par ressentiment.",
+       "explication": "Le petit égoïsme garde mesquinement ce qu'il a. Le grand égoïsme veut s'épanouir pleinement et créer. Nietzsche défend le second, que les morales traditionnelles condamnent à tort."
       },
       {
        "id": "card:filo:c4:012",
@@ -1228,17 +1250,20 @@
       {
        "id": "card:filo:c4:013",
        "q": "Que signifie le mot de Nietzsche : « Dieu est mort » ?",
-       "r": "Moralement : la fin d'une morale du ressentiment et de la culpabilité. Culturellement : le reflux des religions et la laïcisation. Philosophiquement : un événement joyeux qui libère l'horizon, contre la vision tragique de Dostoïevski."
+       "r": "Moralement : la fin d'une morale du ressentiment et de la culpabilité. Culturellement : le reflux des religions et la laïcisation. Philosophiquement : un événement joyeux qui libère l'horizon, contre la vision tragique de Dostoïevski.",
+       "explication": "Ce n'est pas un constat sur Dieu lui-même : c'est l'idée que dans notre culture, la croyance en Dieu ne fonde plus les valeurs. Pour Nietzsche, c'est une libération : à l'homme de créer ses propres valeurs."
       },
       {
        "id": "card:filo:c4:014",
        "q": "Que signifie : l'homme est « un pont et non un but » ?",
-       "r": "L'homme est un être de transition, « une corde tendue entre la bête et le Surhomme », destiné à être dépassé (Ainsi parlait Zarathoustra)."
+       "r": "L'homme est un être de transition, « une corde tendue entre la bête et le Surhomme », destiné à être dépassé (Ainsi parlait Zarathoustra).",
+       "explication": "Image : une corde tendue entre l'animal et le surhomme, au-dessus d'un abîme. L'homme actuel n'est pas une fin, c'est un passage vers quelque chose de plus grand."
       },
       {
        "id": "card:filo:c4:015",
        "q": "Quelles sont les deux contestations majeures du nietzschéisme ?",
-       "r": "Morale : l'apologie de la force mènerait à la barbarie. Politique : la haine de la démocratie et de l'égalité, et la récupération (erronée mais possible) par le nazisme."
+       "r": "Morale : l'apologie de la force mènerait à la barbarie. Politique : la haine de la démocratie et de l'égalité, et la récupération (erronée mais possible) par le nazisme.",
+       "explication": "Deux critiques : morale (si la force est la valeur suprême, on justifie la loi du plus fort) et politique (Nietzsche méprise l'égalité ; les nazis l'ont récupéré, en déformant sa pensée)."
       }
      ],
      "quiz": [
@@ -1461,17 +1486,20 @@
       {
        "id": "card:filo:c5:002",
        "q": "Pourquoi l'intelligence ne peut-elle saisir le vivant selon Bergson ?",
-       "r": "Elle vise à fabriquer et ne retient que le solide, le stable, l'immobile : ce qu'il y a de fluide et de proprement vital lui échappe."
+       "r": "Elle vise à fabriquer et ne retient que le solide, le stable, l'immobile : ce qu'il y a de fluide et de proprement vital lui échappe.",
+       "explication": "Exemple : pour étudier un oiseau, l'intelligence le découpe en parties (os, plumes) ou le photographie immobile. Mais le vol, le mouvement vivant, lui échappe. Elle est faite pour fabriquer des objets, pas pour saisir la vie."
       },
       {
        "id": "card:filo:c5:003",
        "q": "Quelles sont les quatre étapes par lesquelles Bergson élargit l'intuition ?",
-       "r": "1) Vision directe de l'esprit par l'esprit (flux intérieur). 2) Contact avec l'inconscient. 3) Accès à autrui par sympathie (endosmose). 4) Sympathie avec la vie : l'élan vital."
+       "r": "1) Vision directe de l'esprit par l'esprit (flux intérieur). 2) Contact avec l'inconscient. 3) Accès à autrui par sympathie (endosmose). 4) Sympathie avec la vie : l'élan vital.",
+       "explication": "L'intuition s'élargit par cercles : d'abord sentir son propre flux intérieur, puis son inconscient, puis les autres (par sympathie, « endosmose » = comme un liquide qui passe d'un milieu à l'autre), enfin toute la vie (l'élan vital)."
       },
       {
        "id": "card:filo:c5:004",
        "q": "Qu'est-ce que l'élan vital ?",
-       "r": "L'exigence de création et l'impulsion originelle d'où est issue la vie, qui fait surgir des réalités toujours plus complexes ; on l'a rapproché de Dieu, comme principe de vie (Spinoza : Deus sive Natura)."
+       "r": "L'exigence de création et l'impulsion originelle d'où est issue la vie, qui fait surgir des réalités toujours plus complexes ; on l'a rapproché de Dieu, comme principe de vie (Spinoza : Deus sive Natura).",
+       "explication": "Image : une poussée qui traverse toute l'histoire de la vie et la pousse à inventer des formes toujours plus complexes (des bactéries jusqu'à l'humain). « Deus sive Natura » (Spinoza) = « Dieu, c'est-à-dire la Nature »."
       },
       {
        "id": "card:filo:c5:005",
@@ -1482,7 +1510,8 @@
       {
        "id": "card:filo:c5:006",
        "q": "Pourquoi l'exemple de la mélodie illustre-t-il la durée ?",
-       "r": "Nous percevons les notes les unes dans les autres, comme un tout vivant ; si l'on allonge une note, c'est un changement qualitatif de toute la phrase qui nous avertit."
+       "r": "Nous percevons les notes les unes dans les autres, comme un tout vivant ; si l'on allonge une note, c'est un changement qualitatif de toute la phrase qui nous avertit.",
+       "explication": "Dans une mélodie, tu n'entends pas des notes séparées les unes après les autres : chaque note colore la suivante. Si une seule est plus longue, c'est toute la phrase musicale qui change. La durée vécue est un tout continu."
       },
       {
        "id": "card:filo:c5:007",
@@ -1499,12 +1528,14 @@
       {
        "id": "card:filo:c5:009",
        "q": "Que signifie « la mystique appelle la mécanique » ?",
-       "r": "Pour s'élever spirituellement, l'humanité doit se libérer de l'aliénation matérielle, ce qui passe par le développement technique."
+       "r": "Pour s'élever spirituellement, l'humanité doit se libérer de l'aliénation matérielle, ce qui passe par le développement technique.",
+       "explication": "Pour s'élever spirituellement (la mystique), l'humanité doit d'abord être libérée des tâches matérielles épuisantes, et c'est la technique (la mécanique) qui le permet."
       },
       {
        "id": "card:filo:c5:010",
        "q": "Qu'est-ce que l'« accident d'aiguillage » de la technique selon Bergson ?",
-       "r": "La technique, destinée à libérer tous les hommes, a été orientée vers le bien-être exagéré et le luxe de quelques-uns, laissant les autres sous le fardeau de la matière."
+       "r": "La technique, destinée à libérer tous les hommes, a été orientée vers le bien-être exagéré et le luxe de quelques-uns, laissant les autres sous le fardeau de la matière.",
+       "explication": "Image du train : la technique avait pris la bonne voie (libérer les hommes du travail pénible), mais un mauvais aiguillage l'a envoyée vers le luxe et le confort excessif de quelques-uns."
       },
       {
        "id": "card:filo:c5:011",
@@ -1709,12 +1740,14 @@
       {
        "id": "card:filo:c6:001",
        "q": "Comment Arendt définit-elle le système totalitaire ?",
-       "r": "Un système global de destruction de la réalité et des structures sociales, qui vise la domination totale et s'étend sans limite, « international dans son organisation, universel dans sa visée idéologique, planétaire dans ses aspirations »."
+       "r": "Un système global de destruction de la réalité et des structures sociales, qui vise la domination totale et s'étend sans limite, « international dans son organisation, universel dans sa visée idéologique, planétaire dans ses aspirations ».",
+       "explication": "Le totalitarisme veut tout contrôler : la vie publique, la vie privée, et même la réalité (il réécrit les faits). Il n'a pas de limite, ni dans un pays, ni dans le monde."
       },
       {
        "id": "card:filo:c6:002",
        "q": "Qu'ont en commun nazisme et stalinisme selon Arendt ?",
-       "r": "Pour eux, la vie est « superflue » et l'individu n'a aucun droit réel ; ils utilisent la propagande de masse et les mythes du complot pour imposer une autre conception du monde."
+       "r": "Pour eux, la vie est « superflue » et l'individu n'a aucun droit réel ; ils utilisent la propagande de masse et les mythes du complot pour imposer une autre conception du monde.",
+       "explication": "« Superflue » = en trop, sans valeur. Pour ces régimes, une vie humaine ne compte pas : on peut l'éliminer. La propagande et les théories du complot servent à imposer leur vision du monde."
       },
       {
        "id": "card:filo:c6:003",
@@ -1725,7 +1758,8 @@
       {
        "id": "card:filo:c6:004",
        "q": "Quelles critiques a suscitées la thèse de la banalité du mal ?",
-       "r": "On y a vu une minimisation des souffrances de la Shoah, voire une disculpation des auteurs, et une sous-estimation de leur imprégnation idéologique."
+       "r": "On y a vu une minimisation des souffrances de la Shoah, voire une disculpation des auteurs, et une sous-estimation de leur imprégnation idéologique.",
+       "explication": "Certains ont compris « banal » comme « pas grave » ou « pas coupable ». Arendt dit l'inverse : le mal est d'autant plus effrayant qu'il peut être commis par des gens ordinaires qui ne pensent pas."
       },
       {
        "id": "card:filo:c6:005",
@@ -1736,22 +1770,26 @@
       {
        "id": "card:filo:c6:006",
        "q": "Pourquoi le travail n'a-t-il pas la première place pour Arendt ?",
-       "r": "Il produit des biens de consommation qui ne durent pas, relève de la nécessité et non de la liberté, et a peu de dimension politique ; il doit rester privé."
+       "r": "Il produit des biens de consommation qui ne durent pas, relève de la nécessité et non de la liberté, et a peu de dimension politique ; il doit rester privé.",
+       "explication": "Exemple : faire le ménage ou cuisiner, c'est nécessaire, mais ça disparaît aussitôt (tout est à refaire demain). Pour Arendt, ce n'est pas là que l'humain exprime sa liberté : c'est dans l'action politique."
       },
       {
        "id": "card:filo:c6:007",
        "q": "Que signifie « une société de travailleurs sans travail » ?",
-       "r": "Une société qui glorifie le travail comme valeur centrale alors que l'automatisation le fait disparaître, et qui ne connaît plus d'activités plus hautes : « on ne peut rien imaginer de pire »."
+       "r": "Une société qui glorifie le travail comme valeur centrale alors que l'automatisation le fait disparaître, et qui ne connaît plus d'activités plus hautes : « on ne peut rien imaginer de pire ».",
+       "explication": "Le paradoxe : nous avons fait du travail la valeur qui définit notre vie, alors que les machines suppriment le travail. Que restera-t-il à ceux qui n'ont plus de travail, s'ils ne connaissent rien d'autre ?"
       },
       {
        "id": "card:filo:c6:008",
        "q": "Qu'est-ce qui distingue l'œuvre du travail ?",
-       "r": "L'œuvre produit des objets durables destinés à l'usage (bâtiments, institutions, œuvres d'art) et édifie un monde commun ; le travail produit des biens consommés qui ne durent pas."
+       "r": "L'œuvre produit des objets durables destinés à l'usage (bâtiments, institutions, œuvres d'art) et édifie un monde commun ; le travail produit des biens consommés qui ne durent pas.",
+       "explication": "Travail : le pain est mangé, il disparaît. Œuvre : une maison, une table, un livre durent et forment un monde commun qui nous survit."
       },
       {
        "id": "card:filo:c6:009",
        "q": "Que reproche Arendt à la culture de masse ?",
-       "r": "Elle traite l'œuvre d'art comme un bien de consommation et veut des loisirs plutôt que la culture : la culture est détruite pour engendrer le loisir, ce qui produit « une pourriture »."
+       "r": "Elle traite l'œuvre d'art comme un bien de consommation et veut des loisirs plutôt que la culture : la culture est détruite pour engendrer le loisir, ce qui produit « une pourriture ».",
+       "explication": "Exemple : un grand roman transformé en série facile à consommer et vite oubliée. Arendt craint que la culture (faite pour durer) soit réduite à un divertissement consommé comme une marchandise."
       },
       {
        "id": "card:filo:c6:010",
@@ -1768,7 +1806,8 @@
       {
        "id": "card:filo:c6:012",
        "q": "En quoi l'action ouvre-t-elle sur l'immortalité ?",
-       "r": "La nature tourne en cercle ; l'homme se meut en ligne droite vers la mort. Par l'action, il laisse une trace dans le domaine public : « les hommes ne sont pas nés pour mourir, mais pour innover »."
+       "r": "La nature tourne en cercle ; l'homme se meut en ligne droite vers la mort. Par l'action, il laisse une trace dans le domaine public : « les hommes ne sont pas nés pour mourir, mais pour innover ».",
+       "explication": "La nature tourne en rond (saisons, naissances, morts), l'individu vit une ligne droite vers la mort. Par l'action, on laisse une trace dans la mémoire des autres : une forme d'« immortalité » humaine."
       }
      ],
      "quiz": [
@@ -1957,27 +1996,32 @@
       {
        "id": "card:filo:c7:001",
        "q": "Quelles sont les sept opérations philosophiques ?",
-       "r": "Élucider, libérer, se connaître, transmettre, prospecter, transformer, réjouir."
+       "r": "Élucider, libérer, se connaître, transmettre, prospecter, transformer, réjouir.",
+       "explication": "Moyen mnémotechnique possible : « Élu, Libre, Connu, Transmis, Prospecteur, Transformé, Réjoui ». Retiens qu'elles forment un circuit : on va de soi vers le monde, puis du monde vers soi."
       },
       {
        "id": "card:filo:c7:002",
        "q": "Pourquoi la philosophie doit-elle justifier son existence ?",
-       "r": "On met en doute son utilité, surtout dans une société de l'efficacité. Mais demander à quoi elle sert est déjà une question philosophique ; elle sert à « nous faire » (Pauwels)."
+       "r": "On met en doute son utilité, surtout dans une société de l'efficacité. Mais demander à quoi elle sert est déjà une question philosophique ; elle sert à « nous faire » (Pauwels).",
+       "explication": "Dans une société qui demande « à quoi ça sert ? », la philosophie paraît inutile. Mais se demander à quoi sert la philosophie, c'est déjà philosopher. Elle ne sert pas à fabriquer des choses, elle sert à nous former."
       },
       {
        "id": "card:filo:c7:003",
        "q": "Montrez que la diversité des domaines caractérise la philosophie. Quels sont les principaux ?",
-       "r": "Chaque branche a un objet propre : métaphysique, ontologie, éthique et morale, épistémologie, esthétique, philosophie politique, philosophie du langage ; et aussi techniques, droit, histoire, mode, cinéma…"
+       "r": "Chaque branche a un objet propre : métaphysique, ontologie, éthique et morale, épistémologie, esthétique, philosophie politique, philosophie du langage ; et aussi techniques, droit, histoire, mode, cinéma…",
+       "explication": "Les branches à connaître : métaphysique (ce qui est au-delà du monde physique), éthique (bien agir), épistémologie (comment on connaît), esthétique (le beau), politique (vivre ensemble), langage."
       },
       {
        "id": "card:filo:c7:004",
        "q": "Quelle place l'émotion a-t-elle en philosophie ?",
-       "r": "Il n'y a pas de grande philosophie sans émotion : elle signale que quelque chose importe ; la philosophie transforme ensuite cette expérience en pensée (Pascal, Nietzsche, Bergson)."
+       "r": "Il n'y a pas de grande philosophie sans émotion : elle signale que quelque chose importe ; la philosophie transforme ensuite cette expérience en pensée (Pascal, Nietzsche, Bergson).",
+       "explication": "Exemple : la peur de la mort chez Pascal, l'émerveillement chez Bergson. L'émotion signale qu'une question compte vraiment ; le travail philosophique consiste ensuite à la transformer en pensée claire."
       },
       {
        "id": "card:filo:c7:005",
        "q": "Pourquoi les philosophes sont-ils parfois difficiles à lire ?",
-       "r": "Parfois par défaut de communication (Boileau, Buffon), mais aussi parce qu'ils font des distinctions subtiles qui exigent un vocabulaire riche, comme les Esquimaux pour la neige. Wittgenstein : le langage peut aussi ensorceler la pensée."
+       "r": "Parfois par défaut de communication (Boileau, Buffon), mais aussi parce qu'ils font des distinctions subtiles qui exigent un vocabulaire riche, comme les Esquimaux pour la neige. Wittgenstein : le langage peut aussi ensorceler la pensée.",
+       "explication": "Deux raisons : parfois l'auteur écrit mal ; mais souvent il a besoin de mots précis pour faire des distinctions fines, comme les peuples du Grand Nord qui auraient de nombreux mots pour la neige."
       },
       {
        "id": "card:filo:c7:006",
@@ -1988,12 +2032,14 @@
       {
        "id": "card:filo:c7:007",
        "q": "Pourquoi l'élucidation modifie-t-elle notre manière de voir ? Donnez l'exemple du travail.",
-       "r": "Elle déplace le regard au lieu d'ajouter une information : le travail n'est pas seulement du temps échangé contre un salaire, car notre temps est limité et irremplaçable ; surgit la question du sens du travail."
+       "r": "Elle déplace le regard au lieu d'ajouter une information : le travail n'est pas seulement du temps échangé contre un salaire, car notre temps est limité et irremplaçable ; surgit la question du sens du travail.",
+       "explication": "Élucider ne donne pas une nouvelle information, mais un nouveau regard. Exemple : on pense « je travaille pour gagner de l'argent ». En réalisant que je donne une partie de mon temps de vie, irremplaçable, je me demande : ce travail a-t-il du sens ?"
       },
       {
        "id": "card:filo:c7:008",
        "q": "Comment l'élucidation fait-elle de la philosophie un jeu entre la vie et la théorie ?",
-       "r": "Un thème existe deux fois, vécu et pensé ; la pensée transforme la vie et la vie transforme (ou conteste) la pensée. Une philosophie vivante reste inachevée."
+       "r": "Un thème existe deux fois, vécu et pensé ; la pensée transforme la vie et la vie transforme (ou conteste) la pensée. Une philosophie vivante reste inachevée.",
+       "explication": "Un thème existe deux fois : on le vit (l'amour) et on le pense (une théorie de l'amour). Les deux se transforment l'un l'autre. C'est pour ça que la philosophie n'est jamais finie."
       },
       {
        "id": "card:filo:c7:009",
@@ -2004,7 +2050,8 @@
       {
        "id": "card:filo:c7:010",
        "q": "Que reproche Voltaire à Pascal ?",
-       "r": "D'avoir généralisé sa propre expérience malheureuse de l'existence en vérité universelle : refuser cela est un geste de libération."
+       "r": "D'avoir généralisé sa propre expérience malheureuse de l'existence en vérité universelle : refuser cela est un geste de libération.",
+       "explication": "Voltaire dit à Pascal : ce n'est pas parce que toi, tu vis l'existence comme misérable que c'est vrai pour tout le monde. Refuser qu'on nous impose une vision noire de la vie, c'est un geste de libération."
       },
       {
        "id": "card:filo:c7:011",
@@ -2021,12 +2068,14 @@
       {
        "id": "card:filo:c7:013",
        "q": "Comment Bergson conçoit-il la liberté ?",
-       "r": "Les habitudes et les opinions d'autrui forment une « croûte » sur le moi ; nous sommes libres quand l'acte émane de notre personnalité entière (le moi profond), avec la ressemblance « entre l'œuvre et l'artiste »."
+       "r": "Les habitudes et les opinions d'autrui forment une « croûte » sur le moi ; nous sommes libres quand l'acte émane de notre personnalité entière (le moi profond), avec la ressemblance « entre l'œuvre et l'artiste ».",
+       "explication": "La « croûte » : les habitudes et les opinions des autres recouvrent notre vrai moi. On est libre quand on agit à partir de soi tout entier, comme une œuvre qui ressemble à son artiste."
       },
       {
        "id": "card:filo:c7:014",
        "q": "Pourquoi élucider et libérer sont-elles deux opérations liées ?",
-       "r": "Élucider fait voir autrement ; libérer en tire les conséquences en se dégageant de ce qui enferme (comme le prisonnier de la caverne). Elles mènent à la question : qui suis-je ? (se connaître)."
+       "r": "Élucider fait voir autrement ; libérer en tire les conséquences en se dégageant de ce qui enferme (comme le prisonnier de la caverne). Elles mènent à la question : qui suis-je ? (se connaître).",
+       "explication": "Comme dans la caverne de Platon : d'abord on voit que ce sont des ombres (élucider), puis on se libère des chaînes (libérer). Et on arrive à la question suivante : qui suis-je ?"
       }
      ],
      "quiz": [
@@ -2210,22 +2259,26 @@
       {
        "id": "card:filo:c8:001",
        "q": "Pourquoi la connaissance de soi est-elle nécessaire en philosophie ?",
-       "r": "Pour avoir prise sur son destin (et ne pas vivre selon la doxa), se maîtriser, découvrir une vocation, donner un sens à sa vie ; et parce qu'une pensée ne convainc que si elle rencontre l'expérience de celui qui la porte (vérités de ventre)."
+       "r": "Pour avoir prise sur son destin (et ne pas vivre selon la doxa), se maîtriser, découvrir une vocation, donner un sens à sa vie ; et parce qu'une pensée ne convainc que si elle rencontre l'expérience de celui qui la porte (vérités de ventre).",
+       "explication": "Sans se connaître, on vit selon ce que pensent les autres (la « doxa »). Se connaître permet de choisir sa vie et de trouver ce qui compte vraiment pour soi."
       },
       {
        "id": "card:filo:c8:002",
        "q": "Que dit saint Augustin sur la connaissance de soi ?",
-       "r": "« Ne va pas au-dehors, rentre en toi-même. C'est dans l'homme intérieur qu'habite la vérité » (Noli foras ire…)."
+       "r": "« Ne va pas au-dehors, rentre en toi-même. C'est dans l'homme intérieur qu'habite la vérité » (Noli foras ire…).",
+       "explication": "Pour Augustin, la vérité ne se trouve pas en cherchant à l'extérieur, mais en regardant à l'intérieur de soi (« noli foras ire » = ne va pas au-dehors, en latin). Pour lui, c'est là qu'on rencontre Dieu."
       },
       {
        "id": "card:filo:c8:003",
        "q": "Quelle difficulté Claire Marin souligne-t-elle ?",
-       "r": "L'existence est labyrinthique : hasards, rencontres et blessures nous mènent ailleurs que prévu. Se connaître, c'est comprendre ce que nous sommes devenus, pas découvrir un plan caché."
+       "r": "L'existence est labyrinthique : hasards, rencontres et blessures nous mènent ailleurs que prévu. Se connaître, c'est comprendre ce que nous sommes devenus, pas découvrir un plan caché.",
+       "explication": "« Labyrinthique » = comme un labyrinthe, plein de détours. La vie ne suit pas un plan : rencontres, accidents, blessures nous changent. Se connaître, c'est comprendre ce qu'on est devenu, pas trouver un « vrai moi » caché."
       },
       {
        "id": "card:filo:c8:004",
        "q": "Quelle est la conception de Montaigne ?",
-       "r": "Dans les Essais (1580), il est « la matière de son livre » : connaissance de soi comme sincérité (« un livre de bonne foi »). Paradoxe : plus il parle de lui, plus il nous parle de nous ; l'universel est au cœur du singulier."
+       "r": "Dans les Essais (1580), il est « la matière de son livre » : connaissance de soi comme sincérité (« un livre de bonne foi »). Paradoxe : plus il parle de lui, plus il nous parle de nous ; l'universel est au cœur du singulier.",
+       "explication": "Montaigne parle de lui avec sincérité dans les Essais, et chaque lecteur s'y reconnaît. Le paradoxe : plus on parle honnêtement de soi, plus on touche ce qui est commun à tous les humains."
       },
       {
        "id": "card:filo:c8:005",
@@ -2242,17 +2295,20 @@
       {
        "id": "card:filo:c8:007",
        "q": "Pourquoi Pascal dit-il que « le moi est haïssable » ?",
-       "r": "Il est injuste (il se fait le centre de tout) et incommode aux autres (il veut les asservir). La connaissance de soi risque de devenir obsession, narcissisme (philautie)."
+       "r": "Il est injuste (il se fait le centre de tout) et incommode aux autres (il veut les asservir). La connaissance de soi risque de devenir obsession, narcissisme (philautie).",
+       "explication": "« Haïssable » = détestable. Le moi veut être le centre de tout et soumettre les autres. Le risque de trop chercher à se connaître : devenir obsédé par soi-même (narcissisme)."
       },
       {
        "id": "card:filo:c8:008",
        "q": "Pourquoi se connaître est-il une tâche infinie ?",
-       "r": "Nietzsche : l'homme peut retirer « soixante-dix fois sept peaux » sans atteindre son vrai moi ; le soi est un puits sans fond et change pendant qu'on l'observe. C'est une quête, jamais une possession."
+       "r": "Nietzsche : l'homme peut retirer « soixante-dix fois sept peaux » sans atteindre son vrai moi ; le soi est un puits sans fond et change pendant qu'on l'observe. C'est une quête, jamais une possession.",
+       "explication": "Comme un oignon dont on enlève les couches sans jamais trouver un noyau : on n'arrive jamais au fond de soi. Et en plus, on change pendant qu'on s'observe."
       },
       {
        "id": "card:filo:c8:009",
        "q": "Quelle « bonne question » Nietzsche propose-t-il pour se connaître ?",
-       "r": "« Qu'as-tu vraiment aimé jusqu'à ce jour ? » La série de nos objets de vénération révèle la loi de notre vrai moi, qui est « infiniment au-dessus » de nous, non caché au fond."
+       "r": "« Qu'as-tu vraiment aimé jusqu'à ce jour ? » La série de nos objets de vénération révèle la loi de notre vrai moi, qui est « infiniment au-dessus » de nous, non caché au fond.",
+       "explication": "Plutôt que de chercher en toi un moi caché, fais la liste de ce que tu as vraiment aimé (personnes, livres, activités). Cette liste dessine qui tu veux devenir."
       },
       {
        "id": "card:filo:c8:010",
@@ -2263,7 +2319,8 @@
       {
        "id": "card:filo:c8:011",
        "q": "Pourquoi transmettre est-il une opération philosophique centrale ?",
-       "r": "Il n'y a pas de philosophie privée : la pensée doit sortir de soi pour être discutée, critiquée, reprise. C'est l'opération charnière entre le mouvement vers soi et le retour vers le monde (inspirer / expirer)."
+       "r": "Il n'y a pas de philosophie privée : la pensée doit sortir de soi pour être discutée, critiquée, reprise. C'est l'opération charnière entre le mouvement vers soi et le retour vers le monde (inspirer / expirer).",
+       "explication": "Une pensée qui reste dans ta tête n'est pas encore de la philosophie : elle doit être dite, discutée, critiquée par d'autres. Image : se connaître c'est inspirer, transmettre c'est expirer."
       },
       {
        "id": "card:filo:c8:012",
@@ -2274,12 +2331,14 @@
       {
        "id": "card:filo:c8:013",
        "q": "Pourquoi Diderot est-il une figure emblématique de la transmission ?",
-       "r": "Avec d'Alembert, il dirige l'Encyclopédie (1751–1772), transmission philosophique, politique, technique et scientifique ; il s'indigne de la censure secrète de son imprimeur Le Breton."
+       "r": "Avec d'Alembert, il dirige l'Encyclopédie (1751–1772), transmission philosophique, politique, technique et scientifique ; il s'indigne de la censure secrète de son imprimeur Le Breton.",
+       "explication": "L'Encyclopédie voulait rassembler tout le savoir de l'époque (sciences, techniques, métiers) pour le rendre accessible à tous. Un grand projet de transmission des Lumières, malgré la censure."
       },
       {
        "id": "card:filo:c8:014",
        "q": "Citez des formes de transmission philosophique.",
-       "r": "Dialogue (Platon), cours (Aristote), traité et méditation (Descartes), essai (Montaigne), aphorisme (Nietzsche), lettres, conférences ; aujourd'hui podcasts, vidéos, festivals."
+       "r": "Dialogue (Platon), cours (Aristote), traité et méditation (Descartes), essai (Montaigne), aphorisme (Nietzsche), lettres, conférences ; aujourd'hui podcasts, vidéos, festivals.",
+       "explication": "Chaque philosophe a choisi une forme : le dialogue pour Platon (on cherche ensemble), le cours pour Aristote, la méditation pour Descartes (seul face à soi), l'essai pour Montaigne, l'aphorisme (phrase courte et frappante) pour Nietzsche."
       }
      ],
      "quiz": [
@@ -2473,7 +2532,8 @@
       {
        "id": "card:filo:c9:001",
        "q": "Qu'est-ce que prospecter en philosophie ?",
-       "r": "Imaginer ce qui n'existe pas encore, chercher des possibilités nouvelles d'existence (« que pourrait-il y avoir d'autre ? ») : inventer une préférence, créer un monde par la pensée."
+       "r": "Imaginer ce qui n'existe pas encore, chercher des possibilités nouvelles d'existence (« que pourrait-il y avoir d'autre ? ») : inventer une préférence, créer un monde par la pensée.",
+       "explication": "Prospecter, c'est se demander « et si le monde était autrement ? ». Le philosophe invente des possibilités, comme un explorateur qui cherche de nouvelles terres."
       },
       {
        "id": "card:filo:c9:002",
@@ -2484,12 +2544,14 @@
       {
        "id": "card:filo:c9:003",
        "q": "Expliquez l'exemple prospectif de Bergson.",
-       "r": "Imaginer une civilisation qui aurait étudié le psychisme plutôt que la matière. Ce monde serait tout autre ; on découvre ainsi que le nôtre résulte de choix historiques."
+       "r": "Imaginer une civilisation qui aurait étudié le psychisme plutôt que la matière. Ce monde serait tout autre ; on découvre ainsi que le nôtre résulte de choix historiques.",
+       "explication": "En imaginant une civilisation qui aurait d'abord étudié l'esprit plutôt que la matière, Bergson montre que notre monde (tourné vers la technique) n'était pas le seul possible : il est le résultat de choix."
       },
       {
        "id": "card:filo:c9:004",
        "q": "Expliquez l'exemple de Francis Bacon.",
-       "r": "Avec La Nouvelle Atlantide (XVIIe s.), il dresse une liste de réalisations souhaitables (prolonger la vie, nouvelles espèces, nouveaux matériaux…) qui décrit largement notre civilisation : « Ses rêves sont notre réalité. »"
+       "r": "Avec La Nouvelle Atlantide (XVIIe s.), il dresse une liste de réalisations souhaitables (prolonger la vie, nouvelles espèces, nouveaux matériaux…) qui décrit largement notre civilisation : « Ses rêves sont notre réalité. »",
+       "explication": "Au XVIIe siècle, Bacon imagine une société qui vivrait plus longtemps, créerait de nouvelles espèces et de nouveaux matériaux. Quatre siècles plus tard, c'est en grande partie notre monde : « ses rêves sont notre réalité »."
       },
       {
        "id": "card:filo:c9:005",
@@ -2500,7 +2562,8 @@
       {
        "id": "card:filo:c9:006",
        "q": "Quelles sont les trois propositions du Projet de paix perpétuelle de Kant (1795) ?",
-       "r": "1) Constitution républicaine dans chaque État ; 2) fédéralisme d'États libres (préfigure l'UE, l'ONU) ; 3) hospitalité universelle, droit de visite fondé sur la commune possession de la Terre."
+       "r": "1) Constitution républicaine dans chaque État ; 2) fédéralisme d'États libres (préfigure l'UE, l'ONU) ; 3) hospitalité universelle, droit de visite fondé sur la commune possession de la Terre.",
+       "explication": "Trois idées qui ont inspiré le monde actuel : des États républicains (pouvoirs séparés), une fédération d'États libres (on pense à l'ONU, à l'UE), et le droit d'être accueilli partout sur une Terre qui appartient à tous."
       },
       {
        "id": "card:filo:c9:007",
@@ -2511,7 +2574,8 @@
       {
        "id": "card:filo:c9:008",
        "q": "Pourquoi les prospections peuvent-elles être dangereuses ?",
-       "r": "Devenues idéologies, elles peuvent être détournées et mener à des catastrophes (XXe s.) : « L'encre, lorsqu'elle véhicule des dogmes, peut devenir du sang. » Imaginer un monde, c'est déjà y introduire une possibilité."
+       "r": "Devenues idéologies, elles peuvent être détournées et mener à des catastrophes (XXe s.) : « L'encre, lorsqu'elle véhicule des dogmes, peut devenir du sang. » Imaginer un monde, c'est déjà y introduire une possibilité.",
+       "explication": "Une utopie peut devenir dangereuse quand on veut l'imposer de force (les totalitarismes du XXe siècle avaient aussi leur « monde idéal »). « L'encre peut devenir du sang » : des idées sur papier peuvent mener à des massacres."
       },
       {
        "id": "card:filo:c9:009",
@@ -2522,32 +2586,38 @@
       {
        "id": "card:filo:c9:010",
        "q": "Quels sont les caractères du phénomène et du progrès techniques chez Ellul ?",
-       "r": "Phénomène : autonome, unitaire, universel, total. Progrès : auto-accroissement, automatisation, accélération. (Le système technicien, 1977.)"
+       "r": "Phénomène : autonome, unitaire, universel, total. Progrès : auto-accroissement, automatisation, accélération. (Le système technicien, 1977.)",
+       "explication": "« Autonome » : pour Ellul, la technique avance selon sa propre logique, sans que personne ne la dirige vraiment. Elle s'accroît d'elle-même (une innovation en appelle d'autres) et accélère sans cesse."
       },
       {
        "id": "card:filo:c9:011",
        "q": "Pourquoi le progrès est-il « LA question par excellence » ?",
-       "r": "Il relie le temps, le bonheur, la valeur, la responsabilité et la liberté ; paradoxe : l'humanité doit progresser mais risque de progresser vers sa propre condamnation."
+       "r": "Il relie le temps, le bonheur, la valeur, la responsabilité et la liberté ; paradoxe : l'humanité doit progresser mais risque de progresser vers sa propre condamnation.",
+       "explication": "Le progrès touche à toutes les grandes questions : le temps (avenir meilleur ?), le bonheur, les valeurs, la responsabilité et la liberté. Le paradoxe : on progresse, mais peut-être vers notre propre destruction."
       },
       {
        "id": "card:filo:c9:012",
        "q": "Quel rôle Karl Löwith attribue-t-il à la religion dans l'idée de progrès ?",
-       "r": "Dans Histoire et salut, il montre la filiation religieuse (Joachim de Flore, futur « règne de l'esprit ») puis sa sécularisation en conviction rationnelle que la technique améliore la condition humaine."
+       "r": "Dans Histoire et salut, il montre la filiation religieuse (Joachim de Flore, futur « règne de l'esprit ») puis sa sécularisation en conviction rationnelle que la technique améliore la condition humaine.",
+       "explication": "« Sécularisation » = passage du religieux au non religieux. L'idée chrétienne d'un futur meilleur (le salut) s'est transformée en croyance laïque : la technique va améliorer la vie humaine."
       },
       {
        "id": "card:filo:c9:013",
        "q": "Que change le XIXe siècle dans l'idée de progrès ?",
-       "r": "Évolution discontinue des techniques : l'humain devient « serviteur des machines » ; s'opposent optimistes (Larousse) et pessimistes (Baudelaire). Valéry : deux lieux communs."
+       "r": "Évolution discontinue des techniques : l'humain devient « serviteur des machines » ; s'opposent optimistes (Larousse) et pessimistes (Baudelaire). Valéry : deux lieux communs.",
+       "explication": "Au XIXe siècle, avec les machines, deux camps s'opposent : les optimistes (le progrès va tout améliorer) et les pessimistes comme Baudelaire (le progrès matériel n'est pas un progrès moral)."
       },
       {
        "id": "card:filo:c9:014",
        "q": "Que signifie « la nature monte sur scène » (Latour) ?",
-       "r": "La nature n'est plus un décor stable : à cause des effets de l'histoire humaine, air, océans, climat, sols interagissent avec nous (Gaïa, Lovelock)."
+       "r": "La nature n'est plus un décor stable : à cause des effets de l'histoire humaine, air, océans, climat, sols interagissent avec nous (Gaïa, Lovelock).",
+       "explication": "Avant, la nature était le décor de l'histoire humaine. Aujourd'hui, à cause du réchauffement et de la pollution, elle « réagit » : elle devient un acteur de l'histoire. « Gaïa » = la Terre vue comme un système vivant."
       },
       {
        "id": "card:filo:c9:015",
        "q": "Quelle question philosophique pose l'intelligence artificielle ?",
-       "r": "Pas seulement jusqu'où elle pourra aller (question technique), mais jusqu'où nous voulons qu'elle aille : que déléguer, que conserver ? Prospecter, c'est inventer des préférences."
+       "r": "Pas seulement jusqu'où elle pourra aller (question technique), mais jusqu'où nous voulons qu'elle aille : que déléguer, que conserver ? Prospecter, c'est inventer des préférences.",
+       "explication": "La vraie question n'est pas « que pourra faire l'IA ? » (technique), mais « que voulons-nous lui confier, et que voulons-nous garder pour nous ? ». C'est une question de choix, donc de philosophie."
       },
       {
        "id": "card:filo:c9:016",
@@ -2786,12 +2856,14 @@
       {
        "id": "card:filo:c10:001",
        "q": "Que transforme l'opération philosophique de « transformer » ?",
-       "r": "L'existence en sens : faire entrer ce que nous vivons dans des circuits de sens, comme les alchimistes changent le plomb en or."
+       "r": "L'existence en sens : faire entrer ce que nous vivons dans des circuits de sens, comme les alchimistes changent le plomb en or.",
+       "explication": "Image de l'alchimiste qui voulait changer le plomb en or : la philosophie transforme ce qu'on vit (même des épreuves) en quelque chose qui a du sens."
       },
       {
        "id": "card:filo:c10:002",
        "q": "Pourquoi cherchons-nous autant de sens aujourd'hui ?",
-       "r": "Parce qu'il ne va plus de soi : passage de la société du devoir (rôles assignés qui donnaient du sens) à la société de l'épanouissement (Mai 68), où chacun doit orienter sa vie ; l'épanouissement a aussi dérivé en individualisme et consumérisme."
+       "r": "Parce qu'il ne va plus de soi : passage de la société du devoir (rôles assignés qui donnaient du sens) à la société de l'épanouissement (Mai 68), où chacun doit orienter sa vie ; l'épanouissement a aussi dérivé en individualisme et consumérisme.",
+       "explication": "Avant, la société te donnait ton rôle (fils de paysan, tu seras paysan) et donc un sens tout fait. Aujourd'hui (depuis les années 1960), chacun doit trouver sa propre voie : c'est une liberté, mais aussi une difficulté."
       },
       {
        "id": "card:filo:c10:003",
@@ -2808,17 +2880,20 @@
       {
        "id": "card:filo:c10:005",
        "q": "Comment le triangle du sens explique-t-il l'absurde ?",
-       "r": "L'absurde ou le non-sens apparaît quand les dimensions cessent de communiquer : par ex. je sens de l'hostilité mais on me dit que tout va bien."
+       "r": "L'absurde ou le non-sens apparaît quand les dimensions cessent de communiquer : par ex. je sens de l'hostilité mais on me dit que tout va bien.",
+       "explication": "Exemple : on te dit « tout va bien » (signification) alors que tu sens une tension (sensation). Les deux ne communiquent plus, et ça crée un malaise, un sentiment d'absurde."
       },
       {
        "id": "card:filo:c10:006",
        "q": "Qu'est-ce que le surconscient numérique ?",
-       "r": "Un dôme d'informations, de communications et de réseaux, transformé par les IA, auquel chaque conscience est différemment connectée ; contrairement à l'inconscient, il est hors de nous, sur nos écrans."
+       "r": "Un dôme d'informations, de communications et de réseaux, transformé par les IA, auquel chaque conscience est différemment connectée ; contrairement à l'inconscient, il est hors de nous, sur nos écrans.",
+       "explication": "Par opposition à l'inconscient, qui est en nous, le « surconscient » numérique est au-dessus et à l'extérieur de nous : l'immense masse d'infos et de réseaux à laquelle nous sommes tous connectés par nos écrans."
       },
       {
        "id": "card:filo:c10:007",
        "q": "Citez et définissez les quatre digitoses.",
-       "r": "Scission (divisé entre vie concrète et numérique) ; rivalité (se comparer à l'IA) ; machinoïde (fonctionner comme une machine) ; d'avenir (futur visible qui suscite éco-anxiété, impuissance)."
+       "r": "Scission (divisé entre vie concrète et numérique) ; rivalité (se comparer à l'IA) ; machinoïde (fonctionner comme une machine) ; d'avenir (futur visible qui suscite éco-anxiété, impuissance).",
+       "explication": "« Digitose » : un mal-être lié au numérique (comme « névrose »). Exemples : se sentir coupé en deux entre vie réelle et vie en ligne, se comparer à l'IA, fonctionner comme une machine, ou être angoissé par un avenir qu'on voit venir (éco-anxiété)."
       },
       {
        "id": "card:filo:c10:008",
@@ -2829,42 +2904,50 @@
       {
        "id": "card:filo:c10:009",
        "q": "Qu'est-ce que la passion-raison ?",
-       "r": "L'alliance du ressenti intense et de la capacité d'en dire les raisons (aimer et savoir pourquoi) ; elle relie sensation et signification ; première source de sens."
+       "r": "L'alliance du ressenti intense et de la capacité d'en dire les raisons (aimer et savoir pourquoi) ; elle relie sensation et signification ; première source de sens.",
+       "explication": "Exemple : aimer la musique et savoir dire pourquoi elle te touche. Le ressenti seul est fragile, la raison seule est froide ; ensemble, ils donnent du sens."
       },
       {
        "id": "card:filo:c10:010",
        "q": "Que montre l'exemple de Tolstoï ?",
-       "r": "Dans Ma confession : il a tout et pourtant tout s'effondre ; ses sensations positives ne débouchent plus sur une orientation. On peut réussir et se sentir perdu ; chercher le Sens absolu devient un piège."
+       "r": "Dans Ma confession : il a tout et pourtant tout s'effondre ; ses sensations positives ne débouchent plus sur une orientation. On peut réussir et se sentir perdu ; chercher le Sens absolu devient un piège.",
+       "explication": "Tolstoï a gloire, argent et famille, et se demande pourtant « à quoi bon ? ». Leçon : on peut tout réussir et se sentir perdu. Chercher un sens unique et absolu peut devenir un piège."
       },
       {
        "id": "card:filo:c10:011",
        "q": "Pourquoi la qualité est-elle une source de sens ?",
-       "r": "Elle relie sensation et orientation : sentir qu'une chose est juste, soignée, donne envie de poursuivre. Elle pose une question modeste et féconde : comment mieux faire ce que je fais ?"
+       "r": "Elle relie sensation et orientation : sentir qu'une chose est juste, soignée, donne envie de poursuivre. Elle pose une question modeste et féconde : comment mieux faire ce que je fais ?",
+       "explication": "Exemple : un cuisinier qui prépare un plat avec soin éprouve le plaisir du travail bien fait, et a envie de continuer. Se demander « comment mieux faire ? » donne du sens au quotidien."
       },
       {
        "id": "card:filo:c10:012",
        "q": "Pourquoi toute signification n'est-elle pas du sens ?",
-       "r": "Une signification cohérente peut orienter vers la haine et la mort (le fascisme) : un non-devenir. Il faut voir où elle mène."
+       "r": "Une signification cohérente peut orienter vers la haine et la mort (le fascisme) : un non-devenir. Il faut voir où elle mène.",
+       "explication": "Une idéologie peut être parfaitement cohérente (le fascisme avait sa logique) et mener à la haine et à la mort. Pour savoir si une signification est du sens, il faut regarder vers où elle mène."
       },
       {
        "id": "card:filo:c10:013",
        "q": "Qu'apporte l'expérience de Viktor Frankl ?",
-       "r": "Déporté à Auschwitz, il découvre qu'on peut encore choisir intérieurement comment répondre à ce qui arrive : « Qu'est-ce que la vie attend de moi ? » Une expérience universelle-singulière (liberté, dignité)."
+       "r": "Déporté à Auschwitz, il découvre qu'on peut encore choisir intérieurement comment répondre à ce qui arrive : « Qu'est-ce que la vie attend de moi ? » Une expérience universelle-singulière (liberté, dignité).",
+       "explication": "Même dans un camp de la mort, où il ne contrôlait plus rien, Frankl gardait une liberté : choisir comment répondre intérieurement à ce qui lui arrivait. Au lieu de demander « qu'est-ce que j'attends de la vie ? », il demande « qu'est-ce que la vie attend de moi ? »."
       },
       {
        "id": "card:filo:c10:014",
        "q": "Qu'est-ce que l'universel-singulier ? Donnez un exemple.",
-       "r": "Une expérience singulière qui nous relie à l'universel humain ; elle relie signification et orientation. Ex. Le Petit Prince : histoire improbable qui parle d'amitié, d'amour, de solitude."
+       "r": "Une expérience singulière qui nous relie à l'universel humain ; elle relie signification et orientation. Ex. Le Petit Prince : histoire improbable qui parle d'amitié, d'amour, de solitude.",
+       "explication": "Le Petit Prince est une histoire très particulière (un enfant venu d'une autre planète), et pourtant elle parle à tout le monde d'amitié et de perte. Une histoire singulière qui touche l'universel."
       },
       {
        "id": "card:filo:c10:015",
        "q": "Pourquoi la question « Quel est LE sens de la vie ? » est-elle peut-être mal posée ?",
-       "r": "Elle suppose une réponse unique, cachée, définitive. Le sens est plutôt une circulation à entretenir : on reconnaît des sources de sens et on fait circuler du sens dans sa vie."
+       "r": "Elle suppose une réponse unique, cachée, définitive. Le sens est plutôt une circulation à entretenir : on reconnaît des sources de sens et on fait circuler du sens dans sa vie.",
+       "explication": "Chercher « LE » sens, comme une réponse unique cachée quelque part, mène à la déception. Mieux vaut chercher des sources de sens (amour, qualité, passion) et entretenir leur circulation dans sa vie."
       },
       {
        "id": "card:filo:c10:016",
        "q": "Que signifie « essentialiser » et pourquoi désirer du sens, c'est créer du commun ?",
-       "r": "Essentialiser : distinguer le précieux du secondaire, ce qui construit de ce qui occupe. Le sens circule entre les personnes (récits, valeurs) : sa recherche peut nous relier aux autres plutôt que nous replier sur nous."
+       "r": "Essentialiser : distinguer le précieux du secondaire, ce qui construit de ce qui occupe. Le sens circule entre les personnes (récits, valeurs) : sa recherche peut nous relier aux autres plutôt que nous replier sur nous.",
+       "explication": "« Essentialiser » : faire le tri entre ce qui compte vraiment et ce qui occupe juste le temps. Et le sens se partage : une histoire, une valeur, une cause nous relie aux autres."
       }
      ],
      "quiz": [
@@ -3048,12 +3131,14 @@
       {
        "id": "card:filo:c11:001",
        "q": "Pourquoi « réjouir » est-elle la septième opération ?",
-       "r": "La philosophie est aussi recherche de la vie bonne ; Spinoza : « Le désir qui naît de la joie est plus fort que le désir qui naît de la tristesse. » Les six autres opérations peuvent converger vers la joie (qui n'est pas le divertissement)."
+       "r": "La philosophie est aussi recherche de la vie bonne ; Spinoza : « Le désir qui naît de la joie est plus fort que le désir qui naît de la tristesse. » Les six autres opérations peuvent converger vers la joie (qui n'est pas le divertissement).",
+       "explication": "« Réjouir » ferme le circuit : la philosophie ne sert pas qu'à comprendre, elle aide aussi à bien vivre. Pour Spinoza, la joie donne plus de force pour agir que la tristesse."
       },
       {
        "id": "card:filo:c11:002",
        "q": "Pourquoi le bonheur est-il universel mais singulier ?",
-       "r": "Tous le désirent (Pascal : « sans exception »), mais son contenu varie selon chacun (santé pour le malade, paix pour qui vit la guerre) et change au cours d'une vie."
+       "r": "Tous le désirent (Pascal : « sans exception »), mais son contenu varie selon chacun (santé pour le malade, paix pour qui vit la guerre) et change au cours d'une vie.",
+       "explication": "Tout le monde veut être heureux, mais pas de la même façon : pour un malade, c'est la santé ; pour quelqu'un qui vit la guerre, la paix. Et ce qui nous rend heureux change avec l'âge."
       },
       {
        "id": "card:filo:c11:003",
@@ -3076,47 +3161,56 @@
       {
        "id": "card:filo:c11:006",
        "q": "En quoi le bonheur est-il « œuvre et chance » ?",
-       "r": "Il dépend de nous (manière de voir, bonne humeur selon Schopenhauer) mais aussi des circonstances (santé, paix, amour reçu) ; Aristote refuse que le vertueux soit heureux dans les pires malheurs. Bon-heur = bonne fortune."
+       "r": "Il dépend de nous (manière de voir, bonne humeur selon Schopenhauer) mais aussi des circonstances (santé, paix, amour reçu) ; Aristote refuse que le vertueux soit heureux dans les pires malheurs. Bon-heur = bonne fortune.",
+       "explication": "« Bon-heur » vient de « bon heur » = bonne chance (« heur » = sort). Le bonheur dépend en partie de nous (notre façon de voir) et en partie du hasard (santé, rencontres)."
       },
       {
        "id": "card:filo:c11:007",
        "q": "Pourquoi le bonheur naît-il de l'activité ?",
-       "r": "Aristote : il s'éprouve dans une manière d'agir ; Spinoza : « La béatitude n'est pas la récompense de la vertu, elle est la vertu elle-même » ; Schopenhauer : faire, apprendre, entreprendre sont nécessaires."
+       "r": "Aristote : il s'éprouve dans une manière d'agir ; Spinoza : « La béatitude n'est pas la récompense de la vertu, elle est la vertu elle-même » ; Schopenhauer : faire, apprendre, entreprendre sont nécessaires.",
+       "explication": "Le bonheur ne vient pas en attendant sans rien faire : il s'éprouve quand on est actif (apprendre, créer, s'engager). Pour Spinoza, la joie n'est pas une récompense à la fin, elle est dans l'activité même."
       },
       {
        "id": "card:filo:c11:008",
        "q": "Quelle est la démarche de Russell dans La Conquête du bonheur (1930) ?",
-       "r": "Pas de recette ni de métaphysique : des observations ; une partie du malheur peut diminuer par un effort orienté. Deux parties : causes du malheur, causes du bonheur."
+       "r": "Pas de recette ni de métaphysique : des observations ; une partie du malheur peut diminuer par un effort orienté. Deux parties : causes du malheur, causes du bonheur.",
+       "explication": "Russell écrit comme un médecin du quotidien : il observe ce qui rend les gens malheureux ou heureux, sans grande théorie, et propose des efforts concrets."
       },
       {
        "id": "card:filo:c11:009",
        "q": "Quelles sont les cinq causes du malheur selon Russell ?",
-       "r": "L'égocentrisme (pécheur, narcissique, mégalomane), l'ennui et l'agitation, la compétition, l'envie, la culpabilité et la manie de la persécution."
+       "r": "L'égocentrisme (pécheur, narcissique, mégalomane), l'ennui et l'agitation, la compétition, l'envie, la culpabilité et la manie de la persécution.",
+       "explication": "Retiens que presque toutes les causes du malheur reviennent à trop penser à soi : se plaindre, se comparer (compétition, envie), se juger (culpabilité), croire que les autres nous en veulent (persécution)."
       },
       {
        "id": "card:filo:c11:010",
        "q": "Que dit Russell de l'ennui ?",
-       "r": "Son contraire est l'excitation, non le plaisir ; la dépendance à des stimulations toujours plus fortes émousse le goût (palais épicé). Savoir supporter la monotonie, « habiter les plaines », est une condition du bonheur."
+       "r": "Son contraire est l'excitation, non le plaisir ; la dépendance à des stimulations toujours plus fortes émousse le goût (palais épicé). Savoir supporter la monotonie, « habiter les plaines », est une condition du bonheur.",
+       "explication": "Si on a besoin d'excitation permanente (écrans, sorties), tout le reste paraît fade, comme un palais habitué aux plats très épicés. Savoir supporter un peu d'ennui est une condition du bonheur."
       },
       {
        "id": "card:filo:c11:011",
        "q": "Pourquoi l'envie est-elle destructrice et quel est son remède ?",
-       "r": "Elle mesure notre vie par comparaison et fait du bonheur des autres notre malheur ; elle s'auto-entretient. Remède : des intérêts indépendants du classement, et l'admiration."
+       "r": "Elle mesure notre vie par comparaison et fait du bonheur des autres notre malheur ; elle s'auto-entretient. Remède : des intérêts indépendants du classement, et l'admiration.",
+       "explication": "L'envie te fait mesurer ta vie à celle des autres : leur bonheur devient ton malheur. Remède : avoir des passions qui ne dépendent pas des classements, et admirer au lieu de jalouser."
       },
       {
        "id": "card:filo:c11:012",
        "q": "Qu'ont en commun culpabilité excessive et manie de la persécution ?",
-       "r": "Dans les deux, le moi reste au centre (je me juge / tous me jugent). Il faut réparer une faute réelle sans se condamner sans fin, et savoir que les autres pensent bien moins à nous qu'on ne croit."
+       "r": "Dans les deux, le moi reste au centre (je me juge / tous me jugent). Il faut réparer une faute réelle sans se condamner sans fin, et savoir que les autres pensent bien moins à nous qu'on ne croit.",
+       "explication": "Que ce soit « je suis nul » (culpabilité) ou « tout le monde me juge » (persécution), on reste centré sur soi. Russell rappelle : les autres pensent bien moins à nous qu'on ne le croit."
       },
       {
        "id": "card:filo:c11:013",
        "q": "Quelles sont les cinq sources du bonheur selon Russell ?",
-       "r": "L'enthousiasme (zest), l'affection et l'amour, le travail, l'articulation de l'effort et de la résignation, les intérêts impersonnels."
+       "r": "L'enthousiasme (zest), l'affection et l'amour, le travail, l'articulation de l'effort et de la résignation, les intérêts impersonnels.",
+       "explication": "Les sources du bonheur font toutes sortir de soi : l'enthousiasme (s'intéresser aux choses), l'amour, un travail qui absorbe, et des passions qui ne concernent pas que nous (les étoiles, l'histoire…)."
       },
       {
        "id": "card:filo:c11:014",
        "q": "Pourquoi le travail peut-il rendre heureux selon Russell ?",
-       "r": "Il structure le temps, exerce une compétence et permet de construire quelque chose ; il nous absorbe et nous extrait de nous-mêmes."
+       "r": "Il structure le temps, exerce une compétence et permet de construire quelque chose ; il nous absorbe et nous extrait de nous-mêmes.",
+       "explication": "Un travail qui a du sens structure les journées, permet de s'améliorer et de construire quelque chose. Quand on y est absorbé, on oublie ses soucis."
       },
       {
        "id": "card:filo:c11:015",
@@ -3127,7 +3221,8 @@
       {
        "id": "card:filo:c11:016",
        "q": "À quoi servent les intérêts impersonnels ?",
-       "r": "Ils font sortir de soi, reposent, restaurent le sens des proportions : « il peut être salutaire de se souvenir que les étoiles existent ». Ils agrandissent le monde et diminuent la place du moi."
+       "r": "Ils font sortir de soi, reposent, restaurent le sens des proportions : « il peut être salutaire de se souvenir que les étoiles existent ». Ils agrandissent le monde et diminuent la place du moi.",
+       "explication": "« Intérêts impersonnels » = des passions qui ne concernent pas notre petite personne (l'astronomie, l'histoire, la nature). Se rappeler que les étoiles existent remet nos problèmes à leur juste taille."
       },
       {
        "id": "card:filo:c11:017",
@@ -3138,7 +3233,8 @@
       {
        "id": "card:filo:c11:018",
        "q": "Pourquoi les sept opérations forment-elles un circuit ?",
-       "r": "Elles sont liées : élucider peut libérer, se connaître peut transformer, transmettre peut réjouir, et réjouir donne envie de recommencer à élucider. Ce sont des gestes de pensée, non une définition fermée."
+       "r": "Elles sont liées : élucider peut libérer, se connaître peut transformer, transmettre peut réjouir, et réjouir donne envie de recommencer à élucider. Ce sont des gestes de pensée, non une définition fermée.",
+       "explication": "Les opérations s'enchaînent dans tous les sens : comprendre (élucider) peut libérer, se connaître peut transformer, la joie donne envie de recommencer à comprendre. Ce sont des gestes de pensée, pas une liste à apprendre par cœur seulement."
       }
      ],
      "quiz": [

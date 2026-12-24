@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "CODE1101 — Code & langages médiatiques (dont La Fabrique d'images)",
- "createdAt": "2026-12-24T15:11:20.000Z",
+ "createdAt": "2026-12-24T15:33:48.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du descriptif de l'UE, de la présentation du 15/09, des pages Learn, des slides Code #0 à #8 (D. Leynen), du syllabus « Essence et sens de l'image » (M. Bries, 2026-27), du syllabus « Essence et Sens du Son » (S. Schmitz, 2026-27), de la croix d'analyse, des exemples de rhétorique de Noël, de l'exercice 04 d'image et de la simulation d'examen d'image avec leurs correctifs. Les slides d'image très illustrées (02 à 12) n'ont pas été transcrites : leur texte suit le syllabus."
@@ -139,7 +139,8 @@
       {
        "id": "card:code:c4:002",
        "q": "D'où vient le mot « algorithme » ?",
-       "r": "Du mathématicien persan Al-Khwârizmî (IXe siècle), considéré comme le fondateur de l'algèbre."
+       "r": "Du mathématicien persan Al-Khwârizmî (IXe siècle), considéré comme le fondateur de l'algèbre.",
+       "explication": "Le mot vient du nom latinisé d'Al-Khwârizmî (« Algoritmi »). Le mot « algèbre » vient aussi d'un de ses livres (« al-jabr »). Deux mots de maths qu'on lui doit."
       },
       {
        "id": "card:code:c4:003",
@@ -168,7 +169,8 @@
       {
        "id": "card:code:c4:007",
        "q": "Pourquoi encore apprendre à coder (4 raisons) ?",
-       "r": "Juger ce que la machine génère ; comprendre les objets médiatiques faits de code ; être autonome face à la logique des outils (Photoshop) ; pratiquer la pensée algorithmique."
+       "r": "Juger ce que la machine génère ; comprendre les objets médiatiques faits de code ; être autonome face à la logique des outils (Photoshop) ; pratiquer la pensée algorithmique.",
+       "explication": "L'idée générale : même si l'IA écrit du code, il faut comprendre ce qu'est un programme pour juger ce qu'elle produit, comprendre les médias numériques (faits de code) et ne pas dépendre aveuglément de ses outils."
       },
       {
        "id": "card:code:c4:008",
@@ -1698,12 +1700,14 @@
       {
        "id": "card:code:c9:002",
        "q": "Que nous apprennent les cigales sur la température ?",
-       "r": "Le tempo de leurs stridulations : plus lent dans les zones fraîches ou ombragées qu'en plein soleil."
+       "r": "Le tempo de leurs stridulations : plus lent dans les zones fraîches ou ombragées qu'en plein soleil.",
+       "explication": "Les cigales sont des insectes : leur corps suit la température. Plus il fait chaud, plus elles « chantent » vite. Écouter leur rythme permet donc de deviner s'il fait chaud ou frais à un endroit."
       },
       {
        "id": "card:code:c9:003",
        "q": "Comment la crevette pistolet utilise-t-elle le son ?",
-       "r": "Comme une arme : sa mâchoire se ferme si vite qu'une bulle de cavitation éclate et paralyse le poisson."
+       "r": "Comme une arme : sa mâchoire se ferme si vite qu'une bulle de cavitation éclate et paralyse le poisson.",
+       "explication": "La crevette referme sa pince si vite qu'elle crée une bulle qui éclate violemment (la « cavitation ») : le choc sonore étourdit sa proie. Le son devient une arme."
       },
       {
        "id": "card:code:c9:004",
@@ -1732,12 +1736,14 @@
       {
        "id": "card:code:c9:008",
        "q": "Quand le fœtus commence-t-il à entendre ?",
-       "r": "Vers le 6e mois, des sons filtrés sans aigus : l'audition précède la vision."
+       "r": "Vers le 6e mois, des sons filtrés sans aigus : l'audition précède la vision.",
+       "explication": "Le fœtus entend avant de voir : dans le ventre, il perçoit la voix de sa mère et les bruits, étouffés comme sous l'eau (sans les aigus). L'audition est notre premier sens tourné vers le monde."
       },
       {
        "id": "card:code:c9:009",
        "q": "Que montre l'archéologie sonore de Rupert Till ?",
-       "r": "Nos ancêtres choisissaient ou aménageaient des lieux pour leur acoustique : grottes (40 000 ans), Stonehenge (4 000 ans), théâtre de Paphos (2 000 ans)."
+       "r": "Nos ancêtres choisissaient ou aménageaient des lieux pour leur acoustique : grottes (40 000 ans), Stonehenge (4 000 ans), théâtre de Paphos (2 000 ans).",
+       "explication": "« Archéologie sonore » : étudier comment sonnaient les lieux anciens. On découvre que nos ancêtres choisissaient des grottes ou construisaient des monuments en fonction de leur écho et de leur résonance."
       },
       {
        "id": "card:code:c9:010",
@@ -1748,7 +1754,8 @@
       {
        "id": "card:code:c9:011",
        "q": "« D'où vient le son » vs « où est le son » (Casati et Dokic) ?",
-       "r": "L'objet source (réalité physique) vs l'espace où on perçoit le son ; ils veulent ancrer le son dans sa cause."
+       "r": "L'objet source (réalité physique) vs l'espace où on perçoit le son ; ils veulent ancrer le son dans sa cause.",
+       "explication": "Deux façons de situer un son : « d'où vient-il ? » (la source, l'objet qui vibre) et « où est-il ? » (l'endroit où on l'entend). Casati et Dokic veulent ramener le son à sa source physique."
       },
       {
        "id": "card:code:c9:012",
@@ -1765,12 +1772,14 @@
       {
        "id": "card:code:c9:014",
        "q": "Héritiers de l'acousmatique ?",
-       "r": "La radio et la musique concrète de Pierre Schaeffer (années 1940)."
+       "r": "La radio et la musique concrète de Pierre Schaeffer (années 1940).",
+       "explication": "Comme les disciples de Pythagore, l'auditeur de radio entend sans voir. La musique concrète (Pierre Schaeffer) utilise des sons enregistrés (bruits de trains, de portes) coupés de leur source, pour en faire de la musique."
       },
       {
        "id": "card:code:c9:015",
        "q": "Qu'est-ce que l'image-de-son (Bayle) ?",
-       "r": "Un son retransmis par haut-parleur, coupé de sa cause : une représentation, un objet manipulable."
+       "r": "Un son retransmis par haut-parleur, coupé de sa cause : une représentation, un objet manipulable.",
+       "explication": "Quand un son sort d'un haut-parleur, il est séparé de ce qui l'a produit : ce n'est plus le chien qui aboie, c'est une « image » de l'aboiement, qu'on peut couper, déformer, répéter."
       },
       {
        "id": "card:code:c9:016",
@@ -1781,7 +1790,8 @@
       {
        "id": "card:code:c9:017",
        "q": "Caverne sonore de Wolff : les 2 manques ?",
-       "r": "Impossible d'identifier et d'individualiser les sons, et de trouver un ordre aux événements sonores."
+       "r": "Impossible d'identifier et d'individualiser les sons, et de trouver un ordre aux événements sonores.",
+       "explication": "Wolff imagine une « caverne » où l'on n'aurait que des sons, sans rien voir : impossible de savoir ce qui les produit, de les distinguer et de comprendre dans quel ordre les événements se passent."
       },
       {
        "id": "card:code:c9:018",
@@ -1792,12 +1802,14 @@
       {
        "id": "card:code:c9:019",
        "q": "Qu'est-ce qui distingue la musique du bruit ?",
-       "r": "Son caractère ordonné : elle réduit l'imprévisibilité du monde sonore ; la frontière reste subjective."
+       "r": "Son caractère ordonné : elle réduit l'imprévisibilité du monde sonore ; la frontière reste subjective.",
+       "explication": "Le bruit est imprévisible ; la musique organise les sons (rythme, mélodie) et les rend prévisibles. Mais la limite est subjective : un morceau de rock peut être « du bruit » pour certains."
       },
       {
        "id": "card:code:c9:020",
        "q": "Que représente le tableau L'Ouïe (Brueghel et Rubens) ?",
-       "r": "L'opposition entre instruments en désordre et horloges (organisation du temps), le cerf qui écoute, Orphée."
+       "r": "L'opposition entre instruments en désordre et horloges (organisation du temps), le cerf qui écoute, Orphée.",
+       "explication": "Le tableau oppose le désordre (des instruments éparpillés) et l'ordre (des horloges qui organisent le temps). Le cerf qui écoute et Orphée (le musicien de la mythologie) symbolisent l'écoute."
       },
       {
        "id": "card:code:c9:021",
@@ -1808,7 +1820,8 @@
       {
        "id": "card:code:c9:022",
        "q": "Qu'est-ce que le grommelot ?",
-       "r": "Reproduire la sonorité d'une langue sans contenu reconnaissable (art développé à partir du livre de Dario Fo)."
+       "r": "Reproduire la sonorité d'une langue sans contenu reconnaissable (art développé à partir du livre de Dario Fo).",
+       "explication": "Exemple : imiter « l'italien » ou « l'anglais » avec des sons qui ressemblent à la langue, mais sans vrais mots. On comprend l'émotion grâce au ton, sans comprendre le sens."
       },
       {
        "id": "card:code:c9:023",
@@ -1825,7 +1838,8 @@
       {
        "id": "card:code:c9:025",
        "q": "Écho et Narcisse ?",
-       "r": "Écho est une voix sans corps, condamnée à répéter ; Narcisse est enfermé dans son reflet : figures complémentaires."
+       "r": "Écho est une voix sans corps, condamnée à répéter ; Narcisse est enfermé dans son reflet : figures complémentaires.",
+       "explication": "Dans le mythe, la nymphe Écho ne peut que répéter les derniers mots des autres ; elle aime Narcisse, qui ne s'intéresse qu'à son propre reflet. Écho = le son sans corps, Narcisse = l'image sans voix."
       },
       {
        "id": "card:code:c9:026",
@@ -2037,7 +2051,8 @@
       {
        "id": "card:code:c10:005",
        "q": "Repères en dB du syllabus ?",
-       "r": "Seuil d'audition 1, chambre la nuit 30, aspirateur 70, tronçonneuse 110, seuil de la douleur 130."
+       "r": "Seuil d'audition 1, chambre la nuit 30, aspirateur 70, tronçonneuse 110, seuil de la douleur 130.",
+       "explication": "Repère utile : la conversation normale est autour de 60 dB. Attention, les décibels ne s'additionnent pas simplement : +10 dB, c'est une intensité 10 fois plus forte. Entre 70 (aspirateur) et 110 (tronçonneuse), l'écart est énorme."
       },
       {
        "id": "card:code:c10:006",
@@ -2048,7 +2063,8 @@
       {
        "id": "card:code:c10:007",
        "q": "Qui est le père de l'acoustique moderne ?",
-       "r": "Hermann von Helmholtz (1821-1894), qui a découvert le rôle des harmoniques dans le timbre."
+       "r": "Hermann von Helmholtz (1821-1894), qui a découvert le rôle des harmoniques dans le timbre.",
+       "explication": "Helmholtz a montré qu'un son d'instrument est composé d'un son principal et d'harmoniques : c'est leur mélange qui donne le timbre (ce qui distingue un violon d'une flûte)."
       },
       {
        "id": "card:code:c10:008",
@@ -2065,12 +2081,14 @@
       {
        "id": "card:code:c10:010",
        "q": "Autre fonction de l'oreille ?",
-       "r": "L'équilibre, grâce à l'appareil vestibulaire."
+       "r": "L'équilibre, grâce à l'appareil vestibulaire.",
+       "explication": "Dans l'oreille interne, à côté de la cochlée, il y a des petits canaux remplis de liquide (le vestibule) qui sentent les mouvements de la tête. C'est pour ça qu'une otite peut donner le vertige."
       },
       {
        "id": "card:code:c10:011",
        "q": "Niveau max du son amplifié à Bruxelles ?",
-       "r": "85 dB(A) depuis 2018, avec exceptions jusqu'à 95 et 100 dB(A) sous conditions."
+       "r": "85 dB(A) depuis 2018, avec exceptions jusqu'à 95 et 100 dB(A) sous conditions.",
+       "explication": "dB(A) = des décibels mesurés en tenant compte de la sensibilité de l'oreille humaine. À Bruxelles, la règle limite le son des concerts et des bars pour protéger l'audition du public."
       },
       {
        "id": "card:code:c10:012",
@@ -2093,12 +2111,14 @@
       {
        "id": "card:code:c10:015",
        "q": "Les 3 écoutes de Barthes ?",
-       "r": "Écoute des indices (se situer, danger), des signes (déchiffrer un message), de l'autre (émotions, intentions)."
+       "r": "Écoute des indices (se situer, danger), des signes (déchiffrer un message), de l'autre (émotions, intentions).",
+       "explication": "Trois niveaux d'écoute : les indices (« un bruit derrière moi : danger ? »), les signes (comprendre un message, une sonnerie, une langue) et l'écoute de l'autre (ce qu'il ressent à travers sa voix)."
       },
       {
        "id": "card:code:c10:016",
        "q": "Les 4 fonctions de l'oreille selon Schaeffer ?",
-       "r": "Écouter (identifier la source), ouïr (percevoir sans attention), entendre (qualités du son), comprendre (interpréter le sens)."
+       "r": "Écouter (identifier la source), ouïr (percevoir sans attention), entendre (qualités du son), comprendre (interpréter le sens).",
+       "explication": "Retiens par ordre : écouter (« c'est quoi ? » la source), ouïr (percevoir sans attention), entendre (ce qu'on remarque du son, sa qualité), comprendre (le sens). Attention au piège avec Barthes, qui utilise ces mots autrement."
       },
       {
        "id": "card:code:c10:017",
@@ -2115,7 +2135,8 @@
       {
        "id": "card:code:c10:019",
        "q": "L'exemple du café ?",
-       "r": "L'écoute de désir se concentre sur la discussion ; le smartphone qui sonne réactive l'écoute de protection."
+       "r": "L'écoute de désir se concentre sur la discussion ; le smartphone qui sonne réactive l'écoute de protection.",
+       "explication": "Au café, tu te concentres sur ton ami (écoute de désir), mais un téléphone qui sonne te fait tourner la tête malgré toi (écoute de protection, réflexe d'alerte)."
       },
       {
        "id": "card:code:c10:020",
@@ -2144,12 +2165,14 @@
       {
        "id": "card:code:c10:024",
        "q": "Speech-to-song ?",
-       "r": "Une phrase parlée répétée telle quelle finit par être perçue comme une chanson (Diana Deutsch, 1995)."
+       "r": "Une phrase parlée répétée telle quelle finit par être perçue comme une chanson (Diana Deutsch, 1995).",
+       "explication": "Diana Deutsch a découvert l'illusion en réécoutant une phrase en boucle : au bout de quelques répétitions, elle ne l'entendait plus parlée mais chantée. Le cerveau finit par percevoir la mélodie cachée de la voix."
       },
       {
        "id": "card:code:c10:025",
        "q": "Paradoxe du triton ?",
-       "r": "Deux notes à un triton d'écart, réparties sur plusieurs octaves : impossible de dire si elles montent ou descendent."
+       "r": "Deux notes à un triton d'écart, réparties sur plusieurs octaves : impossible de dire si elles montent ou descendent.",
+       "explication": "Un triton est un intervalle de trois tons (la moitié d'une octave). Deux notes à cet écart, jouées avec plusieurs octaves mélangées, sont ambiguës : certains entendent une montée, d'autres une descente."
       },
       {
        "id": "card:code:c10:026",
@@ -2367,12 +2390,14 @@
       {
        "id": "card:code:c11:001",
        "q": "Qui est Harold Burris-Meyer ?",
-       "r": "Ingénieur et homme de théâtre américain (1902-1984) qui, dès les années 1930, cherche à provoquer et mesurer les réactions du public par le son ; il passe ensuite par Muzak et le militaire."
+       "r": "Ingénieur et homme de théâtre américain (1902-1984) qui, dès les années 1930, cherche à provoquer et mesurer les réactions du public par le son ; il passe ensuite par Muzak et le militaire.",
+       "explication": "Burris-Meyer cherchait à utiliser le son (au théâtre puis ailleurs) pour provoquer volontairement des réactions chez le public, et à les mesurer. Un pionnier de la manipulation par le son."
       },
       {
        "id": "card:code:c11:002",
        "q": "Que montre la pièce Control (1930) ?",
-       "r": "Une musique orchestrale diffusée par haut-parleurs sans orchestre visible : le son fait exister un événement invisible."
+       "r": "Une musique orchestrale diffusée par haut-parleurs sans orchestre visible : le son fait exister un événement invisible.",
+       "explication": "Dans Control, une musique d'orchestre sort des haut-parleurs alors qu'aucun orchestre n'est là : le son seul suffit à faire croire à quelque chose d'invisible."
       },
       {
        "id": "card:code:c11:003",
@@ -2383,7 +2408,8 @@
       {
        "id": "card:code:c11:004",
        "q": "Usages militaires du son cités ?",
-       "r": "Bombe sifflante, sound systems « Battle noise », Beach Jumpers, leurres sonores, grenades flash-bang (170 dB), heavy metal à Guantanamo."
+       "r": "Bombe sifflante, sound systems « Battle noise », Beach Jumpers, leurres sonores, grenades flash-bang (170 dB), heavy metal à Guantanamo.",
+       "explication": "Le son sert aussi la guerre : faire peur (bombes qui sifflent), tromper l'ennemi (faux bruits de troupes), étourdir (grenades assourdissantes), ou torturer (musique très forte en continu à Guantanamo)."
       },
       {
        "id": "card:code:c11:005",
@@ -2400,12 +2426,14 @@
       {
        "id": "card:code:c11:007",
        "q": "Le spot GAIA (2024) : quel procédé ?",
-       "r": "Le silence devient le signe de la souffrance d'un animal dont les cordes vocales sont sectionnées ; 7 secondes sur 30 de réduction du son."
+       "r": "Le silence devient le signe de la souffrance d'un animal dont les cordes vocales sont sectionnées ; 7 secondes sur 30 de réduction du son.",
+       "explication": "Dans ce spot, le silence est plus fort qu'un cri : on comprend qu'un animal ne peut plus crier parce qu'on lui a coupé les cordes vocales. L'absence de son transmet la souffrance."
       },
       {
        "id": "card:code:c11:008",
        "q": "Le spot OÜI FM (2014) ?",
-       "r": "Images floutées et bips de censure : le bip devient comique et transgressif ; le rock s'écoute à la radio."
+       "r": "Images floutées et bips de censure : le bip devient comique et transgressif ; le rock s'écoute à la radio.",
+       "explication": "Dans la pub de cette radio rock, des « bips » de censure cachent des gros mots, comme à la télé. Le bip devient drôle et rebelle, ce qui colle à l'image du rock."
       },
       {
        "id": "card:code:c11:009",
@@ -2416,12 +2444,14 @@
       {
        "id": "card:code:c11:010",
        "q": "Le design sonore selon Misdariis ?",
-       "r": "Création appliquée et interdisciplinaire (acoustique, ingénierie, psychologie), guidée par un cahier des charges : qui fixe les objectifs ?"
+       "r": "Création appliquée et interdisciplinaire (acoustique, ingénierie, psychologie), guidée par un cahier des charges : qui fixe les objectifs ?",
+       "explication": "Le design sonore crée des sons utiles (le bip d'un micro-ondes, le son d'une voiture électrique) en mélangeant acoustique, ingénierie et psychologie, à partir d'un cahier des charges. Question à se poser : qui décide de ces sons, et dans quel but ?"
       },
       {
        "id": "card:code:c11:011",
        "q": "Que dit Jonathan Sterne ?",
-       "r": "Les sound studies étudient le monde à travers les sons ; les technologies sonores ne sont pas neutres (disque, mp3)."
+       "r": "Les sound studies étudient le monde à travers les sons ; les technologies sonores ne sont pas neutres (disque, mp3).",
+       "explication": "Les « sound studies » étudient la société par les sons. Pour Sterne, une technologie comme le MP3 n'est pas neutre : elle est conçue en fonction de choix (compresser, enlever ce que l'oreille entend moins)."
       },
       {
        "id": "card:code:c11:012",
@@ -2432,12 +2462,14 @@
       {
        "id": "card:code:c11:013",
        "q": "Que montrent les enregistrements de Lincoln Meadow ?",
-       "r": "Avant (1988) et après (1989) une coupe « sélective », le spectrogramme révèle un écosystème très appauvri (Krause)."
+       "r": "Avant (1988) et après (1989) une coupe « sélective », le spectrogramme révèle un écosystème très appauvri (Krause).",
+       "explication": "Krause a enregistré une forêt avant et après une coupe d'arbres annoncée comme « sélective » (douce). Sur le spectrogramme (l'image des sons), on voit que la forêt est devenue presque silencieuse : beaucoup d'espèces ont disparu."
       },
       {
        "id": "card:code:c11:014",
        "q": "Pourquoi les voitures électriques ajoutent-elles un son ?",
-       "r": "Trop silencieuses, elles doivent avertir les piétons à vitesse réduite."
+       "r": "Trop silencieuses, elles doivent avertir les piétons à vitesse réduite.",
+       "explication": "Une voiture électrique est presque silencieuse à basse vitesse : les piétons (surtout aveugles) ne l'entendent pas arriver. On lui ajoute un son artificiel pour la sécurité."
       },
       {
        "id": "card:code:c11:015",
@@ -2448,7 +2480,8 @@
       {
        "id": "card:code:c11:016",
        "q": "Les questions de Brandon LaBelle (Acoustic Justice) ?",
-       "r": "Qui impose une ambiance ? Qui peut se soustraire à un signal ? Qui a la possibilité d'être entendu ?"
+       "r": "Qui impose une ambiance ? Qui peut se soustraire à un signal ? Qui a la possibilité d'être entendu ?",
+       "explication": "Le son est aussi une question de pouvoir : qui choisit la musique d'un magasin, qui doit supporter le bruit d'une autoroute, et qui a le droit d'être entendu dans la société ?"
       }
      ],
      "quiz": [
@@ -2604,7 +2637,8 @@
       {
        "id": "card:code:c12:001",
        "q": "« Un message est constitué par l'organisation complexe de plusieurs signes » : de qui ?",
-       "r": "Umberto Eco."
+       "r": "Umberto Eco.",
+       "explication": "Retiens la phrase et son auteur : un message (une pub, une affiche) est fait de plusieurs signes (images, mots, couleurs) organisés ensemble. Umberto Eco est un sémiologue et écrivain italien."
       },
       {
        "id": "card:code:c12:002",
@@ -2633,17 +2667,20 @@
       {
        "id": "card:code:c12:006",
        "q": "Le signe selon de Saussure (1916) ?",
-       "r": "Une entité à deux faces composée d'un signifiant et d'un signifié."
+       "r": "Une entité à deux faces composée d'un signifiant et d'un signifié.",
+       "explication": "Pour Saussure, un signe a deux faces inséparables, comme une feuille de papier : le signifiant (la forme, le son « chat ») et le signifié (l'idée de chat). Le cours ajoute le référent (le vrai chat)."
       },
       {
        "id": "card:code:c12:007",
        "q": "Qu'appelle-t-on « signe » dans le cours ?",
-       "r": "La trace visible (le signifiant) chargée de sens, unique ou multiple."
+       "r": "La trace visible (le signifiant) chargée de sens, unique ou multiple.",
+       "explication": "Dans le cours, « signe » désigne la forme visible porteuse de sens : un dessin, une couleur, une forme, seule ou combinée à d'autres."
       },
       {
        "id": "card:code:c12:008",
        "q": "Qu'a apporté la photographie à la peinture ?",
-       "r": "Elle a installé un doute image/réalité et libéré la peinture des codes naturalistes de la représentation."
+       "r": "Elle a installé un doute image/réalité et libéré la peinture des codes naturalistes de la représentation.",
+       "explication": "Quand la photo est arrivée, elle reproduisait le réel mieux que la peinture. Les peintres ont alors été libres de ne plus copier la réalité : impressionnisme, puis abstraction."
       },
       {
        "id": "card:code:c12:009",
@@ -2654,7 +2691,8 @@
       {
        "id": "card:code:c12:010",
        "q": "Qu'est-ce que le suprématisme ?",
-       "r": "Le mouvement de Malévitch : abstraction radicale, « création non figurative » (exposition 0.10, 1915)."
+       "r": "Le mouvement de Malévitch : abstraction radicale, « création non figurative » (exposition 0.10, 1915).",
+       "explication": "Malévitch pousse l'abstraction au maximum : des formes géométriques pures (un carré noir, un carré blanc sur fond blanc), sans rien représenter. Le « suprématisme » veut la suprématie de la sensation pure."
       },
       {
        "id": "card:code:c12:011",
@@ -2671,7 +2709,8 @@
       {
        "id": "card:code:c12:013",
        "q": "Photo, pictogramme, signe abstrait : quelle iconicité ?",
-       "r": "Élevée, faible, nulle."
+       "r": "Élevée, faible, nulle.",
+       "explication": "Retiens l'échelle : la photo ressemble beaucoup à la réalité (iconicité élevée), le pictogramme ressemble un peu (faible), le signe abstrait plus du tout (nulle)."
       },
       {
        "id": "card:code:c12:014",
@@ -2700,12 +2739,14 @@
       {
        "id": "card:code:c12:018",
        "q": "La schématisation augmente-t-elle l'iconicité ?",
-       "r": "Non : elle la diminue (piège de la simulation d'examen)."
+       "r": "Non : elle la diminue (piège de la simulation d'examen).",
+       "explication": "Piège classique : plus on simplifie (schématiser), moins l'image ressemble au réel. Schématiser diminue donc l'iconicité."
       },
       {
        "id": "card:code:c12:019",
        "q": "Que signifie « gommer les rapports d'échelle » ?",
-       "r": "Une fois schématisées, les figures ne répondent plus à la logique de taille, ce qui permet des jeux visuels sans vraisemblance."
+       "r": "Une fois schématisées, les figures ne répondent plus à la logique de taille, ce qui permet des jeux visuels sans vraisemblance.",
+       "explication": "Une fois simplifiées, les images peuvent mélanger les tailles sans que ça choque : un pictogramme de maison peut être aussi grand qu'un pictogramme de personne. Ça permet des jeux visuels impossibles en photo."
       }
      ],
      "quiz": [
@@ -2858,42 +2899,50 @@
       {
        "id": "card:code:c13:001",
        "q": "Où et quand naît le Bauhaus ? Qui le fonde ?",
-       "r": "À Weimar en 1919, fondé par l'architecte Walter Gropius (fusion des arts appliqués et des Beaux-Arts)."
+       "r": "À Weimar en 1919, fondé par l'architecte Walter Gropius (fusion des arts appliqués et des Beaux-Arts).",
+       "explication": "Le Bauhaus est une école allemande qui réunit artistes et artisans : on y apprend aussi bien la peinture que la menuiserie ou la typographie. Gropius, son fondateur, est architecte."
       },
       {
        "id": "card:code:c13:002",
        "q": "Pourquoi le Bauhaus ferme-t-il en 1933 ?",
-       "r": "Avec l'arrivée au pouvoir des nazis, qui chassent « l'art dégénéré »."
+       "r": "Avec l'arrivée au pouvoir des nazis, qui chassent « l'art dégénéré ».",
+       "explication": "Les nazis jugent l'art moderne « dégénéré » et ferment l'école. Beaucoup de professeurs partent alors aux États-Unis, où ils diffusent les idées du Bauhaus."
       },
       {
        "id": "card:code:c13:003",
        "q": "Qu'est-ce qui naît au Bauhaus selon le syllabus ?",
-       "r": "Sans doute le design et le graphic design (rencontre du concepteur et de l'outil de production)."
+       "r": "Sans doute le design et le graphic design (rencontre du concepteur et de l'outil de production).",
+       "explication": "Le Bauhaus relie la création et la production industrielle : on conçoit des objets beaux et fabricables en série (chaises, lampes, affiches). C'est la naissance du design moderne."
       },
       {
        "id": "card:code:c13:004",
        "q": "Quelle discipline est centrale au Bauhaus ?",
-       "r": "L'architecture (les directeurs sont tous architectes)."
+       "r": "L'architecture (les directeurs sont tous architectes).",
+       "explication": "Les directeurs successifs (Gropius, Meyer, Mies van der Rohe) sont architectes : l'architecture est l'art qui réunit tous les autres au Bauhaus."
       },
       {
        "id": "card:code:c13:005",
        "q": "Herbert Bayer : apport ?",
-       "r": "Enseignant en graphisme publicitaire et typographie ; typographie forte et ultra lisible, alphabet universal sans majuscule, lettre bâton."
+       "r": "Enseignant en graphisme publicitaire et typographie ; typographie forte et ultra lisible, alphabet universal sans majuscule, lettre bâton.",
+       "explication": "Bayer crée l'alphabet « universal » : des lettres simples, sans empattements (les petits pieds des lettres, « lettre bâton ») et sans majuscules. Le but : une lecture rapide et claire, comme les polices modernes."
       },
       {
        "id": "card:code:c13:006",
        "q": "Quels mouvements secouent le Bauhaus de Weimar ?",
-       "r": "Le constructivisme et De Stijl (Mondrian, Van Doesburg, Rietveld)."
+       "r": "Le constructivisme et De Stijl (Mondrian, Van Doesburg, Rietveld).",
+       "explication": "Le constructivisme (russe) et De Stijl (néerlandais, Mondrian avec ses lignes noires et ses carrés de couleurs primaires) influencent le Bauhaus : géométrie, simplicité, couleurs pures."
       },
       {
        "id": "card:code:c13:007",
        "q": "Kandinsky : deux livres ?",
-       "r": "Du spirituel dans l'art (1910-11) et Point et ligne sur un plan (1926)."
+       "r": "Du spirituel dans l'art (1910-11) et Point et ligne sur un plan (1926).",
+       "explication": "Kandinsky, peintre et professeur au Bauhaus, écrit sur la force spirituelle des couleurs et des formes (Du spirituel dans l'art), puis sur les éléments de base d'une image : point, ligne, plan."
       },
       {
        "id": "card:code:c13:008",
        "q": "« L'art ne décrit pas le visible, il rend visible » : de qui ?",
-       "r": "Paul Klee."
+       "r": "Paul Klee.",
+       "explication": "Klee veut dire : l'art ne copie pas ce qu'on voit, il montre ce qu'on ne voyait pas (une émotion, un rythme, une idée). Une phrase souvent citée à l'examen."
       },
       {
        "id": "card:code:c13:009",
@@ -2922,7 +2971,8 @@
       {
        "id": "card:code:c13:013",
        "q": "Similarité vs invariance ?",
-       "r": "Similarité : formes ou couleurs semblables forment un ensemble. Invariance : une forme déformée ou de taille variable est perçue comme identique."
+       "r": "Similarité : formes ou couleurs semblables forment un ensemble. Invariance : une forme déformée ou de taille variable est perçue comme identique.",
+       "explication": "Similarité : des cercles rouges parmi des carrés bleus forment un groupe. Invariance : un carré tourné ou agrandi reste reconnu comme un carré."
       },
       {
        "id": "card:code:c13:014",
@@ -2939,12 +2989,14 @@
       {
        "id": "card:code:c13:016",
        "q": "Orientation, trajectoire, symétrie, délimitation ?",
-       "r": "Même inclinaison, même trajectoire ou axe, symétrie, surface délimitée : autant de raisons de percevoir des formes groupées."
+       "r": "Même inclinaison, même trajectoire ou axe, symétrie, surface délimitée : autant de raisons de percevoir des formes groupées.",
+       "explication": "Autres raisons de grouper : des traits inclinés pareil (orientation), des éléments qui suivent la même ligne (trajectoire), des formes en miroir (symétrie), ou réunies dans un cadre (délimitation)."
       },
       {
        "id": "card:code:c13:017",
        "q": "Les lois de la Gestalt suffisent-elles à analyser une image ?",
-       "r": "Non : elles se superposent et l'analyse demande une grille plus complète (composition, iconicité, texte, rhétorique, contexte)."
+       "r": "Non : elles se superposent et l'analyse demande une grille plus complète (composition, iconicité, texte, rhétorique, contexte).",
+       "explication": "Les lois de la Gestalt expliquent comment l'œil groupe les formes, mais pas le sens de l'image. Pour l'analyser, il faut aussi la composition, l'iconicité, le texte, les figures de rhétorique et le contexte : la croix d'analyse."
       }
      ],
      "quiz": [
@@ -3107,17 +3159,20 @@
       {
        "id": "card:code:c14:001",
        "q": "Les 3 grandes familles de formats ?",
-       "r": "Carré, paysage, portrait (plus rarement circulaire, oblong…)."
+       "r": "Carré, paysage, portrait (plus rarement circulaire, oblong…).",
+       "explication": "Carré (Instagram), paysage (plus large que haut, comme un écran de télé), portrait (plus haut que large, comme une story). Le format choisi oriente la composition."
       },
       {
        "id": "card:code:c14:002",
        "q": "Pourquoi le choix du format est-il essentiel ?",
-       "r": "Il induit des lignes de force dans la composition et un sens de lecture."
+       "r": "Il induit des lignes de force dans la composition et un sens de lecture.",
+       "explication": "Un format paysage invite à lire de gauche à droite, un format portrait de haut en bas. Le format crée des lignes de force qui guident le regard."
       },
       {
        "id": "card:code:c14:003",
        "q": "Les cadrages du syllabus ?",
-       "r": "Gros plan, plan en buste, plan moyen (italien), plan en pied, plan large."
+       "r": "Gros plan, plan en buste, plan moyen (italien), plan en pied, plan large.",
+       "explication": "Du plus serré au plus large : gros plan (le visage), plan en buste (jusqu'à la poitrine), plan moyen ou italien (jusqu'aux genoux), plan en pied (toute la personne), plan large (la personne dans son décor)."
       },
       {
        "id": "card:code:c14:004",
@@ -3134,12 +3189,14 @@
       {
        "id": "card:code:c14:006",
        "q": "Que provoquent les diagonales ? la croix ?",
-       "r": "Diagonales : perspective et points de fuite, dynamisme. Croix : capte le regard (points de force)."
+       "r": "Diagonales : perspective et points de fuite, dynamisme. Croix : capte le regard (points de force).",
+       "explication": "Les diagonales donnent du mouvement et de la profondeur (elles mènent vers un point de fuite). Les lignes en croix (horizontales et verticales qui se coupent) créent des points forts où le regard s'arrête."
       },
       {
        "id": "card:code:c14:007",
        "q": "Pourquoi le visage et le regard comptent-ils dans une composition ?",
-       "r": "Le visage supplante toutes les formes familières ; les regards structurent la lecture de l'image."
+       "r": "Le visage supplante toutes les formes familières ; les regards structurent la lecture de l'image.",
+       "explication": "Notre œil cherche d'abord les visages. Et on suit le regard des personnes représentées : si un mannequin regarde un produit, on regarde le produit."
       },
       {
        "id": "card:code:c14:008",
@@ -3150,7 +3207,8 @@
       {
        "id": "card:code:c14:009",
        "q": "De quoi dépend la connotation ?",
-       "r": "Du contexte, du médium, du lecteur (références, âge, sensibilité, expériences)."
+       "r": "Du contexte, du médium, du lecteur (références, âge, sensibilité, expériences).",
+       "explication": "Une même image ne connote pas la même chose pour tous : un hibou évoque la sagesse en Europe, mais le malheur dans d'autres cultures. Le contexte et le lecteur changent le sens."
       },
       {
        "id": "card:code:c14:010",
@@ -3167,7 +3225,8 @@
       {
        "id": "card:code:c14:012",
        "q": "Risque de la redondance ?",
-       "r": "Le pléonasme (dire deux fois la même chose) ; elle est parfois nécessaire pour appuyer l'information."
+       "r": "Le pléonasme (dire deux fois la même chose) ; elle est parfois nécessaire pour appuyer l'information.",
+       "explication": "La redondance répète la même info en texte et en image. Trop, c'est un pléonasme (inutile) ; mais parfois utile pour être sûr d'être compris (un panneau « danger » avec un pictogramme)."
       },
       {
        "id": "card:code:c14:013",
@@ -3184,7 +3243,8 @@
       {
        "id": "card:code:c14:015",
        "q": "Sigle, monogramme, branding ?",
-       "r": "Sigle : suite d'initiales. Monogramme : première lettre d'une marque. Branding : ensemble des éléments de communication d'une marque."
+       "r": "Sigle : suite d'initiales. Monogramme : première lettre d'une marque. Branding : ensemble des éléments de communication d'une marque.",
+       "explication": "Sigle : des initiales (SNCB, RTBF). Monogramme : une lettre qui représente la marque (le M de McDonald's). Branding : tout ce qui construit l'identité d'une marque (logo, couleurs, ton)."
       },
       {
        "id": "card:code:c14:016",
@@ -3195,12 +3255,14 @@
       {
        "id": "card:code:c14:017",
        "q": "Le crocodile Lacoste est précisément…",
-       "r": "Un emblème (correctif de la simulation)."
+       "r": "Un emblème (correctif de la simulation).",
+       "explication": "Le crocodile représente directement la marque Lacoste (le surnom du joueur René Lacoste) : c'est un emblème, pas un symbole d'une idée abstraite."
       },
       {
        "id": "card:code:c14:018",
        "q": "Image de marque vs image d'une marque ?",
-       "r": "L'image d'une marque est l'ensemble des images, valeurs et impressions évoquées par la marque (ex. l'ONU) ; le branding y joue un rôle mineur."
+       "r": "L'image d'une marque est l'ensemble des images, valeurs et impressions évoquées par la marque (ex. l'ONU) ; le branding y joue un rôle mineur.",
+       "explication": "Image de marque : les éléments créés par la marque (logo, slogan, charte). Image d'une marque : ce que les gens en pensent (valeurs, impressions). La seconde dépend surtout des actions de la marque."
       }
      ],
      "quiz": [
@@ -3369,12 +3431,14 @@
       {
        "id": "card:code:c15:001",
        "q": "Qu'est-ce que la rhétorique ?",
-       "r": "L'art de persuader, de convaincre par le discours (rhêtôr = orateur) ; ses figures s'appliquent aux mots et aux images."
+       "r": "L'art de persuader, de convaincre par le discours (rhêtôr = orateur) ; ses figures s'appliquent aux mots et aux images.",
+       "explication": "« Rhêtôr » = l'orateur en grec. La rhétorique est l'art de convaincre. Ses figures (métaphore, hyperbole…) s'appliquent aux discours mais aussi aux images publicitaires."
       },
       {
        "id": "card:code:c15:002",
        "q": "« Les publicitaires ont réinventé la rhétorique » : de qui ?",
-       "r": "Jacques Durand, sémiologue."
+       "r": "Jacques Durand, sémiologue.",
+       "explication": "Jacques Durand a montré que les publicitaires utilisent sans le savoir les vieilles figures de la rhétorique antique, mais en images."
       },
       {
        "id": "card:code:c15:003",
@@ -3391,12 +3455,14 @@
       {
        "id": "card:code:c15:005",
        "q": "Symbole vs pictogramme ?",
-       "r": "Le symbole est une représentation indirecte et partagée d'une idée ; le pictogramme est une représentation schématique d'une réalité tangible, ce n'est pas un symbole."
+       "r": "Le symbole est une représentation indirecte et partagée d'une idée ; le pictogramme est une représentation schématique d'une réalité tangible, ce n'est pas un symbole.",
+       "explication": "Symbole : représente une idée abstraite par convention (la colombe = la paix). Pictogramme : représente simplement une chose concrète (un vélo dessiné = une piste cyclable). Le pictogramme n'est pas un symbole."
       },
       {
        "id": "card:code:c15:006",
        "q": "Personnification ?",
-       "r": "Évoquer un objet ou une idée sous les traits d'un être humain (les produits qui parlent)."
+       "r": "Évoquer un objet ou une idée sous les traits d'un être humain (les produits qui parlent).",
+       "explication": "Exemple : une bouteille de soda avec des yeux et une bouche qui parle, ou un fruit qui sourit. On prête des traits humains à un objet pour le rendre sympathique."
       },
       {
        "id": "card:code:c15:007",
@@ -3407,7 +3473,8 @@
       {
        "id": "card:code:c15:008",
        "q": "Analogie formelle ?",
-       "r": "Une ressemblance de forme entre deux choses ; la figure favorite de l'art director et du graphiste."
+       "r": "Une ressemblance de forme entre deux choses ; la figure favorite de l'art director et du graphiste.",
+       "explication": "Deux choses qui se ressemblent par la forme : une banane qui ressemble à un sourire, une ampoule qui a la forme d'un cerveau. Le graphiste joue sur cette ressemblance pour créer une image frappante."
       },
       {
        "id": "card:code:c15:009",
@@ -3418,7 +3485,8 @@
       {
        "id": "card:code:c15:010",
        "q": "L'homme devient rouge comme le vin qu'il boit : quelle figure ?",
-       "r": "Une métonymie d'effet (avec une hyperbole de la bouteille)."
+       "r": "Une métonymie d'effet (avec une hyperbole de la bouteille).",
+       "explication": "Métonymie d'effet : on montre l'effet (l'homme rougit) pour évoquer la cause (le vin). L'hyperbole vient de l'exagération de la bouteille."
       },
       {
        "id": "card:code:c15:011",
@@ -3441,12 +3509,14 @@
       {
        "id": "card:code:c15:014",
        "q": "Répétition : intérêt en communication ?",
-       "r": "Identification de la marque, rétention, connivence avec le public (Absolut Vodka) ; dans une accumulation, elle fait ressortir la différence."
+       "r": "Identification de la marque, rétention, connivence avec le public (Absolut Vodka) ; dans une accumulation, elle fait ressortir la différence.",
+       "explication": "Répéter un élément (la forme de la bouteille Absolut dans chaque pub) fait reconnaître la marque, la fait retenir, et crée un jeu de connivence avec le public qui attend la nouvelle variante."
       },
       {
        "id": "card:code:c15:015",
        "q": "Métamorphose ?",
-       "r": "La transformation d'un état à un autre, appuyée sur la métaphore ou l'analogie formelle ; proche de l'hybridation."
+       "r": "La transformation d'un état à un autre, appuyée sur la métaphore ou l'analogie formelle ; proche de l'hybridation.",
+       "explication": "Une chose se transforme en une autre (un arbre qui devient poumon). Elle s'appuie sur une ressemblance (métaphore, analogie formelle). L'hybridation, elle, mélange deux choses en une seule image."
       },
       {
        "id": "card:code:c15:016",
@@ -3457,17 +3527,20 @@
       {
        "id": "card:code:c15:017",
        "q": "Quelle figure n'en est pas une (piège IKEA de la simulation) ?",
-       "r": "La « justification »."
+       "r": "La « justification ».",
+       "explication": "La « justification » n'est pas une figure de rhétorique : c'était un piège de la simulation d'examen. Connais bien la liste des vraies figures du cours."
       },
       {
        "id": "card:code:c15:018",
        "q": "Pourquoi éviter les symboles de Noël tels quels ?",
-       "r": "Surexploités, ils deviennent des clichés ; détournés (surtout par analogie formelle), ils font sourire et questionnent."
+       "r": "Surexploités, ils deviennent des clichés ; détournés (surtout par analogie formelle), ils font sourire et questionnent.",
+       "explication": "Le sapin, le Père Noël, les boules sont tellement vus qu'ils ne surprennent plus. Détournés (une boule de Noël qui a la forme d'autre chose), ils redeviennent intéressants."
       },
       {
        "id": "card:code:c15:019",
        "q": "Les figures sont-elles isolées dans une publicité ?",
-       "r": "Non : elles se superposent en permanence (ex. IKEA : hyperbole + analogie formelle + métonymie d'effet)."
+       "r": "Non : elles se superposent en permanence (ex. IKEA : hyperbole + analogie formelle + métonymie d'effet).",
+       "explication": "Dans une pub, plusieurs figures agissent en même temps. À l'examen, cherche-en plusieurs, pas une seule : par exemple une exagération + une ressemblance de forme + un effet."
       }
      ],
      "quiz": [
@@ -3649,17 +3722,20 @@
       {
        "id": "card:code:c16:001",
        "q": "Sens de lecture habituel d'une image ?",
-       "r": "Du haut vers le bas et de gauche à droite (pas une règle absolue) ; la signature de la marque se place souvent en bas à droite."
+       "r": "Du haut vers le bas et de gauche à droite (pas une règle absolue) ; la signature de la marque se place souvent en bas à droite.",
+       "explication": "En Occident, on lit une page de haut en bas et de gauche à droite : l'œil parcourt souvent l'image dans ce sens. C'est pour ça que le logo de la marque est souvent en bas à droite, là où le regard finit."
       },
       {
        "id": "card:code:c16:002",
        "q": "À quoi sert l'eye tracking ?",
-       "r": "À suivre le trajet de l'œil et le temps d'attention sur des parties de l'image, pour tester l'efficacité des annonces."
+       "r": "À suivre le trajet de l'œil et le temps d'attention sur des parties de l'image, pour tester l'efficacité des annonces.",
+       "explication": "Une caméra suit les yeux de testeurs et enregistre où ils regardent et combien de temps. On sait ainsi si le produit ou le slogan est bien vu."
       },
       {
        "id": "card:code:c16:003",
        "q": "Qu'est-ce qu'une égérie ?",
-       "r": "Une personne, souvent célèbre, choisie pour incarner une marque et les valeurs qu'elle véhicule."
+       "r": "Une personne, souvent célèbre, choisie pour incarner une marque et les valeurs qu'elle véhicule.",
+       "explication": "Une égérie est le « visage » d'une marque : une star qui la représente (une actrice pour un parfum). Elle transfère son image (beauté, succès) sur le produit."
       },
       {
        "id": "card:code:c16:004",
@@ -3670,7 +3746,8 @@
       {
        "id": "card:code:c16:005",
        "q": "Que met-on dans « information » ?",
-       "r": "Contexte de création, objectif, auteur ou annonceur, technique, format, période, mode de diffusion."
+       "r": "Contexte de création, objectif, auteur ou annonceur, technique, format, période, mode de diffusion.",
+       "explication": "La première étape de la croix : situer l'image. Qui l'a faite, pour qui, quand, avec quelle technique, dans quel format, et où elle a été diffusée."
       },
       {
        "id": "card:code:c16:006",
@@ -3681,32 +3758,38 @@
       {
        "id": "card:code:c16:007",
        "q": "Que met-on dans « perception » ?",
-       "r": "La hiérarchie de lecture, les lois de la Gestalt sollicitées, la porte d'entrée et le trajet du regard."
+       "r": "La hiérarchie de lecture, les lois de la Gestalt sollicitées, la porte d'entrée et le trajet du regard.",
+       "explication": "Comment l'œil parcourt l'image : par où il entre, ce qu'il voit en premier, puis en second, et quelles lois de la Gestalt guident ce trajet."
       },
       {
        "id": "card:code:c16:008",
        "q": "Le conseil pour trouver la signification ?",
-       "r": "Se poser la question « Pourquoi ? » (pourquoi associer un serpent au mal de dos ?)."
+       "r": "Se poser la question « Pourquoi ? » (pourquoi associer un serpent au mal de dos ?).",
+       "explication": "La question « pourquoi ? » oblige à chercher le sens : pourquoi un serpent pour une pub de médicament contre le mal de dos ? Parce que la douleur « serre » et « mord » comme un serpent."
       },
       {
        "id": "card:code:c16:009",
        "q": "L'analyse est-elle un avis personnel ?",
-       "r": "Non : elle cherche à objectiver les « recettes sémiotiques » ; l'avis personnel va dans la conclusion."
+       "r": "Non : elle cherche à objectiver les « recettes sémiotiques » ; l'avis personnel va dans la conclusion.",
+       "explication": "L'analyse doit être objective : on montre comment l'image fonctionne (les techniques). Ton avis personnel (« j'aime / je n'aime pas ») va seulement à la fin, dans la conclusion."
       },
       {
        "id": "card:code:c16:010",
        "q": "Planet or plastic (National Geographic) : figures ?",
-       "r": "Une analogie formelle et une métamorphose (iceberg / sac plastique), avec des couleurs complémentaires bleu et jaune."
+       "r": "Une analogie formelle et une métamorphose (iceberg / sac plastique), avec des couleurs complémentaires bleu et jaune.",
+       "explication": "La couverture montre un sac plastique dans l'eau qui ressemble à un iceberg (analogie formelle), et l'un se transforme en l'autre (métamorphose). Le bleu et le jaune, couleurs complémentaires, renforcent le contraste."
       },
       {
        "id": "card:code:c16:011",
        "q": "Image unique vs image multiple ?",
-       "r": "Unique : peinture, dessin, daguerréotype, collage. Multiple : gravure, lithographie, sérigraphie, photo avec négatif, faite pour être reproduite."
+       "r": "Unique : peinture, dessin, daguerréotype, collage. Multiple : gravure, lithographie, sérigraphie, photo avec négatif, faite pour être reproduite.",
+       "explication": "Image unique : il n'existe qu'un original (un tableau). Image multiple : elle est faite pour être reproduite en plusieurs exemplaires (une gravure, une affiche, une photo tirée à partir d'un négatif)."
       },
       {
        "id": "card:code:c16:012",
        "q": "Une image générée par IA est-elle différente sémantiquement ?",
-       "r": "Non : la question est éthique (véracité, droits), pas sémiologique."
+       "r": "Non : la question est éthique (véracité, droits), pas sémiologique.",
+       "explication": "Pour la sémiologie, une image générée par IA s'analyse comme une autre : mêmes signes, mêmes figures. La différence est éthique : est-elle présentée comme vraie ? qui a les droits ?"
       },
       {
        "id": "card:code:c16:013",
@@ -3723,7 +3806,8 @@
       {
        "id": "card:code:c16:015",
        "q": "La taille, pour quelles données ?",
-       "r": "Les données quantitatives : ce qui est grand est ce qui est quantitativement plus élevé."
+       "r": "Les données quantitatives : ce qui est grand est ce qui est quantitativement plus élevé.",
+       "explication": "La taille est logique pour représenter des quantités : un cercle plus grand = une population plus grande. Le lecteur comprend tout de suite."
       },
       {
        "id": "card:code:c16:016",
@@ -3734,12 +3818,14 @@
       {
        "id": "card:code:c16:017",
        "q": "Couleurs objectives vs subjectives ?",
-       "r": "Objectives : naturalistes, fidèles au référent. Subjectives : libérées du réel (fauves, Pop Art)."
+       "r": "Objectives : naturalistes, fidèles au référent. Subjectives : libérées du réel (fauves, Pop Art).",
+       "explication": "Objectives : les couleurs réelles (un ciel bleu). Subjectives : des couleurs libres qui expriment une émotion (un ciel rouge chez les Fauves, des visages verts chez Warhol)."
       },
       {
        "id": "card:code:c16:018",
        "q": "Pourquoi le rouge est-il particulier ?",
-       "r": "Sa puissance de rayonnement surpasse les autres teintes ; il est prisé par peintres, graphistes, idéologues et commerçants."
+       "r": "Sa puissance de rayonnement surpasse les autres teintes ; il est prisé par peintres, graphistes, idéologues et commerçants.",
+       "explication": "Le rouge attire le regard plus que toute autre couleur. C'est pour ça qu'on le trouve dans les soldes, les drapeaux politiques et beaucoup de logos."
       },
       {
        "id": "card:code:c16:019",
@@ -3882,52 +3968,62 @@
       {
        "id": "card:code:c17:004",
        "q": "Compléter la citation d'Umberto Eco : « Le degré … du signe n'existe pas. »",
-       "r": "Zéro : « Le degré zéro du signe n'existe pas. »"
+       "r": "Zéro : « Le degré zéro du signe n'existe pas. »",
+       "explication": "Eco veut dire qu'aucun signe n'est neutre : même une image très simple porte déjà un sens. Il n'existe pas de signe « au degré zéro », sans signification."
       },
       {
        "id": "card:code:c17:005",
        "q": "Quel type précis de représentation allégorique le correctif de la simulation donne-t-il ?",
-       "r": "Une vanité."
+       "r": "Une vanité.",
+       "explication": "La vanité est un type d'allégorie qui rappelle que la vie est courte (crâne, sablier, bougie). C'est la réponse précise attendue dans le correctif."
       },
       {
        "id": "card:code:c17:006",
        "q": "Le triangle du signe selon Saussure (question ouverte) ?",
-       "r": "Le signifiant, le signifié et le référent."
+       "r": "Le signifiant, le signifié et le référent.",
+       "explication": "Signifiant (ce qu'on perçoit : la forme, le mot), signifié (l'idée qu'on a en tête), référent (la chose réelle). Saussure parlait de deux faces ; le cours y ajoute le référent pour faire un triangle."
       },
       {
        "id": "card:code:c17:007",
        "q": "Nescafé : quelle figure principale ?",
-       "r": "Une métaphore qui compare la saveur du café à une fragrance de parfum."
+       "r": "Une métaphore qui compare la saveur du café à une fragrance de parfum.",
+       "explication": "La pub Nescafé présente le café comme un parfum : on associe deux univers (le café et le luxe du parfum) pour dire que l'arôme est raffiné. C'est une métaphore."
       },
       {
        "id": "card:code:c17:008",
        "q": "Nescafé : quelles autres figures ?",
-       "r": "Analogie formelle, mystification, hyperbole (le récipient devient vaporisateur), litote (texte discret), répétition (marque nommée deux fois), symbole (le parfum = luxe)."
+       "r": "Analogie formelle, mystification, hyperbole (le récipient devient vaporisateur), litote (texte discret), répétition (marque nommée deux fois), symbole (le parfum = luxe).",
+       "explication": "Plusieurs figures se cumulent : la ressemblance de forme (le pot devient flacon), la mystification (on croit voir un parfum), l'exagération, un texte discret (litote), la marque répétée."
       },
       {
        "id": "card:code:c17:009",
        "q": "Nescafé : quelles lois de la Gestalt ?",
-       "r": "La forme sur un fond et la familiarité ; la similitude de couleur (l'or) ; un début de symétrie (le reflet)."
+       "r": "La forme sur un fond et la familiarité ; la similitude de couleur (l'or) ; un début de symétrie (le reflet).",
+       "explication": "Les lois de la Gestalt dans cette pub : le produit bien détaché du fond, une forme familière (un flacon de parfum), une couleur commune (l'or) qui relie les éléments, et un reflet qui crée une symétrie."
       },
       {
        "id": "card:code:c17:010",
        "q": "Ex. 04 : cigarette et fumée ?",
-       "r": "La cigarette : métonymie de possession ; la fumée : métonymie d'effet."
+       "r": "La cigarette : métonymie de possession ; la fumée : métonymie d'effet.",
+       "explication": "La cigarette représente le fumeur (métonymie de possession : l'objet pour la personne). La fumée représente l'effet de la cigarette (métonymie d'effet)."
       },
       {
        "id": "card:code:c17:011",
        "q": "Ex. 04 : comment le nouveau signe est-il créé ?",
-       "r": "Par la synthèse intelligente de deux signes (symboles) connus."
+       "r": "Par la synthèse intelligente de deux signes (symboles) connus.",
+       "explication": "On crée un nouveau signe en combinant deux signes déjà connus de tous, par exemple un symbole et un pictogramme. Le public comprend vite parce qu'il connaît déjà chaque morceau."
       },
       {
        "id": "card:code:c17:012",
        "q": "Ex. 04 : code couleur ?",
-       "r": "Gris pour les fumeurs, bleu pour les non-fumeurs ; un texte redondant confirme."
+       "r": "Gris pour les fumeurs, bleu pour les non-fumeurs ; un texte redondant confirme.",
+       "explication": "Les couleurs codent l'information : gris = fumeurs, bleu = non-fumeurs. Le texte répète cette info (redondance) pour éviter toute confusion."
       },
       {
        "id": "card:code:c17:013",
        "q": "Pourquoi les figures de rhétorique sont-elles si fréquentes dans les images de communication ?",
-       "r": "Parce que ces images veulent communiquer vite, efficacement et au plus grand nombre."
+       "r": "Parce que ces images veulent communiquer vite, efficacement et au plus grand nombre.",
+       "explication": "Une image de pub doit être comprise en une seconde par tout le monde. Les figures de rhétorique permettent de dire beaucoup avec peu, de surprendre et de faire retenir."
       }
      ],
      "quiz": [

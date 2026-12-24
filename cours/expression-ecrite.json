@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "ECRI1118 — Expression écrite I, partie langue (Jonathan Buscarlet)",
- "createdAt": "2026-12-24T15:08:53.000Z",
+ "createdAt": "2026-12-24T15:32:16.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir des documents Learn d'Expression écrite I déposés dans le dossier Drive IHECS STUDY OS : présentation EE1-2026-2027, descriptif de l'UE, document « Fautes courantes », fiches mémo des semaines 1 à 4, documents Fautomaton, règles de la nouvelle orthographe et exercices CCDMD avec corrigés. La fiche image « accord du participe passé » ne contient pas de texte lisible."
@@ -131,7 +131,8 @@
       {
        "id": "card:ecri:c2:001",
        "q": "Combien de phrases doit compter le récit de BD ?",
-       "r": "Exactement 6."
+       "r": "Exactement 6.",
+       "explication": "Six phrases, pas une de plus ni de moins : c'est une contrainte de l'épreuve. Astuce : une phrase par étape du schéma narratif (situation initiale, perturbation, réaction, action, coup de théâtre, fin). Compte-les avant de rendre ta copie."
       },
       {
        "id": "card:ecri:c2:002",
@@ -160,7 +161,8 @@
       {
        "id": "card:ecri:c2:006",
        "q": "Quels critères de forme sont évalués ?",
-       "r": "Syntaxe et grammaire, ponctuation, registre adapté, conjugaison, orthographe."
+       "r": "Syntaxe et grammaire, ponctuation, registre adapté, conjugaison, orthographe.",
+       "explication": "La forme compte autant que le fond : une belle histoire pleine de fautes perd beaucoup de points. Relis ta copie une fois rien que pour l'orthographe et les accords, une autre fois pour la ponctuation."
       },
       {
        "id": "card:ecri:c2:008",
@@ -177,7 +179,8 @@
       {
        "id": "card:ecri:c2:010",
        "q": "Combien coûte une faute dans la rédaction BD ?",
-       "r": "2 points."
+       "r": "2 points.",
+       "explication": "Une faute = 2 points : sur une note de 30 pour le récit, 5 fautes suffisent à perdre un tiers des points. Mieux vaut une phrase simple et juste qu'une phrase compliquée avec une faute."
       }
      ],
      "quiz": [
@@ -300,7 +303,8 @@
       {
        "id": "card:ecri:c3:001",
        "q": "Combien de difficultés une dictée type contient-elle ?",
-       "r": "17 : 3 ponctuation/accents/traits d'union, 4 orthographe lexicale, 5 orthographe grammaticale, 5 conjugaison."
+       "r": "17 : 3 ponctuation/accents/traits d'union, 4 orthographe lexicale, 5 orthographe grammaticale, 5 conjugaison.",
+       "explication": "La dictée vise 17 pièges répartis en 4 familles : ponctuation et accents (3), orthographe des mots (4), accords (5) et conjugaison (5). Les fiches de ce chapitre reprennent ces pièges : ce sont eux qu'il faut connaître par cœur."
       },
       {
        "id": "card:ecri:c3:002",
@@ -329,7 +333,8 @@
       {
        "id": "card:ecri:c3:006",
        "q": "« en terme de » ?",
-       "r": "en termes de."
+       "r": "en termes de.",
+       "explication": "« En termes de » = « dans le domaine de », « du point de vue de ». On parle de plusieurs termes (mots), donc avec un s. On peut souvent remplacer par « pour » ou « en matière de »."
       },
       {
        "id": "card:ecri:c3:007",
@@ -364,7 +369,8 @@
       {
        "id": "card:ecri:c3:012",
        "q": "« un dilemne » ?",
-       "r": "un dilemme."
+       "r": "un dilemme.",
+       "explication": "Le mot vient du grec « di-lemma » (deux propositions) : il s'écrit avec deux m, et sans n. Truc : un dilemme, c'est quand on hésite entre deux choses, comme les deux m."
       },
       {
        "id": "card:ecri:c3:013",
@@ -381,7 +387,8 @@
       {
        "id": "card:ecri:c3:015",
        "q": "« un chiffre d'affaire » ?",
-       "r": "un chiffre d'affaires."
+       "r": "un chiffre d'affaires.",
+       "explication": "On fait des affaires (plusieurs), donc « chiffre d'affaires » prend toujours un s, même au singulier."
       },
       {
        "id": "card:ecri:c3:016",
@@ -698,12 +705,14 @@
       {
        "id": "card:ecri:c4:002",
        "q": "Pourquoi « collège » prend-il un accent grave ?",
-       "r": "Le e précède une syllabe féminine (avec e muet) en fin de mot."
+       "r": "Le e précède une syllabe féminine (avec e muet) en fin de mot.",
+       "explication": "Le e prend un accent grave (è) quand la syllabe suivante contient un e muet (qu'on ne prononce presque pas) : col-lè-ge, pè-re, sè-che."
       },
       {
        "id": "card:ecri:c4:003",
        "q": "Quels mots en -ès se prononcent [ɛs] ?",
-       "r": "Faciès, cacatoès, palmarès, herpès."
+       "r": "Faciès, cacatoès, palmarès, herpès.",
+       "explication": "Ces quatre mots sont des exceptions : on prononce le s final, comme dans « palmarèsss ». Dans la plupart des mots en -ès (très, après, progrès), le s ne se prononce pas."
       },
       {
        "id": "card:ecri:c4:004",
@@ -714,12 +723,14 @@
       {
        "id": "card:ecri:c4:005",
        "q": "Où le circonflexe est-il obligatoire dans la conjugaison ?",
-       "r": "Sur le i devant t des verbes en -aître/-oître (il naît), au subjonctif imparfait (qu'il chantât), aux 1re et 2e pers. pluriel du passé simple (nous chantâmes)."
+       "r": "Sur le i devant t des verbes en -aître/-oître (il naît), au subjonctif imparfait (qu'il chantât), aux 1re et 2e pers. pluriel du passé simple (nous chantâmes).",
+       "explication": "Trois endroits sûrs : le i devant t dans naître, paraître (il naît) ; le subjonctif imparfait (qu'il chantât, qu'il fût) ; et « nous » et « vous » au passé simple (nous chantâmes, vous chantâtes). En nouvelle orthographe, le circonflexe sur le i de naître devient facultatif."
       },
       {
        "id": "card:ecri:c4:006",
        "q": "Suprême / suprématie : quel piège ?",
-       "r": "Le circonflexe n'est pas dans tous les mots de la famille (extrême/extrémité, fantôme/fantomatique, infâme/infamie)."
+       "r": "Le circonflexe n'est pas dans tous les mots de la famille (extrême/extrémité, fantôme/fantomatique, infâme/infamie).",
+       "explication": "Le circonflexe ne se retrouve pas toujours dans les mots de la même famille. Extrême mais extrémité, fantôme mais fantomatique, infâme mais infamie. Il faut apprendre ces paires."
       },
       {
        "id": "card:ecri:c4:007",
@@ -730,27 +741,32 @@
       {
        "id": "card:ecri:c4:008",
        "q": "Où le tréma peut-il aller depuis 1990 dans « ambiguë » ?",
-       "r": "Sur le u : ambigüe."
+       "r": "Sur le u : ambigüe.",
+       "explication": "Avant 1990, le tréma se mettait sur le e (ambiguë) ; en nouvelle orthographe, on le met sur la voyelle qu'on prononce, le u (ambigüe). Les deux sont acceptés."
       },
       {
        "id": "card:ecri:c4:009",
        "q": "Trait d'union avec demi ?",
-       "r": "Oui devant le nom : une demi-heure (comme semi, mi, nu)."
+       "r": "Oui devant le nom : une demi-heure (comme semi, mi, nu).",
+       "explication": "« Demi », « semi », « mi » et « nu » se collent au nom par un trait d'union et restent invariables devant lui : une demi-heure, nu-pieds, à mi-chemin."
       },
       {
        "id": "card:ecri:c4:010",
        "q": "« tout à fait » prend-il des traits d'union ?",
-       "r": "Non : les expressions avec « tout » n'en prennent pas."
+       "r": "Non : les expressions avec « tout » n'en prennent pas.",
+       "explication": "« Tout à fait », « tout à coup », « tout à l'heure » s'écrivent en mots séparés, sans traits d'union."
       },
       {
        "id": "card:ecri:c4:011",
        "q": "non + adjectif / non + nom ?",
-       "r": "Non + nom : trait d'union (non-sens) ; non + adjectif : pas de trait d'union (non efficace)."
+       "r": "Non + nom : trait d'union (non-sens) ; non + adjectif : pas de trait d'union (non efficace).",
+       "explication": "Le test : non-sens (« sens » est un nom → trait d'union) ; non efficace (« efficace » est un adjectif → pas de trait d'union)."
       },
       {
        "id": "card:ecri:c4:012",
        "q": "Les préfixes savants prennent-ils un trait d'union ?",
-       "r": "Non (anti, auto, micro, multi, post, télé, ultra…)."
+       "r": "Non (anti, auto, micro, multi, post, télé, ultra…).",
+       "explication": "Les préfixes savants (venus du grec ou du latin) se collent directement au mot : antivirus, autoroute, microphone, multimédia, téléphone. Exception : on garde un trait d'union si deux voyelles se rencontrent et se liraient mal (anti-inflammatoire)."
       },
       {
        "id": "card:ecri:c4:013",
@@ -761,17 +777,20 @@
       {
        "id": "card:ecri:c4:014",
        "q": "Quel composé avec « maître » désignant une personne prend un trait d'union ?",
-       "r": "Maître-chien (mais maître nageur, maître chanteur)."
+       "r": "Maître-chien (mais maître nageur, maître chanteur).",
+       "explication": "Règle : quand le second mot est un nom qui précise le métier, on met un trait d'union : maître-chien. Quand c'est un adjectif ou un participe, pas de trait d'union : maître nageur, maître chanteur."
       },
       {
        "id": "card:ecri:c4:015",
        "q": "Les langues prennent-elles une majuscule ?",
-       "r": "Non : apprendre le chinois."
+       "r": "Non : apprendre le chinois.",
+       "explication": "Le nom de la langue est un nom commun : il s'écrit en minuscule, comme « le français », « l'anglais », « le néerlandais »."
       },
       {
        "id": "card:ecri:c4:016",
        "q": "le drapeau Allemand ou allemand ?",
-       "r": "allemand : les adjectifs de nationalité s'écrivent en minuscule."
+       "r": "allemand : les adjectifs de nationalité s'écrivent en minuscule.",
+       "explication": "Majuscule seulement pour les habitants (un Allemand, les Belges). L'adjectif (le drapeau allemand) et la langue (parler allemand) prennent une minuscule."
       },
       {
        "id": "card:ecri:c4:017",
@@ -782,7 +801,8 @@
       {
        "id": "card:ecri:c4:018",
        "q": "la Saint-Valentin / un saint-émilion ?",
-       "r": "Majuscule pour la fête et le lieu, minuscule pour le label (le vin)."
+       "r": "Majuscule pour la fête et le lieu, minuscule pour le label (le vin).",
+       "explication": "La Saint-Valentin (la fête) et Saint-Émilion (la ville) : majuscule. Un saint-émilion (le vin, qui porte le nom du lieu) : minuscule, comme un champagne ou un bordeaux."
       },
       {
        "id": "card:ecri:c4:019",
@@ -793,7 +813,8 @@
       {
        "id": "card:ecri:c4:020",
        "q": "Moyen mnémotechnique pour cime/abîme ?",
-       "r": "« Le chapeau de la cime est tombé dans l'abîme. »"
+       "r": "« Le chapeau de la cime est tombé dans l'abîme. »",
+       "explication": "La phrase relie deux mots qui se ressemblent mais ne s'écrivent pas pareil : « cime » (le sommet) n'a pas d'accent, « abîme » en a un. Le « chapeau » (l'accent circonflexe) est « tombé » de la cime dans l'abîme."
       }
      ],
      "quiz": [
@@ -956,17 +977,20 @@
       {
        "id": "card:ecri:c5:001",
        "q": "Quelles consonnes peuvent doubler ?",
-       "r": "C, F, L, M, N, P, R, S, T (B, D, G exceptionnellement)."
+       "r": "C, F, L, M, N, P, R, S, T (B, D, G exceptionnellement).",
+       "explication": "Ce sont les consonnes qui peuvent être doublées en français : on a « accord », « affaire », « aller », « comme », « année », « appeler », « arriver », « assez », « attendre ». B, D, G le sont très rarement (abbé, addition, aggraver)."
       },
       {
        "id": "card:ecri:c5:002",
        "q": "Une consonne double-t-elle après u ?",
-       "r": "Non (exception : uppercut)."
+       "r": "Non (exception : uppercut).",
+       "explication": "Après la voyelle u, on ne double presque jamais la consonne : une jupe, une pupille, une tulipe. L'exception à retenir est un mot anglais : uppercut."
       },
       {
        "id": "card:ecri:c5:003",
        "q": "Après un é initial, y a-t-il doublement ?",
-       "r": "Jamais (éc-, ém-, ét-…)."
+       "r": "Jamais (éc-, ém-, ét-…).",
+       "explication": "Un mot qui commence par é suivi d'une consonne ne la double jamais : écouter, émotion, étage, éditer. Compare : « effacer » commence par e sans accent, et là on double."
       },
       {
        "id": "card:ecri:c5:004",
@@ -977,27 +1001,32 @@
       {
        "id": "card:ecri:c5:005",
        "q": "apolitique ou appolitique ?",
-       "r": "apolitique : le préfixe privatif a- ne double pas le p."
+       "r": "apolitique : le préfixe privatif a- ne double pas le p.",
+       "explication": "« a- » privatif (qui veut dire « sans ») se colle au mot sans doubler la consonne : apolitique (sans politique), asymétrique, anormal. Ne pas confondre avec les mots en « app- » comme apporter."
       },
       {
        "id": "card:ecri:c5:006",
        "q": "Après quelle syllabe M double-t-il toujours ?",
-       "r": "co- (commun, commettre, commémorer)."
+       "r": "co- (commun, commettre, commémorer).",
+       "explication": "Les mots commençant par « com- » suivi d'un m doublent toujours le m : commun, commettre, commencer, commémorer."
       },
       {
        "id": "card:ecri:c5:007",
        "q": "Après quelles syllabes R ne double-t-il pas ?",
-       "r": "di-, de-, se- (exceptions : derrière, serrer, serrure)."
+       "r": "di-, de-, se- (exceptions : derrière, serrer, serrure).",
+       "explication": "Après di-, de- et se-, le r reste simple : direction, dérive, sérieux. Retiens les exceptions par une phrase : « derrière la porte, je serre la serrure »."
       },
       {
        "id": "card:ecri:c5:008",
        "q": "chienne mais paysanne : quelle règle ?",
-       "r": "Au féminin, -on et -en doublent le n ; -an, -in, -un non (paysanne est une exception)."
+       "r": "Au féminin, -on et -en doublent le n ; -an, -in, -un non (paysanne est une exception).",
+       "explication": "Au féminin : -on et -en doublent le n (bon → bonne, chien → chienne), mais -an, -in, -un ne le doublent pas (persan → persane, fin → fine, brun → brune). Paysan → paysanne est une exception, comme Jean → Jeanne."
       },
       {
        "id": "card:ecri:c5:009",
        "q": "traditionnel / traditionaliste : pourquoi ?",
-       "r": "Les dérivés de -ion doublent le n, mais le morphème -al bloque souvent le doublement."
+       "r": "Les dérivés de -ion doublent le n, mais le morphème -al bloque souvent le doublement.",
+       "explication": "Les mots en -ion doublent le n quand on ajoute -el ou -aire : tradition → traditionnel, million → millionnaire. Mais avec -al, un seul n : traditionaliste, national, rationalisme."
       },
       {
        "id": "card:ecri:c5:010",
@@ -1008,52 +1037,62 @@
       {
        "id": "card:ecri:c5:011",
        "q": "Adverbe de « constant » ?",
-       "r": "constamment (-ant → -amment)."
+       "r": "constamment (-ant → -amment).",
+       "explication": "Même règle que pour « évident » : un adjectif en -ant donne un adverbe en -amment. Constant → constamment, élégant → élégamment, courant → couramment."
       },
       {
        "id": "card:ecri:c5:012",
        "q": "Adverbe de « bref » ?",
-       "r": "brièvement."
+       "r": "brièvement.",
+       "explication": "Bref ne donne pas « brefment » : l'adverbe vient de l'ancien féminin « briève » → brièvement. C'est une exception à apprendre."
       },
       {
        "id": "card:ecri:c5:013",
        "q": "Adverbe de « gentil » ?",
-       "r": "gentiment."
+       "r": "gentiment.",
+       "explication": "Normalement on prend le féminin + -ment (douce → doucement). Gentil est une exception : gentille → gentiment (et pas « gentillement »)."
       },
       {
        "id": "card:ecri:c5:014",
        "q": "Adverbe de « passionné » ?",
-       "r": "passionnément."
+       "r": "passionnément.",
+       "explication": "Quand l'adjectif se termine par une voyelle (-é, -i, -u), on ajoute -ment directement au masculin : passionné → passionnément, vrai → vraiment, absolu → absolument."
       },
       {
        "id": "card:ecri:c5:015",
        "q": "Noms féminins en [e] sans -ée ?",
-       "r": "acné, psyché, clé (clef)."
+       "r": "acné, psyché, clé (clef).",
+       "explication": "La plupart des noms féminins en [e] s'écrivent -ée (une année, une idée). Exceptions à retenir : l'acné, la psyché, la clé. Et tous les noms en -té ou -tié : la beauté, l'amitié."
       },
       {
        "id": "card:ecri:c5:016",
        "q": "Noms féminins en -tée ?",
-       "r": "dictée, jetée, portée, montée, butée, pâtée, et les contenus : pelletée, assiettée, brouettée."
+       "r": "dictée, jetée, portée, montée, butée, pâtée, et les contenus : pelletée, assiettée, brouettée.",
+       "explication": "Les noms en -té ou -tié s'écrivent normalement sans e (la liberté, la moitié). Exceptions en -tée : dictée, jetée, montée, portée, pâtée, et les noms de contenu (une pelletée = le contenu d'une pelle, une assiettée)."
       },
       {
        "id": "card:ecri:c5:017",
        "q": "Noms masculins en [waʁ] : -oir ou -oire ?",
-       "r": "-oir en général (couloir), mais laboratoire, territoire, auditoire, répertoire, accessoire, pourboire, ivoire…"
+       "r": "-oir en général (couloir), mais laboratoire, territoire, auditoire, répertoire, accessoire, pourboire, ivoire…",
+       "explication": "Règle : les noms masculins en [war] s'écrivent -oir (un couloir, un miroir). Exceptions en -oire à apprendre : laboratoire, territoire, répertoire, auditoire, accessoire, pourboire, ivoire."
       },
       {
        "id": "card:ecri:c5:018",
        "q": "Noms en [œʁ] qui ne s'écrivent pas -eur ?",
-       "r": "beurre, leurre, demeure, heure, heurt."
+       "r": "beurre, leurre, demeure, heure, heurt.",
+       "explication": "Les noms en [œr] s'écrivent presque tous -eur (la peur, la couleur, le bonheur). Les exceptions : le beurre, un leurre, une demeure, l'heure, un heurt."
       },
       {
        "id": "card:ecri:c5:019",
        "q": "Les dix mots en -ssion ?",
-       "r": "confession, discussion, obsession, passion, percussion, concussion, possession, profession, scission, session."
+       "r": "confession, discussion, obsession, passion, percussion, concussion, possession, profession, scission, session.",
+       "explication": "Ces dix mots s'écrivent avec -ssion, alors que la plupart des mots de ce son s'écrivent -tion (action, nation). Retiens cette liste du cours en la lisant à voix haute, puis écris-la de mémoire pour vérifier."
       },
       {
        "id": "card:ecri:c5:020",
        "q": "accueil : pourquoi -ueil ?",
-       "r": "Après c et g, [œj] s'écrit -ueil (cercueil, recueil, orgueil)."
+       "r": "Après c et g, [œj] s'écrit -ueil (cercueil, recueil, orgueil).",
+       "explication": "Après c ou g, le son [œj] s'écrit -ueil (et pas -euil) : le u se place avant le e pour que le c et le g restent durs (on dit « k » et « g », pas « s » et « j »). Accueil, cercueil, orgueil, recueil."
       },
       {
        "id": "card:ecri:c5:021",
@@ -1064,7 +1103,8 @@
       {
        "id": "card:ecri:c5:022",
        "q": "Moyen mnémotechnique des consonnes doubles en médecine ?",
-       "r": "« Hémorroïde, hémorragie, diarrhée, ecchymose… j'en ai marre de ces mots compliqués : j'arrête la médecine. »"
+       "r": "« Hémorroïde, hémorragie, diarrhée, ecchymose… j'en ai marre de ces mots compliqués : j'arrête la médecine. »",
+       "explication": "La phrase rassemble les mots de médecine pleins de doubles consonnes. Hémorragie (rr), diarrhée (rr), ecchymose (cch), et « j'en ai marre » pour se souvenir des deux r."
       }
      ],
      "quiz": [
@@ -1233,37 +1273,44 @@
       {
        "id": "card:ecri:c6:002",
        "q": "Les sept noms en -ou qui prennent x ?",
-       "r": "bijou, caillou, chou, genou, hibou, joujou, pou."
+       "r": "bijou, caillou, chou, genou, hibou, joujou, pou.",
+       "explication": "Phrase mnémotechnique : « Viens, mon chou, mon bijou, mon joujou, sur mes genoux, et jette des cailloux à ce hibou plein de poux. » Tous les autres noms en -ou prennent un s (des clous, des trous)."
       },
       {
        "id": "card:ecri:c6:003",
        "q": "Les noms en -ail en -aux ?",
-       "r": "bail, travail, corail, émail, soupirail, vantail, vitrail."
+       "r": "bail, travail, corail, émail, soupirail, vantail, vitrail.",
+       "explication": "Ces sept noms font -aux (des travaux, des vitraux, des émaux, des coraux). Les autres noms en -ail prennent simplement un s (des détails, des éventails, des portails)."
       },
       {
        "id": "card:ecri:c6:004",
        "q": "Les six noms en -al qui prennent s ?",
-       "r": "bal, carnaval, chacal, festival, récital, régal."
+       "r": "bal, carnaval, chacal, festival, récital, régal.",
+       "explication": "La règle : les noms en -al font -aux (un cheval → des chevaux). Ces six exceptions prennent un s : des bals, des carnavals, des chacals, des festivals, des récitals, des régals."
       },
       {
        "id": "card:ecri:c6:005",
        "q": "Les six adjectifs en -al qui prennent s ?",
-       "r": "bancal, banal, fatal, final, natal, naval."
+       "r": "bancal, banal, fatal, final, natal, naval.",
+       "explication": "Même règle que pour les noms : -al → -aux (amical → amicaux), sauf ces six adjectifs qui font -als : bancals, banals, fatals, finals, natals, navals. (Pour final, « finaux » est aussi admis.)"
       },
       {
        "id": "card:ecri:c6:006",
        "q": "Un ou une apogée ?",
-       "r": "Un apogée (masculin)."
+       "r": "Un apogée (masculin).",
+       "explication": "Apogée (le point le plus haut) est masculin : « un apogée », « il est à son apogée ». Piège : il se termine par -ée comme beaucoup de noms féminins."
       },
       {
        "id": "card:ecri:c6:007",
        "q": "Un ou une armistice ?",
-       "r": "Un armistice."
+       "r": "Un armistice.",
+       "explication": "Armistice (l'arrêt des combats) est masculin : « l'armistice a été signé le 11 novembre ». Piège : il ressemble à des mots féminins."
       },
       {
        "id": "card:ecri:c6:008",
        "q": "Un ou une autoroute ?",
-       "r": "Une autoroute."
+       "r": "Une autoroute.",
+       "explication": "Autoroute est féminin, comme « route » : une autoroute. Le préfixe « auto- » ne change pas le genre."
       },
       {
        "id": "card:ecri:c6:009",
@@ -1274,27 +1321,32 @@
       {
        "id": "card:ecri:c6:010",
        "q": "des tire-bouchons : pourquoi tire est invariable ?",
-       "r": "Dans un nom composé, le verbe reste invariable."
+       "r": "Dans un nom composé, le verbe reste invariable.",
+       "explication": "Dans un nom composé, seuls les noms et les adjectifs peuvent se mettre au pluriel ; les verbes restent invariables. Des tire-bouchons : on tire (verbe, invariable) des bouchons (nom, pluriel)."
       },
       {
        "id": "card:ecri:c6:011",
        "q": "Pluriel de chef-d'œuvre ?",
-       "r": "des chefs-d'œuvre : nom + préposition + nom, le premier s'accorde."
+       "r": "des chefs-d'œuvre : nom + préposition + nom, le premier s'accorde.",
+       "explication": "Quand deux noms sont reliés par une préposition (de, à, en), seul le premier prend la marque du pluriel : des chefs-d'œuvre, des arcs-en-ciel, des pommes de terre."
       },
       {
        "id": "card:ecri:c6:012",
        "q": "des yeux marron ou marrons ?",
-       "r": "marron : couleur issue d'un nom, invariable."
+       "r": "marron : couleur issue d'un nom, invariable.",
+       "explication": "Marron vient du nom du fruit (le marron) : c'est une couleur issue d'un nom, donc invariable. Des yeux marron, des chaussures orange, des robes cerise."
       },
       {
        "id": "card:ecri:c6:013",
        "q": "Les couleurs issues d'un nom qui s'accordent ?",
-       "r": "rose, mauve, pourpre, écarlate, fauve (et vermeil)."
+       "r": "rose, mauve, pourpre, écarlate, fauve (et vermeil).",
+       "explication": "Ces couleurs viennent aussi de noms, mais elles sont devenues de vrais adjectifs et s'accordent : des joues roses, des fleurs mauves, des fauteuils pourpres, des lèvres écarlates."
       },
       {
        "id": "card:ecri:c6:014",
        "q": "des chemises vert clair ou verts clairs ?",
-       "r": "vert clair : couleur composée, invariable."
+       "r": "vert clair : couleur composée, invariable.",
+       "explication": "Une couleur formée de deux mots (vert clair, bleu marine, rouge foncé) reste invariable : des chemises vert clair, des yeux bleu-vert."
       },
       {
        "id": "card:ecri:c6:015",
@@ -1305,7 +1357,8 @@
       {
        "id": "card:ecri:c6:016",
        "q": "trois cents quinze pages ?",
-       "r": "trois-cent-quinze : cent n'est pas en fin de nombre."
+       "r": "trois-cent-quinze : cent n'est pas en fin de nombre.",
+       "explication": "Cent prend un s seulement s'il est multiplié ET à la fin du nombre : trois cents pages, mais trois cent quinze pages (cent est suivi de quinze). En nouvelle orthographe, on met des traits d'union partout : trois-cent-quinze."
       },
       {
        "id": "card:ecri:c6:017",
@@ -1316,12 +1369,14 @@
       {
        "id": "card:ecri:c6:018",
        "q": "Mille prend-il un s ?",
-       "r": "Non, jamais (variante mil dans les dates)."
+       "r": "Non, jamais (variante mil dans les dates).",
+       "explication": "Mille est toujours invariable : deux mille euros, trois mille personnes. Dans les dates, on peut écrire « mil » : l'an mil neuf cent."
       },
       {
        "id": "card:ecri:c6:019",
        "q": "des demi-heures / une heure et demie : la règle ?",
-       "r": "Devant le nom : invariable avec trait d'union ; après le nom : accord en genre."
+       "r": "Devant le nom : invariable avec trait d'union ; après le nom : accord en genre.",
+       "explication": "Placé avant le nom : invariable + trait d'union (une demi-heure, des demi-heures). Placé après : il s'accorde en genre seulement (une heure et demie, deux heures et demie)."
       },
       {
        "id": "card:ecri:c6:020",
@@ -1332,17 +1387,20 @@
       {
        "id": "card:ecri:c6:021",
        "q": "Ni l'argent ni la puissance ne nous (apporter) le bonheur ?",
-       "r": "apportent : les deux noms sont sujets → pluriel."
+       "r": "apportent : les deux noms sont sujets → pluriel.",
+       "explication": "Avec « ni… ni… », si les deux sujets font l'action ensemble, le verbe est au pluriel : ni l'argent ni la puissance n'apportent le bonheur. (Si un seul peut faire l'action, singulier : ni Pierre ni Paul ne sera élu président.)"
       },
       {
        "id": "card:ecri:c6:022",
        "q": "des enfants nouveau-nés : pourquoi nouveau est invariable ?",
-       "r": "Il a un sens adverbial (nouvellement)."
+       "r": "Il a un sens adverbial (nouvellement).",
+       "explication": "« Nouveau » veut ici dire « nouvellement » (qui vient de naître) : c'est un adverbe, donc invariable. Des enfants nouveau-nés. (Exception : des nouveaux mariés, où nouveau s'accorde.)"
       },
       {
        "id": "card:ecri:c6:023",
        "q": "des voisins franco-marocains : quelle partie varie ?",
-       "r": "marocains ; le préfixe savant franco- est invariable."
+       "r": "marocains ; le préfixe savant franco- est invariable.",
+       "explication": "Dans un adjectif composé de nationalités, le premier élément terminé par -o est abrégé et reste invariable : franco-marocains, gréco-romains, anglo-saxonnes. Seul le dernier s'accorde."
       }
      ],
      "quiz": [
@@ -1524,12 +1582,14 @@
       {
        "id": "card:ecri:c7:002",
        "q": "Elle est tout honteuse ou toute honteuse ?",
-       "r": "toute honteuse : h aspiré, tout s'accorde."
+       "r": "toute honteuse : h aspiré, tout s'accorde.",
+       "explication": "« Honteuse » commence par un h aspiré (on dit « la honte », pas « l'honte ») : il se comporte comme une consonne, donc « tout » s'accorde : toute honteuse."
       },
       {
        "id": "card:ecri:c7:003",
        "q": "Des voitures tout neuves ou toutes neuves ?",
-       "r": "toutes neuves : devant consonne, tout s'accorde."
+       "r": "toutes neuves : devant consonne, tout s'accorde.",
+       "explication": "« Neuves » commence par une consonne et est féminin : tout s'accorde et devient « toutes ». Des voitures toutes neuves, des filles toutes petites."
       },
       {
        "id": "card:ecri:c7:004",
@@ -1540,17 +1600,20 @@
       {
        "id": "card:ecri:c7:005",
        "q": "Chaque peut-il être au pluriel ?",
-       "r": "Non, chaque est toujours singulier."
+       "r": "Non, chaque est toujours singulier.",
+       "explication": "« Chaque » veut dire « chacun pris séparément » : il est toujours singulier, et le nom aussi. Chaque élève, chaque jour. Au pluriel, on dit « tous les » ou « chacun »."
       },
       {
        "id": "card:ecri:c7:006",
        "q": "Des oiseaux communs, tel(s) que la mésange ?",
-       "r": "tels que : tel que s'accorde avec le nom qui précède."
+       "r": "tels que : tel que s'accorde avec le nom qui précède.",
+       "explication": "« Tel que » s'accorde avec le nom qu'il complète, placé avant : des oiseaux, tels que la mésange (tels → oiseaux, masculin pluriel). Une fleur telle que la rose."
       },
       {
        "id": "card:ecri:c7:007",
        "q": "Quel(le)s que soient vos sentiments ?",
-       "r": "Quels que soient : accord avec le sujet (sentiments)."
+       "r": "Quels que soient : accord avec le sujet (sentiments).",
+       "explication": "« Quel que » en deux mots, suivi du verbe être : « quel » s'accorde avec le sujet du verbe. Quels que soient vos sentiments (sentiments : masculin pluriel). Quelles que soient vos raisons."
       },
       {
        "id": "card:ecri:c7:008",
@@ -1561,7 +1624,8 @@
       {
        "id": "card:ecri:c7:009",
        "q": "Quoi qu'il en soit : pourquoi en deux mots ?",
-       "r": "On ne peut pas dire « bien qu'il en soit »."
+       "r": "On ne peut pas dire « bien qu'il en soit ».",
+       "explication": "Le test du « bien que » : « bien qu'il en soit » ne veut rien dire, donc ce n'est pas « quoique ». On écrit en deux mots : quoi qu'il en soit (= peu importe ce qu'il en est)."
       },
       {
        "id": "card:ecri:c7:010",
@@ -1590,22 +1654,26 @@
       {
        "id": "card:ecri:c7:014",
        "q": "Même les innocents furent châtiés : même varie-t-il ?",
-       "r": "Non, c'est un adverbe (= aussi), invariable."
+       "r": "Non, c'est un adverbe (= aussi), invariable.",
+       "explication": "« Même » placé avant un article et voulant dire « aussi » ou « y compris » est un adverbe, donc invariable. Même les innocents furent châtiés. Compare : « les mêmes personnes » (adjectif, accordé)."
       },
       {
        "id": "card:ecri:c7:015",
        "q": "eux-même ou eux-mêmes ?",
-       "r": "eux-mêmes : adjectif, accord avec le pronom."
+       "r": "eux-mêmes : adjectif, accord avec le pronom.",
+       "explication": "Après un pronom (eux, nous, elles), « même » s'accorde et prend un trait d'union : eux-mêmes, nous-mêmes, elles-mêmes, elle-même."
       },
       {
        "id": "card:ecri:c7:016",
        "q": "Quelque intelligents que soient ces élèves : pourquoi quelque est invariable ?",
-       "r": "Devant un adjectif, il est adverbe."
+       "r": "Devant un adjectif, il est adverbe.",
+       "explication": "Devant un adjectif, « quelque » veut dire « si » (aussi) : c'est un adverbe invariable. Quelque intelligents qu'ils soient = si intelligents qu'ils soient. Devant un nom, il s'accorde : quelques élèves."
       },
       {
        "id": "card:ecri:c7:017",
        "q": "à tout hasard ou à tous hasards ?",
-       "r": "à tout hasard (toujours au singulier)."
+       "r": "à tout hasard (toujours au singulier).",
+       "explication": "« À tout hasard » = au cas où, à toutes fins utiles. L'expression reste toujours au singulier."
       },
       {
        "id": "card:ecri:c7:018",
@@ -1775,52 +1843,62 @@
       {
        "id": "card:ecri:c8:001",
        "q": "Quel verbe en -er n'est pas du 1er groupe ?",
-       "r": "Aller (3e groupe)."
+       "r": "Aller (3e groupe).",
+       "explication": "Aller se termine en -er mais il est irrégulier (je vais, j'irai, que j'aille) : il est classé dans le 3e groupe. Tous les autres verbes en -er sont du 1er groupe."
       },
       {
        "id": "card:ecri:c8:002",
        "q": "Comment reconnaît-on le 2e groupe ?",
-       "r": "Infinitif en -ir et participe présent en -issant (finir, finissant)."
+       "r": "Infinitif en -ir et participe présent en -issant (finir, finissant).",
+       "explication": "Le test du participe présent : finir → finissant (2e groupe), choisir → choisissant. Mais courir → courant, partir → partant : pas de -issant, donc 3e groupe."
       },
       {
        "id": "card:ecri:c8:003",
        "q": "nous payons / nous payions : quelle différence ?",
-       "r": "Présent / imparfait : le i des verbes en -yer apparaît à l'imparfait (nous payions, vous payiez)."
+       "r": "Présent / imparfait : le i des verbes en -yer apparaît à l'imparfait (nous payions, vous payiez).",
+       "explication": "À l'imparfait, on ajoute toujours -ions et -iez au radical. Pour payer : nous pay- + -ions = nous payions (avec y + i). Même chose pour voir (nous voyions) et crier (nous criions)."
       },
       {
        "id": "card:ecri:c8:004",
        "q": "il appelle / il achète : pourquoi pas la même chose ?",
-       "r": "Appeler et jeter doublent la consonne ; les autres verbes en -eler/-eter prennent un accent grave."
+       "r": "Appeler et jeter doublent la consonne ; les autres verbes en -eler/-eter prennent un accent grave.",
+       "explication": "Appeler et jeter doublent la consonne devant un e muet : j'appelle, je jette. Les autres verbes en -eler/-eter prennent un accent grave : j'achète, je gèle, je pèle. En nouvelle orthographe, tous suivent achète, sauf appeler et jeter."
       },
       {
        "id": "card:ecri:c8:005",
        "q": "Futur de créer, 1re pers. ?",
-       "r": "je créerai."
+       "r": "je créerai.",
+       "explication": "Le futur se forme avec l'infinitif + -ai, -as, -a… Créer + ai = je créerai (on garde les deux e de l'infinitif). Pareil : je crierai, je jouerai (on garde le e même s'il ne s'entend pas)."
       },
       {
        "id": "card:ecri:c8:006",
        "q": "je peus ou je peux ?",
-       "r": "je peux (pouvoir, vouloir, valoir : -x)."
+       "r": "je peux (pouvoir, vouloir, valoir : -x).",
+       "explication": "Trois verbes à retenir qui prennent un x : je peux, je veux, je vaux (tu peux, tu veux, tu vaux). Tous les autres font -s : je dois, je sais."
       },
       {
        "id": "card:ecri:c8:007",
        "q": "il peind ou il peint ?",
-       "r": "il peint (les -indre perdent le d)."
+       "r": "il peint (les -indre perdent le d).",
+       "explication": "Les verbes en -indre (peindre, craindre, joindre) et en -soudre (résoudre) perdent le d au présent : il peint, il craint, il joint, il résout."
       },
       {
        "id": "card:ecri:c8:008",
        "q": "il prent ou il prend ?",
-       "r": "il prend (les autres -dre gardent le d)."
+       "r": "il prend (les autres -dre gardent le d).",
+       "explication": "Les autres verbes en -dre gardent le d : il prend, il rend, il vend, il perd, il mord. Compare avec il peint (peindre) : -indre perd le d, les autres le gardent."
       },
       {
        "id": "card:ecri:c8:009",
        "q": "il coud ou il coût ?",
-       "r": "il coud."
+       "r": "il coud.",
+       "explication": "Coudre garde le d comme prendre : je couds, il coud. « Coût » (avec accent) est un nom (le coût de la vie), pas un verbe."
       },
       {
        "id": "card:ecri:c8:010",
        "q": "il convaint ou il convainc ?",
-       "r": "il convainc."
+       "r": "il convainc.",
+       "explication": "Vaincre et convaincre gardent le c du radical et ne prennent pas de t : il vainc, il convainc. Mais au pluriel, on change en qu : ils convainquent."
       },
       {
        "id": "card:ecri:c8:011",
@@ -1849,7 +1927,8 @@
       {
        "id": "card:ecri:c8:015",
        "q": "que nous ayions ou que nous ayons ?",
-       "r": "que nous ayons (pas de i pour être et avoir)."
+       "r": "que nous ayons (pas de i pour être et avoir).",
+       "explication": "Au subjonctif, avoir et être ne prennent pas de i à nous et vous : que nous ayons, que vous ayez, que nous soyons, que vous soyez. C'est une exception qu'il faut apprendre par cœur."
       },
       {
        "id": "card:ecri:c8:016",
@@ -1860,12 +1939,14 @@
       {
        "id": "card:ecri:c8:017",
        "q": "Subjonctif de savoir, 1re pers. ?",
-       "r": "que je sache."
+       "r": "que je sache.",
+       "explication": "Savoir a un subjonctif irrégulier, avec le radical « sach- » : que je sache, que tu saches, que nous sachions. À ne pas confondre avec « que je sais » (faux)."
       },
       {
        "id": "card:ecri:c8:018",
        "q": "C'est toi qui (représenter) ?",
-       "r": "C'est toi qui représentes."
+       "r": "C'est toi qui représentes.",
+       "explication": "Le verbe s'accorde avec ce que « qui » remplace. C'est toi qui → 2e personne du singulier : tu représentes, donc « toi qui représentes »."
       },
       {
        "id": "card:ecri:c8:019",
@@ -2062,7 +2143,8 @@
       {
        "id": "card:ecri:c9:003",
        "q": "Accord avec être ?",
-       "r": "Avec le sujet : elle est partie."
+       "r": "Avec le sujet : elle est partie.",
+       "explication": "Avec être, le participe passé s'accorde avec le sujet, comme un adjectif : elle est partie, ils sont venus, elles sont arrivées. Demande-toi « qui est parti ? »."
       },
       {
        "id": "card:ecri:c9:004",
@@ -2073,7 +2155,8 @@
       {
        "id": "card:ecri:c9:005",
        "q": "Ces voitures, ils les ont (conduit) ?",
-       "r": "conduites : COD « les » (voitures) placé avant."
+       "r": "conduites : COD « les » (voitures) placé avant.",
+       "explication": "Pose la question : « ils ont conduit quoi ? » → « les » (= les voitures). Le COD est placé avant le verbe → accord : conduites (féminin pluriel)."
       },
       {
        "id": "card:ecri:c9:006",
@@ -2084,12 +2167,14 @@
       {
        "id": "card:ecri:c9:007",
        "q": "Elles se sont (enfuir) ?",
-       "r": "enfuies : essentiellement pronominal, accord avec le sujet."
+       "r": "enfuies : essentiellement pronominal, accord avec le sujet.",
+       "explication": "Certains verbes n'existent qu'à la forme pronominale (s'enfuir, s'évanouir, se souvenir, s'absenter). Pour eux, le participe s'accorde toujours avec le sujet : elles se sont enfuies."
       },
       {
        "id": "card:ecri:c9:008",
        "q": "Elle s'est (laver) les mains ?",
-       "r": "lavé : le COD les mains est après."
+       "r": "lavé : le COD les mains est après.",
+       "explication": "Elle a lavé quoi ? « Les mains », placé après le verbe. Le COD est après → pas d'accord : elle s'est lavé les mains. (Mais : elle s'est lavée, si elle se lave elle-même tout entière.)"
       },
       {
        "id": "card:ecri:c9:009",
@@ -2106,47 +2191,56 @@
       {
        "id": "card:ecri:c9:011",
        "q": "Ils se sont (parler) ?",
-       "r": "parlé : parler à quelqu'un, pas de COD."
+       "r": "parlé : parler à quelqu'un, pas de COD.",
+       "explication": "On parle à quelqu'un : « se » veut dire « à eux », c'est un COI. Pas de COD → pas d'accord : ils se sont parlé. Pareil pour se téléphoner, se sourire, se mentir."
       },
       {
        "id": "card:ecri:c9:012",
        "q": "Voici la maison que mes voisins se sont (acheter) ?",
-       "r": "achetée : COD « que » (maison) placé avant."
+       "r": "achetée : COD « que » (maison) placé avant.",
+       "explication": "Les voisins ont acheté quoi ? « Que » = la maison, placé avant le verbe. Le COD est avant → accord au féminin : achetée."
       },
       {
        "id": "card:ecri:c9:013",
        "q": "Hélène s'est (fabriquer) un étui ?",
-       "r": "fabriqué : COD étui après."
+       "r": "fabriqué : COD étui après.",
+       "explication": "Elle a fabriqué quoi ? « Un étui », placé après le verbe. Le COD est après → pas d'accord : fabriqué."
       },
       {
        "id": "card:ecri:c9:014",
        "q": "Les ministres se sont (succéder) ?",
-       "r": "succédé : toujours invariable."
+       "r": "succédé : toujours invariable.",
+       "explication": "On succède à quelqu'un : « se » est un COI, et il n'y a pas de COD. Le participe reste toujours invariable : ils se sont succédé."
       },
       {
        "id": "card:ecri:c9:015",
        "q": "Des pommes, il en a (manger) ?",
-       "r": "mangé : pas d'accord avec en."
+       "r": "mangé : pas d'accord avec en.",
+       "explication": "« En » est un COD, mais il ne fait jamais accorder le participe. Des pommes, il en a mangé ; des fautes, j'en ai fait."
       },
       {
        "id": "card:ecri:c9:016",
        "q": "Ils se sont (voir) attribuer un prix ?",
-       "r": "vu : vu + infinitif invariable."
+       "r": "vu : vu + infinitif invariable.",
+       "explication": "Quand un participe « vu », « fait » ou « laissé » est suivi d'un infinitif, il reste invariable (règle simplifiée). Ils se sont vu attribuer un prix : ce sont d'autres qui attribuent, eux reçoivent."
       },
       {
        "id": "card:ecri:c9:017",
        "q": "Je les ai (laisser) partir (nouvelle orthographe) ?",
-       "r": "laissé : invariable devant un infinitif, comme fait."
+       "r": "laissé : invariable devant un infinitif, comme fait.",
+       "explication": "En nouvelle orthographe (1990), « laissé » suivi d'un infinitif devient invariable, comme « fait » : je les ai laissé partir. L'ancienne règle (laissés) reste acceptée."
       },
       {
        "id": "card:ecri:c9:018",
        "q": "Première étape de la méthode Fautomaton ?",
-       "r": "Trouver le support : « Qui / qu'est-ce qui est + participe ? »"
+       "r": "Trouver le support : « Qui / qu'est-ce qui est + participe ? »",
+       "explication": "Première question de la méthode : « Qui ou qu'est-ce qui est + participe ? ». Exemple : « les pommes que j'ai mangées » → qu'est-ce qui est mangé ? les pommes → le participe s'accorde avec « pommes » si le COD est placé avant."
       },
       {
        "id": "card:ecri:c9:019",
        "q": "Le conseil que vous m'aviez (donner) ne m'a pas beaucoup (aider) (femme qui parle) ?",
-       "r": "donné (COD que = conseil, masculin) et aidée (COD m' = une femme, placé avant)."
+       "r": "donné (COD que = conseil, masculin) et aidée (COD m' = une femme, placé avant).",
+       "explication": "Deux participes, deux questions : « vous m'aviez donné quoi ? » → que = le conseil (masculin) → donné. « Il a aidé qui ? » → m' = moi, une femme, placé avant → aidée."
       }
      ],
      "quiz": [
@@ -2333,12 +2427,14 @@
       {
        "id": "card:ecri:c10:001",
        "q": "Qu'est-ce qu'une impropriété ?",
-       "r": "Un mot pris pour un autre."
+       "r": "Un mot pris pour un autre.",
+       "explication": "Une impropriété, c'est utiliser un mot avec un sens qu'il n'a pas. Exemple : « une somme conséquente » au lieu d'« importante » (« conséquent » veut dire « logique, cohérent »)."
       },
       {
        "id": "card:ecri:c10:002",
        "q": "Qu'est-ce qu'un diatopisme ?",
-       "r": "Un mot utilisé dans une zone géographique précise (belgicisme, québécisme, suissisme)."
+       "r": "Un mot utilisé dans une zone géographique précise (belgicisme, québécisme, suissisme).",
+       "explication": "Un diatopisme est un mot propre à une région. Belgicismes : « septante », « un kot », « une drache ». Ce n'est pas une faute à l'oral, mais à éviter dans un écrit formel quand un mot du français standard existe."
       },
       {
        "id": "card:ecri:c10:003",
@@ -2367,7 +2463,8 @@
       {
        "id": "card:ecri:c10:007",
        "q": "aller au coiffeur ?",
-       "r": "aller chez le coiffeur."
+       "r": "aller chez le coiffeur.",
+       "explication": "On va « à » un lieu (à la boulangerie) et « chez » une personne (chez le boulanger, chez le coiffeur, chez le médecin)."
       },
       {
        "id": "card:ecri:c10:008",
@@ -2384,7 +2481,8 @@
       {
        "id": "card:ecri:c10:010",
        "q": "Quels sont les termes incolores cités ?",
-       "r": "être, avoir, faire, dire, il y a."
+       "r": "être, avoir, faire, dire, il y a.",
+       "explication": "Ces verbes sont « incolores » parce qu'ils ne disent rien de précis. « Il y a un problème » → « un problème se pose ». « Faire un dessin » → « dessiner ». Remplace-les par un verbe précis pour un meilleur style."
       },
       {
        "id": "card:ecri:c10:011",
@@ -2395,17 +2493,20 @@
       {
        "id": "card:ecri:c10:012",
        "q": "convainquant ou convaincant (adjectif) ?",
-       "r": "convaincant ; convainquant est le participe présent."
+       "r": "convaincant ; convainquant est le participe présent.",
+       "explication": "L'adjectif s'écrit avec c : un argument convaincant. Le participe présent garde le qu du verbe : en convainquant ses amis. Le participe exprime une action, l'adjectif une qualité."
       },
       {
        "id": "card:ecri:c10:013",
        "q": "négligeant ou négligent (adjectif) ?",
-       "r": "négligent ; négligeant est le participe présent."
+       "r": "négligent ; négligeant est le participe présent.",
+       "explication": "L'adjectif (un élève négligent) s'écrit -ent ; le participe présent (en négligeant ses devoirs) s'écrit -geant. Même logique que fatigant / fatiguant."
       },
       {
        "id": "card:ecri:c10:014",
        "q": "Pronostic ou diagnostic ?",
-       "r": "Pronostic = prévision ; diagnostic = identification à partir des symptômes."
+       "r": "Pronostic = prévision ; diagnostic = identification à partir des symptômes.",
+       "explication": "Diagnostic : on identifie la maladie maintenant (dia = à travers, on observe les symptômes). Pronostic : on prévoit comment elle va évoluer (pro = avant, en avance)."
       },
       {
        "id": "card:ecri:c10:015",
@@ -2416,22 +2517,26 @@
       {
        "id": "card:ecri:c10:016",
        "q": "Protagoniste ou antagoniste ?",
-       "r": "Protagoniste = personnage principal ; antagoniste = adversaire."
+       "r": "Protagoniste = personnage principal ; antagoniste = adversaire.",
+       "explication": "« Proto » = premier : le protagoniste est le personnage principal. « Anti » = contre : l'antagoniste est l'adversaire du héros."
       },
       {
        "id": "card:ecri:c10:017",
        "q": "Translucide ou transparent ?",
-       "r": "Translucide : la lumière passe mais on voit à peine ; transparent : on voit nettement."
+       "r": "Translucide : la lumière passe mais on voit à peine ; transparent : on voit nettement.",
+       "explication": "Translucide : la lumière passe, mais on ne voit pas clairement à travers (une vitre de salle de bain). Transparent : on voit nettement à travers (une vitre normale)."
       },
       {
        "id": "card:ecri:c10:018",
        "q": "Somnambule ou noctambule ?",
-       "r": "Somnambule : marche en dormant ; noctambule : sort la nuit."
+       "r": "Somnambule : marche en dormant ; noctambule : sort la nuit.",
+       "explication": "Somnambule : « somnus » = sommeil + « ambulare » = marcher, il marche en dormant. Noctambule : « nox » = nuit, il sort la nuit, bien éveillé."
       },
       {
        "id": "card:ecri:c10:019",
        "q": "« Il a couru quelques vingt mètres » ?",
-       "r": "quelque vingt mètres (quelque = environ, invariable devant un nombre)."
+       "r": "quelque vingt mètres (quelque = environ, invariable devant un nombre).",
+       "explication": "« Quelque » devant un nombre veut dire « environ » : c'est un adverbe, donc invariable. Il a couru quelque vingt mètres = environ vingt mètres."
       }
      ],
      "quiz": [
@@ -2590,17 +2695,20 @@
       {
        "id": "card:ecri:c11:003",
        "q": "Pluriel de compte-gouttes et singulier en nouvelle orthographe ?",
-       "r": "un compte-goutte, des compte-gouttes."
+       "r": "un compte-goutte, des compte-gouttes.",
+       "explication": "En nouvelle orthographe, les noms composés « verbe + nom » prennent la marque du pluriel seulement au pluriel, comme un mot simple : un compte-goutte, des compte-gouttes ; un pèse-lettre, des pèse-lettres."
       },
       {
        "id": "card:ecri:c11:004",
        "q": "Événement en nouvelle orthographe ?",
-       "r": "évènement."
+       "r": "évènement.",
+       "explication": "Les rectifications de 1990 alignent l'écriture sur la prononciation : on prononce « évènement » avec un son è, d'où l'accent grave. Les deux graphies sont acceptées."
       },
       {
        "id": "card:ecri:c11:005",
        "q": "Je céderai en nouvelle orthographe ?",
-       "r": "je cèderai."
+       "r": "je cèderai.",
+       "explication": "Au futur et au conditionnel, céder s'écrit avec un accent grave en nouvelle orthographe (je cèderai), comme on le prononce. Les deux graphies (céderai / cèderai) sont admises."
       },
       {
        "id": "card:ecri:c11:006",
@@ -2611,57 +2719,68 @@
       {
        "id": "card:ecri:c11:007",
        "q": "Où le garde-t-on sur u ?",
-       "r": "dû, mûr, sûr, jeûne, croître (je croîs), et dans les terminaisons du passé simple et du subjonctif."
+       "r": "dû, mûr, sûr, jeûne, croître (je croîs), et dans les terminaisons du passé simple et du subjonctif.",
+       "explication": "On garde l'accent sur u quand il évite une confusion : dû (du verbe devoir) / du (article), mûr / mur, sûr / sur, jeûne / jeune. Et dans les terminaisons du passé simple et du subjonctif (nous fûmes, qu'il fût)."
       },
       {
        "id": "card:ecri:c11:008",
        "q": "Le circonflexe de « prêt » ou « nôtre » disparaît-il ?",
-       "r": "Non, seulement sur i et u."
+       "r": "Non, seulement sur i et u.",
+       "explication": "La réforme supprime le circonflexe seulement sur i et u. Sur a, e et o, il reste : prêt, nôtre, pâte, fête."
       },
       {
        "id": "card:ecri:c11:009",
        "q": "J'amoncelle en nouvelle orthographe ?",
-       "r": "j'amoncèle (sauf appeler, jeter et leurs composés)."
+       "r": "j'amoncèle (sauf appeler, jeter et leurs composés).",
+       "explication": "En nouvelle orthographe, tous les verbes en -eler et -eter s'écrivent avec un accent grave (j'amoncèle, il étiquète), sauf appeler et jeter qui gardent la double consonne (j'appelle, je jette)."
       },
       {
        "id": "card:ecri:c11:010",
        "q": "Pluriel de match ?",
-       "r": "des matchs."
+       "r": "des matchs.",
+       "explication": "Les mots empruntés à d'autres langues suivent les règles du français : un match, des matchs (et pas « des matches »). Pareil : des sandwichs, des scénarios."
       },
       {
        "id": "card:ecri:c11:011",
        "q": "Week-end en nouvelle orthographe ?",
-       "r": "weekend."
+       "r": "weekend.",
+       "explication": "En nouvelle orthographe, beaucoup de mots composés venus de l'anglais se soudent en un seul mot : weekend, basketball, cowboy."
       },
       {
        "id": "card:ecri:c11:012",
        "q": "Ambiguïté en nouvelle orthographe ?",
-       "r": "ambigüité."
+       "r": "ambigüité.",
+       "explication": "Comme pour « ambigüe », le tréma passe sur la voyelle qu'on prononce : ambigüité, contigüité. L'ancienne graphie (ambiguïté) reste acceptée."
       },
       {
        "id": "card:ecri:c11:013",
        "q": "Je les ai laissés partir en nouvelle orthographe ?",
-       "r": "Je les ai laissé partir."
+       "r": "Je les ai laissé partir.",
+       "explication": "En nouvelle orthographe, « laissé » suivi d'un infinitif devient invariable, comme « fait » : je les ai laissé partir. L'ancienne graphie (laissés) reste correcte."
       },
       {
        "id": "card:ecri:c11:014",
        "q": "Oignon en nouvelle orthographe ?",
-       "r": "ognon."
+       "r": "ognon.",
+       "explication": "On supprime une lettre qu'on ne prononce pas : « ognon » s'écrit comme il se dit. « Oignon » reste accepté."
       },
       {
        "id": "card:ecri:c11:015",
        "q": "Asseoir en nouvelle orthographe ?",
-       "r": "assoir."
+       "r": "assoir.",
+       "explication": "On supprime le e qu'on ne prononce pas : assoir, je m'assois. L'ancienne graphie « asseoir » est toujours acceptée."
       },
       {
        "id": "card:ecri:c11:016",
        "q": "Le pluriel de cheval change-t-il ?",
-       "r": "Non, toujours chevaux."
+       "r": "Non, toujours chevaux.",
+       "explication": "La réforme ne touche pas aux pluriels irréguliers comme cheval → chevaux, œil → yeux. Elle simplifie surtout les accents, les traits d'union et quelques graphies."
       },
       {
        "id": "card:ecri:c11:017",
        "q": "Les noms propres sont-ils rectifiés ?",
-       "r": "Non (Hydro-Québec reste tel quel)."
+       "r": "Non (Hydro-Québec reste tel quel).",
+       "explication": "Les noms propres (de personnes, de lieux, de marques) ne changent pas : on écrit toujours Hydro-Québec, Saint-Exupéry, Coca-Cola, avec leur orthographe d'origine."
       }
      ],
      "quiz": [

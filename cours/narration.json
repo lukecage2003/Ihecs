@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "NARA1129 — Narration",
- "createdAt": "2026-12-24T15:10:00.000Z",
+ "createdAt": "2026-12-24T15:30:20.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du syllabus de narration 2026 de Thomas Lavachery (13 chapitres et conclusion), du plan du cours et du support « Formes littéraires » déposés dans le dossier Drive IHECS STUDY OS. Les slides NARRATION 1 à 6 (plus de 10 Mo) n'ont pas été lues."
@@ -114,7 +114,8 @@
       {
        "id": "card:nara:c1:002",
        "q": "Quelle position défend Lavachery entre ces deux visions ?",
-       "r": "La vérité est entre les deux : l'inconscient compte, mais il faut garder le contrôle (logique, clarté, rythme, ton, originalité)."
+       "r": "La vérité est entre les deux : l'inconscient compte, mais il faut garder le contrôle (logique, clarté, rythme, ton, originalité).",
+       "explication": "Lavachery prend le meilleur des deux : laisser venir les idées de l'inconscient, mais garder le contrôle pour que le texte soit logique, clair, bien rythmé et original."
       },
       {
        "id": "card:nara:c1:003",
@@ -125,7 +126,8 @@
       {
        "id": "card:nara:c1:004",
        "q": "Que répond Lavachery aux ennemis des cours d'écriture ?",
-       "r": "Que de grands écrivains comme John Irving et Philip Roth en ont suivi sans perdre leur originalité ; il est contre les systèmes mais pour les outils techniques."
+       "r": "Que de grands écrivains comme John Irving et Philip Roth en ont suivi sans perdre leur originalité ; il est contre les systèmes mais pour les outils techniques.",
+       "explication": "Les grands écrivains aussi ont appris des techniques. Lavachery distingue : un « système » qui impose une recette unique (il est contre) et des « outils » qu'on choisit librement (il est pour)."
       },
       {
        "id": "card:nara:c1:005",
@@ -136,42 +138,50 @@
       {
        "id": "card:nara:c1:006",
        "q": "Donne un exemple d'idée de départ en forme de vision précise.",
-       "r": "J. K. Rowling voit soudain Harry Potter dans le train entre Manchester et Londres."
+       "r": "J. K. Rowling voit soudain Harry Potter dans le train entre Manchester et Londres.",
+       "explication": "Exemple d'idée qui arrive comme une image soudaine : Rowling « voit » Harry Potter, un jeune sorcier qui ne sait pas qu'il l'est, pendant un trajet en train. Tout le roman part de cette vision."
       },
       {
        "id": "card:nara:c1:007",
        "q": "Donne un exemple d'idée de départ thématique.",
-       "r": "Zola veut traiter la question sociale (Germinal) ; Orwell veut combattre le totalitarisme."
+       "r": "Zola veut traiter la question sociale (Germinal) ; Orwell veut combattre le totalitarisme.",
+       "explication": "Ici, l'idée de départ est un sujet qu'on veut traiter : Zola veut montrer la misère des mineurs (Germinal), Orwell veut dénoncer le totalitarisme (1984). L'histoire est inventée pour servir ce thème."
       },
       {
        "id": "card:nara:c1:008",
        "q": "Donne un exemple d'idée de départ formelle.",
-       "r": "Paul Auster, 4 3 2 1 : quatre vies différentes pour une seule personne."
+       "r": "Paul Auster, 4 3 2 1 : quatre vies différentes pour une seule personne.",
+       "explication": "L'idée de départ peut être une forme, une contrainte d'écriture : Auster imagine quatre versions de la vie d'un même personnage, qui divergent selon le hasard."
       },
       {
        "id": "card:nara:c1:009",
        "q": "Peut-on trouver une idée sur commande ?",
-       "r": "Non : elle vient à l'improviste, mais être « branché écriture » met le subconscient en alerte."
+       "r": "Non : elle vient à l'improviste, mais être « branché écriture » met le subconscient en alerte.",
+       "explication": "On ne peut pas décider d'avoir une idée, mais quand on pense souvent à écrire, l'esprit reste « en alerte » et repère mieux les idées qui passent."
       },
       {
        "id": "card:nara:c1:010",
        "q": "Comment est née Carrie de Stephen King ?",
-       "r": "De la rencontre de deux idées : des adolescentes télékinésiques et une scène de cruauté entre écolières sous la douche."
+       "r": "De la rencontre de deux idées : des adolescentes télékinésiques et une scène de cruauté entre écolières sous la douche.",
+       "explication": "Une bonne idée naît souvent de la rencontre de deux idées : seules, elles ne suffisaient pas ; ensemble, elles font une histoire (une adolescente humiliée + un pouvoir surnaturel = Carrie)."
       },
       {
        "id": "card:nara:c1:011",
        "q": "Quels facteurs déclencheurs ont inspiré Jules Verne et Pierre Boulle ?",
-       "r": "Une annonce de l'agence Cook (Le Tour du monde en quatre-vingts jours) ; une visite au zoo (La Planète des singes)."
+       "r": "Une annonce de l'agence Cook (Le Tour du monde en quatre-vingts jours) ; une visite au zoo (La Planète des singes).",
+       "explication": "Un simple déclencheur du quotidien peut suffire : une publicité d'agence de voyage pour Verne, une visite au zoo pour Boulle. Il faut rester curieux de tout."
       },
       {
        "id": "card:nara:c1:012",
        "q": "Comment Lavachery évalue-t-il une idée ?",
-       "r": "En deux temps : il la porte en lui quelques semaines (neuf fois sur dix elle meurt), puis recherches, synopsis et écriture comme seconde épreuve."
+       "r": "En deux temps : il la porte en lui quelques semaines (neuf fois sur dix elle meurt), puis recherches, synopsis et écriture comme seconde épreuve.",
+       "explication": "Le test du temps : si une idée nous habite encore après quelques semaines, elle a de la valeur (la plupart meurent avant). Puis les recherches et le plan sont une deuxième épreuve."
       },
       {
        "id": "card:nara:c1:013",
        "q": "Qu'est-ce qui a débloqué les Mémoires d'Hadrien de Yourcenar ?",
-       "r": "La forme (une lettre à Marc Aurèle) et la dimension politique du personnage, homme d'État."
+       "r": "La forme (une lettre à Marc Aurèle) et la dimension politique du personnage, homme d'État.",
+       "explication": "Yourcenar bloquait sur son roman jusqu'à trouver la bonne forme : l'empereur Hadrien écrit une lettre à son successeur Marc Aurèle. Parfois, c'est la forme qui débloque l'histoire."
       },
       {
        "id": "card:nara:c1:014",
@@ -305,17 +315,20 @@
       {
        "id": "card:nara:c2:002",
        "q": "Comment travaillent Franzen et Ferrante ?",
-       "r": "Sans plan, mais en connaissant la fin (l'image du bout du tunnel)."
+       "r": "Sans plan, mais en connaissant la fin (l'image du bout du tunnel).",
+       "explication": "Ils écrivent sans plan détaillé, mais en sachant où ils vont : comme dans un tunnel sombre où l'on voit la lumière au bout."
       },
       {
        "id": "card:nara:c2:003",
        "q": "Comment travaillait Flaubert ?",
-       "r": "Il consacrait des mois à des plans de plus en plus détaillés, auxquels il se tenait."
+       "r": "Il consacrait des mois à des plans de plus en plus détaillés, auxquels il se tenait.",
+       "explication": "Flaubert est l'exemple du « préparateur » : des mois de plans de plus en plus précis avant d'écrire. Il s'y tenait ensuite strictement."
       },
       {
        "id": "card:nara:c2:004",
        "q": "Pourquoi Lavachery refuse-t-il de trop préparer ?",
-       "r": "Cela réduit la part d'improvisation, l'une des grandes joies du romancier."
+       "r": "Cela réduit la part d'improvisation, l'une des grandes joies du romancier.",
+       "explication": "Si tout est prévu, on perd le plaisir de découvrir l'histoire en l'écrivant. Lavachery garde de la place pour l'improvisation."
       },
       {
        "id": "card:nara:c2:005",
@@ -338,7 +351,8 @@
       {
        "id": "card:nara:c2:008",
        "q": "Quel moyen efficace pour éprouver une histoire ?",
-       "r": "La raconter oralement à quelqu'un, plusieurs fois, pour faire apparaître incohérences et approximations."
+       "r": "La raconter oralement à quelqu'un, plusieurs fois, pour faire apparaître incohérences et approximations.",
+       "explication": "En racontant l'histoire à voix haute à quelqu'un, on voit tout de suite où il décroche, où il ne comprend pas, où ça ne tient pas. On corrige avant d'écrire."
       },
       {
        "id": "card:nara:c2:009",
@@ -355,12 +369,14 @@
       {
        "id": "card:nara:c2:011",
        "q": "De quoi dépend l'importance accordée à l'intrigue ?",
-       "r": "Du tempérament créatif de l'auteur (Dumas, Rowling vs Proust, Tchekhov) et du genre pratiqué."
+       "r": "Du tempérament créatif de l'auteur (Dumas, Rowling vs Proust, Tchekhov) et du genre pratiqué.",
+       "explication": "Certains auteurs vivent pour l'intrigue (Dumas, Rowling : beaucoup d'action) ; d'autres s'intéressent surtout à l'atmosphère et aux personnages (Proust, Tchekhov). Cela dépend aussi du genre (un polar a besoin d'intrigue)."
       },
       {
        "id": "card:nara:c2:012",
        "q": "Que montre l'exemple de Master and Commander ?",
-       "r": "Les romans de Patrick O'Brian réussissent sans grosse intrigue : Peter Weir a dû combiner plusieurs tomes pour un seul film."
+       "r": "Les romans de Patrick O'Brian réussissent sans grosse intrigue : Peter Weir a dû combiner plusieurs tomes pour un seul film.",
+       "explication": "Les romans d'O'Brian plaisent par l'atmosphère et les personnages, pas par une grosse intrigue. Pour le film, le réalisateur a dû combiner plusieurs livres pour obtenir assez d'action."
       }
      ],
      "quiz": [
@@ -519,7 +535,8 @@
       {
        "id": "card:nara:c3:001",
        "q": "Qui est Yves Lavandier et quel est son livre de référence ?",
-       "r": "Cinéaste et pédagogue, auteur de La Dramaturgie, les mécanismes du récit (1994), la bible des scénaristes."
+       "r": "Cinéaste et pédagogue, auteur de La Dramaturgie, les mécanismes du récit (1994), la bible des scénaristes.",
+       "explication": "Lavandier est l'auteur du manuel le plus utilisé par les scénaristes français. Lavachery s'en sert comme d'une boîte à outils pour le roman."
       },
       {
        "id": "card:nara:c3:002",
@@ -554,7 +571,8 @@
       {
        "id": "card:nara:c3:007",
        "q": "Qu'est-ce qu'un protagoniste multiple ? Exemple ?",
-       "r": "Un protagoniste qui change en cours d'œuvre : Psychose (Marion Crane, puis Norman Bates, puis la sœur et l'amant de Marion)."
+       "r": "Un protagoniste qui change en cours d'œuvre : Psychose (Marion Crane, puis Norman Bates, puis la sœur et l'amant de Marion).",
+       "explication": "Dans Psychose, on suit d'abord Marion (elle vole de l'argent), puis elle meurt sous la douche et on suit Norman, puis ceux qui enquêtent. Le personnage qu'on suit change en cours de film."
       },
       {
        "id": "card:nara:c3:008",
@@ -565,7 +583,8 @@
       {
        "id": "card:nara:c3:009",
        "q": "Donne un exemple d'objectif général qui change.",
-       "r": "Shackleton : atteindre le pôle Sud devient ramener tout son équipage en vie."
+       "r": "Shackleton : atteindre le pôle Sud devient ramener tout son équipage en vie.",
+       "explication": "Exemple réel : l'explorateur Shackleton voulait atteindre le pôle Sud ; son bateau est pris dans les glaces et son but devient de ramener tous ses hommes vivants. Un changement d'objectif peut relancer l'histoire."
       },
       {
        "id": "card:nara:c3:010",
@@ -576,7 +595,8 @@
       {
        "id": "card:nara:c3:011",
        "q": "Pourquoi la scène du clocher dans Sueurs froides est-elle si forte ?",
-       "r": "L'obstacle est interne (l'acrophobie de Scottie), plus intense qu'un obstacle externe."
+       "r": "L'obstacle est interne (l'acrophobie de Scottie), plus intense qu'un obstacle externe.",
+       "explication": "Dans Sueurs froides, Scottie a le vertige : en montant le clocher, il se bat contre sa propre peur. Un obstacle intérieur est souvent plus fort qu'un ennemi extérieur, parce qu'on le partage avec le personnage."
       },
       {
        "id": "card:nara:c3:012",
@@ -593,12 +613,14 @@
       {
        "id": "card:nara:c3:014",
        "q": "Que montre l'écriture d'Au cœur des ténèbres ?",
-       "r": "Conrad, sujet aux pannes, l'a écrit d'une traite : Marlowe poursuit Kurtz à travers les obstacles, application inconsciente du schéma narratif."
+       "r": "Conrad, sujet aux pannes, l'a écrit d'une traite : Marlowe poursuit Kurtz à travers les obstacles, application inconsciente du schéma narratif.",
+       "explication": "Conrad, qui avait souvent des blocages, écrit Au cœur des ténèbres d'une traite. Il applique sans le savoir le schéma : un protagoniste (Marlowe), un objectif (retrouver Kurtz), des obstacles (le fleuve, la jungle)."
       },
       {
        "id": "card:nara:c3:015",
        "q": "Quelles sont les trois raisons de lire La Dramaturgie selon Lavachery ?",
-       "r": "Un vocabulaire professionnel partagé ; des solutions à des problèmes ponctuels (un « dictionnaire médical ») ; le schéma de base n'empêche pas la profondeur."
+       "r": "Un vocabulaire professionnel partagé ; des solutions à des problèmes ponctuels (un « dictionnaire médical ») ; le schéma de base n'empêche pas la profondeur.",
+       "explication": "Trois raisons de lire Lavandier : avoir des mots précis pour parler de son travail, trouver des solutions quand on bloque (comme un dictionnaire médical), et maîtriser le schéma de base."
       }
      ],
      "quiz": [
@@ -728,17 +750,20 @@
       {
        "id": "card:nara:c4:003",
        "q": "Quelle ironie dramatique célèbre se trouve à la fin de Roméo et Juliette ?",
-       "r": "Roméo croit Juliette morte alors que le spectateur sait qu'elle a pris la potion de frère Laurent."
+       "r": "Roméo croit Juliette morte alors que le spectateur sait qu'elle a pris la potion de frère Laurent.",
+       "explication": "Le spectateur sait que Juliette dort (grâce à la potion) ; Roméo croit qu'elle est morte et se tue. Notre savoir rend la scène insupportable : c'est la force de l'ironie dramatique."
       },
       {
        "id": "card:nara:c4:004",
        "q": "Quelle est l'ironie dramatique de la scène de la Sanseverina dans La Chartreuse de Parme ?",
-       "r": "Le prince croit qu'elle vient s'humilier pour Fabrice ; le lecteur sait qu'elle vient prendre congé."
+       "r": "Le prince croit qu'elle vient s'humilier pour Fabrice ; le lecteur sait qu'elle vient prendre congé.",
+       "explication": "Le prince pense qu'elle vient le supplier ; nous savons qu'elle vient lui dire adieu. Chacune de ses paroles prend un double sens pour le lecteur."
       },
       {
        "id": "card:nara:c4:005",
        "q": "Quelle est l'ironie dramatique du bal dans Les Trois Mousquetaires ?",
-       "r": "Richelieu croit que la reine n'aura pas ses ferrets ; le lecteur sait que d'Artagnan les a rapportés et que les deux manquants ont été refaits."
+       "r": "Richelieu croit que la reine n'aura pas ses ferrets ; le lecteur sait que d'Artagnan les a rapportés et que les deux manquants ont été refaits.",
+       "explication": "Richelieu croit avoir piégé la reine ; le lecteur sait que d'Artagnan a rapporté les ferrets. On attend avec plaisir le moment où le cardinal découvrira son échec."
       },
       {
        "id": "card:nara:c4:006",
@@ -749,7 +774,8 @@
       {
        "id": "card:nara:c4:007",
        "q": "Quelle condition rend l'ironie dramatique intéressante ?",
-       "r": "Qu'elle soit exploitée narrativement : il ne suffit pas qu'un personnage ignore quelque chose."
+       "r": "Qu'elle soit exploitée narrativement : il ne suffit pas qu'un personnage ignore quelque chose.",
+       "explication": "Il ne suffit pas qu'un personnage ignore quelque chose : il faut que cette ignorance crée des situations (tension, comique, quiproquos). Sinon, l'information ne sert à rien."
       },
       {
        "id": "card:nara:c4:008",
@@ -878,7 +904,8 @@
       {
        "id": "card:nara:c5:004",
        "q": "Pourquoi les romans du 18e siècle se déguisaient-ils en mémoires ?",
-       "r": "Les lecteurs méprisaient la fiction : une histoire valable devait être vraie."
+       "r": "Les lecteurs méprisaient la fiction : une histoire valable devait être vraie.",
+       "explication": "Au XVIIIe siècle, le roman était mal vu (« des mensonges »). Les auteurs faisaient donc croire que leurs histoires étaient vraies : Robinson Crusoé se présente comme les mémoires d'un vrai naufragé."
       },
       {
        "id": "card:nara:c5:005",
@@ -895,12 +922,14 @@
       {
        "id": "card:nara:c5:007",
        "q": "Pourquoi collectionner les anecdotes ?",
-       "r": "Des détails authentiques (Truffaut, Tamerlan) rendent un personnage plus singulier, donc plus vrai."
+       "r": "Des détails authentiques (Truffaut, Tamerlan) rendent un personnage plus singulier, donc plus vrai.",
+       "explication": "Collectionner les anecdotes vraies (un tic, une habitude étrange) donne aux personnages des détails qu'on n'aurait pas inventés, et les rend plus réels."
       },
       {
        "id": "card:nara:c5:008",
        "q": "Pourquoi l'incuriosité est-elle un défaut tragique ?",
-       "r": "Sans culture ni documentation, un univers imaginaire manque de richesse (Tolkien, Conrad et le Costaguana de Nostromo)."
+       "r": "Sans culture ni documentation, un univers imaginaire manque de richesse (Tolkien, Conrad et le Costaguana de Nostromo).",
+       "explication": "Sans curiosité ni documentation, un monde imaginaire reste pauvre. Tolkien connaissait les langues et les mythes ; Conrad a inventé un pays (le Costaguana) crédible grâce à sa connaissance de l'Amérique du Sud."
       },
       {
        "id": "card:nara:c5:009",
@@ -917,7 +946,8 @@
       {
        "id": "card:nara:c5:011",
        "q": "Comment Dumas rend-il crédibles les prières puritaines de Milady ?",
-       "r": "Par une explication dans la scène : elle les a apprises d'un vieux serviteur puritain de son second mari."
+       "r": "Par une explication dans la scène : elle les a apprises d'un vieux serviteur puritain de son second mari.",
+       "explication": "Le lecteur pourrait s'étonner que Milady connaisse les prières puritaines. Dumas glisse une explication dans la scène : elle les a apprises d'un serviteur. Un petit détail suffit à rendre le fait crédible."
       },
       {
        "id": "card:nara:c5:012",
@@ -1017,7 +1047,8 @@
       {
        "id": "card:nara:c6:001",
        "q": "Que dit Paul Léautaud sur l'originalité ?",
-       "r": "Tout livre qu'un autre que son auteur aurait pu écrire est bon à mettre au panier."
+       "r": "Tout livre qu'un autre que son auteur aurait pu écrire est bon à mettre au panier.",
+       "explication": "Un livre qui aurait pu être écrit par n'importe qui n'a pas d'intérêt : il manque la voix et le regard unique de l'auteur."
       },
       {
        "id": "card:nara:c6:002",
@@ -1034,17 +1065,20 @@
       {
        "id": "card:nara:c6:004",
        "q": "Quelle solution originale Pullman trouve-t-il pour passer d'un monde à l'autre ?",
-       "r": "Un poignard qui incise une membrane invisible entre les univers (plutôt qu'une armoire, un miroir…)."
+       "r": "Un poignard qui incise une membrane invisible entre les univers (plutôt qu'une armoire, un miroir…).",
+       "explication": "Pour passer d'un monde à l'autre, les clichés sont connus (l'armoire de Narnia, le miroir d'Alice). Pullman invente un couteau qui découpe une ouverture invisible dans l'air : une idée neuve."
       },
       {
        "id": "card:nara:c6:005",
        "q": "Pourquoi le Faucon Millenium est-il une idée originale ?",
-       "r": "C'est un vaisseau défectueux et crasseux, à l'opposé du cliché du vaisseau rutilant ; il contribue à la vérité du film."
+       "r": "C'est un vaisseau défectueux et crasseux, à l'opposé du cliché du vaisseau rutilant ; il contribue à la vérité du film.",
+       "explication": "Dans Star Wars, le vaisseau du héros est vieux, sale et tombe en panne. Ce détail inhabituel rend l'univers plus vrai que des vaisseaux tout brillants."
       },
       {
        "id": "card:nara:c6:006",
        "q": "Qu'apporte Stendhal avec Waterloo dans La Chartreuse de Parme ?",
-       "r": "La bataille devient chaotique et morcelée, vécue par un Fabrice naïf : une démythification qui influence Tolstoï."
+       "r": "La bataille devient chaotique et morcelée, vécue par un Fabrice naïf : une démythification qui influence Tolstoï.",
+       "explication": "Au lieu de la bataille héroïque des livres d'histoire, Stendhal montre Waterloo à travers les yeux de Fabrice qui ne comprend rien : la guerre devient confuse et absurde. Tolstoï s'en inspirera dans Guerre et Paix."
       },
       {
        "id": "card:nara:c6:007",
@@ -1061,7 +1095,8 @@
       {
        "id": "card:nara:c6:009",
        "q": "Comment éviter de se répéter dans les scènes récurrentes ?",
-       "r": "Trouver une idée maîtresse, factuelle (bataille nocturne) ou de mise en scène (bataille vue de loin), ou s'inspirer de faits historiques (O'Brian)."
+       "r": "Trouver une idée maîtresse, factuelle (bataille nocturne) ou de mise en scène (bataille vue de loin), ou s'inspirer de faits historiques (O'Brian).",
+       "explication": "Quand une scène revient souvent (plusieurs batailles), il faut une idée différente à chaque fois : la nuit, une vue de loin, ou un détail historique vrai."
       }
      ],
      "quiz": [
@@ -1167,22 +1202,26 @@
       {
        "id": "card:nara:c7:001",
        "q": "Qu'est-ce qui donne surtout envie de relire un roman selon Lavachery ?",
-       "r": "L'attachement aux personnages, plus que l'intrigue ou le style."
+       "r": "L'attachement aux personnages, plus que l'intrigue ou le style.",
+       "explication": "Ce dont on se souvient d'un roman, ce sont souvent les personnages, plus que l'histoire ou le style. C'est pour eux qu'on a envie de le relire."
       },
       {
        "id": "card:nara:c7:002",
        "q": "Donne quatre types de sources d'inspiration de personnages.",
-       "r": "Plusieurs modèles fondus (Charlus) ; personnage historique + auteur (Hadrien) ; auteur diffracté en plusieurs héros (Le Grand Meaulnes) ; source littéraire (Angelo descend de Fabrice)."
+       "r": "Plusieurs modèles fondus (Charlus) ; personnage historique + auteur (Hadrien) ; auteur diffracté en plusieurs héros (Le Grand Meaulnes) ; source littéraire (Angelo descend de Fabrice).",
+       "explication": "Quatre recettes : fondre plusieurs personnes réelles en un personnage, mélanger un personnage historique avec soi-même, se répartir en plusieurs héros, ou partir d'une source littéraire."
       },
       {
        "id": "card:nara:c7:003",
        "q": "L'imagination pure existe-t-elle selon Lavachery ?",
-       "r": "Non : la source peut être inconsciente, mais elle est toujours en nous."
+       "r": "Non : la source peut être inconsciente, mais elle est toujours en nous.",
+       "explication": "Même un personnage « inventé » vient de quelque part en nous : des souvenirs, des gens croisés, des peurs. L'imagination recombine, elle ne crée pas à partir de rien."
       },
       {
        "id": "card:nara:c7:004",
        "q": "Quel conseil pour un auteur débutant à propos des personnages ?",
-       "r": "Ne pas se lancer sans une idée claire des personnages principaux : les laisser se préciser en soi, les imaginer dans diverses situations."
+       "r": "Ne pas se lancer sans une idée claire des personnages principaux : les laisser se préciser en soi, les imaginer dans diverses situations.",
+       "explication": "Avant d'écrire, il faut bien connaître ses personnages principaux : les imaginer dans différentes situations (au restaurant, en colère, amoureux) pour savoir comment ils réagiraient."
       },
       {
        "id": "card:nara:c7:005",
@@ -1193,7 +1232,8 @@
       {
        "id": "card:nara:c7:006",
        "q": "Donne deux exemples de tics verbaux qui singularisent un personnage.",
-       "r": "« Saperlotte ! » de M. Homais (Madame Bovary) ; « épatant » de Bill Gorton (Le soleil se lève aussi)."
+       "r": "« Saperlotte ! » de M. Homais (Madame Bovary) ; « épatant » de Bill Gorton (Le soleil se lève aussi).",
+       "explication": "Un « tic verbal » = une expression qu'un personnage répète. Il suffit de l'entendre pour savoir qui parle, et le personnage devient inoubliable."
       },
       {
        "id": "card:nara:c7:007",
@@ -1204,7 +1244,8 @@
       {
        "id": "card:nara:c7:008",
        "q": "Comment évolue d'Artagnan dans les suites des Mousquetaires ?",
-       "r": "De la vitalité heureuse à l'amertume (« cœur racorni »), ce qui le rend plus vrai."
+       "r": "De la vitalité heureuse à l'amertume (« cœur racorni »), ce qui le rend plus vrai.",
+       "explication": "D'Artagnan vieillit et devient amer dans les suites des Mousquetaires. Un personnage qui change avec le temps paraît plus vrai."
       },
       {
        "id": "card:nara:c7:009",
@@ -1215,12 +1256,14 @@
       {
        "id": "card:nara:c7:010",
        "q": "Quelle est la position de Lavachery sur l'émancipation des personnages ?",
-       "r": "Entre Auster (liberté totale) et Boyd (esclaves) : une émancipation surveillée, avec un œil critique."
+       "r": "Entre Auster (liberté totale) et Boyd (esclaves) : une émancipation surveillée, avec un œil critique.",
+       "explication": "Faut-il laisser les personnages « vivre leur vie » pendant l'écriture ? Lavachery accepte qu'ils surprennent l'auteur, mais sous surveillance : l'auteur garde le dernier mot."
       },
       {
        "id": "card:nara:c7:011",
        "q": "Les méchants sont-ils indispensables ?",
-       "r": "Non (La Steppe, L'Île mystérieuse), mais ils ont une haute valeur dramaturgique car ils créent du conflit."
+       "r": "Non (La Steppe, L'Île mystérieuse), mais ils ont une haute valeur dramaturgique car ils créent du conflit.",
+       "explication": "On peut écrire un bon roman sans méchant (le conflit vient alors de la nature, des circonstances). Mais un méchant crée facilement du conflit, donc du suspense."
       },
       {
        "id": "card:nara:c7:012",
@@ -1342,12 +1385,14 @@
       {
        "id": "card:nara:c8:001",
        "q": "Pourquoi le lecteur contemporain tolère-t-il moins les descriptions ?",
-       "r": "Habitude des narrations rapides, concentration diminuée, culture visuelle beaucoup plus étendue."
+       "r": "Habitude des narrations rapides, concentration diminuée, culture visuelle beaucoup plus étendue.",
+       "explication": "Aujourd'hui, on est habitué aux films et aux séries : on voit les images, on lit vite, on se concentre moins. Les longues descriptions passent donc moins bien."
       },
       {
        "id": "card:nara:c8:002",
        "q": "Est-il obligatoire de décrire physiquement ses personnages ?",
-       "r": "Non (Kafka, Ondaatje) ; Lavachery préfère décrire, mais en quelques traits bien choisis."
+       "r": "Non (Kafka, Ondaatje) ; Lavachery préfère décrire, mais en quelques traits bien choisis.",
+       "explication": "On peut ne presque pas décrire un personnage et laisser le lecteur l'imaginer. Lavachery préfère décrire, mais avec quelques traits bien choisis, pas un inventaire."
       },
       {
        "id": "card:nara:c8:003",
@@ -1364,22 +1409,26 @@
       {
        "id": "card:nara:c8:005",
        "q": "Quel procédé illustre le portrait de Mme de Warens par Rousseau ?",
-       "r": "L'art du contraste : un portrait d'ange soudain nuancé (« petite de stature, courte même »)."
+       "r": "L'art du contraste : un portrait d'ange soudain nuancé (« petite de stature, courte même »).",
+       "explication": "Rousseau décrit Mme de Warens comme un ange, puis ajoute « petite de stature, courte même ». Ce petit défaut inattendu rend le portrait plus vrai et plus vivant."
       },
       {
        "id": "card:nara:c8:006",
        "q": "Quel intérêt de décrire par le regard d'un personnage (O'Brian, Maturin) ?",
-       "r": "Le point de vue subjectif permet de forcer le trait, ce qu'un narrateur mesuré ne pourrait pas faire."
+       "r": "Le point de vue subjectif permet de forcer le trait, ce qu'un narrateur mesuré ne pourrait pas faire.",
+       "explication": "Quand c'est un personnage qui décrit, il peut exagérer, se moquer, juger (« un visage de fouine »). Un narrateur neutre ne pourrait pas se le permettre."
       },
       {
        "id": "card:nara:c8:007",
        "q": "Quelle est la force des portraits de Stendhal ?",
-       "r": "Ils sont faits dans le mouvement du récit, « caméra au poing », en mêlant traits physiques et moraux."
+       "r": "Ils sont faits dans le mouvement du récit, « caméra au poing », en mêlant traits physiques et moraux.",
+       "explication": "Stendhal décrit ses personnages en pleine action, pas en arrêtant l'histoire. On découvre leur physique et leur caractère en les voyant agir, comme si on les filmait « caméra au poing »."
       },
       {
        "id": "card:nara:c8:008",
        "q": "Comment Stevenson rend-il les lieux présents ?",
-       "r": "En les décrivant à peine, par petites touches et par les scènes qui s'y passent (l'auberge de l'Amiral Benbow)."
+       "r": "En les décrivant à peine, par petites touches et par les scènes qui s'y passent (l'auberge de l'Amiral Benbow).",
+       "explication": "Stevenson décrit l'auberge en quelques traits, et ce sont les scènes qui s'y passent qui la rendent présente. Pas besoin de tout décrire pour qu'un lieu existe."
       },
       {
        "id": "card:nara:c8:009",
@@ -1390,17 +1439,20 @@
       {
        "id": "card:nara:c8:010",
        "q": "Pourquoi mobiliser plusieurs sens dans une description ?",
-       "r": "Bruits, odeurs, textures et goûts font exister un décor (Stevenson, Simenon)."
+       "r": "Bruits, odeurs, textures et goûts font exister un décor (Stevenson, Simenon).",
+       "explication": "Une description visuelle seule reste plate. Ajouter un bruit, une odeur, une sensation de chaleur ou de froid fait exister un lieu."
       },
       {
        "id": "card:nara:c8:011",
        "q": "Que montre la description de Julien Sorel sur son rocher ?",
-       "r": "Une description rapide, en mouvement et symbolique (l'isolement en hauteur figure son ambition)."
+       "r": "Une description rapide, en mouvement et symbolique (l'isolement en hauteur figure son ambition).",
+       "explication": "Julien Sorel, seul sur un rocher en hauteur, regarde le paysage : l'image dit son ambition (il veut s'élever) et sa solitude. Une description peut porter un sens caché."
       },
       {
        "id": "card:nara:c8:012",
        "q": "Pourquoi décrire un lieu de son passé dans l'exercice d'atelier ?",
-       "r": "La mémoire filtre et ne garde que l'essentiel (« crible esthétique ») ; Flaubert déconseillait d'écrire juste après avoir vu."
+       "r": "La mémoire filtre et ne garde que l'essentiel (« crible esthétique ») ; Flaubert déconseillait d'écrire juste après avoir vu.",
+       "explication": "Écrire un lieu de son enfance, c'est laisser la mémoire faire le tri : il ne reste que les détails importants. Flaubert conseillait d'attendre avant d'écrire ce qu'on a vu."
       },
       {
        "id": "card:nara:c8:013",
@@ -1529,12 +1581,14 @@
       {
        "id": "card:nara:c9:001",
        "q": "Quelle part de dialogues chez Balzac et chez Flaubert ?",
-       "r": "49 % dans La Cousine Bette ; environ 20 % dans les romans contemporains de Flaubert."
+       "r": "49 % dans La Cousine Bette ; environ 20 % dans les romans contemporains de Flaubert.",
+       "explication": "Les proportions changent selon les auteurs : la moitié du texte en dialogues chez Balzac dans La Cousine Bette, beaucoup moins chez Flaubert. Il n'y a pas de règle, c'est un choix de style."
       },
       {
        "id": "card:nara:c9:002",
        "q": "Quelle était la règle de Flaubert pour les dialogues ?",
-       "r": "Seuls les personnages principaux, dans les scènes principales, parlent ; le secondaire est raconté, pour mettre l'essentiel en relief."
+       "r": "Seuls les personnages principaux, dans les scènes principales, parlent ; le secondaire est raconté, pour mettre l'essentiel en relief.",
+       "explication": "Flaubert réserve les dialogues aux moments importants. Le reste est raconté. Résultat : quand les personnages parlent, on sait que c'est important."
       },
       {
        "id": "card:nara:c9:003",
@@ -1545,12 +1599,14 @@
       {
        "id": "card:nara:c9:004",
        "q": "Quelles sont les deux conditions pour garder un dialogue ?",
-       "r": "Une fonction (information, caractère) et/ou un attrait (amuser, choquer, pittoresque, documentaire)."
+       "r": "Une fonction (information, caractère) et/ou un attrait (amuser, choquer, pittoresque, documentaire).",
+       "explication": "Un dialogue doit servir à quelque chose (apprendre une info, montrer un caractère) ou faire plaisir à lire (drôle, choquant, pittoresque). Sinon, on le coupe."
       },
       {
        "id": "card:nara:c9:005",
        "q": "Pourquoi les débutants abusent-ils des dialogues ?",
-       "r": "Parce qu'ils viennent plus facilement que la narration."
+       "r": "Parce qu'ils viennent plus facilement que la narration.",
+       "explication": "Les dialogues paraissent plus faciles à écrire que la narration, donc les débutants en mettent trop. Résultat : des pages de bavardage qui n'avancent pas."
       },
       {
        "id": "card:nara:c9:006",
@@ -1561,12 +1617,14 @@
       {
        "id": "card:nara:c9:007",
        "q": "Quel auteur a le mieux personnalisé les voix selon Revel ?",
-       "r": "Proust : chaque personnage a sa manière de parler, de penser et d'être (alors que tous les personnages de Balzac « parlent Balzac »)."
+       "r": "Proust : chaque personnage a sa manière de parler, de penser et d'être (alors que tous les personnages de Balzac « parlent Balzac »).",
+       "explication": "Chez Proust, on reconnaît chaque personnage à sa façon de parler. Chez Balzac, au contraire, tous les personnages parlent comme Balzac. C'est un critère pour juger un dialogue."
       },
       {
        "id": "card:nara:c9:008",
        "q": "Pourquoi être prudent avec l'argot ?",
-       "r": "Il vieillit vite et devient illisible (« c'est bath », Touchez pas au grisbi)."
+       "r": "Il vieillit vite et devient illisible (« c'est bath », Touchez pas au grisbi).",
+       "explication": "L'argot d'une époque devient vite démodé ou incompréhensible : « c'est bath » (des années 1950) fait sourire aujourd'hui. Il faut l'utiliser avec modération."
       },
       {
        "id": "card:nara:c9:009",
@@ -1577,27 +1635,32 @@
       {
        "id": "card:nara:c9:010",
        "q": "Comment corriger un faux dialogue ?",
-       "r": "Passer l'information par la narration, ou la désamorcer (« Je sais, tu m'en as déjà parlé » dans Soleil vert ; « On avait remarqué » chez Rowling)."
+       "r": "Passer l'information par la narration, ou la désamorcer (« Je sais, tu m'en as déjà parlé » dans Soleil vert ; « On avait remarqué » chez Rowling).",
+       "explication": "Deux solutions : donner l'info par la narration plutôt que par une réplique, ou faire réagir l'autre personnage (« Je sais, tu me l'as déjà dit »), avec un peu d'humour."
       },
       {
        "id": "card:nara:c9:011",
        "q": "Quel conseil pratique pour vérifier la justesse des dialogues ?",
-       "r": "Surligner les répliques d'un personnage et les lire à la suite pour voir s'il a une voix cohérente et personnelle."
+       "r": "Surligner les répliques d'un personnage et les lire à la suite pour voir s'il a une voix cohérente et personnelle.",
+       "explication": "En lisant toutes les répliques d'un personnage d'affilée, on voit s'il a une voix propre, ou s'il parle comme tous les autres."
       },
       {
        "id": "card:nara:c9:012",
        "q": "Qu'apportent les répliques de Ronan sur Mars dans Harry Potter ?",
-       "r": "Elles sont non utilitaires et poétiques, et rendent le personnage plus présent et attrayant."
+       "r": "Elles sont non utilitaires et poétiques, et rendent le personnage plus présent et attrayant.",
+       "explication": "Des répliques qui ne servent pas l'intrigue (un personnage qui parle des étoiles) peuvent rendre un personnage poétique et attachant. Tout ne doit pas être utile."
       },
       {
        "id": "card:nara:c9:013",
        "q": "Quelle technique réaliste illustre Rosa Candida ?",
-       "r": "Une réplique qui ne répond pas à la question : dans la vie, on élude ; les phrases ont souvent un sens caché."
+       "r": "Une réplique qui ne répond pas à la question : dans la vie, on élude ; les phrases ont souvent un sens caché.",
+       "explication": "Dans la vraie vie, on ne répond pas toujours à la question posée : on évite, on change de sujet. Un dialogue qui le reproduit paraît plus réaliste et laisse deviner un sens caché."
       },
       {
        "id": "card:nara:c9:014",
        "q": "Que se passe-t-il pour le lecteur quand les personnages dialoguent ?",
-       "r": "Le filtre du narrateur disparaît : les personnages gagnent en réalité."
+       "r": "Le filtre du narrateur disparaît : les personnages gagnent en réalité.",
+       "explication": "Quand les personnages parlent, le narrateur s'efface : le lecteur les entend directement, comme au théâtre. Ils paraissent plus vivants."
       }
      ],
      "quiz": [
@@ -1708,32 +1771,38 @@
       {
        "id": "card:nara:c10:001",
        "q": "À quoi sert une carte pour le romancier ?",
-       "r": "Situer les personnages, rendre les déplacements réalistes en durée, savoir où est le soleil ; c'est aussi un moment où l'on rêve le roman."
+       "r": "Situer les personnages, rendre les déplacements réalistes en durée, savoir où est le soleil ; c'est aussi un moment où l'on rêve le roman.",
+       "explication": "Dessiner une carte aide à savoir combien de temps prend un trajet, où sont les personnages, d'où vient la lumière. Et en la dessinant, on rêve déjà son roman."
       },
       {
        "id": "card:nara:c10:002",
        "q": "Quel roman est né d'une carte ?",
-       "r": "L'Île au trésor : Stevenson avait dessiné une carte pour son beau-fils Lloyd Osborne."
+       "r": "L'Île au trésor : Stevenson avait dessiné une carte pour son beau-fils Lloyd Osborne.",
+       "explication": "Stevenson a dessiné une carte d'île pour s'amuser avec son beau-fils ; en la regardant, il a inventé l'histoire de L'Île au trésor."
       },
       {
        "id": "card:nara:c10:003",
        "q": "Comment est organisé le tableau chronologique de Lavachery ?",
-       "r": "Une colonne pour les dates, une pour l'intrigue principale, une pour l'intrigue secondaire et autres éléments utiles."
+       "r": "Une colonne pour les dates, une pour l'intrigue principale, une pour l'intrigue secondaire et autres éléments utiles.",
+       "explication": "Un tableau avec plusieurs colonnes (dates, intrigue principale, intrigue secondaire) permet de ne pas se tromper dans la chronologie et de voir ce qui se passe en même temps."
       },
       {
        "id": "card:nara:c10:004",
        "q": "Pourquoi la chronologie est-elle utile après une interruption ?",
-       "r": "Quand on s'interrompt, on perd le sentiment des durées du récit ; la chronologie permet de le retrouver."
+       "r": "Quand on s'interrompt, on perd le sentiment des durées du récit ; la chronologie permet de le retrouver.",
+       "explication": "Quand on reprend l'écriture après une pause, on a oublié combien de temps s'est écoulé dans l'histoire. Le tableau chronologique permet de s'y retrouver."
       },
       {
        "id": "card:nara:c10:005",
        "q": "Comment l'écrivain de métier fait-il sentir le temps qui passe ?",
-       "r": "Par des indices subtils (nature qui change, personnage qui se dégarnit, village qui a l'eau courante) plutôt qu'en donnant sans cesse l'heure et la date."
+       "r": "Par des indices subtils (nature qui change, personnage qui se dégarnit, village qui a l'eau courante) plutôt qu'en donnant sans cesse l'heure et la date.",
+       "explication": "Au lieu d'écrire « trois ans plus tard », on peut le faire sentir : les arbres ont changé, un personnage a perdu ses cheveux, le village a l'eau courante."
       },
       {
        "id": "card:nara:c10:006",
        "q": "Pourquoi penser aux scènes de nuit ?",
-       "r": "Elles agissent sur l'inconscient du lecteur et aident à ressentir la durée (Truffaut)."
+       "r": "Elles agissent sur l'inconscient du lecteur et aident à ressentir la durée (Truffaut).",
+       "explication": "Les scènes de nuit marquent le passage du temps et créent une ambiance particulière. Elles aident le lecteur à sentir que les jours passent."
       },
       {
        "id": "card:nara:c10:007",
@@ -1744,7 +1813,8 @@
       {
        "id": "card:nara:c10:008",
        "q": "Que peut-on mettre dans les intervalles sereins ?",
-       "r": "Des descriptions (Verne), des conversations, des activités tranquilles ; les personnages s'y révèlent."
+       "r": "Des descriptions (Verne), des conversations, des activités tranquilles ; les personnages s'y révèlent.",
+       "explication": "Dans les moments calmes, on peut placer des descriptions, des conversations, des activités du quotidien. C'est là que les personnages se révèlent."
       },
       {
        "id": "card:nara:c10:009",
@@ -1855,37 +1925,44 @@
       {
        "id": "card:nara:c11:001",
        "q": "Quelle différence entre Scott et Stevenson dans leur usage de l'Histoire ?",
-       "r": "Chez Scott (roman historique), l'Histoire est le sujet ; chez Stevenson (roman d'aventures), c'est un décor à l'arrière-plan."
+       "r": "Chez Scott (roman historique), l'Histoire est le sujet ; chez Stevenson (roman d'aventures), c'est un décor à l'arrière-plan.",
+       "explication": "Scott fait de l'Histoire son sujet principal (le roman historique) ; Stevenson s'en sert comme décor pour une aventure. Deux façons d'utiliser le passé."
       },
       {
        "id": "card:nara:c11:002",
        "q": "Donne deux exemples d'anachronismes de fait.",
-       "r": "Le tabac au Moyen Âge ; l'adresse numérotée de Bonacieux chez Dumas (numérotage parisien en 1775)."
+       "r": "Le tabac au Moyen Âge ; l'adresse numérotée de Bonacieux chez Dumas (numérotage parisien en 1775).",
+       "explication": "Un anachronisme = mettre dans une époque quelque chose qui n'existait pas encore. Le tabac au Moyen Âge (il arrive d'Amérique après 1492) ou une adresse avec numéro chez Dumas, alors que le numérotage des rues date de plus tard."
       },
       {
        "id": "card:nara:c11:003",
        "q": "Pourquoi Dumas faussait-il les dates ?",
-       "r": "Pour concentrer et densifier le drame, à la manière de la tragédie classique."
+       "r": "Pour concentrer et densifier le drame, à la manière de la tragédie classique.",
+       "explication": "Dumas change parfois les dates pour rendre l'histoire plus intense, en rapprochant des événements éloignés, comme dans le théâtre classique (une seule journée)."
       },
       {
        "id": "card:nara:c11:004",
        "q": "Quelle est la célèbre formule de Dumas sur l'Histoire ?",
-       "r": "« Qu'importe de violer l'Histoire, pourvu qu'on lui fasse de beaux enfants ! »"
+       "r": "« Qu'importe de violer l'Histoire, pourvu qu'on lui fasse de beaux enfants ! »",
+       "explication": "La phrase célèbre de Dumas : on peut prendre des libertés avec l'Histoire, si ça donne un beau roman. Une position assumée de romancier."
       },
       {
        "id": "card:nara:c11:005",
        "q": "Quels exemples de scrupule historique donne Lavachery ?",
-       "r": "Yourcenar indique ses sources et distingue l'historique de l'inventé ; O'Brian signale les batailles déplacées."
+       "r": "Yourcenar indique ses sources et distingue l'historique de l'inventé ; O'Brian signale les batailles déplacées.",
+       "explication": "Yourcenar indique ses sources et ce qu'elle a inventé ; O'Brian signale quand il a déplacé une bataille. Être honnête avec le lecteur sur ce qui est vrai ou inventé."
       },
       {
        "id": "card:nara:c11:006",
        "q": "Pourquoi Amadeus est-il critiqué ?",
-       "r": "Il exagère la grossièreté de Mozart et fait de Salieri une nullité pour l'efficacité dramatique : une trahison de figures réelles."
+       "r": "Il exagère la grossièreté de Mozart et fait de Salieri une nullité pour l'efficacité dramatique : une trahison de figures réelles.",
+       "explication": "Le film Amadeus fait de Salieri un compositeur médiocre et jaloux, et de Mozart un personnage grossier, pour l'effet dramatique. Le cours y voit une trahison de personnes réelles."
       },
       {
        "id": "card:nara:c11:007",
        "q": "Quels sont les niveaux de trahison historique ?",
-       "r": "Déplacer un événement (peu grave, surtout si on le dit) ; remplir les vides (privilège du romancier) ; modifier les événements (plus ennuyeux)."
+       "r": "Déplacer un événement (peu grave, surtout si on le dit) ; remplir les vides (privilège du romancier) ; modifier les événements (plus ennuyeux).",
+       "explication": "Trois niveaux : déplacer un événement (peu grave si on le dit), imaginer ce que l'histoire ne dit pas (le droit du romancier), changer les faits (plus gênant)."
       },
       {
        "id": "card:nara:c11:008",
@@ -1896,17 +1973,20 @@
       {
        "id": "card:nara:c11:009",
        "q": "Comment faire parler des personnages du passé ?",
-       "r": "Ni vieux français ni langage contemporain : un vocabulaire neutre, avec quelques mots anciens (« oui-da »)."
+       "r": "Ni vieux français ni langage contemporain : un vocabulaire neutre, avec quelques mots anciens (« oui-da »).",
+       "explication": "Des personnages du XVIIe siècle ne doivent ni parler le vieux français (illisible) ni comme des ados d'aujourd'hui. On utilise une langue neutre avec quelques mots d'époque."
       },
       {
        "id": "card:nara:c11:010",
        "q": "Pourquoi Yourcenar n'écrit-elle aucun dialogue dans Mémoires d'Hadrien ?",
-       "r": "Elle estimait ne pas avoir assez d'éléments pour faire parler les anciens Romains."
+       "r": "Elle estimait ne pas avoir assez d'éléments pour faire parler les anciens Romains.",
+       "explication": "Yourcenar estimait ne pas savoir assez comment parlaient les Romains pour inventer des dialogues crédibles. Elle a préféré la forme de la lettre."
       },
       {
        "id": "card:nara:c11:011",
        "q": "Quelle difficulté pose un personnage narrateur dans un roman historique ?",
-       "r": "Il n'a pas de raison d'expliquer ce qui lui est familier (une fibule) ; il faut justifier les explications (Bjorn s'adresse à un lecteur étranger)."
+       "r": "Il n'a pas de raison d'expliquer ce qui lui est familier (une fibule) ; il faut justifier les explications (Bjorn s'adresse à un lecteur étranger).",
+       "explication": "Un personnage du passé n'a aucune raison d'expliquer ce qui est normal pour lui (comme toi tu n'expliques pas ce qu'est un téléphone). Pour informer le lecteur, il faut une raison (il s'adresse à quelqu'un d'une autre époque)."
       },
       {
        "id": "card:nara:c11:012",
@@ -2023,12 +2103,14 @@
       {
        "id": "card:nara:c12:001",
        "q": "Quelle est la première qualité du style selon Aristote ?",
-       "r": "La clarté."
+       "r": "La clarté.",
+       "explication": "La clarté avant tout : un texte doit d'abord être compris. Le beau style vient ensuite."
       },
       {
        "id": "card:nara:c12:002",
        "q": "Peut-on être profond et clair ?",
-       "r": "Oui : le style de Kafka est limpide, et son œuvre est l'une des plus importantes de la littérature."
+       "r": "Oui : le style de Kafka est limpide, et son œuvre est l'une des plus importantes de la littérature.",
+       "explication": "On peut dire des choses profondes avec des phrases simples. Kafka écrit clairement, et son œuvre est l'une des plus importantes du XXe siècle."
       },
       {
        "id": "card:nara:c12:003",
@@ -2045,22 +2127,26 @@
       {
        "id": "card:nara:c12:005",
        "q": "Comment Lavachery qualifie-t-il le style de Yourcenar ?",
-       "r": "Ample et chatoyant mais immersif : « une vitre teintée qui sublime les images du monde »."
+       "r": "Ample et chatoyant mais immersif : « une vitre teintée qui sublime les images du monde ».",
+       "explication": "Le style de Yourcenar est riche et coloré, mais il ne fait pas écran : comme une vitre teintée qui embellit le paysage sans le cacher."
       },
       {
        "id": "card:nara:c12:006",
        "q": "Quel est le danger de l'obsession formelle ?",
-       "r": "Elle entrave l'immersion de l'auteur : « la page est belle, mais la narration est fausse » (Ferrante)."
+       "r": "Elle entrave l'immersion de l'auteur : « la page est belle, mais la narration est fausse » (Ferrante).",
+       "explication": "À force de vouloir faire de belles phrases, on perd le fil de l'histoire : la page est belle, mais on n'y croit plus."
       },
       {
        "id": "card:nara:c12:007",
        "q": "Pourquoi tenir un journal ?",
-       "r": "Pour écrire chaque jour, garder sa fluidité (comme les gammes d'un musicien) et tenter des expériences."
+       "r": "Pour écrire chaque jour, garder sa fluidité (comme les gammes d'un musicien) et tenter des expériences.",
+       "explication": "Comme un musicien fait ses gammes chaque jour, écrire un journal entretient la main et permet d'essayer des choses sans pression."
       },
       {
        "id": "card:nara:c12:008",
        "q": "Que conseillait Stendhal sur les superlatifs ?",
-       "r": "En effacer au moins cinquante par chapitre ; faire croire à la passion brûlante sans jamais la nommer."
+       "r": "En effacer au moins cinquante par chapitre ; faire croire à la passion brûlante sans jamais la nommer.",
+       "explication": "Au lieu d'écrire « un amour immense, brûlant, extraordinaire », il faut le montrer par des actes. Les superlatifs affaiblissent l'émotion au lieu de la renforcer."
       },
       {
        "id": "card:nara:c12:009",
@@ -2071,22 +2157,26 @@
       {
        "id": "card:nara:c12:010",
        "q": "Quel est le problème du style haché ?",
-       "r": "Une lecture heurtée et ralentie (comme des dos-d'âne) et un procédé trop visible (maniérisme)."
+       "r": "Une lecture heurtée et ralentie (comme des dos-d'âne) et un procédé trop visible (maniérisme).",
+       "explication": "Des phrases très courtes, l'une après l'autre (« Il entra. Il vit. Il partit. »), cassent le rythme de lecture comme des dos-d'âne, et le procédé devient trop visible."
       },
       {
        "id": "card:nara:c12:011",
        "q": "Quel est le conseil de Françoise Giroud sur les pronoms relatifs ?",
-       "r": "Pas plus d'un « que » ou d'un « qui » par phrase."
+       "r": "Pas plus d'un « que » ou d'un « qui » par phrase.",
+       "explication": "Plusieurs « qui » et « que » dans une même phrase la rendent lourde (« l'homme que j'ai vu qui parlait à la femme qui… »). Mieux vaut couper en deux phrases."
       },
       {
        "id": "card:nara:c12:012",
        "q": "Que signifie « de deux mots, choisir le moindre » (Valéry) ?",
-       "r": "Préférer la tournure directe et le mot le plus court : « Les yeux de Jeanne luisaient comme des braises »."
+       "r": "Préférer la tournure directe et le mot le plus court : « Les yeux de Jeanne luisaient comme des braises ».",
+       "explication": "Entre deux mots, choisir le plus simple et le plus direct. « Ses yeux luisaient comme des braises » plutôt qu'une longue tournure compliquée."
       },
       {
        "id": "card:nara:c12:013",
        "q": "Que conclut James Salter sur le style ?",
-       "r": "Privilégier la facilité du lecteur, être transparent comme une fenêtre ; une odeur ou une couleur valent mieux qu'une métaphore lourde."
+       "r": "Privilégier la facilité du lecteur, être transparent comme une fenêtre ; une odeur ou une couleur valent mieux qu'une métaphore lourde.",
+       "explication": "Salter : penser au confort du lecteur. Une odeur ou une couleur précise vaut mieux qu'une métaphore lourde."
       }
      ],
      "quiz": [
@@ -2203,17 +2293,20 @@
       {
        "id": "card:nara:c13:001",
        "q": "Quel truc pour bien mettre en forme un texte de fiction ?",
-       "r": "Avoir un roman-modèle à la présentation simple sous la main (Simenon pour Lavachery)."
+       "r": "Avoir un roman-modèle à la présentation simple sous la main (Simenon pour Lavachery).",
+       "explication": "Pour la mise en page, il suffit d'imiter un roman bien présenté qu'on a sous la main : alinéas, tirets de dialogue, espaces."
       },
       {
        "id": "card:nara:c13:002",
        "q": "Quelles sont les règles des paragraphes ?",
-       "r": "Texte justifié ; alinéa pour tous les paragraphes (le premier du chapitre au choix, mais de façon cohérente) ; même espace entre paragraphes qu'entre lignes."
+       "r": "Texte justifié ; alinéa pour tous les paragraphes (le premier du chapitre au choix, mais de façon cohérente) ; même espace entre paragraphes qu'entre lignes.",
+       "explication": "Les règles de base : texte aligné des deux côtés (justifié), un retrait en début de chaque paragraphe (alinéa), et pas de grand espace entre les paragraphes."
       },
       {
        "id": "card:nara:c13:003",
        "q": "Le numérotage des pages est-il obligatoire ?",
-       "r": "Oui, en bas de page, au centre ou à droite."
+       "r": "Oui, en bas de page, au centre ou à droite.",
+       "explication": "Les pages doivent être numérotées, en bas : indispensable pour qu'un éditeur ou un lecteur s'y retrouve."
       },
       {
        "id": "card:nara:c13:004",
@@ -2230,32 +2323,38 @@
       {
        "id": "card:nara:c13:006",
        "q": "Quelle présentation pour un manuscrit envoyé à un éditeur ?",
-       "r": "A4, corps 13 ou 14, interligne 1,15 ou 1,5, belles marges, 33-34 lignes par page, police classique."
+       "r": "A4, corps 13 ou 14, interligne 1,15 ou 1,5, belles marges, 33-34 lignes par page, police classique.",
+       "explication": "Un manuscrit envoyé à un éditeur doit être facile à lire : grandes marges, grande police, interligne confortable. On veut que le lecteur se concentre sur le texte, pas sur la mise en forme."
       },
       {
        "id": "card:nara:c13:007",
        "q": "Cite quatre des sept erreurs de l'exercice Bjorn le Morphir.",
-       "r": "Alinéa manquant, tiret court au lieu du cadratin, paragraphe non justifié, virgule après un point d'exclamation (aussi : espace superflu, réplique sans alinéa, numéro de page absent)."
+       "r": "Alinéa manquant, tiret court au lieu du cadratin, paragraphe non justifié, virgule après un point d'exclamation (aussi : espace superflu, réplique sans alinéa, numéro de page absent).",
+       "explication": "Les erreurs fréquentes de présentation : pas d'alinéa, tiret court au lieu du tiret long (cadratin) pour les dialogues, texte non justifié, virgule après un point d'exclamation dans une incise."
       },
       {
        "id": "card:nara:c13:008",
        "q": "Que montre l'exemple de Jacques Rivière ?",
-       "r": "Il faut trouver sa voie : incapable d'inventer, il transpose sa vie comme Proust et écrit Aimée."
+       "r": "Il faut trouver sa voie : incapable d'inventer, il transpose sa vie comme Proust et écrit Aimée.",
+       "explication": "Rivière ne savait pas inventer d'histoires ; comme Proust, il a écrit à partir de sa propre vie. Chacun doit trouver sa façon d'écrire."
       },
       {
        "id": "card:nara:c13:009",
        "q": "Quelle erreur de méthode Lavachery a-t-il faite pour sa robinsonnade ?",
-       "r": "Il consultait trop sa source ; en la rangeant, il a libéré son imagination."
+       "r": "Il consultait trop sa source ; en la rangeant, il a libéré son imagination.",
+       "explication": "En suivant trop sa source (un récit de naufrage réel), Lavachery n'arrivait pas à inventer. En la mettant de côté, son imagination s'est libérée."
       },
       {
        "id": "card:nara:c13:010",
        "q": "Quel est pour Lavachery le plus grand plaisir d'écrire ?",
-       "r": "Se quitter soi-même et s'offrir d'autres vies, comme un lecteur passionné."
+       "r": "Se quitter soi-même et s'offrir d'autres vies, comme un lecteur passionné.",
+       "explication": "Écrire, c'est comme lire un roman passionnant : on sort de soi et on vit d'autres vies."
       },
       {
        "id": "card:nara:c13:011",
        "q": "Quelle citation de Kundera conclut le cours ?",
-       "r": "« Plus vous maîtrisez la technique, plus vous êtes libre. Il faut transformer la technique en jeu. »"
+       "r": "« Plus vous maîtrisez la technique, plus vous êtes libre. Il faut transformer la technique en jeu. »",
+       "explication": "Kundera : plus on maîtrise la technique, plus on est libre, comme un musicien qui connaît ses gammes et peut improviser. C'est la conclusion de tout le cours."
       }
      ],
      "quiz": [
@@ -2394,22 +2493,26 @@
       {
        "id": "card:nara:c14:001",
        "q": "Quel est le but des formes littéraires (la fiction) ?",
-       "r": "Émouvoir, tenir en haleine, intéresser — et non démontrer."
+       "r": "Émouvoir, tenir en haleine, intéresser — et non démontrer.",
+       "explication": "Un essai veut démontrer ; une fiction veut émouvoir et captiver. Le but d'une histoire n'est pas de prouver quelque chose."
       },
       {
        "id": "card:nara:c14:002",
        "q": "La fiction est-elle une évasion ?",
-       "r": "Non : c'est une autre manière de voir le réel, et un besoin vital du psychisme."
+       "r": "Non : c'est une autre manière de voir le réel, et un besoin vital du psychisme.",
+       "explication": "Lire une fiction n'est pas fuir la réalité : c'est une autre façon de la regarder, et un besoin humain profond, comme rêver."
       },
       {
        "id": "card:nara:c14:003",
        "q": "Qu'est-ce que la fiction permet que les autres divertissements ne permettent pas ?",
-       "r": "Entrer dans la pensée et les émotions d'un autre (identification, neurones miroirs)."
+       "r": "Entrer dans la pensée et les émotions d'un autre (identification, neurones miroirs).",
+       "explication": "Un film ou un roman te fait entrer dans la tête d'un autre, ressentir ce qu'il ressent. Les « neurones miroirs » sont des cellules du cerveau qui s'activent quand on voit quelqu'un agir, comme si on agissait soi-même."
       },
       {
        "id": "card:nara:c14:004",
        "q": "D'où vient la dramaturgie ?",
-       "r": "Des rites religieux (les prêtres étaient les comédiens), avant de devenir profane."
+       "r": "Des rites religieux (les prêtres étaient les comédiens), avant de devenir profane.",
+       "explication": "Le théâtre est né des cérémonies religieuses (en Grèce, autour du dieu Dionysos) : les prêtres jouaient des rôles. Il est devenu ensuite un divertissement non religieux."
       },
       {
        "id": "card:nara:c14:005",
@@ -2420,7 +2523,8 @@
       {
        "id": "card:nara:c14:006",
        "q": "Pourquoi l'anecdote est-elle intéressante malgré son sens péjoratif ?",
-       "r": "Elle miniaturise et illustre un problème social ou une question morale, et frappe l'esprit."
+       "r": "Elle miniaturise et illustre un problème social ou une question morale, et frappe l'esprit.",
+       "explication": "« Anecdote » a un sens négatif (« c'est anecdotique » = sans importance). Pourtant, une petite histoire bien choisie illustre un grand problème et marque les esprits."
       },
       {
        "id": "card:nara:c14:007",
@@ -2431,7 +2535,8 @@
       {
        "id": "card:nara:c14:008",
        "q": "Quelles sont les limites de l'autobiographie ?",
-       "r": "Oublis ou omissions, point de vue sur les autres, inventions possibles, choix subjectifs."
+       "r": "Oublis ou omissions, point de vue sur les autres, inventions possibles, choix subjectifs.",
+       "explication": "Écrire sa propre vie pose problème : on oublie, on cache, on voit les autres de son point de vue, on peut même inventer. Une autobiographie n'est jamais totalement objective."
       },
       {
        "id": "card:nara:c14:009",
@@ -2442,7 +2547,8 @@
       {
        "id": "card:nara:c14:010",
        "q": "Pourquoi l'école des Annales méprisait-elle la biographie ?",
-       "r": "Elle voulait une histoire des sociétés et des mentalités (Marc Bloch) et jugeait la biographie anecdotique."
+       "r": "Elle voulait une histoire des sociétés et des mentalités (Marc Bloch) et jugeait la biographie anecdotique.",
+       "explication": "L'école des Annales (Marc Bloch) voulait étudier les sociétés et les mentalités, pas les « grands hommes ». La biographie leur paraissait trop centrée sur l'individu."
       },
       {
        "id": "card:nara:c14:011",
@@ -2453,22 +2559,26 @@
       {
        "id": "card:nara:c14:012",
        "q": "Qu'est-ce qu'un mythe ?",
-       "r": "Une histoire sacrée des origines, avec des êtres surhumains, qui explique le monde."
+       "r": "Une histoire sacrée des origines, avec des êtres surhumains, qui explique le monde.",
+       "explication": "Un mythe raconte les origines du monde ou des humains, avec des dieux et des héros. Il donne une explication à ce que les hommes ne comprenaient pas."
       },
       {
        "id": "card:nara:c14:013",
        "q": "D'où vient l'expression « toucher le pactole » ?",
-       "r": "Du mythe de Midas : il se lave les mains dans le fleuve Pactole, qui charrie ensuite de l'or."
+       "r": "Du mythe de Midas : il se lave les mains dans le fleuve Pactole, qui charrie ensuite de l'or.",
+       "explication": "Le roi Midas transformait en or tout ce qu'il touchait ; pour se débarrasser de ce don, il se lave dans le fleuve Pactole, qui charrie alors de l'or. « Toucher le pactole » = gagner beaucoup d'argent."
       },
       {
        "id": "card:nara:c14:014",
        "q": "D'où vient le mot « sosie » ?",
-       "r": "Du valet d'Amphitryon, nommé Sosie, dont Hermès prit l'apparence pendant que Jupiter séduisait Alcmène."
+       "r": "Du valet d'Amphitryon, nommé Sosie, dont Hermès prit l'apparence pendant que Jupiter séduisait Alcmène.",
+       "explication": "Dans le mythe, le dieu Hermès prend l'apparence du valet Sosie. Le nom est devenu un mot : un sosie = quelqu'un qui ressemble parfaitement à un autre."
       },
       {
        "id": "card:nara:c14:015",
        "q": "Que raconte la langue d'Ésope ?",
-       "r": "Ésope sert des langues comme meilleure puis comme pire des choses : la parole lie et instruit, mais engendre aussi procès, guerres et mensonges."
+       "r": "Ésope sert des langues comme meilleure puis comme pire des choses : la parole lie et instruit, mais engendre aussi procès, guerres et mensonges.",
+       "explication": "Ésope sert des langues (de l'animal) comme le meilleur plat puis comme le pire. La langue (la parole) peut tout : instruire et unir, mais aussi mentir et provoquer des guerres."
       },
       {
        "id": "card:nara:c14:016",
@@ -2479,7 +2589,8 @@
       {
        "id": "card:nara:c14:017",
        "q": "Quel est l'enjeu des Souffrances du jeune Werther ?",
-       "r": "Le héros oubliera-t-il Charlotte ? (amour impossible, il se suicide)."
+       "r": "Le héros oubliera-t-il Charlotte ? (amour impossible, il se suicide).",
+       "explication": "L'enjeu de Werther : arrivera-t-il à oublier Charlotte, qui en aime un autre ? On lit pour savoir, et on s'identifie à son désespoir. Le roman se termine par son suicide."
       }
      ],
      "quiz": [

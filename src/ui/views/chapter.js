@@ -87,8 +87,15 @@ export function chapterView(m, c, tab) {
 // Points clés, en clair ou en « texte à trous » (chaque trou se révèle d'un clic).
 function keypointsHtml(c, cloze) {
   return (c.pointsCles || []).map((k) => '<div class="keypoint"><span class="kpi">' + ic("check", 14) + "</span><div>" +
-    (cloze ? clozeSegments(k).map((g) => g.hole ? '<button type="button" class="hole" data-hole aria-label="Révéler le mot masqué" style="min-width:' + Math.min(14, Math.max(3, g.t.length)) + 'ch"><span>' + esc(g.t) + "</span></button>" : esc(g.t)).join("") : inline(k)) +
+    (cloze ? clozeSegments(k).map((g) => g.hole ? '<button type="button" class="hole" data-hole aria-label="Révéler le mot masqué" style="min-width:' + Math.min(14, Math.max(3, g.t.length)) + 'ch"><span>' + esc(g.t) + "</span></button>" : esc(g.t)).join("") : kpText(k)) +
     "</div></div>").join("");
+}
+
+// « Étiquette : explication » → l'étiquette en gras, pour lire la liste d'un coup d'œil.
+function kpText(k) {
+  const i = k.indexOf(" : ");
+  if (i > 0 && i < 48 && !/[*`[\]]/.test(k.slice(0, i))) return '<b class="kp-lbl">' + inline(k.slice(0, i)) + "</b> : " + inline(k.slice(i + 3));
+  return inline(k);
 }
 
 function bindCloze(c) {
