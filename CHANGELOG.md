@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 0.37.0
+
+- **Planning Philosophie + Médias** (PDF, 8 pages, dans « Fiches PDF ») : 1 h de plus par jour pendant les révisions de Code et d'Histoire (les chapitres des 28 questions du syllabus d'abord), puis du 6 au 11 janvier ; pages « Comprendre » : tableau des philosophes (comment connaître ? comment agir ?), les sept opérations, et les deux fils du cours de médias.
+
 ## 0.36.0
 
 - **Planning Code + Histoire** (PDF, 8 pages, dans « Fiches PDF ») : du 24 décembre au 5 janvier jour par jour, avec liens vers les séances guidées, et des pages « Comprendre » qui donnent la logique de chaque partie (code, son, image, fil rouge de l'histoire) pour retrouver une réponse en raisonnant.

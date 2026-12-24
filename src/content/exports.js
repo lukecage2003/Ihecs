@@ -8,7 +8,7 @@ export const EXPORTS = [
   "icone": "camera",
   "kind": "planning",
   "titre": "Planning Code + Histoire",
-  "desc": "Du 24 décembre au 5 janvier, jour par jour, avec les pages « Comprendre » : la logique de chaque partie du cours pour retrouver une réponse en raisonnant.",
+  "desc": "Jour par jour jusqu'à l'examen, avec les pages « Comprendre » : la logique de chaque partie du cours pour retrouver une réponse en raisonnant.",
   "pages": 8,
   "ko": 227
  },
@@ -239,6 +239,18 @@ export const EXPORTS = [
   "desc": "Tout le cours pour apprendre depuis zéro : résumés, fiches à réciter, tests corrigés, questions d'examen.",
   "pages": 47,
   "ko": 824
+ },
+ {
+  "file": "Planning-philosophie-medias.pdf",
+  "m": "filo",
+  "nom": "Philosophie",
+  "couleur": "#5e5ce6",
+  "icone": "brain",
+  "kind": "planning",
+  "titre": "Planning Philosophie + Médias",
+  "desc": "Jour par jour jusqu'à l'examen, avec les pages « Comprendre » : la logique de chaque partie du cours pour retrouver une réponse en raisonnant.",
+  "pages": 8,
+  "ko": 214
  },
  {
   "file": "Entrainement-examen-philosophie.pdf",
