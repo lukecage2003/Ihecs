@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "CODE1101 — Code & langages médiatiques (dont La Fabrique d'images)",
- "createdAt": "2026-12-24T15:33:48.000Z",
+ "createdAt": "2026-12-24T16:01:18.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du descriptif de l'UE, de la présentation du 15/09, des pages Learn, des slides Code #0 à #8 (D. Leynen), du syllabus « Essence et sens de l'image » (M. Bries, 2026-27), du syllabus « Essence et Sens du Son » (S. Schmitz, 2026-27), de la croix d'analyse, des exemples de rhétorique de Noël, de l'exercice 04 d'image et de la simulation d'examen d'image avec leurs correctifs. Les slides d'image très illustrées (02 à 12) n'ont pas été transcrites : leur texte suit le syllabus."
@@ -16,7 +16,7 @@
    "couleur": "#ffd60a",
    "icone": "camera",
    "examen": {
-    "type": "Remise La Fabrique (ex. 2a, 2b, 2c) — puis écrit Code, image & son en janvier",
+    "type": "Écrit Code, image & son (La Fabrique : dépôt sur Learn le 16 décembre)",
     "consignes": [
      "Examen Code, images & son : lundi 4 janvier 2027, de 9 h à 11 h, salle B155 (horaire d'examens).",
      "Matière de l'écrit Code, image & son : syllabus, slides des cours et notes (image : M. Bries ; son : S. Schmitz, avec les 3 podcasts et les exemples en lien ; code : D. Leynen).",
@@ -28,8 +28,9 @@
      "Forme de l'écrit d'image (simulation du cours) : QCM (1 point par question), questions ouvertes (1 point chacune), analyse d'image sur 16 points en environ 40 minutes sur un A4 et demi : description/dénotation /3, perception /3, significations /10, avec information et courte conclusion ; souligner les mots-clés."
     ],
     "date": "2027-01-04T08:00:00.000Z",
-    "lieu": "Dépôt sur Learn (pas de mail)",
-    "poids": "Code, image & son 7/15 · Langages médiatiques 6/15 · La Fabrique 2/15"
+    "lieu": "Salle B155 (écrit) · Learn (La Fabrique)",
+    "poids": "Code, image & son 7/15 · Langages médiatiques 6/15 · La Fabrique 2/15",
+    "duree": "Écrit : 2 h (9 h – 11 h)"
    },
    "documents": [
     {

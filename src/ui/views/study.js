@@ -24,8 +24,8 @@ export function revisionView() {
   const count = (f) => revMode === "erreurs" ? errorItems(app.content, app.state.plan, f).length : (revMode === "faibles" ? weakCards(app.content, cartes, f) : dueCards(app.content, cartes, t0, f)).length;
   const btn = (id, label) => '<button type="button" aria-pressed="' + (revFilter === id) + '" class="' + (revFilter === id ? "on" : "") + '" data-filter="' + id + '">' + label + "</button>";
   const mbtn = (id, label) => '<button type="button" aria-pressed="' + (revMode === id) + '" class="' + (revMode === id ? "on" : "") + '" data-mode="' + id + '">' + label + "</button>";
-  const modes = '<div class="seg" role="group" aria-label="Type de révision" style="margin-bottom:12px">' + mbtn("jour", "À réviser aujourd'hui · " + dueCards(app.content, cartes, t0).length) + mbtn("faibles", "Points faibles · " + weakCards(app.content, cartes).length) + mbtn("erreurs", "Mes erreurs · " + errorItems(app.content, app.state.plan).length) + "</div>";
-  const chips = '<div class="seg" role="group" aria-label="Filtrer par matière" style="margin-bottom:22px">' + btn("", "Toutes · " + count("")) +
+  const modes = '<div class="seg seg-wrap" role="group" aria-label="Type de révision" style="margin-bottom:12px">' + mbtn("jour", "À réviser aujourd'hui · " + dueCards(app.content, cartes, t0).length) + mbtn("faibles", "Points faibles · " + weakCards(app.content, cartes).length) + mbtn("erreurs", "Mes erreurs · " + errorItems(app.content, app.state.plan).length) + "</div>";
+  const chips = '<div class="seg seg-wrap" role="group" aria-label="Filtrer par matière" style="margin-bottom:22px">' + btn("", "Toutes · " + count("")) +
     app.M.filter((m) => (m.chapitres || []).length).map((m) => btn(m.id, esc(m.nom.split(" ")[0]) + " · " + count(m.id))).join("") + "</div>";
   const lead = revMode === "erreurs"
     ? "Ton carnet d'erreurs : chaque question ratée dans un quiz, un examen blanc ou le Défi éclair arrive ici, les plus ratées d'abord. Réponds juste et elle sort du carnet. C'est là que tu gagnes le plus de points."
@@ -57,7 +57,7 @@ export function examsView() {
       const chip = n < 0 ? '<span class="pill pill-neutral">Passé</span>' : n === 0 ? '<span class="pill pill-bad">Aujourd\'hui</span>' : '<span class="pill ' + (n <= 7 ? "pill-bad" : n <= 21 ? "pill-warn" : "pill-neutral") + '">Dans ' + n + " jour" + (n > 1 ? "s" : "") + "</span>";
       return '<div class="card exam-row' + (n < 0 ? " past" : "") + '"><div class="datebox"><div class="m">' + fmt(ex, { month: "short" }) + '</div><div class="d">' + ex.getDate() + '</div><div class="w">' + fmt(ex, { weekday: "short" }) + " " + fmtTime(ex) + "</div></div>" +
         '<div style="min-width:0"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">' + dot(m) + '<a class="h-card" style="color:var(--fg)" href="#m-' + m.id + '">' + esc(m.nom) + "</a></div>" +
-        '<div class="meta-row"><span>' + ic("exam") + esc(e.type || "") + "</span><span>" + ic("clock") + esc(e.duree || "") + "</span><span>" + ic("pin") + esc(e.lieu || "") + "</span></div>" +
+        '<div class="meta-row">' + [["exam", e.type], ["clock", e.duree], ["pin", e.lieu]].filter((x) => x[1]).map((x) => "<span>" + ic(x[0]) + esc(x[1]) + "</span>").join("") + "</div>" +
         '<div class="small muted" style="margin-top:6px">Pondération : ' + esc(e.poids || "à préciser") + "</div>" +
         trainLinks(m) +
         ((e.consignes || []).length ? "<details><summary>Consignes (" + e.consignes.length + ")</summary><ul>" + e.consignes.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></details>" : "") + "</div>" +

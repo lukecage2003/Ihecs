@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "FILO1114 — Philosophie (Pascal Chabot)",
- "createdAt": "2026-12-24T15:25:20.000Z",
+ "createdAt": "2026-12-24T16:00:42.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du syllabus FILO1114 2026-2027 (Pascal Chabot) déposé dans le dossier Drive IHECS STUDY OS."
@@ -22,7 +22,10 @@
      "Les 28 « questions en marge » du syllabus (Socrate → Nietzsche, plus les domaines de la philosophie) sont dans l'onglet Examen des chapitres, avec la page du syllabus : ce sont elles qu'il faut savoir rédiger.",
      "Soigner l’expression, l’argumentation et la précision des définitions."
     ],
-    "date": "2027-01-08T08:00:00.000Z"
+    "date": "2027-01-08T08:00:00.000Z",
+    "duree": "1 h 30 (9 h – 10 h 30)",
+    "lieu": "Salle B155",
+    "type": "Écrit : questions de synthèse et questions en marge du syllabus"
    },
    "documents": [
     {

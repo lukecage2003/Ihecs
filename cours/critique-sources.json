@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "ECRI1108 — Critique des sources (Gilles Dal)",
- "createdAt": "2026-12-24T15:28:53.000Z",
+ "createdAt": "2026-12-24T16:00:42.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du support de cours CRIT-S001 2026-2027 (Gilles Dal) déposé dans le dossier Drive IHECS STUDY OS. Le PDF fait 48 Mo : seules ses 338 premières pages ont pu être lues. Les annexes sont des vidéos et ne sont pas résumées."
@@ -22,7 +22,9 @@
      "Le cours est construit en deux parties : la théorie (concepts, propagande, langue de bois, totalitarisme) et la pratique (dissocier le vrai du faux, l'information de la manipulation).",
      "Méthode répétée dans tout le cours : savoir qui parle, repérer les procédés (musique, montage, choix des mots), ne pas confondre persuasion et propagande, et appliquer la critique aussi aux décryptages."
     ],
-    "date": "2027-01-13T08:00:00.000Z"
+    "date": "2027-01-13T08:00:00.000Z",
+    "duree": "1 h (9 h – 10 h)",
+    "lieu": "Salle B155"
    },
    "documents": [
     {

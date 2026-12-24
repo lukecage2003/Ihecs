@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "HIST1117 — Histoire (de 1789 à nos jours)",
- "createdAt": "2026-12-24T15:23:47.000Z",
+ "createdAt": "2026-12-24T16:00:42.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir du syllabus d'Histoire 2026-2027 (Vincent Delcorps), du descriptif du cours, de la liste provisoire des dates et des slides déposés dans le dossier Drive IHECS STUDY OS."
@@ -26,7 +26,9 @@
      "Apprendre la liste définitive des 66 dates incontournables (chapitre « Dates incontournables »).",
      "Le syllabus ne reprend pas les liens avec l'actualité vus au cours : prends-les en note. Les slides sont publiées sur Learn."
     ],
-    "date": "2027-01-05T13:00:00.000Z"
+    "date": "2027-01-05T13:00:00.000Z",
+    "duree": "1 h (14 h – 15 h)",
+    "lieu": "Salle B155"
    },
    "documents": [
     {

@@ -42,7 +42,8 @@ export function heroColors(hex) {
   const v = (i) => { const c = parseInt(h.slice(i, i + 2), 16) / 255; return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); };
   const lum = h.length === 6 ? 0.2126 * v(0) + 0.7152 * v(2) + 0.0722 * v(4) : 0;
   return lum > 0.35
-    ? { a: "color-mix(in srgb, " + hex + " 62%, #000)", b: "color-mix(in srgb, " + hex + " 34%, #000)" }
+    // Couleurs claires (jaune, cyan…) : mélange avec un ton chaud et profond plutôt qu'avec du noir (qui donne un kaki terne).
+    ? { a: "color-mix(in srgb, " + hex + " 48%, #8a2c0d)", b: "color-mix(in srgb, " + hex + " 22%, #3b1406)" }
     : { a: hex, b: "color-mix(in srgb, " + hex + " 55%, #000)" };
 }
 

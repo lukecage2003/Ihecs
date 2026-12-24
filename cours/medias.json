@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "MEDI1113 — Introduction aux médias numériques et sociologie des médias",
- "createdAt": "2026-12-24T15:28:06.000Z",
+ "createdAt": "2026-12-24T16:00:42.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir des cours IAMN (Bonvoisin, Orban) et du syllabus de sociologie des médias (Raskin) 2026-2027 déposés dans le dossier Drive IHECS STUDY OS."
@@ -4916,7 +4916,9 @@
      "Examen Introduction aux médias : lundi 11 janvier 2027, de 9 h à 10 h 30, salle B155 (horaire d'examens).",
      "Aucune modalité d'examen dans tes documents : vérifie sur Learn ou auprès des professeurs."
     ],
-    "date": "2027-01-11T08:00:00.000Z"
+    "date": "2027-01-11T08:00:00.000Z",
+    "duree": "1 h 30 (9 h – 10 h 30)",
+    "lieu": "Salle B155"
    }
   }
  ]

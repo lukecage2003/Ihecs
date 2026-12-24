@@ -33,7 +33,7 @@ export function mountFlashcards(slot, cards, opts = {}) {
     flipped = false;
     slot.innerHTML = '<div class="fc-wrap"><div class="fc-top"><span>' + dot(x.m, null, 13, "display:inline-grid;vertical-align:middle;margin-right:6px") + esc(x.c.titre) + '</span><span class="tnum">' + (i + 1) + " / " + queue.length + "</span></div>" +
       '<div class="qbar" aria-hidden="true">' + queue.map((_, j) => "<i" + (j < i ? ' class="ok"' : j === i ? ' class="cur"' : "") + "></i>").join("") + "</div>" +
-      '<div class="fc" id="fc" tabindex="0" role="button" aria-label="Retourner la fiche" aria-pressed="false"><div class="fc-inner"><div class="fc-face"><span class="fc-tag">Question</span><div class="fc-q">' + inline(x.f.q) + '</div><div class="fc-hint">Clique ou appuie sur Espace pour voir la réponse</div></div>' +
+      '<div class="fc" id="fc" tabindex="0" role="button" aria-label="Retourner la fiche" aria-pressed="false"><div class="fc-inner"><div class="fc-face"><span class="fc-tag">Question</span><div class="fc-q">' + inline(x.f.q) + '</div><div class="fc-hint">' + (touchOnly() ? "Touche la carte pour voir la réponse" : "Clique ou appuie sur Espace pour voir la réponse") + '</div></div>' +
       '<div class="fc-face fc-back" aria-live="polite"><span class="fc-tag">Réponse</span><div class="fc-a">' + inline(x.f.r) + "</div></div></div></div>" +
       '<div class="fc-more" id="fc-more" hidden>' + moreHtml(x) + "</div>" +
       '<div class="rate" id="rate" hidden><button class="r1" type="button" data-r="1">À revoir<small>aujourd\'hui</small></button><button class="r2" type="button" data-r="2">Difficile<small>demain</small></button><button class="r3" type="button" data-r="3">Bien<small>' + label(x, 3) + '</small></button><button class="r4" type="button" data-r="4">Facile<small>' + label(x, 4) + "</small></button></div>" +
@@ -83,6 +83,9 @@ function wordsIn(m, text) {
   for (const r of String(text).matchAll(g.mt.re)) { const e = g.mt.find(r[2]); if (e && !out.includes(e)) out.push(e); if (out.length === 3) break; }
   return out;
 }
+// Écran tactile sans souris : pas de touche Espace à proposer.
+const touchOnly = () => typeof matchMedia === "function" && matchMedia("(hover: none) and (pointer: coarse)").matches;
+
 function moreHtml(x) {
   const ex = x.f.explication ? '<div class="fc-ex"><span class="eyebrow">Pourquoi · exemple</span><p>' + inline(x.f.explication) + "</p></div>" : "";
   const ws = wordsIn(x.m, x.f.q + " " + x.f.r);

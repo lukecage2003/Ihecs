@@ -56,7 +56,8 @@ export function chapterView(m, c, tab) {
     body = '<div class="grid" style="gap:16px">' + recall + astuces + '<div class="card" id="essentiel-points"><div class="kp-head"><h2 class="h-card">Points clés</h2>' + (nk ? '<button class="btn btn-plain btn-sm" id="cloze-toggle" type="button" aria-pressed="false">' + ic("eye", 14) + "<span>Texte à trous</span></button>" : "") + '</div><div class="cloze-bar" id="cloze-bar" role="status" hidden></div><div class="keypoints" id="keypoints">' + keypointsHtml(c, false) + "</div></div>" +
       ((c.definitions || []).length ? '<div class="card" id="essentiel-defs"><h2 class="h-card" style="margin-bottom:16px">Définitions</h2><dl class="defs">' + c.definitions.map((d) => '<div class="def"><dt>' + esc(d.terme) + "</dt><dd>" + inline(d.def) + (d.clair ? '<span class="def-clair"><b>En clair :</b> ' + inline(d.clair) + "</span>" : "") + "</dd></div>").join("") + "</dl></div>" : "") + "</div>";
   } else if (tab === "fiches") {
-    body = audioPlayer(chapterAudio(m, c).qr, "Questions-réponses en audio", "réponds pendant le silence", "#audio-" + m.id + "-qr") + '<div id="fc-slot"></div>';
+    // La carte d'abord (c'est l'exercice principal) ; l'audio en dessous, pour réviser les yeux fermés.
+    body = '<div id="fc-slot"></div><div style="max-width:720px;margin:28px auto 0">' + audioPlayer(chapterAudio(m, c).qr, "Questions-réponses en audio", "réponds pendant le silence", "#audio-" + m.id + "-qr") + "</div>";
   } else if (tab === "examen") {
     const qs = c.questionsExamen || [];
     body = qs.length ? '<div class="grid" style="gap:16px"><div class="card-flat qe-intro"><b>Questions de type examen.</b> <span class="muted">Réponds par écrit sans regarder le cours, puis affiche la réponse modèle (tirée du cours) : le site coche les idées que tu as retrouvées, à toi de vérifier. Ce que tu écris n\'est pas enregistré.</span></div>' +
@@ -76,8 +77,8 @@ export function chapterView(m, c, tab) {
   const nav = '<div style="display:flex;justify-content:space-between;gap:12px;margin-top:28px;flex-wrap:wrap">' +
     (prev ? '<a class="btn btn-plain" href="#c-' + m.id + "-" + prev.id + '-resume">' + ic("back", 16) + esc(prev.titre) + "</a>" : "<span></span>") +
     (nextC ? '<a class="btn btn-plain" href="#c-' + m.id + "-" + nextC.id + '-resume">' + esc(nextC.titre) + ic("chev", 16) + "</a>" : "") + "</div>";
-  const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + '<a href="#m-' + m.id + '">' + esc(m.nom) + "</a>" + ic("chev", 12) + "<span>Chapitre " + (idx + 1) + "</span></nav>" +
-    '<header class="chap-head"><div><div class="eyebrow" style="color:' + safeColor(m.couleur) + '">' + esc(m.nom) + " · Chapitre " + (idx + 1) + '</div><h1 class="h-large">' + esc(c.titre) + "</h1>" + guideButton(m, c) + '</div><div class="chap-tabs">' + seg + '<div style="display:flex;align-items:center;gap:10px">' + statusPill(s.p) + '<span class="small muted tnum">' + Math.round(s.p * 100) + " %</span></div></div></header>" +
+  const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + '<a href="#m-' + m.id + '">' + esc(m.nom) + "</a>" + ic("chev", 12) + "<span>" + (/^(chapitre|code|le[çc]on|partie|séance|introduction|conclusion)\b/i.test(c.titre) ? esc(c.titre.split(/\s[—:–-]\s/)[0]) : "Chapitre " + (idx + 1)) + "</span></nav>" +
+    '<header class="chap-head"><div><div class="eyebrow" style="color:color-mix(in srgb, ' + safeColor(m.couleur) + ' 70%, var(--fg))">' + esc(m.nom) + (/^(chapitre|code|le[çc]on|partie|séance|introduction|conclusion)\b/i.test(c.titre) ? "" : " · Chapitre " + (idx + 1)) + '</div><h1 class="h-large">' + esc(c.titre) + "</h1>" + guideButton(m, c) + '</div><div class="chap-tabs">' + seg + '<div style="display:flex;align-items:center;gap:10px">' + statusPill(s.p) + '<span class="small muted tnum">' + Math.round(s.p * 100) + " %</span></div></div></header>" +
     guideBanner(m, c, tab) +
     '<div role="tabpanel" id="chap-panel" aria-labelledby="tab-' + tab + '">' + body + "</div>" + nav;
 

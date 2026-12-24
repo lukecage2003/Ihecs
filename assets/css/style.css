@@ -1082,3 +1082,9 @@ body { text-rendering: optimizeLegibility; }
   .keypoint { font-size: 15.5px; }
   .prose { font-size: 16.5px; }
 }
+.seg.seg-wrap { flex-wrap: wrap; overflow: visible; }
+@media (max-width: 640px) {
+  .exam-row { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .datebox { display: flex; align-items: baseline; gap: 8px; justify-self: start; padding: 6px 12px; }
+  .datebox .d { font-size: 22px; }
+}

@@ -3,7 +3,7 @@
  "kind": "course-pack",
  "schemaVersion": 2,
  "title": "ECRI1118 — Expression écrite I, partie langue (Jonathan Buscarlet)",
- "createdAt": "2026-12-24T15:32:16.000Z",
+ "createdAt": "2026-12-24T16:00:42.000Z",
  "source": {
   "kind": "claude",
   "note": "Généré à partir des documents Learn d'Expression écrite I déposés dans le dossier Drive IHECS STUDY OS : présentation EE1-2026-2027, descriptif de l'UE, document « Fautes courantes », fiches mémo des semaines 1 à 4, documents Fautomaton, règles de la nouvelle orthographe et exercices CCDMD avec corrigés. La fiche image « accord du participe passé » ne contient pas de texte lisible."
@@ -32,7 +32,9 @@
      "Méthode du cours « identifier ses faiblesses » : rédiger régulièrement, relire, entourer les mots douteux, les vérifier systématiquement, les noter dans un carnet de langue, recommencer.",
      "Les BD de l'épreuve sont souvent tirées de Calvin & Hobbes (Bill Watterson)."
     ],
-    "date": "2027-01-07T08:00:00.000Z"
+    "date": "2027-01-07T08:00:00.000Z",
+    "duree": "2 h (9 h – 11 h)",
+    "lieu": "Salle B155"
    },
    "documents": [
     {

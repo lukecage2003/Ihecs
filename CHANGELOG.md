@@ -1,5 +1,13 @@
 # Journal des modifications
 
+## 0.42.0
+
+- **Examens** : durée et salle affichées pour chaque examen daté (tirées des consignes : salle B155, horaires d'examens) ; plus d'icônes vides quand une information manque. Sur téléphone, la date passe au-dessus du texte, qui a toute la largeur.
+- **Prochain examen** : la carte de l'accueil n'a plus la teinte kaki pour les matières aux couleurs claires (Code) ; le format de l'écrit Code est résumé clairement.
+- **Chapitres** : plus de « Chapitre 2 » au-dessus d'un titre « Chapitre 1 — … » (le numéro interne n'est plus affiché quand le titre a déjà le sien, ni dans le fil d'Ariane) ; nom de la matière lisible même en jaune.
+- **Fiches** : la carte passe avant le lecteur audio (sur téléphone, plus besoin de défiler pour réviser) ; sur écran tactile, l'aide dit « Touche la carte » au lieu de parler de la touche Espace.
+- **Révision du jour** : les filtres (mode et matières) passent à la ligne au lieu d'être coupés sur téléphone.
+
 ## 0.41.0
 
 - **Toutes les fiches sont expliquées** : les 1 624 fiches des 8 matières ont maintenant un « Pourquoi · exemple » (905 de plus qu'en 0.40 : Histoire, Philosophie, Médias, Critique des sources, Narration, Expression écrite, Code et Économie). Les explications sont ajoutées pour comprendre ; la réponse à donner à l'examen reste celle de la fiche.
