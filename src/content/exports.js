@@ -61,6 +61,18 @@ export const EXPORTS = [
   "ko": 862
  },
  {
+  "file": "Planning-autres-cours.pdf",
+  "m": "crit",
+  "nom": "Critique des sources",
+  "couleur": "#64d2ff",
+  "icone": "eye",
+  "kind": "planning",
+  "titre": "Planning Critique, Économie, Narration, Expression écrite",
+  "desc": "Jour par jour jusqu'à l'examen, avec les pages « Comprendre » : la logique de chaque partie du cours pour retrouver une réponse en raisonnant.",
+  "pages": 7,
+  "ko": 200
+ },
+ {
   "file": "Entrainement-examen-critique-des-sources.pdf",
   "m": "crit",
   "nom": "Critique des sources",
