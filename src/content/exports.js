@@ -1,6 +1,30 @@
 // Généré à partir du dossier exports/ (fiches PDF publiées avec le site). Ne pas modifier à la main.
 export const EXPORTS = [
  {
+  "file": "Une-journee-par-examen.pdf",
+  "m": "code",
+  "nom": "Code, image et son",
+  "couleur": "#ffd60a",
+  "icone": "camera",
+  "kind": "planning",
+  "titre": "Une journée par examen (toutes les matières)",
+  "desc": "Le calendrier de la session, puis une page par examen : 5 heures de travail et l'essentiel à savoir expliquer.",
+  "pages": 9,
+  "ko": 293
+ },
+ {
+  "file": "Essentiel-examen-code-image-son.pdf",
+  "m": "code",
+  "nom": "Code, image et son",
+  "couleur": "#ffd60a",
+  "icone": "camera",
+  "kind": "revision",
+  "titre": "L'essentiel pour l'examen",
+  "desc": "Le minimum à comprendre en code, son et image, un exemple d'analyse et un test de 12 questions corrigé.",
+  "pages": 7,
+  "ko": 261
+ },
+ {
   "file": "Planning-code-histoire.pdf",
   "m": "code",
   "nom": "Code, image et son",

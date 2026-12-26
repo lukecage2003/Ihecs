@@ -1156,3 +1156,33 @@ body { text-rendering: optimizeLegibility; }
 .pp-q { font-weight: 600; }
 .pp-a { margin-top: 6px; }
 .pp-opts .btn { text-align: left; border-radius: 16px; white-space: normal; }
+
+/* Réussir en une journée */
+.jr-cta { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; color: var(--fg); }
+.jr-cta:hover { text-decoration: none; background: var(--surface-2); }
+.jr-cta > span { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.jr-cta > svg { flex-shrink: 0; color: var(--accent); }
+.jr-method { margin: 10px 0 0; padding-left: 22px; line-height: 1.7; }
+.jr-blocs { list-style: none; margin: 12px 0 0; padding: 0; }
+.jr-blocs li { display: flex; gap: 14px; padding: 14px 0; border-top: 1px solid var(--line); }
+.jr-blocs li:first-child { border-top: 0; }
+.jr-blocs .check { flex-shrink: 0; width: 28px; height: 28px; margin-top: 1px; }
+.jr-blocs .now .jr-t { font-weight: 600; }
+.jr-blocs .done .jr-t { color: var(--fg-3); text-decoration: line-through; }
+.jr-tx { flex: 1; min-width: 0; }
+.jr-t { font-size: 17px; line-height: 1.45; }
+.jr-links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 4px; }
+.jr-links a { padding: 5px 0; font-size: 15px; }
+.jr-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 14px; }
+.jr-q { list-style: none; margin: 8px 0 0; padding: 0; }
+.jr-q li { padding: 14px 0; border-top: 1px solid var(--line); font-size: 17px; line-height: 1.5; }
+.jr-q li:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 16px; align-items: center; }
+.jr-q .pp-a { grid-column: 1 / -1; max-width: 72ch; }
+.jr-q .pp-a + .jr-act { grid-column: 1 / -1; }
+.jr-act { display: flex; flex-wrap: wrap; gap: 8px; }
+.jr-model { margin: 14px 0 0; }
+.jr-model > div { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 4px 18px; padding: 11px 0; border-top: 1px solid var(--line); font-size: 17px; line-height: 1.55; }
+.jr-model dt { font-weight: 600; }
+.jr-model dd { margin: 0; max-width: 68ch; }
+.jr-end { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+@media (max-width: 700px) { .jr-model > div { grid-template-columns: minmax(0, 1fr); } .jr-q li:not([hidden]) { grid-template-columns: minmax(0, 1fr); } }

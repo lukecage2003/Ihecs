@@ -75,7 +75,7 @@ function bindCode(l) {
 }
 
 // Espaces insécables : ni guillemet ni ponctuation seuls en début de ligne.
-const typo = (t) => t.replace(/« /g, "«\u00a0").replace(/ ([»?!:;%])/g, "\u00a0$1");
+export const typo = (t) => t.replace(/« /g, "«\u00a0").replace(/ ([»?!:;%])/g, "\u00a0$1");
 
 // Idée : une question à la fois ; la réponse apparaît quand on la demande.
 function bindSteps(l) {

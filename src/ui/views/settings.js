@@ -53,6 +53,7 @@ async function renderWorkspaceCard(message) {
   }
   const supported = typeof window.showDirectoryPicker === "function";
   const root = await storedRoot();
+  if (!body.isConnected) return; // la page a changé pendant l'attente
   if (!supported || app.workspace.kind === "copy") { renderCopyCard(body, msg, supported); return; }
   body.innerHTML = msg + '<p class="muted" style="margin:6px 0 14px">Ton espace réel est enregistré dans un dossier synchronisé par <b>Google Drive pour ordinateur</b> (par exemple « Mon Drive/IHECS STUDY OS »). Il est séparé de la démonstration : les cours fictifs n\'y apparaissent jamais.</p>' +
     '<div class="confirm" id="ws-actions">' + (root ? '<button class="btn btn-sm" id="ws-open" type="button">Ouvrir mon espace (« ' + esc(root.name) + ' »)</button><button class="btn btn-plain btn-sm" id="ws-pick" type="button">Choisir un autre dossier</button>' : '<button class="btn btn-sm" id="ws-pick" type="button">Choisir mon dossier Drive</button>') + '<button class="btn btn-plain btn-sm" id="ws-local" type="button">Sans dossier : mes cours dans ce navigateur</button></div>';

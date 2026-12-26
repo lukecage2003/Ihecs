@@ -8,6 +8,7 @@ import { gameProfile } from "../../domain/gamify.js";
 import { buildPlan } from "../../domain/planner.js";
 import { overall, subjectProgress } from "../../domain/progress.js";
 import { dueCards, orderDue, weakCards } from "../../domain/srs.js";
+import { journeeOf } from "../../domain/journee.js";
 import { setRevMode } from "./study.js";
 import { app } from "../app.js";
 import { renderTimer } from "../components/timer.js";
@@ -74,6 +75,7 @@ export function homeView() {
     '<a class="btn btn-sm" href="#revision" data-soir>' + ic("cards", 14) + "Mes points faibles</a></div></section>" : "";
   const g = gameProfile(app.content, st, t0);
   const got = g.badges.filter((b) => b.got).length;
+  const journee = app.M.some(journeeOf) ? '<a class="card jr-cta" href="#journee">' + ic("target", 22) + '<span><b>Réussir en une journée</b><span class="small muted">Une page par examen : quoi faire, dans quel ordre, quoi savoir expliquer.</span></span>' + ic("chev", 16) + "</a>" : "";
   const quick = '<section class="quick" aria-label="Accès rapides">' +
     '<a class="quick-card q-defi" href="#jeux"><span class="quick-ico">' + ic("flame", 22) + '</span><span><b>Jeux</b><span class="small">Défi, Associer, Vrai ou faux…</span></span>' + ic("chev", 16) + "</a>" +
     '<a class="quick-card q-pdf" href="#telecharger"><span class="quick-ico">' + ic("doc", 22) + '</span><span><b>Fiches PDF</b><span class="small">Télécharger et partager</span></span>' + ic("chev", 16) + "</a>" +
@@ -90,7 +92,7 @@ export function homeView() {
     : "";
   const html = banner() +
     '<header class="page-head"><div><div class="eyebrow">' + cap(fmtLong(app.now())) + '</div><h1 class="h-large">' + hello + "</h1></div></header>" + emptyReal +
-    mission + soir + quick + '<section class="hero">' + hero +
+    mission + soir + journee + quick + '<section class="hero">' + hero +
     '<div class="card overall"><div class="h-card">Progression globale</div><div class="overall-top">' + ring(o.p, 132, 14, "var(--accent)", '<div style="font-size:30px;font-weight:700;letter-spacing:-.03em">' + Math.round(o.p * 100) + '%</div><div class="small muted">global</div>') +
     '<div class="legend"><div><i style="background:var(--accent)"></i>' + o.lu + "/" + o.chapters + ' chapitres lus</div><div><i style="background:var(--good)"></i>' + o.mast + "/" + o.cards + ' fiches maîtrisées</div><div><i style="background:var(--warn)"></i>' + o.done + "/" + o.chapters + " chapitres maîtrisés</div></div></div>" +
     '<a class="btn btn-ghost" href="#revision">' + ic("cards", 16) + (due ? "Réviser mes fiches" : "Toutes les fiches sont à jour") + "</a></div></section>" +

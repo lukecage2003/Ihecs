@@ -9,7 +9,7 @@
 <meta name="description" content="Tableau de bord de révision : résumés, fiches, quiz, examens et planning.">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-KEshiX2we9NL1tktAUmHCIANJ3w5xo/cl/Z3c67MuRI='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-TfehrbR9/XVMSRcteBSIVlMGsnX3ab31xzAodRmuBDs='; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src 'self' https://lukecage2003.github.io; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
 /* Révisions — interface inspirée d'Apple
@@ -1171,6 +1171,36 @@ body { text-rendering: optimizeLegibility; }
 .pp-a { margin-top: 6px; }
 .pp-opts .btn { text-align: left; border-radius: 16px; white-space: normal; }
 
+/* Réussir en une journée */
+.jr-cta { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; color: var(--fg); }
+.jr-cta:hover { text-decoration: none; background: var(--surface-2); }
+.jr-cta > span { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.jr-cta > svg { flex-shrink: 0; color: var(--accent); }
+.jr-method { margin: 10px 0 0; padding-left: 22px; line-height: 1.7; }
+.jr-blocs { list-style: none; margin: 12px 0 0; padding: 0; }
+.jr-blocs li { display: flex; gap: 14px; padding: 14px 0; border-top: 1px solid var(--line); }
+.jr-blocs li:first-child { border-top: 0; }
+.jr-blocs .check { flex-shrink: 0; width: 28px; height: 28px; margin-top: 1px; }
+.jr-blocs .now .jr-t { font-weight: 600; }
+.jr-blocs .done .jr-t { color: var(--fg-3); text-decoration: line-through; }
+.jr-tx { flex: 1; min-width: 0; }
+.jr-t { font-size: 17px; line-height: 1.45; }
+.jr-links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 4px; }
+.jr-links a { padding: 5px 0; font-size: 15px; }
+.jr-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 14px; }
+.jr-q { list-style: none; margin: 8px 0 0; padding: 0; }
+.jr-q li { padding: 14px 0; border-top: 1px solid var(--line); font-size: 17px; line-height: 1.5; }
+.jr-q li:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 16px; align-items: center; }
+.jr-q .pp-a { grid-column: 1 / -1; max-width: 72ch; }
+.jr-q .pp-a + .jr-act { grid-column: 1 / -1; }
+.jr-act { display: flex; flex-wrap: wrap; gap: 8px; }
+.jr-model { margin: 14px 0 0; }
+.jr-model > div { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 4px 18px; padding: 11px 0; border-top: 1px solid var(--line); font-size: 17px; line-height: 1.55; }
+.jr-model dt { font-weight: 600; }
+.jr-model dd { margin: 0; max-width: 68ch; }
+.jr-end { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+@media (max-width: 700px) { .jr-model > div { grid-template-columns: minmax(0, 1fr); } .jr-q li:not([hidden]) { grid-template-columns: minmax(0, 1fr); } }
+
 </style>
 </head>
 <body>
@@ -1214,11 +1244,11 @@ return { esc, safeColor };
 const __m1 = (() => {
 
 // Analyse du hash en route. Pur.
-// Routes : #accueil #matieres #revision #examens #planning #methode #jeux #associer #vrai-faux #defi #frise #telecharger #parametres #importer #dictee
-//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #guide-<matiere>-<chapitre>  #audio-<matiere>[-qr]  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>  #analyse-<matiere>  #recit-<matiere>  #oral-<matiere>  #lire-<matiere>  #lexique-<matiere>  #pasapas-<matiere>[-<lecon>]
+// Routes : #accueil #matieres #revision #examens #planning #methode #jeux #associer #vrai-faux #defi #frise #telecharger #parametres #importer #dictee #journee
+//          #m-<matiere>  #c-<matiere>-<chapitre>-<onglet>  #guide-<matiere>-<chapitre>  #audio-<matiere>[-qr]  #blanc-<matiere>  #epreuve-<matiere>  #flash-<matiere>  #analyse-<matiere>  #recit-<matiere>  #oral-<matiere>  #lire-<matiere>  #lexique-<matiere>  #pasapas-<matiere>[-<lecon>]  #journee-<matiere>
 
 const CHAPTER_TABS = ["resume", "essentiel", "fiches", "quiz", "examen"];
-const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", jeux: "jeux", associer: "jeux", "vrai-faux": "jeux", defi: "defi", frise: "frise", telecharger: "downloads", dictee: "dictee", parametres: "settings", matieres: "subjects", importer: "import" };
+const SIMPLE = { accueil: "home", revision: "revision", examens: "exams", planning: "planning", methode: "methode", jeux: "jeux", associer: "jeux", "vrai-faux": "jeux", defi: "defi", frise: "frise", telecharger: "downloads", dictee: "dictee", parametres: "settings", matieres: "subjects", journee: "journees", importer: "import" };
 
 function parseRoute(hash, content) {
   const M = (content && content.matieres) || [];
@@ -1236,7 +1266,7 @@ function parseRoute(hash, content) {
   if ((mm = h.match(/^blanc-([a-z0-9]+)$/i))) return { name: "blanc", m: M.find((x) => x.id === mm[1]), nav: "#m-" + mm[1], tab: "#matieres" };
   if ((mm = h.match(/^audio-([a-z0-9]+)(-qr)?$/i))) return { name: "audio", m: M.find((x) => x.id === mm[1]), kind: mm[2] ? "qr" : "resume", nav: "#m-" + mm[1], tab: "#matieres" };
   if ((mm = h.match(/^pasapas-([a-z0-9]+)(?:-([a-z]+))?$/i))) return { name: "pasapas", m: M.find((x) => x.id === mm[1]), lesson: mm[2] || null, nav: "#m-" + mm[1], tab: "#matieres" };
-  if ((mm = h.match(/^(epreuve|flash|analyse|recit|oral|lire|lexique)-([a-z0-9]+)$/i))) return { name: mm[1].toLowerCase(), m: M.find((x) => x.id === mm[2]), nav: "#m-" + mm[2], tab: "#matieres" };
+  if ((mm = h.match(/^(epreuve|flash|analyse|recit|oral|lire|lexique|journee)-([a-z0-9]+)$/i))) return { name: mm[1].toLowerCase(), m: M.find((x) => x.id === mm[2]), nav: "#m-" + mm[2], tab: "#matieres" };
   const GROUP = { dictee: "#jeux", defi: "#jeux", frise: "#jeux", associer: "#jeux", "vrai-faux": "#jeux" };
   if (SIMPLE[h]) return { name: SIMPLE[h], nav: GROUP[h] || "#" + h, tab: GROUP[h] || "#" + h };
   return { name: "unknown", id: h };
@@ -4553,6 +4583,30 @@ const __m38 = (() => {
 
 // Généré à partir du dossier exports/ (fiches PDF publiées avec le site). Ne pas modifier à la main.
 const EXPORTS = [
+ {
+  "file": "Une-journee-par-examen.pdf",
+  "m": "code",
+  "nom": "Code, image et son",
+  "couleur": "#ffd60a",
+  "icone": "camera",
+  "kind": "planning",
+  "titre": "Une journée par examen (toutes les matières)",
+  "desc": "Le calendrier de la session, puis une page par examen : 5 heures de travail et l'essentiel à savoir expliquer.",
+  "pages": 9,
+  "ko": 293
+ },
+ {
+  "file": "Essentiel-examen-code-image-son.pdf",
+  "m": "code",
+  "nom": "Code, image et son",
+  "couleur": "#ffd60a",
+  "icone": "camera",
+  "kind": "revision",
+  "titre": "L'essentiel pour l'examen",
+  "desc": "Le minimum à comprendre en code, son et image, un exemple d'analyse et un test de 12 questions corrigé.",
+  "pages": 7,
+  "ko": 261
+ },
  {
   "file": "Planning-code-histoire.pdf",
   "m": "code",
@@ -8670,11 +8724,460 @@ function bindSteps(l) {
   start();
 }
 
-return { pasapasView };
+return { pasapasView, typo };
+})();
+
+// ---- src/content/journee.js
+const __m58 = (() => {
+
+// « Réussir en une journée » : pour chaque examen, 5 heures découpées en blocs, l'essentiel
+// à savoir expliquer et une réponse modèle.
+//
+// { jour: [jour conseillé, pourquoi], prio, blocs: [{ min, t, liens: [[texte, lien]] }],
+//   questions: [[question, réponse courte]], modele: { titre, q, etapes: [[partie, texte]] }, piege }
+
+const JOURNEE = {
+  code: {
+    jour: ["Dimanche 3 janvier", "fin avant 18 h : c'est la veille de l'examen."],
+    prio: "Écrire une analyse d'image complète en 40 minutes.",
+    blocs: [
+      { min: 60, t: "Code : suivre 5 petits programmes ligne par ligne (variables, `if`, `for`, tableaux)", liens: [["Variables", "#pasapas-code-boite"], ["Plusieurs if", "#pasapas-code-suite"], ["Boucle for", "#pasapas-code-boucle"], ["Tableaux", "#pasapas-code-tableau"], ["Dessiner", "#pasapas-code-dessin"]] },
+      { min: 45, t: "Le QCM de révision du cours, en écrivant la valeur des variables", liens: [["QCM de révision", "#c-code-c8-quiz"]] },
+      { min: 45, t: "Son : leçons 10 à 12, puis les paires de mots", liens: [["Le son, un événement", "#pasapas-code-evenement"], ["Hauteur, intensité, timbre", "#pasapas-code-hauteur"], ["Sonification", "#pasapas-code-sonification"]] },
+      { min: 60, t: "Image : leçons 13 à 17, surtout la Gestalt et les figures", liens: [["Iconicité", "#pasapas-code-iconicite"], ["Gestalt", "#pasapas-code-gestalt"], ["Connotation", "#pasapas-code-connotation"], ["Figures", "#pasapas-code-figures"], ["Croix d'analyse", "#pasapas-code-croix"]] },
+      { min: 40, t: "Une analyse d'image chronométrée, sans le cours", liens: [["S'entraîner à l'analyse", "#analyse-code"], ["Écrire l'analyse", "#pasapas-code-epreuve"]] },
+      { min: 50, t: "Corriger, puis refaire seulement les erreurs", liens: [["Examen blanc", "#epreuve-code"], ["Fiche dernière heure", "#flash-code"]] }
+    ],
+    questions: [
+      ["Que fait `x = x + 3` ?", "On prend la valeur actuelle, on ajoute 3, on remplace l'ancienne valeur."],
+      ["Que fait `if` ?", "Si le test est vrai, on exécute le bloc. Sinon, on le saute."],
+      ["Combien de tours : `i = 0 ; i < 5 ; i++` ?", "5 tours : 0, 1, 2, 3, 4."],
+      ["Différence entre `setup()` et `draw()` ?", "`setup()` : une fois. `draw()` : environ 60 fois par seconde."],
+      ["Hauteur, intensité, timbre ?", "Hauteur : grave ou aigu (Hz). Intensité : faible ou fort (dB). Timbre : les harmoniques."],
+      ["Sonorisation ou sonification ?", "Ajouter un son à un lieu ou à une image ; concevoir le son de l'objet lui-même."],
+      ["Dénotation et connotation ?", "Ce que je vois ; ce que ça évoque."],
+      ["Les 5 parties de l'analyse ?", "Information, description (/3), perception (/3), signification (/10), conclusion."],
+      ["Comment écrire une figure ?", "VOIR (la preuve), NOM (la figure), SENS (le message)."],
+      ["Différence entre `&&` et `||` ?", "`&&` : les deux tests doivent être vrais. `||` : un seul suffit."],
+      ["Que vaut `t[1]` si `t = [4, 9, 7]` ?", "9. On compte à partir de 0 : `t[0]` vaut 4."],
+      ["Où est le point (0, 0) ?", "En haut à gauche. x va vers la droite, y descend."],
+      ["Géophonie, biophonie, anthropophonie ?", "Nature non vivante (vent) ; êtres vivants non humains (cigales) ; humains (voix)."],
+      ["Qu'est-ce qu'un son acousmatique ?", "Un son dont on ne voit pas la source, comme à la radio."],
+      ["Signifiant, signifié, référent ?", "Ce que je perçois ; l'idée qui me vient ; la chose réelle."],
+      ["Que fait la schématisation ?", "Elle simplifie : l'iconicité baisse, mais l'image se lit plus vite."],
+      ["La loi de prégnance ?", "L'œil repère vite une figure simple et stable. C'est la loi dominante."],
+      ["Métaphore ou métonymie ?", "Métaphore : on rapproche deux mondes. Métonymie : on remplace par quelque chose de lié."],
+      ["Hyperbole ou litote ?", "Exagérer ; dire moins pour suggérer davantage."]
+    ],
+    modele: {
+      titre: "Une analyse d'image courte", q: "Image inventée pour s'entraîner : une bouteille de sauce piquante, avec une mèche allumée à la place du bouchon, sur un fond noir.",
+      etapes: [
+        ["Information", "Il s'agit d'une **publicité** pour une sauce piquante, destinée au grand public."],
+        ["Description", "On voit une bouteille rouge au **centre**, sur un fond noir. Une mèche allumée remplace le bouchon."],
+        ["Perception", "Le regard entre par la flamme, très claire sur le noir : c'est la **distinction fond-forme**. Il descend ensuite vers la marque."],
+        ["Signification", "La mèche fait penser à de la dynamite : c'est une **métaphore**. La sauce est comparée à un explosif, donc elle est très piquante. C'est aussi une **hyperbole**, car une sauce n'explose pas."],
+        ["Conclusion", "L'image est efficace : on comprend le message sans lire de texte."]
+      ]
+    },
+    piege: "Ne donne pas le sens dans la description. Garde-le pour la signification."
+  },
+  hist: {
+    jour: ["Samedi 2 janvier", "la veille de l'examen est prise par Code. Revois les dates le 4 après-midi et le 5 au matin."],
+    prio: "Les 66 dates, apprises par chaînes de causes.",
+    blocs: [
+      { min: 60, t: "Les 66 dates : cache une colonne, note les ratées, refais-les", liens: [["Fabriquer des chaînes", "#pasapas-hist-dates"], ["Frise des dates", "#frise"]] },
+      { min: 75, t: "1789 à 1918 : leçons 1 à 5, puis les questions", liens: [["1789", "#pasapas-hist-periodes"], ["Révolution", "#pasapas-hist-revolution"], ["Libéralisme", "#pasapas-hist-liberal"], ["Industrie et colonies", "#pasapas-hist-vapeur"], ["14-18", "#pasapas-hist-engrenage"]] },
+      { min: 75, t: "1918 à aujourd'hui : leçons 6 à 11, puis les questions", liens: [["1929 à Hitler", "#pasapas-hist-krach"], ["Question royale", "#pasapas-hist-royale"], ["Guerre froide", "#pasapas-hist-froide"], ["Europe", "#pasapas-hist-schuman"], ["Décolonisation", "#pasapas-hist-independances"], ["Trente Glorieuses", "#pasapas-hist-glorieuses"]] },
+      { min: 45, t: "Le quiz des dates sur le site", liens: [["Quiz des 66 dates", "#c-hist-c12-quiz"]] },
+      { min: 45, t: "Une question ouverte du XIXᵉ et une du XXᵉ siècle, à l'écrit, puis correction", liens: [["Examen blanc", "#epreuve-hist"], ["Question XIXᵉ", "#c-hist-c3-examen"], ["Question XXᵉ", "#c-hist-c7-examen"]] }
+    ],
+    questions: [
+      ["Pourquoi commencer en 1789 ?", "Rupture politique et idéologique, pas économique. Toute périodisation est artificielle."],
+      ["Causes de la Révolution française ?", "Absolutisme contesté, idées nouvelles, crise sociale, crise économique et financière (1788)."],
+      ["Libéralisme ou démocratie ?", "Libéralisme : liberté, pouvoir limité, vote réservé à ceux qui paient (cens). Démocratie : égalité et suffrage universel. En Belgique : 1893, 1921, 1948."],
+      ["Pourquoi l'Angleterre s'industrialise-t-elle d'abord ?", "Marché unifié, corporations faibles, révolution agricole, machine à vapeur."],
+      ["Le Congo ?", "1885 : Léopold II. 1908 : la Belgique. 30 juin 1960 : indépendance. 1965 : Mobutu."],
+      ["Causes de 14-18 ?", "Nationalismes, rivalités, armements, territoires, alliances. Étincelle : Sarajevo, 28 juin 1914."],
+      ["De 1929 à Hitler ?", "Krach (24 octobre 1929), chômage, démocratie fragile et réparations ; Hitler chancelier en 1933."],
+      ["La Question royale ?", "Capitulation du 28 mai 1940 ; le roi reste, le gouvernement part à Londres. 1950 : consultation (57,68 % de oui) et émeutes. 1951 : abdication."],
+      ["La guerre froide ?", "Rivalité États-Unis / URSS sans affrontement direct, avec menace nucléaire. 1947 à 1989-1991."],
+      ["L'Europe ?", "Schuman (9 mai 1950), CECA, traités de Rome (1957), Maastricht (1992), élargissement (2004), Brexit (2016)."],
+      ["Les Trente Glorieuses ?", "Croissance, plein emploi, consommation. Fin : choc pétrolier de 1973."]
+    ],
+    modele: {
+      titre: "Une réponse à une question ouverte", q: "Question : expliquez la Question royale.",
+      etapes: [
+        ["Cause", "Le 28 mai 1940, Léopold III capitule et reste en Belgique, alors que le gouvernement part à Londres."],
+        ["Faits datés", "Après la guerre, son frère Charles est régent. Le 12 mars 1950, une consultation populaire donne 57,68 % de oui à son retour, mais des émeutes éclatent."],
+        ["Conséquence", "Léopold III abdique en 1951, au profit de Baudouin. La crise a montré les divisions du pays."]
+      ]
+    },
+    piege: "Dans une question ouverte, donne une cause, un fait daté et une conséquence. Une liste de dates ne suffit pas."
+  },
+  ecri: {
+    jour: ["Mercredi 6 janvier", "la veille de l'examen."],
+    prio: "T'entraîner à repérer et à vérifier chaque mot douteux. Les ressources sont autorisées sur PC ou tablette, mais pas le téléphone ni la communication.",
+    blocs: [
+      { min: 30, t: "Préparer ses outils : dictionnaire, conjugueur, règles du CCDMD, en favoris", liens: [["Accents et traits d'union", "#c-ecri-c4-resume"], ["Nouvelle orthographe", "#c-ecri-c11-resume"]] },
+      { min: 75, t: "Le chapitre « Les fautes courantes » : c'est la source des dictées", liens: [["Les fautes courantes", "#c-ecri-c3-resume"], ["Quiz", "#c-ecri-c3-quiz"]] },
+      { min: 60, t: "Participe passé, homonymes et -rai / -rais : leçons et quiz", liens: [["Participe passé", "#pasapas-ecri-avoir"], ["Pronominaux", "#pasapas-ecri-pronominal"], ["Homonymes", "#pasapas-ecri-homonymes"], ["-rai ou -rais", "#pasapas-ecri-rai"]] },
+      { min: 60, t: "Une dictée du cahier d'entraînement : entourer, vérifier, corriger", liens: [["Dictée", "#dictee"]] },
+      { min: 45, t: "Un récit de BD en 6 phrases", liens: [["Récit de BD", "#recit-ecri"], ["Une phrase par étape", "#pasapas-ecri-bd"]] },
+      { min: 30, t: "Noter ses propres fautes sur une page, avec la règle", liens: [["Fiche dernière heure", "#flash-ecri"]] }
+    ],
+    questions: [
+      ["Participe passé avec « avoir » ?", "Accord avec le COD seulement s'il est placé avant : « les pommes, il les a mangées »."],
+      ["« Elle s'est lavé les mains » ?", "Pas d'accord : le COD « les mains » est après."],
+      ["Toujours invariables ?", "« Ils se sont rendu compte », « ils se sont succédé »."],
+      ["-rai ou -rais ?", "Remplace par « nous » : souhaiterons (futur) ou souhaiterions (conditionnel)."],
+      ["Après « si » ?", "Jamais de conditionnel : « si j'avais », pas « si j'aurais »."],
+      ["Après « bien que » ?", "Subjonctif : « bien que j'aie »."],
+      ["Quoique ou quoi que ?", "« Bien que » marche : quoique. Sinon : quoi que."],
+      ["Couleurs ?", "« Vertes » s'accorde. « Orange », « marron » et « bleu marine » sont invariables."],
+      ["Belge ou Belges ?", "Majuscule pour les habitants (les Belges), minuscule pour la langue et l'adjectif."],
+      ["La virgule ?", "Jamais une seule virgule entre le sujet et son verbe."],
+      ["Les 6 phrases de la BD ?", "Situation, problème, réaction, développement, coup de théâtre, fin. Au présent, avec des connecteurs, sans dialogue."]
+    ],
+    modele: {
+      titre: "Un récit de BD en 6 phrases", q: "Histoire inventée pour s'entraîner : un enfant veut faire un gâteau.",
+      etapes: [
+        ["Situation", "Un samedi matin, Léo décide de préparer un gâteau pour sa mère."],
+        ["Problème", "Mais, en ouvrant le placard, il découvre qu'il n'y a plus de farine."],
+        ["Réaction", "Il court alors chez sa voisine, qui lui en donne un grand sac."],
+        ["Développement", "De retour à la cuisine, il mélange tout si vite que la pâte éclabousse les murs."],
+        ["Coup de théâtre", "Au même moment, sa mère rentre avec un gâteau acheté à la boulangerie."],
+        ["Fin", "Finalement, ils nettoient la cuisine ensemble, puis partagent les deux gâteaux."]
+      ]
+    },
+    piege: "Compte tes phrases : exactement 6. Et raconte l'histoire au lieu de décrire les cases."
+  },
+  filo: {
+    jour: ["Mercredi 30 décembre", "la veille de l'examen est prise par Expression écrite. Revois les questions le 7 après-midi."],
+    prio: "Savoir rédiger les questions en marge : définition, explication, exemple.",
+    blocs: [
+      { min: 75, t: "Socrate, Platon, Aristote : leçon, puis 3 mots-clés pour chaque question du syllabus", liens: [["La caverne", "#pasapas-filo-caverne"], ["Les questions du syllabus", "#c-filo-c1-examen"]] },
+      { min: 75, t: "Descartes et Pascal : même méthode", liens: [["Le doute", "#pasapas-filo-doute"], ["Les questions du syllabus", "#c-filo-c2-examen"]] },
+      { min: 60, t: "Kant, puis Schopenhauer et Nietzsche : même méthode", liens: [["Impératif catégorique", "#pasapas-filo-imperatif"], ["Phénomène et noumène", "#pasapas-filo-phenomene"], ["Questions Kant", "#c-filo-c3-examen"], ["Questions Schopenhauer et Nietzsche", "#c-filo-c4-examen"]] },
+      { min: 45, t: "Bergson, Arendt et les sept opérations : les leçons seulement", liens: [["Bergson", "#pasapas-filo-duree"], ["Arendt", "#pasapas-filo-arendt"], ["Élucider", "#pasapas-filo-lumiere"], ["Se connaître", "#pasapas-filo-miroir"], ["Prospecter", "#pasapas-filo-prospecter"], ["Le sens", "#pasapas-filo-sens"], ["Le bonheur", "#pasapas-filo-bonheur"]] },
+      { min: 45, t: "Rédiger deux réponses complètes sans le cours, puis comparer", liens: [["Examen blanc", "#epreuve-filo"], ["Fiche dernière heure", "#flash-filo"]] }
+    ],
+    questions: [
+      ["La maïeutique ?", "Socrate « accouche » les esprits par des questions, comme sa mère sage-femme."],
+      ["Les deux maximes de Socrate ?", "« Je sais que je ne sais rien » et « Connais-toi toi-même »."],
+      ["La caverne ?", "Le monde sensible est une illusion. La philosophie mène vers les idées et le Bien (le soleil)."],
+      ["Platon ou Aristote ?", "Platon : idéaliste. Aristote : empiriste, fondateur de la logique, morale du juste milieu."],
+      ["Le cogito ?", "Je doute de tout, mais je ne peux pas douter que je pense : « je pense donc je suis »."],
+      ["Le morceau de cire ?", "Tout change, pourtant c'est la même cire : on connaît par l'entendement, pas par les sens."],
+      ["Pascal ?", "L'homme est un roseau pensant. Le pari : croire, c'est tout gagner ou ne rien perdre."],
+      ["Phénomène et noumène (Kant) ?", "Ce qui nous apparaît ; la chose en soi, qu'on ne peut pas connaître."],
+      ["L'impératif catégorique ?", "Agis seulement selon une règle que tu peux vouloir pour tous, sans condition."],
+      ["La volonté ?", "Schopenhauer : un vouloir-vivre aveugle, source de souffrance. Nietzsche : une volonté de puissance, créatrice et destructrice."],
+      ["Morale des esclaves, des maîtres ?", "La première dit « non » par ressentiment ; la seconde s'affirme elle-même."],
+      ["Bergson ?", "Le temps de l'horloge se découpe ; la durée se vit, comme une mélodie."],
+      ["Arendt ?", "Travail (ce qui ne dure pas), œuvre (ce qui dure), action (publique). Banalité du mal : cesser de penser."],
+      ["Le triangle du sens ?", "Sensation, signification, orientation."]
+    ],
+    modele: {
+      titre: "Une réponse à une question du syllabus", q: "Question : qu'est-ce que l'allégorie de la caverne nous enseigne ?",
+      etapes: [
+        ["Définition", "L'allégorie de la caverne est un récit de Platon sur la connaissance."],
+        ["Explication", "Des prisonniers prennent des ombres pour la réalité. De même, le monde sensible, celui des sens, n'est qu'une illusion."],
+        ["Exemple", "Celui qui sort voit peu à peu le soleil, qui représente l'idée du Bien : la philosophie mène du sensible à l'intelligible."],
+        ["Conclusion", "Connaître demande donc un effort : il faut se détourner des apparences."]
+      ]
+    },
+    piege: "La précision des définitions et l'argumentation comptent. Écris des phrases, pas une liste de mots."
+  },
+  medi: {
+    jour: ["Samedi 9 janvier", "le 10 sert à l'examen blanc et aux erreurs."],
+    prio: "Les grandes théories (qui, quoi, un exemple) et les lois européennes.",
+    blocs: [
+      { min: 60, t: "Théories : chapitres « Socio des médias » 2, 3 et 4", liens: [["Les écoles", "#pasapas-medi-ecoles"], ["Les effets", "#pasapas-medi-effets"], ["Propagande", "#pasapas-medi-propagande"]] },
+      { min: 75, t: "Internet, recherche, réseaux, gouvernance : chapitres IAMN 1 à 5", liens: [["Internet", "#pasapas-medi-internet"], ["Bulles", "#pasapas-medi-bulle"], ["Producteurs", "#pasapas-medi-zones"], ["Identité", "#pasapas-medi-identite"], ["Gouvernance", "#pasapas-medi-gouvernance"]] },
+      { min: 75, t: "Économie, culture, fractures, politique, éducation : chapitres IAMN 6 à 10", liens: [["Géants du Web", "#pasapas-medi-gagnant"], ["Mèmes", "#pasapas-medi-meme"], ["Fractures", "#pasapas-medi-fractures"], ["Surveillance", "#pasapas-medi-panoptique"], ["Éducation", "#pasapas-medi-eduquer"]] },
+      { min: 45, t: "Histoire des médias, défis actuels et les deux lectures", liens: [["Télégraphe", "#pasapas-medi-telegraphe"], ["Le médium", "#pasapas-medi-medium"], ["Deux lectures", "#pasapas-medi-confident"]] },
+      { min: 45, t: "Les questions sans regarder, puis les quiz des chapitres faibles", liens: [["Examen blanc", "#epreuve-medi"], ["Fiche dernière heure", "#flash-medi"]] }
+    ],
+    questions: [
+      ["Internet ou le Web ?", "Internet : le réseau de réseaux. Le Web : un service qui passe dessus (Berners-Lee, 1991)."],
+      ["La neutralité du Net ?", "Aucun paquet de données ne doit être discriminé."],
+      ["Les bulles de filtres ?", "La personnalisation montre surtout ce qui nous ressemble."],
+      ["L'identité numérique ?", "Déclarative (ce que je dis), agissante (ce que je fais), calculée (les chiffres)."],
+      ["RGPD, DSA, IA Act ?", "Données personnelles ; contenus et plateformes ; intelligence artificielle, par niveaux de risque."],
+      ["Pourquoi les géants gagnent-ils ?", "Effets de réseau et rendements croissants : « winner takes all »."],
+      ["Mème ou buzz ?", "Le mème est transformé par ceux qui le partagent."],
+      ["Les trois fractures ?", "Accès ; compétences et usages ; participation sociale."],
+      ["Fonctionnalisme ou Francfort ?", "Les médias assurent la cohésion ; ils produisent du conformisme (industrie culturelle)."],
+      ["Two-step flow ?", "Médias, puis leaders d'opinion, puis groupes proches (Katz et Lazarsfeld)."],
+      ["Agenda setting ?", "Les médias disent à quoi penser, pas quoi penser (McCombs et Shaw)."],
+      ["Spirale du silence ?", "On se tait par peur d'être isolé (Noelle-Neumann)."],
+      ["L'opinion publique selon Bourdieu ?", "Elle « n'existe pas » : les sondages reposent sur trois postulats faux."],
+      ["Publicité ou propagande ?", "Mêmes techniques ; but commercial ou politique."],
+      ["McLuhan ?", "« Le message, c'est le médium » : le média transforme la société plus que son contenu."]
+    ],
+    modele: {
+      titre: "Une réponse sur une théorie", q: "Question : expliquez l'agenda setting.",
+      etapes: [
+        ["Qui et quand", "L'agenda setting est une théorie de McCombs et Shaw (1972)."],
+        ["Idée", "Les médias ne nous disent pas quoi penser, mais **à quoi** penser."],
+        ["Exemple", "Si tous les journaux parlent d'un sujet pendant une semaine, le public le juge important."],
+        ["Limite", "Ce n'est pas une influence totale : les effets des médias sont surtout indirects, et chacun choisit ce qu'il regarde."]
+      ]
+    },
+    piege: "Associe toujours une théorie à son auteur et à un exemple."
+  },
+  crit: {
+    jour: ["Mardi 12 janvier", "la veille de l'examen."],
+    prio: "Savoir définir la propagande et la distinguer du reste, avec un exemple.",
+    blocs: [
+      { min: 75, t: "Chapitres 1 à 3 : leçons, puis résumés", liens: [["Critiquer", "#pasapas-crit-critiquer"], ["Les mots", "#pasapas-crit-langue"], ["Résumé du chapitre 1", "#c-crit-c1-resume"], ["Chapitre 2", "#c-crit-c2-resume"], ["Chapitre 3", "#c-crit-c3-resume"]] },
+      { min: 90, t: "Chapitres 4 à 6 : propagande, langue, cinéma", liens: [["Propagande", "#pasapas-crit-propagande"], ["Film de commande", "#pasapas-crit-commande"], ["Arendt et Klemperer", "#c-crit-c5-resume"]] },
+      { min: 45, t: "Chapitre 7 : les fausses informations", liens: [["Illusion de vérité", "#pasapas-crit-verite"], ["Résumé", "#c-crit-c7-resume"]] },
+      { min: 45, t: "Analyser un vrai reportage : musique, mots, qui parle, équilibre", liens: [["Les questions à se poser", "#c-crit-c1-examen"]] },
+      { min: 45, t: "Les questions à l'écrit, puis correction", liens: [["Examen blanc", "#epreuve-crit"], ["Fiche dernière heure", "#flash-crit"]] }
+    ],
+    questions: [
+      ["Critiquer, est-ce rejeter ?", "Non. C'est être vigilant (ouvert), pas dogmatique (fermé)."],
+      ["Que regarder dans un reportage ?", "La musique, les mots, qui parle, à qui on donne la parole, l'équilibre."],
+      ["La propagande ?", "Diffusion en masse d'une idéologie, par tous les moyens, pour influencer l'opinion."],
+      ["Propagande ou apparat ?", "Convaincre pour prendre ou garder le pouvoir ; montrer sa splendeur parce qu'on l'a déjà."],
+      ["Les limites du décryptage ?", "Il utilise parfois les méthodes qu'il dénonce. Il faut aussi décrypter les décryptages."],
+      ["La LTI (Klemperer) ?", "La langue du IIIᵉ Reich : les mots agissent comme de petites doses d'arsenic."],
+      ["La langue de bois ?", "Un discours « tenu par personne », coupé de la réalité."],
+      ["Le totalitarisme (Arendt) ?", "Fascisme et communisme ; la désolation unit terreur, idéologie et masses."],
+      ["Bernays ?", "Neveu de Freud, relations publiques, « flambeaux de la liberté »."],
+      ["L'illusion de vérité ?", "Une info répétée semble plus vraie, même si elle est signalée comme douteuse."]
+    ],
+    modele: {
+      titre: "Une définition qui distingue", q: "Question : définissez la propagande et distinguez-la de l'apparat.",
+      etapes: [
+        ["Définition", "La propagande est la diffusion en masse d'une idéologie, par tous les moyens, pour influencer l'opinion."],
+        ["Différence", "Elle cherche à convaincre, pour devenir ou rester dictateur. L'apparat montre la splendeur d'un pouvoir déjà en place, comme celui d'un roi."],
+        ["Nuance", "Toute persuasion n'est donc pas de la propagande."]
+      ]
+    },
+    piege: "Le critique n'a pas toujours raison, et le grand média n'a pas toujours tort."
+  },
+  ecop: {
+    jour: ["Date à vérifier", "l'examen n'est pas daté dans les documents du cours. Place cette journée la veille."],
+    prio: "Savoir faire bouger les courbes d'offre et de demande.",
+    blocs: [
+      { min: 60, t: "Chapitres 0 à 2 : coût d'opportunité, grands courants, PIB", liens: [["Coût d'opportunité", "#pasapas-ecop-opportunite"], ["Les courants", "#pasapas-ecop-courants"], ["PIB", "#pasapas-ecop-pib"]] },
+      { min: 90, t: "Chapitres 4 à 6 : échange, offre et demande, surplus. Dessine chaque graphique", liens: [["Avantage comparatif", "#pasapas-ecop-comparatif"], ["Offre et demande", "#pasapas-ecop-courbes"], ["Surplus", "#pasapas-ecop-surplus"]] },
+      { min: 60, t: "Chapitres 3, 7 et 8 : inégalités, entreprises, chômage", liens: [["Gini", "#pasapas-ecop-gini"], ["Marchés", "#pasapas-ecop-monopole"], ["Chômage", "#pasapas-ecop-chomage"]] },
+      { min: 45, t: "Chapitre 9 et lectures : monnaie, Ostrom, Donut", liens: [["Création de monnaie", "#pasapas-ecop-banque"], ["Ostrom", "#pasapas-ecop-communs"]] },
+      { min: 45, t: "Les questions, puis les quiz ratés", liens: [["Examen blanc", "#epreuve-ecop"], ["Fiche dernière heure", "#flash-ecop"]] }
+    ],
+    questions: [
+      ["Le coût d'opportunité ?", "La valeur de la meilleure option abandonnée."],
+      ["Le PIB ?", "La valeur des biens et services finaux produits sur un territoire. Y = C + I + G + (X − M). Il ignore les inégalités et l'environnement."],
+      ["Nominal ou réel ?", "Le PIB réel est corrigé de l'inflation."],
+      ["Le coefficient de Gini ?", "De 0 (égalité) à 1 (inégalité maximale)."],
+      ["L'avantage comparatif ?", "Avoir le coût d'opportunité le plus faible."],
+      ["Glisser ou déplacer ?", "Le prix fait glisser sur la courbe. Tout le reste déplace la courbe."],
+      ["Prix plafond, prix plancher ?", "S'ils sont contraignants : pénurie ; excédent."],
+      ["Le surplus du consommateur ?", "Ce que j'étais prêt à payer, moins le prix payé."],
+      ["Une externalité ?", "Un effet sur les autres que le prix ne compte pas. Négative : on produit trop."],
+      ["Un chômeur ?", "Sans emploi, disponible et en recherche active. Types : frictionnel, structurel, cyclique."],
+      ["Qui crée la monnaie ?", "Les banques, surtout, en accordant des crédits. La BCE vise une inflation proche de 2 %."],
+      ["Ostrom ?", "Une communauté peut gérer un bien commun, contre la « tragédie » de Hardin."]
+    ],
+    modele: {
+      titre: "Un graphique d'offre et de demande", q: "Question : le prix du blé augmente. Que se passe-t-il sur le marché du pain ?",
+      etapes: [
+        ["Quelle courbe ?", "Le blé est un coût de production : c'est la courbe d'**offre** qui bouge."],
+        ["Dans quel sens ?", "Produire coûte plus cher : l'offre diminue et se déplace vers la **gauche**."],
+        ["Nouvel équilibre ?", "Le prix du pain **monte** et la quantité vendue **baisse**."]
+      ]
+    },
+    piege: "Pour un graphique, demande-toi toujours : quelle courbe, dans quel sens, quel nouvel équilibre ?"
+  },
+  nara: {
+    jour: ["Date à vérifier", "l'examen n'est pas daté dans les documents du cours. Place cette journée la veille."],
+    prio: "Le schéma protagoniste, objectif, obstacles, appliqué à un film que tu connais.",
+    blocs: [
+      { min: 75, t: "Chapitres 1 à 4 : idée, intrigue, dramaturgie, ironie dramatique", liens: [["L'idée", "#pasapas-nara-etincelle"], ["L'intrigue", "#pasapas-nara-maillon"], ["Le schéma", "#pasapas-nara-schema"], ["L'ironie", "#pasapas-nara-ironie"]] },
+      { min: 75, t: "Chapitres 5 à 9 : crédibilité, originalité, personnages, descriptions, dialogues", liens: [["Crédibilité", "#pasapas-nara-credible"], ["Clichés", "#pasapas-nara-cliche"], ["Personnages", "#pasapas-nara-defauts"], ["Descriptions", "#pasapas-nara-omettre"], ["Dialogues", "#pasapas-nara-dialogue"]] },
+      { min: 60, t: "Chapitres 10 à 13 : temps, roman historique, style, mise en page", liens: [["Le temps", "#pasapas-nara-ellipse"], ["Anachronisme", "#pasapas-nara-anachronisme"], ["Le style", "#pasapas-nara-vitre"], ["Mise en page", "#pasapas-nara-tiret"]] },
+      { min: 30, t: "Formes littéraires : enjeu, identification, genres", liens: [["Enjeu et identification", "#pasapas-nara-enjeu"]] },
+      { min: 60, t: "Appliquer chaque notion à un film ou à un roman connu, puis les quiz", liens: [["Examen blanc", "#epreuve-nara"], ["Fiche dernière heure", "#flash-nara"]] }
+    ],
+    questions: [
+      ["L'intrigue ?", "Une chaîne logique d'événements. Si on peut ôter un passage sans gêner l'action, ce n'est pas de l'intrigue."],
+      ["Le protagoniste ?", "Celui qui vit le plus de conflit, pas forcément le héros."],
+      ["Les obstacles ?", "Externes, internes (plus forts) ou externes d'origine interne."],
+      ["L'ironie dramatique ?", "Le lecteur sait ce qu'un personnage ignore. Installation, exploitation, résolution."],
+      ["Rendre crédible ?", "Préparer en amont, donner des détails concrets, éviter les coïncidences."],
+      ["Un bon personnage ?", "Contrasté, moteur, avec un objectif clair."],
+      ["Bien décrire ?", "Quelques traits choisis : « l'art d'omettre »."],
+      ["Un faux dialogue ?", "On dit à quelqu'un ce qu'il sait déjà, pour informer le lecteur."],
+      ["L'ellipse ?", "On saute un moment pour accélérer le récit."],
+      ["Le pire anachronisme ?", "Celui d'esprit : donner des pensées modernes à un personnage du passé."],
+      ["Le bon style ?", "Clair, comme une vitre transparente (Orwell)."]
+    ],
+    modele: {
+      titre: "Appliquer le schéma à une histoire", q: "Exemple inventé : une boulangère veut sauver sa boutique.",
+      etapes: [
+        ["Protagoniste", "La boulangère : c'est elle qui vit le plus de conflit."],
+        ["Objectif", "Garder sa boutique ouverte."],
+        ["Obstacle externe", "Un supermarché ouvre en face."],
+        ["Obstacle interne", "Elle n'ose pas demander de l'aide."],
+        ["Ironie dramatique", "Le lecteur sait que son propriétaire a déjà vendu l'immeuble. Elle l'ignore."]
+      ]
+    },
+    piege: "Pour chaque notion, prépare un exemple du cours."
+  }
+};
+
+return { JOURNEE };
+})();
+
+// ---- src/domain/journee.js
+const __m59 = (() => {
+const { JOURNEE } = __m58;
+const { lessonsOf } = __m42;
+const { parseRoute } = __m1;
+// « Réussir en une journée » : accès au contenu, clés d'enregistrement et liens. Pur.
+
+
+
+
+
+const journeeOf = (m) => (m && (m.chapitres || []).length && Object.prototype.hasOwnProperty.call(JOURNEE, m.id) ? JOURNEE[m.id] : null);
+const blocKey = (m, i) => m.id + "|journee|b" + i;
+const questionKey = (m, i) => m.id + "|journee|q" + i;
+
+/** Le lien mène-t-il à une page qui existe dans ces cours ? */
+function lienValide(href, content) {
+  const r = parseRoute(href, content);
+  if (r.name === "unknown") return false;
+  if (r.name === "chapter") return !!r.c;
+  if (r.name === "pasapas") return lessonsOf(r.m).some((l) => l.id === r.lesson);
+  return !/^#[a-z]+-/.test(href) || !!r.m;
+}
+const liensValides = (liens, content) => liens.filter(([, h]) => lienValide(h, content));
+
+return { journeeOf, blocKey, questionKey, lienValide, liensValides };
+})();
+
+// ---- src/ui/views/journee.js
+const __m60 = (() => {
+const { cap, examDate, fmtLong, fmtTime } = __m3;
+const { esc, safeColor } = __m0;
+const { ic } = __m7;
+const { inline } = __m8;
+const { EXPORTS } = __m38;
+const { blocKey, journeeOf, liensValides, questionKey } = __m59;
+const { app } = __m6;
+const { $, $$ } = __m10;
+const { sortByExam, tile } = __m13;
+const { pdfHref } = __m39;
+const { typo } = __m57;
+// « Réussir en une journée » (#journee, #journee-<matière>) : 5 heures en blocs à cocher,
+// des questions à se poser avant de voir la réponse, une réponse modèle.
+
+
+
+
+
+
+
+
+
+
+
+
+
+const PDF = "Une-journee-par-examen.pdf";
+const txt = (t) => typo(inline(t));
+const dur = (n) => (n >= 60 ? Math.floor(n / 60) + "\u00a0h" + (n % 60 ? "\u00a0" + String(n % 60).padStart(2, "0") : "") : n + "\u00a0min");
+const quand = (m) => { const d = examDate(m); return d ? cap(fmtLong(d)) + " à " + fmtTime(d) : "Date à vérifier sur Learn"; };
+const on = (k) => !!app.state.plan[k];
+
+/** Coche ou décoche un repère, puis l'enregistre. */
+function mark(k, v) {
+  app.state.plan[k] = v;
+  if (v) app.log(1); else app.save();
+}
+
+const pdfLink = () => EXPORTS.some((x) => x.file === PDF) ? '<a class="btn btn-plain" href="' + esc(pdfHref(PDF, typeof location !== "undefined" ? location : null)) + '" download="' + PDF + '">' + ic("doc", 16) + "Version PDF</a>" : "";
+
+function journeesView() {
+  const list = sortByExam(app.M, app.today()).filter(journeeOf);
+  const html = '<header class="page-head"><div><div class="eyebrow">5 heures par examen</div><h1 class="h-large">Réussir en une journée</h1><p class="lead">Une page par examen : quoi faire, dans quel ordre, et ce qu\'il faut savoir expliquer.</p></div></header>' +
+    '<div class="card-flat dl-note">' + ic("info", 16) + "<span>Une journée ne permet pas de voir toute la matière. Elle sert à comprendre les idées principales, à s'entraîner au bon format et à repérer ce qui manque.</span></div>" +
+    (list.length ? '<div class="list">' + list.map((m) => {
+      const j = journeeOf(m), n = j.blocs.filter((_, i) => on(blocKey(m, i))).length;
+      return '<a class="row" href="#journee-' + m.id + '">' + tile(m) + '<div class="rx"><div class="rt">' + esc(m.nom) + '</div><div class="rs">Examen : ' + esc(quand(m)) + "</div><div class=\"rs\">Journée conseillée : " + esc(j.jour[0].replace(/^./, (c) => c.toLowerCase())) + '</div></div><span class="small muted tnum">' + n + " / " + j.blocs.length + '</span><span class="chev">' + ic("chev", 16) + "</span></a>";
+    }).join("") + "</div>" : '<div class="card empty"><p>Aucune journée préparée pour ces matières.</p></div>') +
+    '<section class="card section"><h2 class="h-card">La méthode, la même chaque jour</h2><ol class="jr-method"><li><b>Comprendre</b> avec les leçons pas à pas.</li><li><b>Redire</b> avec tes mots, cours fermé.</li><li><b>T\'entraîner</b> au format de l\'examen, avec un chronomètre.</li><li><b>Corriger</b> et revoir seulement ce que tu as raté.</li></ol></section>' +
+    (pdfLink() ? '<div class="section">' + pdfLink() + "</div>" : "");
+  return { html };
+}
+
+function journeeView(m) {
+  const j = journeeOf(m), e = m.examen || {};
+  const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#journee">Réussir en une journée</a>' + ic("chev", 12) + "<span>" + esc(m.nom) + "</span></nav>" +
+    '<header class="page-head"><div><div class="eyebrow" style="color:color-mix(in srgb, ' + safeColor(m.couleur) + ' 70%, var(--fg))">Réussir en une journée</div><h1 class="h-large">' + esc(m.nom) + '</h1><p class="lead">' + esc([quand(m), e.duree && !/\d h – /.test(e.duree) ? e.duree : "", e.lieu].filter(Boolean).join(" · ")) + "</p></div></header>" +
+    '<div class="grid" style="gap:16px"><section class="card pp-keep"><h2 class="h-card">La priorité</h2><p class="pp-text">' + txt(j.prio) + '</p><p class="small" style="margin:8px 0 0"><b>' + esc(j.jour[0]) + "</b> : " + esc(j.jour[1]) + "</p></section>" +
+    '<section class="card" id="jr-blocs"></section>' +
+    '<section class="card" id="jr-questions"><h2 class="h-card">À savoir expliquer sans regarder</h2><p class="small muted" style="margin:6px 0 0">Réponds d\'abord à voix haute. Regarde ensuite la réponse, puis dis si tu savais.</p><div class="jr-bar"><b class="tnum" id="jr-score" role="status"></b><button class="btn btn-plain btn-sm" type="button" id="jr-filter" aria-pressed="false">Seulement ce que je ne sais pas</button></div><ol class="jr-q">' +
+    j.questions.map(([q], i) => '<li data-q="' + i + '"></li>').join("") + '</ol><p id="jr-done" class="pp-text" hidden><b>Tu sais tout expliquer.</b> Refais le test demain pour vérifier.</p></section>' +
+    '<section class="card"><h2 class="h-card">Réponse modèle : ' + esc(j.modele.titre.replace(/^./, (c) => c.toLowerCase())) + '</h2><p class="pp-text">' + txt(j.modele.q) + '</p><dl class="jr-model">' + j.modele.etapes.map(([a, b]) => "<div><dt>" + typo(esc(a)) + "</dt><dd>" + txt(b) + "</dd></div>").join("") + "</dl></section>" +
+    '<section class="card"><h2 class="h-card">Attention</h2><p class="pp-text">' + txt(j.piege) + "</p></section></div>" +
+    '<div class="jr-end"><a class="btn btn-plain" href="#m-' + m.id + '">Tous les chapitres</a><a class="btn btn-plain" href="#journee">Les autres examens</a>' + pdfLink() + "</div>";
+  return { html, bind: () => { bindBlocs(m, j); bindQuestions(m, j); } };
+}
+
+function bindBlocs(m, j) {
+  const show = () => {
+    const left = j.blocs.filter((_, i) => !on(blocKey(m, i))), next = j.blocs.indexOf(left[0]);
+    $("#jr-blocs").innerHTML = '<h2 class="h-card">Ta journée</h2><p class="small muted" style="margin:6px 0 0" role="status">' + (left.length ? "Il reste " + dur(left.reduce((a, b) => a + b.min, 0)) + " de travail. Fais 15 minutes de pause entre deux blocs." : "Journée terminée. Repose-toi : le sommeil fixe ce que tu as appris.") + '</p><ol class="jr-blocs">' +
+      j.blocs.map((b, i) => {
+        const d = on(blocKey(m, i));
+        return '<li class="' + (d ? "done" : "") + (i === next ? " now" : "") + '"><button class="check' + (d ? " on" : "") + '" type="button" data-bloc="' + i + '" aria-pressed="' + d + '" aria-label="Bloc ' + (i + 1) + ' fait">' + ic("check", 13) + '</button><div class="jr-tx"><div class="jr-t">' + txt(b.t) + '</div><div class="small muted">' + (i === next ? "À faire maintenant · " : "") + dur(b.min) + '</div><div class="jr-links">' + liensValides(b.liens, app.content).map(([t, h]) => '<a href="' + esc(h) + '">' + esc(t) + "</a>").join("") + "</div></div></li>";
+      }).join("") + "</ol>";
+    $$("[data-bloc]").forEach((b) => (b.onclick = () => { const i = +b.dataset.bloc, k = blocKey(m, i); mark(k, !on(k)); show(); $('[data-bloc="' + i + '"]').focus({ preventScroll: true }); }));
+  };
+  show();
+}
+
+function bindQuestions(m, j) {
+  let only = false;
+  const score = () => {
+    const n = j.questions.filter((_, i) => on(questionKey(m, i))).length, total = j.questions.length;
+    $("#jr-score").textContent = "Je sais : " + n + " / " + total;
+    $("#jr-done").hidden = n < total;
+    $$("[data-q]").forEach((li) => { li.hidden = only && on(questionKey(m, +li.dataset.q)); });
+  };
+  const draw = (li, open) => {
+    const i = +li.dataset.q, k = questionKey(m, i), known = on(k), [q, a] = j.questions[i];
+    li.className = known ? "known" : "";
+    li.innerHTML = '<div class="pp-q">' + txt(q) + (known ? ' <span class="pill pill-good">Je sais</span>' : "") + "</div>" +
+      (open ? '<div class="pp-a">' + txt(a) + '</div><div class="jr-act"><button class="btn btn-sm" type="button" data-ok="1">Je savais</button><button class="btn btn-plain btn-sm" type="button" data-ok="0">À revoir</button></div>'
+        : '<div class="jr-act"><button class="btn btn-plain btn-sm" type="button" data-open aria-label="Voir la réponse : ' + esc(q.replace(/`/g, "")) + '">Voir la réponse</button></div>');
+    const o = $("[data-open]", li);
+    if (o) o.onclick = () => { draw(li, true); $("[data-ok]", li).focus({ preventScroll: true }); };
+    $$("[data-ok]", li).forEach((b) => (b.onclick = () => {
+      mark(k, b.dataset.ok === "1");
+      draw(li, false); score();
+      // Le clavier passe à la question suivante encore visible.
+      let n = li.nextElementSibling;
+      while (n && n.hidden) n = n.nextElementSibling;
+      const f = n && $("button", n);
+      if (f) f.focus({ preventScroll: true });
+    }));
+  };
+  $$("[data-q]").forEach((li) => draw(li, false));
+  $("#jr-filter").onclick = (e) => { only = !only; e.currentTarget.setAttribute("aria-pressed", String(only)); e.currentTarget.textContent = only ? "Voir toutes les questions" : "Seulement ce que je ne sais pas"; score(); };
+  score();
+}
+
+return { journeesView, journeeView };
 })();
 
 // ---- src/domain/planner.js
-const __m58 = (() => {
+const __m61 = (() => {
 const { addDays, dayKey, daysBetween, examDate, fmtTime, parseDay, startOfDay } = __m3;
 const { findChapter } = __m55;
 const { oralCount } = __m43;
@@ -8950,7 +9453,7 @@ return { DEFAULT_HOURS, HOURS_CHOICES, ROUTINE_MIN, hoursOf, dailyBudget, DAILY_
 })();
 
 // ---- src/domain/ics.js
-const __m59 = (() => {
+const __m62 = (() => {
 const { dayKey } = __m3;
 // Export du planning vers un agenda (fichier .ics, RFC 5545). Fonctions pures.
 // Une séance de révision par jour (heure choisie, durée = somme des tâches) et un
@@ -9032,12 +9535,12 @@ return { icsEscape, icsFold, buildIcs, icsFileName };
 })();
 
 // ---- src/ui/views/study.js
-const __m60 = (() => {
+const __m63 = (() => {
 const { addDays, cap, daysBetween, dayKey, examDate, fmt, fmtTime } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
-const { buildIcs, icsFileName } = __m59;
-const { buildPlan, HOURS_CHOICES, hoursOf } = __m58;
+const { buildIcs, icsFileName } = __m62;
+const { buildPlan, HOURS_CHOICES, hoursOf } = __m61;
 const { subjectProgress } = __m16;
 const { allCards, cardState, dueCards, orderDue, weakCards } = __m15;
 const { app } = __m6;
@@ -9230,7 +9733,7 @@ return { setRevMode, revisionView, examsView, planningView };
 })();
 
 // ---- src/ui/components/timer.js
-const __m61 = (() => {
+const __m64 = (() => {
 const { pad } = __m3;
 const { ic } = __m7;
 const { app } = __m6;
@@ -9296,20 +9799,22 @@ return { renderTimer };
 })();
 
 // ---- src/ui/views/home.js
-const __m62 = (() => {
+const __m65 = (() => {
 const { cap, daysBetween, dayKey, examDate, fmt, fmtLong, fmtTime, startOfDay } = __m3;
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { lastWeek, streak } = __m4;
 const { gameProfile } = __m27;
-const { buildPlan } = __m58;
+const { buildPlan } = __m61;
 const { overall, subjectProgress } = __m16;
 const { dueCards, orderDue, weakCards } = __m15;
-const { setRevMode } = __m60;
+const { journeeOf } = __m59;
+const { setRevMode } = __m63;
 const { app } = __m6;
-const { renderTimer } = __m61;
+const { renderTimer } = __m64;
 const { banner, bar, heroColors, ring, sortByExam, statTile, taskRow, tile } = __m13;
 // Tableau de bord.
+
 
 
 
@@ -9385,6 +9890,7 @@ function homeView() {
     '<a class="btn btn-sm" href="#revision" data-soir>' + ic("cards", 14) + "Mes points faibles</a></div></section>" : "";
   const g = gameProfile(app.content, st, t0);
   const got = g.badges.filter((b) => b.got).length;
+  const journee = app.M.some(journeeOf) ? '<a class="card jr-cta" href="#journee">' + ic("target", 22) + '<span><b>Réussir en une journée</b><span class="small muted">Une page par examen : quoi faire, dans quel ordre, quoi savoir expliquer.</span></span>' + ic("chev", 16) + "</a>" : "";
   const quick = '<section class="quick" aria-label="Accès rapides">' +
     '<a class="quick-card q-defi" href="#jeux"><span class="quick-ico">' + ic("flame", 22) + '</span><span><b>Jeux</b><span class="small">Défi, Associer, Vrai ou faux…</span></span>' + ic("chev", 16) + "</a>" +
     '<a class="quick-card q-pdf" href="#telecharger"><span class="quick-ico">' + ic("doc", 22) + '</span><span><b>Fiches PDF</b><span class="small">Télécharger et partager</span></span>' + ic("chev", 16) + "</a>" +
@@ -9401,7 +9907,7 @@ function homeView() {
     : "";
   const html = banner() +
     '<header class="page-head"><div><div class="eyebrow">' + cap(fmtLong(app.now())) + '</div><h1 class="h-large">' + hello + "</h1></div></header>" + emptyReal +
-    mission + soir + quick + '<section class="hero">' + hero +
+    mission + soir + journee + quick + '<section class="hero">' + hero +
     '<div class="card overall"><div class="h-card">Progression globale</div><div class="overall-top">' + ring(o.p, 132, 14, "var(--accent)", '<div style="font-size:30px;font-weight:700;letter-spacing:-.03em">' + Math.round(o.p * 100) + '%</div><div class="small muted">global</div>') +
     '<div class="legend"><div><i style="background:var(--accent)"></i>' + o.lu + "/" + o.chapters + ' chapitres lus</div><div><i style="background:var(--good)"></i>' + o.mast + "/" + o.cards + ' fiches maîtrisées</div><div><i style="background:var(--warn)"></i>' + o.done + "/" + o.chapters + " chapitres maîtrisés</div></div></div>" +
     '<a class="btn btn-ghost" href="#revision">' + ic("cards", 16) + (due ? "Réviser mes fiches" : "Toutes les fiches sont à jour") + "</a></div></section>" +
@@ -9424,7 +9930,7 @@ return { homeView };
 })();
 
 // ---- src/ui/views/methode.js
-const __m63 = (() => {
+const __m66 = (() => {
 const { cap, daysBetween, examDate, fmt, fmtTime, startOfDay, addDays } = __m3;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -9594,7 +10100,7 @@ return { methodeView };
 })();
 
 // ---- src/ui/views/defi.js
-const __m64 = (() => {
+const __m67 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
@@ -9753,7 +10259,7 @@ return { setDefiPick, defiView, confetti };
 })();
 
 // ---- src/domain/datehooks.js
-const __m65 = (() => {
+const __m68 = (() => {
 const { yearOf } = __m50;
 // Accroches pour retenir les dates : calculées à partir des dates du cours uniquement
 // (même jour de l'année, écarts ronds, années chargées), et découpage en blocs. Pur.
@@ -9811,14 +10317,14 @@ return { dateBlocks, dateHooks };
 })();
 
 // ---- src/ui/views/frise.js
-const __m66 = (() => {
+const __m69 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
-const { dateBlocks, dateHooks } = __m65;
+const { dateBlocks, dateHooks } = __m68;
 const { extractDates, nearbyDates, pickDistinct, yearOf } = __m50;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m10;
-const { confetti } = __m64;
+const { confetti } = __m67;
 // Frise des dates : apprendre les dates des tableaux « Date | Événement » du cours.
 // Quatre modes : retenir (accroches et blocs), remettre dans l'ordre, retrouver la date, réviser la frise.
 // Seuls les records sont enregistrés (plan["frise|ordre"], plan["frise|date"]).
@@ -9979,7 +10485,7 @@ return { friseView };
 })();
 
 // ---- src/domain/games.js
-const __m67 = (() => {
+const __m70 = (() => {
 
 // Jeux construits uniquement avec les définitions du cours : « Associer » et « Vrai ou faux ».
 // Une affirmation fausse associe un terme à la définition d'un AUTRE terme de la même matière :
@@ -10071,20 +10577,20 @@ return { definitionsOf, pickPairs, makeTrueFalse, suggest };
 })();
 
 // ---- src/ui/views/jeux.js
-const __m68 = (() => {
+const __m71 = (() => {
 const { esc, safeColor } = __m0;
 const { ic } = __m7;
 const { inline } = __m8;
 const { examDate, startOfDay } = __m3;
 const { errorItems } = __m32;
-const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m67;
+const { definitionsOf, makeTrueFalse, pickPairs, suggest } = __m70;
 const { dueCards } = __m15;
 const { extractDates } = __m50;
 const { app } = __m6;
 const { $, $$, shuffle, toast } = __m10;
 const { sortByExam } = __m13;
-const { confetti, setDefiPick } = __m64;
-const { setRevMode } = __m60;
+const { confetti, setDefiPick } = __m67;
+const { setRevMode } = __m63;
 // Salle de jeux : tous les jeux de révision au même endroit, plus « Associer » et « Vrai ou faux »
 // (construits avec les définitions du cours) et « Surprends-moi ».
 // Records : plan["assoc|<matière>"] (secondes, plus bas = mieux), plan["vf|<matière>"] (bonnes réponses).
@@ -10275,7 +10781,7 @@ return { jeuxView };
 })();
 
 // ---- src/ui/views/settings.js
-const __m69 = (() => {
+const __m72 = (() => {
 const { dayKey, fmtTime } = __m3;
 const { esc } = __m0;
 const { blankState, decodeBackup, encodeBackup, validateBackup } = __m5;
@@ -10344,6 +10850,7 @@ async function renderWorkspaceCard(message) {
   }
   const supported = typeof window.showDirectoryPicker === "function";
   const root = await storedRoot();
+  if (!body.isConnected) return; // la page a changé pendant l'attente
   if (!supported || app.workspace.kind === "copy") { renderCopyCard(body, msg, supported); return; }
   body.innerHTML = msg + '<p class="muted" style="margin:6px 0 14px">Ton espace réel est enregistré dans un dossier synchronisé par <b>Google Drive pour ordinateur</b> (par exemple « Mon Drive/IHECS STUDY OS »). Il est séparé de la démonstration : les cours fictifs n\'y apparaissent jamais.</p>' +
     '<div class="confirm" id="ws-actions">' + (root ? '<button class="btn btn-sm" id="ws-open" type="button">Ouvrir mon espace (« ' + esc(root.name) + ' »)</button><button class="btn btn-plain btn-sm" id="ws-pick" type="button">Choisir un autre dossier</button>' : '<button class="btn btn-sm" id="ws-pick" type="button">Choisir mon dossier Drive</button>') + '<button class="btn btn-plain btn-sm" id="ws-local" type="button">Sans dossier : mes cours dans ce navigateur</button></div>';
@@ -10516,7 +11023,7 @@ return { settingsView };
 })();
 
 // ---- src/ui/views/import.js
-const __m70 = (() => {
+const __m73 = (() => {
 const { esc } = __m0;
 const { ic, ICON_NAMES } = __m7;
 const { LIMITS, mergePacks, planImport, validatePack } = __m22;
@@ -10633,7 +11140,7 @@ return { importView };
 })();
 
 // ---- src/domain/readiness.js
-const __m71 = (() => {
+const __m74 = (() => {
 const { chapStats } = __m16;
 const { qeKey } = __m43;
 // « Prêt pour l'examen ? » : critères mesurés sur la progression réelle, et la prochaine action.
@@ -10685,12 +11192,12 @@ return { SEUILS, readiness };
 })();
 
 // ---- src/ui/views/subjects.js
-const __m72 = (() => {
+const __m75 = (() => {
 const { cap, daysBetween, examDate, fmtLong, fmtTime } = __m3;
 const { playlist } = __m37;
 const { oralCount } = __m43;
 const { glossary } = __m29;
-const { readiness } = __m71;
+const { readiness } = __m74;
 const { audioBase } = __m40;
 const { esc } = __m0;
 const { ic } = __m7;
@@ -10707,8 +11214,10 @@ const { EXPORTS } = __m38;
 const { pdfHref } = __m39;
 const { analyseChapter, recitChapter } = __m56;
 const { lessonKey, lessonsOf } = __m42;
+const { journeeOf } = __m59;
 const { extractDates } = __m50;
 // Liste des matières et page d'une matière.
+
 
 
 
@@ -10800,6 +11309,7 @@ function subjectView(m) {
   const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + "<span>" + esc(m.nom) + "</span></nav>" +
     '<header class="subject-hero">' + tile(m, true) + '<div class="info"><h1 class="h-large">' + esc(m.nom) + '</h1><div class="meta-row">' + (m.prof ? "<span>" + ic("people") + esc(m.prof) + "</span>" : "") + (m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : "") + (m.quadrimestre ? "<span>" + ic("calendar") + esc(m.quadrimestre) + "</span>" : "") + "</div></div>" +
     ring(p, 96, 10, m.couleur, '<div style="font-size:22px;font-weight:700">' + Math.round(p * 100) + "%</div>") + "</header>" +
+    (journeeOf(m) ? '<a class="card jr-cta" href="#journee-' + m.id + '">' + ic("target", 22) + "<span><b>Réussir en une journée</b><span class=\"small muted\">5 heures en blocs à cocher, l'essentiel à savoir expliquer et une réponse modèle.</span></span>" + ic("chev", 16) + "</a>" : "") +
     pasapasCard(m) +
     readyCard(m, n) +
     '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + (recitChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#recit-' + m.id + '">' + ic("pen", 16) + "Récit de BD</a>" : "") + (analyseChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 16) + "Analyse d'image</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + ((m.chapitres || []).some((c) => c.resume) ? '<a class="btn btn-plain btn-sm" href="#lire-' + m.id + '">' + ic("book", 16) + "Lire tout le cours</a>" : "") + (glossary(m).length ? '<a class="btn btn-plain btn-sm" href="#lexique-' + m.id + '">' + ic("search", 16) + "Lexique · " + glossary(m).length + "</a>" : "") + (oralCount(m) ? '<a class="btn btn-ghost btn-sm" href="#oral-' + m.id + '">' + ic("mic", 16) + "Oral</a>" : "") + (playlist(m, audioBase(), "resume").length ? '<a class="btn btn-plain btn-sm" href="#audio-' + m.id + '">' + ic("headphones", 16) + "Écouter</a>" : "") + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
@@ -10870,7 +11380,7 @@ return { subjectsView, subjectView };
 })();
 
 // ---- src/main.js
-const __m73 = (() => {
+const __m76 = (() => {
 const { esc } = __m0;
 const { parseRoute } = __m1;
 const { permission } = __m2;
@@ -10889,18 +11399,22 @@ const { oralView } = __m53;
 const { lexiqueView, lireView } = __m54;
 const { analyseView, recitView } = __m56;
 const { pasapasView } = __m57;
+const { journeesView, journeeView } = __m60;
+const { journeeOf } = __m59;
 const { hasPasAPas } = __m42;
-const { homeView } = __m62;
-const { methodeView } = __m63;
-const { defiView } = __m64;
-const { friseView } = __m66;
-const { jeuxView } = __m68;
+const { homeView } = __m65;
+const { methodeView } = __m66;
+const { defiView } = __m67;
+const { friseView } = __m69;
+const { jeuxView } = __m71;
 const { downloadsView } = __m39;
-const { settingsView } = __m69;
-const { importView } = __m70;
-const { examsView, planningView, revisionView } = __m60;
-const { subjectsView, subjectView } = __m72;
+const { settingsView } = __m72;
+const { importView } = __m73;
+const { examsView, planningView, revisionView } = __m63;
+const { subjectsView, subjectView } = __m75;
 // Point d'entrée : charge l'espace de travail, l'état, puis gère la navigation.
+
+
 
 
 
@@ -10991,6 +11505,8 @@ function viewFor(r) {
     case "analyse": return r.m ? analyseView(r.m) : notFoundView("analyse d'image");
     case "pasapas": return r.m && hasPasAPas(r.m) ? pasapasView(r.m, r.lesson) : notFoundView("leçons pas à pas");
     case "recit": return r.m ? recitView(r.m) : notFoundView("récit de BD");
+    case "journees": return journeesView();
+    case "journee": return journeeOf(r.m) ? journeeView(r.m) : notFoundView("réussir en une journée");
     case "revision": return revisionView();
     case "exams": return examsView();
     case "planning": return planningView();

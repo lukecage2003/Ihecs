@@ -18,6 +18,8 @@ import { oralView } from "./ui/views/oral.js";
 import { lexiqueView, lireView } from "./ui/views/lire.js";
 import { analyseView, recitView } from "./ui/views/ateliers.js";
 import { pasapasView } from "./ui/views/pasapas.js";
+import { journeesView, journeeView } from "./ui/views/journee.js";
+import { journeeOf } from "./domain/journee.js";
 import { hasPasAPas } from "./domain/pasapas.js";
 import { homeView } from "./ui/views/home.js";
 import { methodeView } from "./ui/views/methode.js";
@@ -89,6 +91,8 @@ function viewFor(r) {
     case "analyse": return r.m ? analyseView(r.m) : notFoundView("analyse d'image");
     case "pasapas": return r.m && hasPasAPas(r.m) ? pasapasView(r.m, r.lesson) : notFoundView("leçons pas à pas");
     case "recit": return r.m ? recitView(r.m) : notFoundView("récit de BD");
+    case "journees": return journeesView();
+    case "journee": return journeeOf(r.m) ? journeeView(r.m) : notFoundView("réussir en une journée");
     case "revision": return revisionView();
     case "exams": return examsView();
     case "planning": return planningView();

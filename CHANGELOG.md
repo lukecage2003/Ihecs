@@ -1,5 +1,13 @@
 # Journal des modifications
 
+## 0.47.0
+
+- **Réussir en une journée** (accueil et page de chaque matière) : une page par examen, avec la priorité, 5 heures de travail en blocs à cocher et des liens directs vers les leçons, les quiz et les examens blancs.
+- **À savoir expliquer sans regarder** : 10 à 19 questions par matière. On répond, on regarde la réponse, puis on dit si on savait ; un filtre garde seulement ce qui n'est pas su.
+- **Une réponse modèle** par matière, découpée partie par partie.
+- Deux PDF : « Une journée par examen » (9 pages) et « L'essentiel pour l'examen de Code, image et son » (7 pages).
+- Réglages : plus d'erreur si l'on quitte la page pendant qu'elle se charge.
+
 ## 0.46.0
 
 - **Une leçon « pas à pas » pour chaque chapitre** : 52 nouvelles leçons, plus aucun chapitre n'en manque (Médias 11, Narration 10, Code son et image 9, Histoire 6, Économie 5, Philosophie 5, Expression écrite 5, Critique des sources 1).
