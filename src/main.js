@@ -87,7 +87,7 @@ function viewFor(r) {
     case "flash": return r.m ? flashView(r.m) : notFoundView("fiche dernière heure");
     case "dictee": return dicteeView();
     case "analyse": return r.m ? analyseView(r.m) : notFoundView("analyse d'image");
-    case "pasapas": return r.m && hasPasAPas(r.m) ? pasapasView(r.m, r.lesson) : notFoundView("le code pas à pas");
+    case "pasapas": return r.m && hasPasAPas(r.m) ? pasapasView(r.m, r.lesson) : notFoundView("leçons pas à pas");
     case "recit": return r.m ? recitView(r.m) : notFoundView("récit de BD");
     case "revision": return revisionView();
     case "exams": return examsView();

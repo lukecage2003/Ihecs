@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## 0.45.0
+
+- **Comprendre pas à pas** dans les 7 autres matières : 36 leçons courtes sur les idées difficiles (Histoire 6, Économie 6, Philosophie 6, Médias 5, Expression écrite 5, Critique des sources 4, Narration 4). Chacune part d'une comparaison de la vie courante, pose une question à la fois avant de montrer la réponse, puis se termine par une question dont chaque choix est expliqué.
+- Accès depuis la page de la matière (avec le nombre de leçons comprises) et depuis les chapitres concernés.
+
 ## 0.44.0
 
 - **Le code pas à pas** (matière Code et chapitres « Code # ») : 9 petites leçons depuis zéro (variable, deux variables, `if`, plusieurs `if`, `else if`, `for`, `draw()`, tableau, dessin). Le programme avance ligne par ligne : la ligne lue est surlignée, les variables sont des boîtes, et une phrase simple explique chaque étape. À la fin de chaque leçon, une question où chaque réponse a sa propre explication.

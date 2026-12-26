@@ -6,6 +6,8 @@
 //           test: "vrai" | "faux", saute: [lignes ignorées], out: [textes affichés], formes: [...] }
 // Mini-question : { code, q, choix: [[réponse, explication]], bonne }
 
+import { COMPRENDRE } from "../content/comprendre.js";
+
 export const LESSONS = [
   {
     id: "boite", titre: "Une variable, c'est une boîte",
@@ -147,10 +149,19 @@ export const LESSONS = [
 ];
 
 /** La matière contient-elle le cours de programmation ? */
-export const hasPasAPas = (m) => ((m && m.chapitres) || []).some((c) => /^Code #\d/.test(c.titre));
+const hasCode = (m) => ((m && m.chapitres) || []).some((c) => /^Code #\d/.test(c.titre));
 
-/** Première leçon utile pour un chapitre de programmation (sinon null). */
-export function lessonFor(c) {
+/** Leçons pas à pas d'une matière : programmation ligne par ligne, ou idées étape par étape. */
+export function lessonsOf(m) {
+  if (!m) return [];
+  if (hasCode(m)) return LESSONS;
+  return Object.prototype.hasOwnProperty.call(COMPRENDRE, m.id) ? COMPRENDRE[m.id] : [];
+}
+export const hasPasAPas = (m) => lessonsOf(m).length > 0;
+
+/** Leçons utiles pour un chapitre (identifiants), la première étant la plus proche. */
+export function lessonFor(m, c) {
+  if (!hasCode(m)) { const l = lessonsOf(m).find((x) => c && x.ch.includes(c.id)); return l ? l.id : null; }
   const n = /^Code #(\d+)/.exec((c && c.titre) || "");
   if (!n) return null;
   return { 0: "dessin", 2: "boite", 3: "si", 5: "boucle", 7: "draw" }[n[1]] || "boite";

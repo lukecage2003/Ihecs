@@ -41,3 +41,23 @@ test("plusieurs if : avancer, revenir, se tromper puis réussir", async ({ page 
   await ready(page);
   await expect(page.getByRole("link", { name: /Leçon 4 .*comprise/ })).toBeVisible();
 });
+
+test("autres matières : une question à la fois, puis la réponse", async ({ page }) => {
+  await page.goto(APP + "#c-hist-c7-resume");
+  await ready(page);
+  await page.getByRole("link", { name: "Voir pas à pas" }).click();
+  await expect(page.locator("h1")).toContainText("Question royale");
+  await expect(page.locator("main")).not.toContainText("Le code pas à pas");
+  const steps = page.locator("#pp-steps li");
+  await expect(steps).toHaveCount(1);
+  await expect(page.locator(".pp-a").first()).toBeHidden();
+  await page.getByRole("button", { name: "Voir la réponse" }).click();
+  await expect(page.locator(".pp-a").first()).toBeVisible();
+  await expect(steps).toHaveCount(2);
+  await page.getByRole("button", { name: "Tout afficher" }).click();
+  await expect(page.locator(".pp-a:visible")).toHaveCount(5);
+  await page.locator('[data-pp="0"]').click();
+  await expect(page.locator("#pp-fb")).toContainText("Oui, c'est ça");
+  await page.goto(APP + "#m-hist");
+  await expect(page.locator(".pp-cta")).toContainText("Comprises : 1 / 6");
+});

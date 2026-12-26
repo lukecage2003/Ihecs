@@ -1,7 +1,8 @@
 // Le code pas à pas : les valeurs montrées sont celles du vrai programme.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { LESSONS, hasPasAPas, lessonFor } from "../../src/domain/pasapas.js";
+import { LESSONS, hasPasAPas, lessonFor, lessonsOf } from "../../src/domain/pasapas.js";
+import { readFileSync, readdirSync } from "node:fs";
 import { parseRoute } from "../../src/domain/router.js";
 
 // Exécute un programme (draw() est appelé « passes » fois) et rend variables et console.
@@ -44,8 +45,25 @@ test("routes et lien depuis les chapitres", () => {
   const m = { id: "code", chapitres: [{ id: "c1", titre: "Code #3-#4 — Les conditions" }, { id: "c2", titre: "Image 1 — Le signe" }] };
   assert.equal(hasPasAPas(m), true);
   assert.equal(hasPasAPas({ chapitres: [m.chapitres[1]] }), false);
-  assert.equal(lessonFor(m.chapitres[0]), "si");
-  assert.equal(lessonFor(m.chapitres[1]), null);
+  assert.equal(lessonFor(m, m.chapitres[0]), "si");
+  assert.equal(lessonFor(m, m.chapitres[1]), null);
   const r = parseRoute("#pasapas-code-suite", { matieres: [m] });
   assert.deepEqual([r.name, r.m, r.lesson], ["pasapas", m, "suite"]);
+});
+
+test("chaque matière a ses leçons, rattachées à de vrais chapitres et complètes", () => {
+  for (const f of readdirSync("cours").filter((x) => x.endsWith(".json"))) {
+    const m = JSON.parse(readFileSync("cours/" + f, "utf8")).subjects[0], ls = lessonsOf(m);
+    assert.ok(ls.length >= 4, m.id);
+    assert.equal(new Set(ls.map((l) => l.id)).size, ls.length);
+    for (const l of ls) {
+      assert.match(l.id, /^[a-z]+$/);
+      assert.ok(l.titre && l.idee && l.retenir && l.etapes.length >= 3, m.id + " " + l.id);
+      assert.ok(l.essai.choix[l.essai.bonne] && l.essai.choix.every((c) => c.length === 2 && c[0] && c[1]), l.id);
+      if (l.code) continue;
+      l.ch.forEach((id) => assert.ok(m.chapitres.some((c) => c.id === id), m.id + " " + id));
+      l.etapes.forEach((e) => assert.ok(e.length === 2 && e[0] && e[1], l.id));
+    }
+  }
+  assert.deepEqual(lessonsOf({ id: "constructor", chapitres: [] }), []);
 });
