@@ -56,11 +56,14 @@ test("chaque matière a ses leçons, rattachées à de vrais chapitres et compl�
     const m = JSON.parse(readFileSync("cours/" + f, "utf8")).subjects[0], ls = lessonsOf(m);
     assert.ok(ls.length >= 4, m.id);
     assert.equal(new Set(ls.map((l) => l.id)).size, ls.length);
+    // Aucun chapitre sans leçon, et le lien mène à une leçon qui existe.
+    for (const c of m.chapitres) assert.ok(ls.some((l) => l.id === lessonFor(m, c)), m.id + " " + c.id + " sans leçon");
     for (const l of ls) {
       assert.match(l.id, /^[a-z]+$/);
       assert.ok(l.titre && l.idee && l.retenir && l.etapes.length >= 3, m.id + " " + l.id);
       assert.ok(l.essai.choix[l.essai.bonne] && l.essai.choix.every((c) => c.length === 2 && c[0] && c[1]), l.id);
       if (l.code) continue;
+      assert.ok(l.ch.length && l.essai.choix.length >= 2, l.id);
       l.ch.forEach((id) => assert.ok(m.chapitres.some((c) => c.id === id), m.id + " " + id));
       l.etapes.forEach((e) => assert.ok(e.length === 2 && e[0] && e[1], l.id));
     }

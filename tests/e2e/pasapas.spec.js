@@ -59,5 +59,17 @@ test("autres matières : une question à la fois, puis la réponse", async ({ pa
   await page.locator('[data-pp="0"]').click();
   await expect(page.locator("#pp-fb")).toContainText("Oui, c'est ça");
   await page.goto(APP + "#m-hist");
-  await expect(page.locator(".pp-cta")).toContainText("Comprises : 1 / 6");
+  await expect(page.locator(".pp-cta")).toContainText("Comprises : 1 / 12");
+});
+
+test("son et image : leçons par étapes à la suite du code", async ({ page }) => {
+  await page.goto(APP + "#c-code-c12-resume");
+  await ready(page);
+  await page.getByRole("link", { name: "Voir pas à pas" }).click();
+  await expect(page.locator("h1")).toContainText("Iconicité");
+  await expect(page.locator(".eyebrow")).toContainText("Comprendre pas à pas · 13 / 18");
+  await page.locator('[data-pp="0"]').click();
+  await expect(page.locator("#pp-fb")).toContainText("Pas encore");
+  await page.locator('[data-pp="1"]').click();
+  await expect(page.locator("#pp-fb")).toContainText("Oui, c'est ça");
 });

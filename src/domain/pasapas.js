@@ -154,16 +154,18 @@ const hasCode = (m) => ((m && m.chapitres) || []).some((c) => /^Code #\d/.test(c
 /** Leçons pas à pas d'une matière : programmation ligne par ligne, ou idées étape par étape. */
 export function lessonsOf(m) {
   if (!m) return [];
-  if (hasCode(m)) return LESSONS;
-  return Object.prototype.hasOwnProperty.call(COMPRENDRE, m.id) ? COMPRENDRE[m.id] : [];
+  const own = Object.prototype.hasOwnProperty.call(COMPRENDRE, m.id) ? COMPRENDRE[m.id] : [];
+  // Dans l'ordre du cours : la leçon suit son premier chapitre.
+  const rank = (l) => (m.chapitres || []).findIndex((c) => c.id === l.ch[0]);
+  const sorted = own.map((l) => [rank(l), l]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
+  return hasCode(m) ? LESSONS.concat(sorted) : sorted;
 }
 export const hasPasAPas = (m) => lessonsOf(m).length > 0;
 
 /** Leçons utiles pour un chapitre (identifiants), la première étant la plus proche. */
 export function lessonFor(m, c) {
-  if (!hasCode(m)) { const l = lessonsOf(m).find((x) => c && x.ch.includes(c.id)); return l ? l.id : null; }
   const n = /^Code #(\d+)/.exec((c && c.titre) || "");
-  if (!n) return null;
+  if (!n) { const l = lessonsOf(m).find((x) => c && x.ch && x.ch.includes(c.id)); return l ? l.id : null; }
   return { 0: "dessin", 2: "boite", 3: "si", 5: "boucle", 7: "draw" }[n[1]] || "boite";
 }
 

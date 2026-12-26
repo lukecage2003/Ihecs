@@ -50,7 +50,7 @@ function pasapasCard(m) {
   const ls = lessonsOf(m);
   if (!ls.length) return "";
   const code = !!ls[0].code, done = ls.filter((l) => app.state.plan[lessonKey(m, l)]).length, next = ls.find((l) => !app.state.plan[lessonKey(m, l)]) || ls[0];
-  return '<div class="card pp-cta"><div><b>' + (code ? "Tu ne comprends pas le code ?" : "Tu as les réponses, mais tu ne comprends pas ?") + '</b><div class="small muted">' + (code ? "Regarde-le s'exécuter ligne par ligne, expliqué depuis zéro." : ls.length + " idées difficiles, expliquées étape par étape avec des exemples simples.") + (done ? " Comprises : " + done + " / " + ls.length + "." : "") + '</div></div><a class="btn" href="#pasapas-' + m.id + "-" + next.id + '">' + ic("play", 16) + (code ? "Le code pas à pas" : "Comprendre pas à pas") + "</a></div>";
+  return '<div class="card pp-cta"><div><b>' + (code ? "Tu ne comprends pas le code, le son ou l'image ?" : "Tu as les réponses, mais tu ne comprends pas ?") + '</b><div class="small muted">' + (code ? "Le code ligne par ligne, puis le son et l'image étape par étape : " + ls.length + " leçons depuis zéro." : ls.length + " idées difficiles, expliquées étape par étape avec des exemples simples.") + (done ? " Comprises : " + done + " / " + ls.length + "." : "") + '</div></div><a class="btn" href="#pasapas-' + m.id + "-" + next.id + '">' + ic("play", 16) + (next.code ? "Le code pas à pas" : "Comprendre pas à pas") + "</a></div>";
 }
 
 export function subjectView(m) {

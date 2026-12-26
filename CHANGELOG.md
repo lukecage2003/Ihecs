@@ -1,5 +1,11 @@
 # Journal des modifications
 
+## 0.46.0
+
+- **Une leçon « pas à pas » pour chaque chapitre** : 52 nouvelles leçons, plus aucun chapitre n'en manque (Médias 11, Narration 10, Code son et image 9, Histoire 6, Économie 5, Philosophie 5, Expression écrite 5, Critique des sources 1).
+- **Code** : le son et l'image suivent les leçons de programmation (hauteur et intensité, iconicité, Gestalt, figures de rhétorique, croix d'analyse, rédiger l'analyse d'image à l'examen).
+- Les leçons d'une matière suivent maintenant l'ordre des chapitres.
+
 ## 0.45.0
 
 - **Comprendre pas à pas** dans les 7 autres matières : 36 leçons courtes sur les idées difficiles (Histoire 6, Économie 6, Philosophie 6, Médias 5, Expression écrite 5, Critique des sources 4, Narration 4). Chacune part d'une comparaison de la vie courante, pose une question à la fois avant de montrer la réponse, puis se termine par une question dont chaque choix est expliqué.
