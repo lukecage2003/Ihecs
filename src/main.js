@@ -17,6 +17,8 @@ import { audioView } from "./ui/views/audio.js";
 import { oralView } from "./ui/views/oral.js";
 import { lexiqueView, lireView } from "./ui/views/lire.js";
 import { analyseView, recitView } from "./ui/views/ateliers.js";
+import { pasapasView } from "./ui/views/pasapas.js";
+import { hasPasAPas } from "./domain/pasapas.js";
 import { homeView } from "./ui/views/home.js";
 import { methodeView } from "./ui/views/methode.js";
 import { defiView } from "./ui/views/defi.js";
@@ -85,6 +87,7 @@ function viewFor(r) {
     case "flash": return r.m ? flashView(r.m) : notFoundView("fiche dernière heure");
     case "dictee": return dicteeView();
     case "analyse": return r.m ? analyseView(r.m) : notFoundView("analyse d'image");
+    case "pasapas": return r.m && hasPasAPas(r.m) ? pasapasView(r.m, r.lesson) : notFoundView("le code pas à pas");
     case "recit": return r.m ? recitView(r.m) : notFoundView("récit de BD");
     case "revision": return revisionView();
     case "exams": return examsView();

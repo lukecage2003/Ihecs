@@ -15,6 +15,7 @@ import { $, $$, shuffle, toast } from "../dom.js";
 import { statusPill } from "../widgets.js";
 import { bindGuide, guideBanner, guideButton } from "../components/guide.js";
 import { audioPlayer, bindAudio, chapterAudio } from "../components/audio.js";
+import { lessonFor } from "../../domain/pasapas.js";
 import { qeKey } from "../../domain/oral.js";
 import { bindGlossary, glossToggle } from "../components/glossary.js";
 import { qrSegments, resumeSegments } from "../../domain/speech.js";
@@ -80,6 +81,7 @@ export function chapterView(m, c, tab) {
   const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + '<a href="#m-' + m.id + '">' + esc(m.nom) + "</a>" + ic("chev", 12) + "<span>" + (/^(chapitre|code|le[çc]on|partie|séance|introduction|conclusion)\b/i.test(c.titre) ? esc(c.titre.split(/\s[—:–-]\s/)[0]) : "Chapitre " + (idx + 1)) + "</span></nav>" +
     '<header class="chap-head"><div><div class="eyebrow" style="color:color-mix(in srgb, ' + safeColor(m.couleur) + ' 70%, var(--fg))">' + esc(m.nom) + (/^(chapitre|code|le[çc]on|partie|séance|introduction|conclusion)\b/i.test(c.titre) ? "" : " · Chapitre " + (idx + 1)) + '</div><h1 class="h-large">' + esc(c.titre) + "</h1>" + guideButton(m, c) + '</div><div class="chap-tabs">' + seg + '<div style="display:flex;align-items:center;gap:10px">' + statusPill(s.p) + '<span class="small muted tnum">' + Math.round(s.p * 100) + " %</span></div></div></header>" +
     guideBanner(m, c, tab) +
+    (lessonFor(c) && (tab === "resume" || tab === "quiz") ? '<div class="card pp-cta"><div><b>Tu bloques sur le code ?</b><div class="small muted">Regarde-le s\'exécuter ligne par ligne.</div></div><a class="btn" href="#pasapas-' + m.id + '-' + lessonFor(c) + '">' + ic("play", 16) + "Voir pas à pas</a></div>" : "") +
     '<div role="tabpanel" id="chap-panel" aria-labelledby="tab-' + tab + '">' + body + "</div>" + nav;
 
   return { html, bind: () => { bindChapter(m, c, tab); bindGuide(m, c); } };

@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 0.44.0
+
+- **Le code pas à pas** (matière Code et chapitres « Code # ») : 9 petites leçons depuis zéro (variable, deux variables, `if`, plusieurs `if`, `else if`, `for`, `draw()`, tableau, dessin). Le programme avance ligne par ligne : la ligne lue est surlignée, les variables sont des boîtes, et une phrase simple explique chaque étape. À la fin de chaque leçon, une question où chaque réponse a sa propre explication.
+
 ## 0.43.0
 
 - **Ton rythme pour finir à temps** (Révision du jour, sous les fiches) : pour les 4 examens les plus proches, le nombre de nouvelles fiches à découvrir chaque jour pour les avoir toutes vues avant la veille de l'examen (par exemple Code : 265 fiches, 10 jours → 27 par jour). Se met à jour au fil des fiches vues ; suit le filtre de matière.

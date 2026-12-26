@@ -20,6 +20,7 @@ import { banner, bar, ring, statusPill, tile } from "../widgets.js";
 import { EXPORTS } from "../../content/exports.js";
 import { pdfHref } from "./downloads.js";
 import { analyseChapter, recitChapter } from "./ateliers.js";
+import { hasPasAPas } from "../../domain/pasapas.js";
 import { extractDates } from "../../domain/timeline.js";
 
 export function subjectsView() {
@@ -81,6 +82,7 @@ export function subjectView(m) {
   const html = '<nav class="crumbs" aria-label="Fil d\'Ariane"><a href="#accueil">Tableau de bord</a>' + ic("chev", 12) + "<span>" + esc(m.nom) + "</span></nav>" +
     '<header class="subject-hero">' + tile(m, true) + '<div class="info"><h1 class="h-large">' + esc(m.nom) + '</h1><div class="meta-row">' + (m.prof ? "<span>" + ic("people") + esc(m.prof) + "</span>" : "") + (m.credits ? "<span>" + ic("award") + m.credits + " ECTS</span>" : "") + (m.quadrimestre ? "<span>" + ic("calendar") + esc(m.quadrimestre) + "</span>" : "") + "</div></div>" +
     ring(p, 96, 10, m.couleur, '<div style="font-size:22px;font-weight:700">' + Math.round(p * 100) + "%</div>") + "</header>" +
+    (hasPasAPas(m) ? '<div class="card pp-cta"><div><b>Tu ne comprends pas le code ?</b><div class="small muted">Regarde-le s\'exécuter ligne par ligne, expliqué depuis zéro.</div></div><a class="btn" href="#pasapas-' + m.id + '">' + ic("play", 16) + "Le code pas à pas</a></div>" : "") +
     readyCard(m, n) +
     '<div class="split"><div style="min-width:0"><div class="section-head"><h2 class="h-sec">Chapitres</h2>' + (nQuiz ? '<a class="btn btn-ghost btn-sm" href="#epreuve-' + m.id + '">' + ic("exam", 16) + "Examen blanc</a>" : "") + (m.examen && /dictée/i.test(m.examen.type || "") ? '<a class="btn btn-ghost btn-sm" href="#dictee">' + ic("pen", 16) + "Dictée</a>" : "") + (recitChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#recit-' + m.id + '">' + ic("pen", 16) + "Récit de BD</a>" : "") + (analyseChapter(m) ? '<a class="btn btn-ghost btn-sm" href="#analyse-' + m.id + '">' + ic("eye", 16) + "Analyse d'image</a>" : "") + '<a class="btn btn-plain btn-sm" href="#flash-' + m.id + '">' + ic("doc", 16) + "Dernière heure</a>" + ((m.chapitres || []).some((c) => c.resume) ? '<a class="btn btn-plain btn-sm" href="#lire-' + m.id + '">' + ic("book", 16) + "Lire tout le cours</a>" : "") + (glossary(m).length ? '<a class="btn btn-plain btn-sm" href="#lexique-' + m.id + '">' + ic("search", 16) + "Lexique · " + glossary(m).length + "</a>" : "") + (oralCount(m) ? '<a class="btn btn-ghost btn-sm" href="#oral-' + m.id + '">' + ic("mic", 16) + "Oral</a>" : "") + (playlist(m, audioBase(), "resume").length ? '<a class="btn btn-plain btn-sm" href="#audio-' + m.id + '">' + ic("headphones", 16) + "Écouter</a>" : "") + (nQuiz ? '<a class="btn btn-plain btn-sm" href="#blanc-' + m.id + '">' + ic("cards", 16) + "QCM blanc · " + nQuiz + "</a>" : "") + defi + frise + "</div>" + chapters + "</div>" +
     '<div class="grid" style="min-width:0">' + examCard + pdfCard + '<div class="card"><h2 class="h-card">Documents du cours</h2>' + files + "</div></div></div>";
